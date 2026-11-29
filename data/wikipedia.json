@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:50:19Z",
+ "updated": "2026-11-29T13:37:50Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
@@ -65,14 +65,14 @@
    "tags": [
     "wikipedia"
    ],
-   "summary": "Irish comedian ( 1975–2026). Among the most-read articles on Wikipedia yesterday.",
+   "summary": "Irish comedian (1975–2026). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/PJ_Gallagher_2014.jpg/330px-PJ_Gallagher_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
    "hot": 156034,
    "rank": 4,
    "metrics": {
     "views": 156034,
-    "change": 160846
+    "change": 149
    }
   },
   {
@@ -90,7 +90,7 @@
    "rank": 5,
    "metrics": {
     "views": 147420,
-    "change": 8
+    "change": 25
    }
   },
   {
@@ -101,7 +101,7 @@
    "tags": [
     "wikipedia"
    ],
-   "summary": "WWE premium live event. Among the most-read articles on Wikipedia yesterday.",
+   "summary": "WWE professional wrestling event. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/bd/Survivor_Series_2026_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
    "hot": 142922,
@@ -144,7 +144,7 @@
    "rank": 8,
    "metrics": {
     "views": 140649,
-    "change": 91
+    "change": 737
    }
   },
   {
@@ -162,7 +162,7 @@
    "rank": 9,
    "metrics": {
     "views": 132283,
-    "change": -5
+    "change": 4
    }
   },
   {
@@ -180,7 +180,7 @@
    "rank": 10,
    "metrics": {
     "views": 131013,
-    "change": 71
+    "change": 18
    }
   },
   {
@@ -270,7 +270,7 @@
    "rank": 15,
    "metrics": {
     "views": 100229,
-    "change": -12
+    "change": -8
    }
   },
   {
@@ -306,7 +306,7 @@
    "rank": 17,
    "metrics": {
     "views": 83547,
-    "change": -16
+    "change": 90
    }
   },
   {

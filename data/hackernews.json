@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T03:50:19Z",
+ "updated": "2026-11-29T13:37:50Z",
  "source": "hackernews",
  "items": [
   {
-   "rawId": "50682659",
-   "title": "PocketBase has moved off GitHub",
-   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "rawId": "50686688",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
    "videoUrl": null,
    "category": "news",
    "tags": [
@@ -14,76 +14,55 @@
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-28T22:12:15Z",
-   "hot": 41.2,
+   "publishedAt": "2026-11-29T10:46:31Z",
+   "hot": 66.2,
    "rank": 1,
    "metrics": {
-    "points": 232,
-    "comments": 96,
-    "discussion": "https://news.ycombinator.com/item?id=50682659"
+    "points": 189,
+    "comments": 67,
+    "discussion": "https://news.ycombinator.com/item?id=50686688"
    }
   },
   {
-   "rawId": "50676723",
-   "title": "Audible removes download option for purchased audiobooks",
-   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+   "rawId": "50687448",
+   "title": "Borland's DOS compilers, rebuilt from their own binaries",
+   "url": "https://github.com/abedegno/borland-reborn",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "consumerrights.wiki"
+    "github.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-28T11:51:27Z",
-   "hot": 74.6,
+   "publishedAt": "2026-11-29T12:51:39Z",
+   "hot": 17.0,
    "rank": 2,
    "metrics": {
-    "points": 1192,
-    "comments": 455,
-    "discussion": "https://news.ycombinator.com/item?id=50676723"
+    "points": 17,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50687448"
    }
   },
   {
-   "rawId": "50682381",
-   "title": "The importance of understanding what the fuck is going on",
-   "url": "https://blog.jsbarretto.com/post/understanding",
+   "rawId": "50685643",
+   "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+   "url": "https://arxiv.org/abs/2609.37693",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "blog.jsbarretto.com"
+    "arxiv.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-28T21:41:36Z",
-   "hot": 29.3,
+   "publishedAt": "2026-11-29T06:58:25Z",
+   "hot": 20.4,
    "rank": 3,
    "metrics": {
-    "points": 180,
-    "comments": 96,
-    "discussion": "https://news.ycombinator.com/item?id=50682381"
-   }
-  },
-  {
-   "rawId": "50681616",
-   "title": "Show HN: I made a tiny live replica of SFO",
-   "url": "https://tinysfo.com/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "tinysfo.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-11-28T20:19:37Z",
-   "hot": 45.7,
-   "rank": 4,
-   "metrics": {
-    "points": 343,
-    "comments": 111,
-    "discussion": "https://news.ycombinator.com/item?id=50681616"
+    "points": 136,
+    "comments": 41,
+    "discussion": "https://news.ycombinator.com/item?id=50685643"
    }
   },
   {
@@ -99,12 +78,138 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-11-29T02:24:23Z",
-   "hot": 14.0,
+   "hot": 32.2,
+   "rank": 4,
+   "metrics": {
+    "points": 361,
+    "comments": 92,
+    "discussion": "https://news.ycombinator.com/item?id=50684400"
+   }
+  },
+  {
+   "rawId": "50686078",
+   "title": "Get a Cable Modem Go to Jail (1999)",
+   "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "telecom.csail.mit.edu"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-11-29T08:37:49Z",
+   "hot": 14.2,
    "rank": 5,
    "metrics": {
-    "points": 20,
-    "comments": 6,
-    "discussion": "https://news.ycombinator.com/item?id=50684400"
+    "points": 71,
+    "comments": 25,
+    "discussion": "https://news.ycombinator.com/item?id=50686078"
+   }
+  },
+  {
+   "rawId": "50652028",
+   "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+   "url": "https://akkartik.name/post/straumli",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "akkartik.name"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-11-26T06:08:18Z",
+   "hot": 0.5,
+   "rank": 6,
+   "metrics": {
+    "points": 36,
+    "comments": 9,
+    "discussion": "https://news.ycombinator.com/item?id=50652028"
+   }
+  },
+  {
+   "rawId": "50678153",
+   "title": "Disk Utility needs loving care and attention",
+   "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "eclecticlight.co"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-11-28T14:37:45Z",
+   "hot": 0.3,
+   "rank": 7,
+   "metrics": {
+    "points": 7,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50678153"
+   }
+  },
+  {
+   "rawId": "50686093",
+   "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+   "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "science.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-11-29T08:41:43Z",
+   "hot": 51.5,
+   "rank": 8,
+   "metrics": {
+    "points": 254,
+    "comments": 173,
+    "discussion": "https://news.ycombinator.com/item?id=50686093"
+   }
+  },
+  {
+   "rawId": "50629853",
+   "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+   "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "hashbangcode.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-11-24T15:43:52Z",
+   "hot": 0.8,
+   "rank": 9,
+   "metrics": {
+    "points": 92,
+    "comments": 59,
+    "discussion": "https://news.ycombinator.com/item?id=50629853"
+   }
+  },
+  {
+   "rawId": "50683972",
+   "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+   "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "adamgreenough.net"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-11-29T01:14:32Z",
+   "hot": 14.3,
+   "rank": 10,
+   "metrics": {
+    "points": 177,
+    "comments": 80,
+    "discussion": "https://news.ycombinator.com/item?id=50683972"
    }
   },
   {
@@ -120,12 +225,117 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-11-25T13:23:58Z",
-   "hot": 0.2,
-   "rank": 6,
+   "hot": 1.7,
+   "rank": 11,
    "metrics": {
-    "points": 16,
-    "comments": 0,
+    "points": 165,
+    "comments": 17,
     "discussion": "https://news.ycombinator.com/item?id=50641990"
+   }
+  },
+  {
+   "rawId": "50682659",
+   "title": "PocketBase has moved off GitHub",
+   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-11-28T22:12:15Z",
+   "hot": 23.3,
+   "rank": 12,
+   "metrics": {
+    "points": 360,
+    "comments": 171,
+    "discussion": "https://news.ycombinator.com/item?id=50682659"
+   }
+  },
+  {
+   "rawId": "50687017",
+   "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+   "url": "https://danilafe.com/blog/verifiable_language/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "danilafe.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-11-29T11:37:24Z",
+   "hot": 3.5,
+   "rank": 13,
+   "metrics": {
+    "points": 7,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50687017"
+   }
+  },
+  {
+   "rawId": "50686603",
+   "title": "Domes",
+   "url": "https://www.shelterpub.com/domes",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "shelterpub.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-11-29T10:27:46Z",
+   "hot": 5.7,
+   "rank": 14,
+   "metrics": {
+    "points": 18,
+    "comments": 5,
+    "discussion": "https://news.ycombinator.com/item?id=50686603"
+   }
+  },
+  {
+   "rawId": "50681616",
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "url": "https://tinysfo.com/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "tinysfo.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-11-28T20:19:37Z",
+   "hot": 28.8,
+   "rank": 15,
+   "metrics": {
+    "points": 498,
+    "comments": 151,
+    "discussion": "https://news.ycombinator.com/item?id=50681616"
+   }
+  },
+  {
+   "rawId": "50678242",
+   "title": "An exhaustive review of design tool hover areas",
+   "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "tldraw.dev"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-11-28T14:49:00Z",
+   "hot": 0.1,
+   "rank": 16,
+   "metrics": {
+    "points": 3,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50678242"
    }
   },
   {
@@ -141,75 +351,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-11-28T20:07:37Z",
-   "hot": 41.6,
-   "rank": 7,
+   "hot": 28.2,
+   "rank": 17,
    "metrics": {
-    "points": 321,
-    "comments": 195,
+    "points": 494,
+    "comments": 268,
     "discussion": "https://news.ycombinator.com/item?id=50681509"
    }
   },
   {
-   "rawId": "50683565",
-   "title": "Lua as a Query Language",
-   "url": "https://remy.wang/blog/lua-ql.html",
+   "rawId": "50685334",
+   "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+   "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "remy.wang"
+    "johngustafson.net"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-29T00:09:06Z",
-   "hot": 11.1,
-   "rank": 8,
+   "publishedAt": "2026-11-29T05:43:28Z",
+   "hot": 8.3,
+   "rank": 18,
    "metrics": {
-    "points": 41,
-    "comments": 11,
-    "discussion": "https://news.ycombinator.com/item?id=50683565"
-   }
-  },
-  {
-   "rawId": "50676390",
-   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "xinyadu.github.io"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-11-28T10:37:40Z",
-   "hot": 54.4,
-   "rank": 9,
-   "metrics": {
-    "points": 936,
-    "comments": 362,
-    "discussion": "https://news.ycombinator.com/item?id=50676390"
-   }
-  },
-  {
-   "rawId": "50679708",
-   "title": "Computer Disease (2020)",
-   "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "blog.adafruit.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-11-28T17:12:25Z",
-   "hot": 19.9,
-   "rank": 10,
-   "metrics": {
-    "points": 212,
-    "comments": 82,
-    "discussion": "https://news.ycombinator.com/item?id=50679708"
+    "points": 66,
+    "comments": 22,
+    "discussion": "https://news.ycombinator.com/item?id=50685334"
    }
   },
   {
@@ -225,201 +393,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-11-28T15:55:54Z",
-   "hot": 59.2,
-   "rank": 11,
+   "hot": 42.2,
+   "rank": 19,
    "metrics": {
-    "points": 705,
-    "comments": 286,
+    "points": 915,
+    "comments": 359,
     "discussion": "https://news.ycombinator.com/item?id=50678901"
    }
   },
   {
-   "rawId": "50682897",
-   "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-   "url": "https://github.com/Zabaca/peat",
+   "rawId": "50646798",
+   "title": "Guitar Hero, but for Hand Bells",
+   "url": "https://dingdonghero.com",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "github.com"
+    "dingdonghero.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-28T22:39:20Z",
-   "hot": 9.5,
-   "rank": 12,
-   "metrics": {
-    "points": 49,
-    "comments": 8,
-    "discussion": "https://news.ycombinator.com/item?id=50682897"
-   }
-  },
-  {
-   "rawId": "50680175",
-   "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "earthquake.usgs.gov"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-11-28T17:53:53Z",
-   "hot": 17.0,
-   "rank": 13,
-   "metrics": {
-    "points": 169,
-    "comments": 101,
-    "discussion": "https://news.ycombinator.com/item?id=50680175"
-   }
-  },
-  {
-   "rawId": "50682132",
-   "title": "Show HN: Archive95, an independent archive of the early web",
-   "url": "https://archive95.net/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "archive95.net"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-11-28T21:17:51Z",
-   "hot": 11.3,
-   "rank": 14,
-   "metrics": {
-    "points": 74,
-    "comments": 11,
-    "discussion": "https://news.ycombinator.com/item?id=50682132"
-   }
-  },
-  {
-   "rawId": "50651289",
-   "title": "Doug Lea's Malloc",
-   "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "gee.cs.oswego.edu"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-11-26T04:07:44Z",
-   "hot": 0.1,
-   "rank": 15,
-   "metrics": {
-    "points": 6,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=50651289"
-   }
-  },
-  {
-   "rawId": "50642567",
-   "title": "Tilapia are multi-jawed monsters",
-   "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "signoregalilei.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-11-25T14:20:08Z",
-   "hot": 0.7,
-   "rank": 16,
-   "metrics": {
-    "points": 63,
-    "comments": 11,
-    "discussion": "https://news.ycombinator.com/item?id=50642567"
-   }
-  },
-  {
-   "rawId": "50659844",
-   "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-   "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "spectrum.ieee.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-11-26T21:08:12Z",
-   "hot": 0.5,
-   "rank": 17,
-   "metrics": {
-    "points": 28,
-    "comments": 3,
-    "discussion": "https://news.ycombinator.com/item?id=50659844"
-   }
-  },
-  {
-   "rawId": "50654369",
-   "title": "A World of Maps, Folded Flat",
-   "url": "https://www.chartography.net/p/a-world-of-maps-folded-flat",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "chartography.net"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-11-26T12:01:59Z",
-   "hot": 0.2,
-   "rank": 18,
-   "metrics": {
-    "points": 15,
-    "comments": 2,
-    "discussion": "https://news.ycombinator.com/item?id=50654369"
-   }
-  },
-  {
-   "rawId": "50658063",
-   "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-   "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "rishigoomar.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-11-26T18:25:21Z",
-   "hot": 1.2,
-   "rank": 19,
-   "metrics": {
-    "points": 69,
-    "comments": 9,
-    "discussion": "https://news.ycombinator.com/item?id=50658063"
-   }
-  },
-  {
-   "rawId": "50676752",
-   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "malspark.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-11-28T11:57:04Z",
-   "hot": 17.7,
+   "publishedAt": "2026-11-25T20:05:04Z",
+   "hot": 0.6,
    "rank": 20,
    "metrics": {
-    "points": 281,
-    "comments": 89,
-    "discussion": "https://news.ycombinator.com/item?id=50676752"
+    "points": 55,
+    "comments": 9,
+    "discussion": "https://news.ycombinator.com/item?id=50646798"
    }
   }
  ]
