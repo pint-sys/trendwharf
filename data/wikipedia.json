@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:35:08Z",
+ "updated": "2026-11-30T15:52:23Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
@@ -48,13 +48,13 @@
     "wikipedia"
    ],
    "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg/330px-Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "thumbnail": null,
    "publishedAt": null,
    "hot": 275039,
    "rank": 3,
    "metrics": {
     "views": 275039,
-    "change": 28
+    "change": 709
    }
   },
   {
@@ -90,7 +90,7 @@
    "rank": 5,
    "metrics": {
     "views": 216312,
-    "change": 40
+    "change": 5420
    }
   },
   {
@@ -108,7 +108,7 @@
    "rank": 6,
    "metrics": {
     "views": 169919,
-    "change": 20
+    "change": 21
    }
   },
   {
@@ -144,7 +144,7 @@
    "rank": 8,
    "metrics": {
     "views": 146000,
-    "change": 25
+    "change": -1
    }
   },
   {
@@ -162,7 +162,7 @@
    "rank": 9,
    "metrics": {
     "views": 141007,
-    "change": 44
+    "change": 14634
    }
   },
   {
@@ -180,7 +180,7 @@
    "rank": 10,
    "metrics": {
     "views": 133186,
-    "change": 236619
+    "change": -81
    }
   },
   {
@@ -198,7 +198,7 @@
    "rank": 11,
    "metrics": {
     "views": 132925,
-    "change": 4
+    "change": 0
    }
   },
   {
@@ -216,7 +216,7 @@
    "rank": 12,
    "metrics": {
     "views": 130253,
-    "change": 37
+    "change": 3895
    }
   },
   {
@@ -234,7 +234,7 @@
    "rank": 13,
    "metrics": {
     "views": 117092,
-    "change": 42
+    "change": 5513
    }
   },
   {
@@ -300,7 +300,7 @@
     "wikipedia"
    ],
    "summary": "American musician (1946–1998). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_Beach_Boys_%281965%29_%28Carl%29.png/330px-The_Beach_Boys_%281965%29_%28Carl%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Carl_Wilson_%281979%29.jpg/330px-Carl_Wilson_%281979%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
    "hot": 97576,
    "rank": 17,
@@ -342,7 +342,7 @@
    "rank": 19,
    "metrics": {
     "views": 82665,
-    "change": 781
+    "change": -22
    }
   },
   {
@@ -353,14 +353,14 @@
    "tags": [
     "wikipedia"
    ],
-   "summary": "American entrepreneur. Among the most-read articles on Wikipedia yesterday.",
+   "summary": "American entrepreneur (born 1992). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
    "hot": 80556,
    "rank": 20,
    "metrics": {
     "views": 80556,
-    "change": 34
+    "change": -1
    }
   }
  ]

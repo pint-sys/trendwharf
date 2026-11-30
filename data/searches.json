@@ -1,250 +1,255 @@
 {
- "updated": "2026-11-30T03:35:08Z",
+ "updated": "2026-11-30T15:52:23Z",
  "source": "searches",
  "country": "US",
  "items": [
   {
-   "rawId": "tsunami warning",
-   "query": "tsunami warning",
-   "traffic": "10000+",
-   "trafficNum": 10000,
-   "publishedAt": "2026-11-30T03:20:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w",
+   "rawId": "flash flooding",
+   "query": "flash flooding",
+   "traffic": "200000+",
+   "trafficNum": 200000,
+   "publishedAt": "2026-11-30T14:30:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0a1urOoEP14rRrMzJf1gqHzFG3C2f0LagbGPD7k-WZmB7bzlOXUNC-bNFY1Q",
    "news": [
     {
-     "title": "5.0-magnitude earthquake, aftershocks rattle SoCal: USGS",
-     "url": "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
-     "source": "NBC Los Angeles"
+     "title": "Bass encourages L.A. residents to work from home Tuesday amid potentially 'life threatening' storm",
+     "url": "https://www.latimes.com/california/story/2026-11-29/big-storm-to-hit-southern-california-monday-night-into-tuesday-what-you-need-to-know",
+     "source": "Los Angeles Times"
     },
     {
-     "title": "Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast",
-     "url": "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
-     "source": "KTLA"
+     "title": "Los Angeles Faces ‘Life-Threatening’ Floods in 6-Inch Deluge",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/los-angeles-faces-life-threatening-floods-in-6-inch-deluge",
+     "source": "Bloomberg.com"
     },
     {
-     "title": "Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks",
-     "url": "https://laist.com/news/climate-environment/earthquake-off-manhattan-beach",
-     "source": "LAist"
+     "title": "Rare Level 4 flash flood risk issued for Los Angeles as Super El Niño-fueled storm threatens 30+ million",
+     "url": "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december",
+     "source": "FOX Weather"
     }
    ]
   },
   {
-   "rawId": "shane bieber",
-   "query": "shane bieber",
-   "traffic": "5000+",
-   "trafficNum": 5000,
-   "publishedAt": "2026-11-30T02:50:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFB_owAIep4Mdps8eM2t6l6fkNA8eQvqBRnZWvEjz1RlroPySdhv5YVbaVKoI",
+   "rawId": "russian ukraine war",
+   "query": "russian ukraine war",
+   "traffic": "1000+",
+   "trafficNum": 1000,
+   "publishedAt": "2026-11-30T14:50:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe3qqSMDC_Aqv4dw7Eiok4mCip8q4v0qCekIzNmfIeVqWYy5HfyzWERsxpOM4",
    "news": [
     {
-     "title": "Padres To Sign Shane Bieber",
-     "url": "https://www.mlbtraderumors.com/2026/11/padres-to-sign-shane-bieber.html",
+     "title": "Opinion | Russian missiles hit Poland. NATO should shoot down the next ones.",
+     "url": "https://www.washingtonpost.com/opinions/2026/11/30/nato-should-down-russian-missiles-over-ukraine-heading-poland/",
+     "source": "The Washington Post"
+    },
+    {
+     "title": "Polish national security chief calls for end to restrictions on shooting down Russian missiles",
+     "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065245/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Ukraine-Russia war live: Russian soldier confronts commander in intercepted recording",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-rubicon-drone-base-strikes-putin-zelensky-b3093659.html",
+     "source": "The Independent"
+    }
+   ]
+  },
+  {
+   "rawId": "connor onion",
+   "query": "connor onion",
+   "traffic": "1000+",
+   "trafficNum": 1000,
+   "publishedAt": "2026-11-30T14:40:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTirMshOPbi5q90XyLUj3TklKfK-QKFXZJdMs5NRENWpRtVYegmvVK9m6UYFIU",
+   "news": [
+    {
+     "title": "White Sox hire La Grange native Connor Onion as their TV voice",
+     "url": "https://chicago.suntimes.com/white-sox/2026/11/30/chicago-white-sox-connor-onion-tv-voice-john-schriffen",
+     "source": "Chicago Sun-Times"
+    },
+    {
+     "title": "White Sox name Connor Onion new play-by-play announcer",
+     "url": "https://www.soxon35th.com/white-sox-name-connor-onion-new-play-by-play-announcer/",
+     "source": "Sox On 35th"
+    },
+    {
+     "title": "White Sox Hire Connor Onion as New Television Play by Play Voice",
+     "url": "https://demokratis.co.id/en/white-sox-hire-connor-onion",
+     "source": "Demokratis.co.id"
+    }
+   ]
+  },
+  {
+   "rawId": "fortnite infinite",
+   "query": "fortnite infinite",
+   "traffic": "1000+",
+   "trafficNum": 1000,
+   "publishedAt": "2026-11-30T14:40:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyo3-RDnXA05dv54uAHnkUJSBFmJGGX4dVNmrEscqU2tUTwYFJ9Ry460K7wIo",
+   "news": [
+    {
+     "title": "Fortnite Infinite Season 1 Revealed – First Look at the New Map and Skins",
+     "url": "https://www.vice.com/en/article/fortnite-infinite-season-1-new-map/",
+     "source": "VICE"
+    },
+    {
+     "title": "Fortnite Infinite Officially Announced with Massive Changes Teased",
+     "url": "https://www.polygon.com/fortnite-infinite-season-1-announcement-reveal/",
+     "source": "Polygon.com"
+    },
+    {
+     "title": "Epic Games Reveals Fortnite Infinite Season 1 and New Map",
+     "url": "https://demokratis.co.id/en/epic-games-fortnite-infinite-season",
+     "source": "Demokratis.co.id"
+    }
+   ]
+  },
+  {
+   "rawId": "ann wilson",
+   "query": "ann wilson",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-11-30T15:20:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSW5EIpjEs4zgMOKbu-jsfANYmSVomuAEghVcT1z6E38fBuBCnREP8Mk-tOX4",
+   "news": [
+    {
+     "title": "Ann Wilson Cancels Sydney Concerts After Breaking Her Leg",
+     "url": "https://www.rollingstone.com/music/music-news/ann-wilson-sydney-concert-cancellation-broken-leg-1235665909/",
+     "source": "Rolling Stone"
+    },
+    {
+     "title": "Rock legend cancels remaining 2026 concerts after breaking femur",
+     "url": "https://www.syracuse.com/entertainment/2026/11/rock-legend-cancels-remaining-2026-concerts-after-breaking-femur.html",
+     "source": "Syracuse.com"
+    },
+    {
+     "title": "Ann Wilson Cancels 2 Concerts After Suffering Freak Injury",
+     "url": "https://www.yahoo.com/entertainment/music/concerts/articles/ann-wilson-cancels-2-concerts-145608463.html",
+     "source": "Yahoo"
+    }
+   ]
+  },
+  {
+   "rawId": "the new york times",
+   "query": "the new york times",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-11-30T14:50:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6T2S8ImjztlGw8SxaLlltvu2GhTXJsCWdE6cPNIXj0F4nLHBOa6V1eIK9K4c",
+   "news": [
+    {
+     "title": "Gen Z New Yorkers Can’t Afford to Skip This Line",
+     "url": "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Early Addition: The latest Gen Z trend? Applying for jobs in person.",
+     "url": "https://gothamist.com/news/early-addition-the-latest-gen-z-trend-applying-for-jobs-in-person",
+     "source": "Gothamist"
+    },
+    {
+     "title": "Gen Z Job Seekers Return to In-Person Hiring Amid AI Frustrations",
+     "url": "https://wowo.com/gen-z-job-seekers-return-to-in-person-hiring-amid-ai-frustrations/",
+     "source": "WOWO"
+    }
+   ]
+  },
+  {
+   "rawId": "pltr",
+   "query": "pltr",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-11-30T14:40:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkRgy0QhlxChk4mRJX1NRoKndNZMSUTjWwoOLE3iJL0_njBVgrA4cT1ztLM4M",
+   "news": [
+    {
+     "title": "Palantir's Sales Multiple Has Nearly Halved This Year. Revenue, Not the Stock, Did the Work.",
+     "url": "https://www.fool.com/investing/2026/11/29/palantirs-sales-multiple-has-nearly-halved-this-year-revenue-not-the-stock-did-the-work/",
+     "source": "The Motley Fool"
+    },
+    {
+     "title": "Palantir Is Down 22% From Its October High. Dan Ives Puts It Among the Sell-Off’s “Clear Areas of Safety”",
+     "url": "https://www.tikr.com/blog/palantir-is-down-22-from-its-october-high-dan-ives-puts-it-among-the-sell-offs-clear-areas-of-safety",
+     "source": "TIKR.com"
+    },
+    {
+     "title": "Palantir: Looking Beyond The Multiples (NASDAQ:PLTR)",
+     "url": "https://seekingalpha.com/article/4973063-palantir-looking-beyond-the-multiples",
+     "source": "Seeking Alpha"
+    }
+   ]
+  },
+  {
+   "rawId": "ageing",
+   "query": "ageing",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-11-30T15:30:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu0uqKQYBHvxNd4NOlpYi-1VMIVGnYV_soPzq1OrJpGSwmZm2DiJiyPhJOJeQ",
+   "news": [
+    {
+     "title": "China zoo stops diet for its ageing leopard",
+     "url": "https://www.hurriyetdailynews.com/china-zoo-stops-diet-for-its-ageing-leopard-230007",
+     "source": "Hürriyet Daily News"
+    },
+    {
+     "title": "China's chubby 'Officer Clawhauser' goes viral, while zookeepers say no dieting for the aging big leopard",
+     "url": "https://www.globaltimes.cn/page/202611/1374894.shtml",
+     "source": "Global Times"
+    },
+    {
+     "title": "Viral body-positivity lardy leopard ditches weight-loss program, deemed too old to diet",
+     "url": "https://nypost.com/2026/11/26/world-news/viral-body-positivity-leopard-pan-baobao-deemed-too-old-to-diet/",
+     "source": "New York Post"
+    }
+   ]
+  },
+  {
+   "rawId": "warship",
+   "query": "warship",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-11-30T15:20:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8nsKChMJq7wgntdCf6PsdhX21xj2fCK2wvSvKl0zc5Cml2NAwmR7-FHwboTA",
+   "news": [
+    {
+     "title": "Unusual Warship Spotted in Major Chinese Shipyard",
+     "url": "https://www.navalnews.com/naval-news/2026/11/unusual-warship-spotted-chinese-shipyard/",
+     "source": "Naval News"
+    },
+    {
+     "title": "The emergence of a second Chinese XLUUV mothership challenges US Navy strategy",
+     "url": "https://meta-defense.fr/en/2026/11/28/second-chinese-xluuv-mothership-us-navy-strategy/",
+     "source": "Meta-Defense"
+    },
+    {
+     "title": "Unusual trimaran-hulled vessel spotted at China’s Jiangnan Shipyard",
+     "url": "https://envantermedya.com/en/jiangnan-shipyard-unusual-trimaran-vessel/",
+     "source": "Envanter Medya"
+    }
+   ]
+  },
+  {
+   "rawId": "ildemaro vargas",
+   "query": "ildemaro vargas",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-11-30T14:40:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzCAKl6h6L-Bwnbc-EmUVYs8BrHL7rSgGOAXA7vMsbv4Ynp8jxpE7gRVaMrgU",
+   "news": [
+    {
+     "title": "Marlins agree to 1-year deal with Ildemaro Vargas (source)",
+     "url": "https://www.mlb.com/news/ildemaro-vargas-deal-with-marlins",
+     "source": "MLB.com"
+    },
+    {
+     "title": "Marlins To Sign Ildemaro Vargas",
+     "url": "https://www.mlbtraderumors.com/2026/11/marlins-sign-ildemaro-vargas.html",
      "source": "MLB Trade Rumors"
     },
     {
-     "title": "Report: Former Blue Jay Shane Bieber agrees to deal with Padres",
-     "url": "https://www.sportsnet.ca/mlb/article/report-former-blue-jay-shane-bieber-agrees-to-deal-with-padres/",
-     "source": "Sportsnet.ca"
-    },
-    {
-     "title": "Shane Bieber reportedly signs with the Padres",
-     "url": "https://www.mlb.com/video/shane-bieber-reportedly-signs-with-the-padres",
-     "source": "MLB.com"
-    }
-   ]
-  },
-  {
-   "rawId": "la mansion vip tabla",
-   "query": "la mansion vip tabla",
-   "traffic": "2000+",
-   "trafficNum": 2000,
-   "publishedAt": "2026-11-30T03:00:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS15MqV3o_M7hevqc3hRHo63QvMIUzliZQyXr7pR7aj2opR6GyhcuKu4LpFCAw",
-   "news": [
-    {
-     "title": "La Mansión VIP: así va la tabla de posiciones; Bellakath y La Cukis pasan a la final",
-     "url": "https://www.milenio.com/espectaculos/television/la-mansion-vip-tabla-posiciones-bellakath-cukis-final",
-     "source": "Milenio"
-    },
-    {
-     "title": "¿Cómo van las votaciones de La Mansión VIP hoy 29 de noviembre 2026?",
-     "url": "https://www.razon.com.mx/entretenimiento/2026/11/29/como-van-las-votaciones-de-la-mansion-vip-hoy-29-de-noviembre-2026/",
-     "source": "La Razón de México"
-    },
-    {
-     "title": "La Mansión VIP 2026: ¿Quiénes son las participantes que ya tienen su lugar en la gran final?",
-     "url": "https://www.debate.com.mx/tendencias/la-mansion-vip-2026-quienes-son-las-participantes-que-ya-tienen-su-lugar-en-la-gran-final-20261128-0146.html",
-     "source": "Debate"
-    }
-   ]
-  },
-  {
-   "rawId": "browns new stadium",
-   "query": "browns new stadium",
-   "traffic": "1000+",
-   "trafficNum": 1000,
-   "publishedAt": "2026-11-30T03:10:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7w9sSrpfF3JMpwD_QjGi1MOsWAX1UKBzfDD742KtdcjCtaSUtGF9DnckU7OY",
-   "news": [
-    {
-     "title": "Sister Cities: Cleveland’s New Football Stadium Leaves Empty Lakefront Site",
-     "url": "https://chicagoyimby.com/2026/11/sister-cities-clevelands-new-football-stadium-leaves-empty-lakefront-site.html",
-     "source": "Chicago YIMBY"
-    },
-    {
-     "title": "New Browns stadium digs deep",
-     "url": "https://neo-trans.blog/2026/11/27/new-browns-stadium-digs-deep/",
-     "source": "NEOtrans"
-    },
-    {
-     "title": "I-Team: Brook Park officials go to court to get land needed for new Browns stadium project",
-     "url": "https://fox8.com/news/i-team/i-team-brook-park-officials-go-to-court-to-get-land-needed-for-new-browns-stadium-project/",
-     "source": "FOX 8 News"
-    }
-   ]
-  },
-  {
-   "rawId": "bethesda fallout",
-   "query": "bethesda fallout",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-11-30T03:20:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcXmsi-6Np3Yi3-imAWP_8wNfaq453G8i_Bi18i43ytE9-k1PjdTITQJnAVNY",
-   "news": [
-    {
-     "title": "As Obsidian works on Fallout again, Bethesda boss says \"nobody's forcing anybody to build anything\"",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/obsidian-works-fallout-again-bethesda-130255106.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'",
-     "url": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
-     "source": "PC Gamer"
-    },
-    {
-     "title": "Bethesda Exec Says Nobody Is Forced to Build What They Don’t Want to",
-     "url": "https://insider-gaming.com/bethesda-not-forcing-volume/",
-     "source": "Insider Gaming"
-    }
-   ]
-  },
-  {
-   "rawId": "robert wagner",
-   "query": "robert wagner",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-11-30T03:10:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlOJo9GAxEWE5Z-4jMTEXufUpWP6r9GdWKGvoniEwZ-_P_-9WMwLf-h9chc5g",
-   "news": [
-    {
-     "title": "Hart to Hart star Robert Wagner, 96, makes emotional confession about late wife Natalie Wood 45 years after her tragic death",
-     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/hart-hart-star-robert-wagner-011545430.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Robert Wagner Remembers Natalie Wood on the 45th Anniversary of Her Death",
-     "url": "https://people.com/robert-wagner-remembers-natalie-wood-on-45th-anniversary-of-her-death-12274718",
-     "source": "People.com"
-    },
-    {
-     "title": "Robert Wagner remembers wife Natalie Wood on 45th anniversary of her death",
-     "url": "https://ew.com/robert-wagner-remembers-natalie-wood-45th-anniversary-death-12287647",
-     "source": "Entertainment Weekly"
-    }
-   ]
-  },
-  {
-   "rawId": "hugo camberos",
-   "query": "hugo camberos",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-11-30T03:00:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSty3ATr9DpRBR7bGQ0v_5vWujpCKGsJrUcrNQj0d-hqCuGD7TVkTrsl8zGSLQ",
-   "news": [
-    {
-     "title": "Noticias de Chivas HOY: Hugo Camberos, Cade Cowell, Oussama Idrissi y Benjamín Mora",
-     "url": "https://chivaspasion.bolavip.com/noticias/noticias-de-chivas-hoy-28-de-noviembre-hugo-camberos-cade-cowell-oussama-idrissi-gabriel-milito-y-benjamin-mora-ad1ow9L59LOC",
-     "source": "Rebaño Pasión"
-    },
-    {
-     "title": "Afición de Chivas se lanza contra Milito por borrar a Hugo Camberos",
-     "url": "https://cronicadelpoder.com/2026/11/28/aficion-de-chivas-se-lanza-contra-milito-por-borrar-a-hugo-camberos/",
-     "source": "Crónica del Poder"
-    },
-    {
-     "title": "Aficionados de Chivas piden la entrada de Camberos",
-     "url": "https://www.record.com.mx/video/aficionados-de-chivas-piden-la-entrada-de-camberos-2026112702364462743",
-     "source": "Récord"
-    }
-   ]
-  },
-  {
-   "rawId": "airliner",
-   "query": "airliner",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-11-30T03:20:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqrHtbYo6f0KSPLAjjIOV7DbA0jpB97TBDcqvRl62C9BgU6ulDqqyQ7Ff6nCo",
-   "news": [
-    {
-     "title": "Why Airliners Stop At About 560 MPH Instead Of Cruising Faster",
-     "url": "https://simpleflying.com/why-airliners-stop-cruise/",
-     "source": "Simple Flying"
-    },
-    {
-     "title": "From stealth jets to warship tours: what to watch at the Zhuhai air show",
-     "url": "https://www.scmp.com/news/china/military/article/3376197/stealth-jets-warship-tours-what-watch-zhuhai-air-show",
-     "source": "South China Morning Post"
-    },
-    {
-     "title": "China puts stealth fighter, regional airliner on display; showcases effort to build aircraft industry",
-     "url": "https://interestingengineering.com/military/china-stealth-fighter-airliner-display",
-     "source": "Interesting Engineering"
-    }
-   ]
-  },
-  {
-   "rawId": "sam elliott",
-   "query": "sam elliott",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-11-30T03:10:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIZOBXYRf1-pUUAqXiSQogh6S8sXsECv_9O8nVaRWKfcwBl-q4NNC56uUTeRg",
-   "news": [
-    {
-     "title": "The 6 Most Bingeable Western Series You Can Finish in a Weekend",
-     "url": "https://collider.com/most-bingeable-western-shows/",
-     "source": "Collider"
-    },
-    {
-     "title": "Why Landman star Sam Elliott's wife once filed a restraining order against their only daughter",
-     "url": "https://www.yahoo.com/entertainment/celebrity/articles/why-landman-star-sam-elliotts-165353610.html",
-     "source": "Yahoo"
-    }
-   ]
-  },
-  {
-   "rawId": "partidos de liga mx",
-   "query": "partidos de liga mx",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-11-30T03:10:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPCPaKXk8bc1Vdk7sKBNwZMYkf74_SPO-hsW7Sd3ZjQdlfRrjQ-7snP1MAKxg",
-   "news": [
-    {
-     "title": "Así son las posibles combinaciones para las Semifinales",
-     "url": "https://www.tudn.com/futbol/liga-mx/liguilla-liga-mx-asi-son-las-posibles-combinaciones-para-los-partidos-de-semifinales",
-     "source": "TUDN"
-    },
-    {
-     "title": "Semifinales Liga MX Apertura 2026: Equipos clasificados y cruces AL MOMENTO",
-     "url": "https://www.mediotiempo.com/futbol/liga-mx/semifinales-liga-mx-apertura-2026-clasificados-y-cruces-al-momento",
-     "source": "Mediotiempo"
-    },
-    {
-     "title": "Las posibles semifinales del Apertura 2026 dependiendo del Chivas vs Pachuca",
-     "url": "https://www.si.com/es-us/las-posibles-semifinales-del-apertura-2026-dependiendo-del-chivas-vs-pachuca",
-     "source": "Sports Illustrated"
+     "title": "Report: Teams hesitant to trade for expiring players",
+     "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/report-teams-hesitant-to-trade-for-expiring-players",
+     "source": "NBC Sports"
     }
    ]
   }
