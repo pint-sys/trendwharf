@@ -1,96 +1,24 @@
 {
- "updated": "2026-11-29T21:51:58Z",
+ "updated": "2026-11-30T03:35:08Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
   {
-   "rawId": "bronson reed",
-   "title": "Bronson Reed",
-   "url": "https://en.wikipedia.org/wiki/Bronson_Reed",
+   "rawId": "mike love",
+   "title": "Mike Love",
+   "url": "https://en.wikipedia.org/wiki/Mike_Love",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Australian professional wrestler (1988–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bronson_Reed_2022.jpg/330px-Bronson_Reed_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "American singer and lyricist (1941–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Mike_Love_2022_%28cropped%29.jpg/330px-Mike_Love_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 705423,
+   "hot": 428230,
    "rank": 1,
    "metrics": {
-    "views": 705423,
-    "change": 236619
-   }
-  },
-  {
-   "rawId": "archaic smile",
-   "title": "Archaic smile",
-   "url": "https://en.wikipedia.org/wiki/Archaic_smile",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Feature used by Archaic Greek sculptors. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Kouros_of_Tenea_560-550_BC%2C_Glyptothek_Munich_168_120292x.jpg/330px-Kouros_of_Tenea_560-550_BC%2C_Glyptothek_Munich_168_120292x.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 262694,
-   "rank": 2,
-   "metrics": {
-    "views": 262694,
-    "change": 1313370
-   }
-  },
-  {
-   "rawId": "ramayana: part 1",
-   "title": "Ramayana: Part 1",
-   "url": "https://en.wikipedia.org/wiki/Ramayana%3A_Part_1",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 Indian film by Nitesh Tiwari. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 248713,
-   "rank": 3,
-   "metrics": {
-    "views": 248713,
-    "change": 8
-   }
-  },
-  {
-   "rawId": "p. j. gallagher (comedian)",
-   "title": "P. J. Gallagher (comedian)",
-   "url": "https://en.wikipedia.org/wiki/P._J._Gallagher_(comedian)",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Irish comedian (1975–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/PJ_Gallagher_2014.jpg/330px-PJ_Gallagher_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 156034,
-   "rank": 4,
-   "metrics": {
-    "views": 156034,
-    "change": 149
-   }
-  },
-  {
-   "rawId": "elizabeth holmes",
-   "title": "Elizabeth Holmes",
-   "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American businesswoman and fraudster (born 1984). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Elizabeth_Holmes_2014_%28cropped_2%29.jpg/330px-Elizabeth_Holmes_2014_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 147420,
-   "rank": 5,
-   "metrics": {
-    "views": 147420,
-    "change": 25
+    "views": 428230,
+    "change": 25164
    }
   },
   {
@@ -104,11 +32,65 @@
    "summary": "WWE professional wrestling event. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/bd/Survivor_Series_2026_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 142922,
-   "rank": 6,
+   "hot": 385037,
+   "rank": 2,
    "metrics": {
-    "views": 142922,
-    "change": 329
+    "views": 385037,
+    "change": 169
+   }
+  },
+  {
+   "rawId": "2026 spanish general election",
+   "title": "2026 Spanish general election",
+   "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg/330px-Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 275039,
+   "rank": 3,
+   "metrics": {
+    "views": 275039,
+    "change": 28
+   }
+  },
+  {
+   "rawId": "ramayana: part 1",
+   "title": "Ramayana: Part 1",
+   "url": "https://en.wikipedia.org/wiki/Ramayana%3A_Part_1",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "2026 Indian film by Nitesh Tiwari. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 268932,
+   "rank": 4,
+   "metrics": {
+    "views": 268932,
+    "change": 8
+   }
+  },
+  {
+   "rawId": "the beach boys",
+   "title": "The Beach Boys",
+   "url": "https://en.wikipedia.org/wiki/The_Beach_Boys",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American rock band (1961–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Beach_Boys_1967_%28cropped_and_restored%29.jpg/330px-Beach_Boys_1967_%28cropped_and_restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 216312,
+   "rank": 5,
+   "metrics": {
+    "views": 216312,
+    "change": 40
    }
   },
   {
@@ -122,29 +104,83 @@
    "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 140754,
-   "rank": 7,
+   "hot": 169919,
+   "rank": 6,
    "metrics": {
-    "views": 140754,
+    "views": 169919,
     "change": 20
    }
   },
   {
-   "rawId": "jess wilson",
-   "title": "Jess Wilson",
-   "url": "https://en.wikipedia.org/wiki/Jess_Wilson",
+   "rawId": "archaic smile",
+   "title": "Archaic smile",
+   "url": "https://en.wikipedia.org/wiki/Archaic_smile",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Australian politician (born 1990). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Jess_Wilson_0026_%28cropped%29.png/330px-Jess_Wilson_0026_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "Feature used by Archaic Greek sculptors. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Kouros_of_Tenea_560-550_BC%2C_Glyptothek_Munich_168_120292x.jpg/330px-Kouros_of_Tenea_560-550_BC%2C_Glyptothek_Munich_168_120292x.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 140649,
+   "hot": 169086,
+   "rank": 7,
+   "metrics": {
+    "views": 169086,
+    "change": -36
+   }
+  },
+  {
+   "rawId": "elizabeth holmes",
+   "title": "Elizabeth Holmes",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American businesswoman and fraudster (born 1984). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Elizabeth_Holmes_2014_%28cropped_2%29.jpg/330px-Elizabeth_Holmes_2014_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 146000,
    "rank": 8,
    "metrics": {
-    "views": 140649,
-    "change": 737
+    "views": 146000,
+    "change": 25
+   }
+  },
+  {
+   "rawId": "al jardine",
+   "title": "Al Jardine",
+   "url": "https://en.wikipedia.org/wiki/Al_Jardine",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American musician (born 1942). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/AlJardine2019.jpg/330px-AlJardine2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 141007,
+   "rank": 9,
+   "metrics": {
+    "views": 141007,
+    "change": 44
+   }
+  },
+  {
+   "rawId": "bronson reed",
+   "title": "Bronson Reed",
+   "url": "https://en.wikipedia.org/wiki/Bronson_Reed",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Australian professional wrestler (1988–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bronson_Reed_2022.jpg/330px-Bronson_Reed_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 133186,
+   "rank": 10,
+   "metrics": {
+    "views": 133186,
+    "change": 236619
    }
   },
   {
@@ -158,10 +194,82 @@
    "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 132283,
-   "rank": 9,
+   "hot": 132925,
+   "rank": 11,
    "metrics": {
-    "views": 132283,
+    "views": 132925,
+    "change": 4
+   }
+  },
+  {
+   "rawId": "brian wilson",
+   "title": "Brian Wilson",
+   "url": "https://en.wikipedia.org/wiki/Brian_Wilson",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American musician (1942–2025). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Brian_Wilson_of_the_Beach_Boys_in_West_Los_Angeles_1990_photographed_by_Ithaka_Darin_Pappas.jpg/330px-Brian_Wilson_of_the_Beach_Boys_in_West_Los_Angeles_1990_photographed_by_Ithaka_Darin_Pappas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 130253,
+   "rank": 12,
+   "metrics": {
+    "views": 130253,
+    "change": 37
+   }
+  },
+  {
+   "rawId": "dennis wilson",
+   "title": "Dennis Wilson",
+   "url": "https://en.wikipedia.org/wiki/Dennis_Wilson",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American musician (1944–1983). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Dennis_Wilson_1982_%28portrait_crop%29.jpg/330px-Dennis_Wilson_1982_%28portrait_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 117092,
+   "rank": 13,
+   "metrics": {
+    "views": 117092,
+    "change": 42
+   }
+  },
+  {
+   "rawId": "you can see everything",
+   "title": "You Can See Everything",
+   "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "2026 documentary film. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/9d/You_Can_See_Everything_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 116477,
+   "rank": 14,
+   "metrics": {
+    "views": 116477,
+    "change": 6
+   }
+  },
+  {
+   "rawId": "the hunger games: sunrise on the reaping",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "url": "https://en.wikipedia.org/wiki/The_Hunger_Games%3A_Sunrise_on_the_Reaping",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "2026 film by Francis Lawrence. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/da/The_Hunger_Games_-_Sunrise_on_the_Reaping_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 116418,
+   "rank": 15,
+   "metrics": {
+    "views": 116418,
     "change": 4
    }
   },
@@ -176,83 +284,29 @@
    "summary": "American photographer and environmentalist (1902–1984). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ansel_Adams_and_camera.jpg/330px-Ansel_Adams_and_camera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 131013,
-   "rank": 10,
+   "hot": 114240,
+   "rank": 16,
    "metrics": {
-    "views": 131013,
-    "change": 18
+    "views": 114240,
+    "change": -13
    }
   },
   {
-   "rawId": "the hunger games: sunrise on the reaping",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "url": "https://en.wikipedia.org/wiki/The_Hunger_Games%3A_Sunrise_on_the_Reaping",
+   "rawId": "carl wilson",
+   "title": "Carl Wilson",
+   "url": "https://en.wikipedia.org/wiki/Carl_Wilson",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "2026 film by Francis Lawrence. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/da/The_Hunger_Games_-_Sunrise_on_the_Reaping_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "summary": "American musician (1946–1998). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_Beach_Boys_%281965%29_%28Carl%29.png/330px-The_Beach_Boys_%281965%29_%28Carl%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 112349,
-   "rank": 11,
+   "hot": 97576,
+   "rank": 17,
    "metrics": {
-    "views": 112349,
-    "change": 16
-   }
-  },
-  {
-   "rawId": "you can see everything",
-   "title": "You Can See Everything",
-   "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 documentary film. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/9d/You_Can_See_Everything_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 110356,
-   "rank": 12,
-   "metrics": {
-    "views": 110356,
-    "change": 15
-   }
-  },
-  {
-   "rawId": "2026 victorian state election",
-   "title": "2026 Victorian state election",
-   "url": "https://en.wikipedia.org/wiki/2026_Victorian_state_election",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Election for the 61st Parliament of Victoria. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Jess_Wilson_0026_%28cropped%29.png/330px-Jess_Wilson_0026_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 106115,
-   "rank": 13,
-   "metrics": {
-    "views": 106115,
-    "change": 781
-   }
-  },
-  {
-   "rawId": "the feeling of power",
-   "title": "The Feeling of Power",
-   "url": "https://en.wikipedia.org/wiki/The_Feeling_of_Power",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "1958 science-fiction short story by Isaac Asimov. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/80/If_195802.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 104480,
-   "rank": 14,
-   "metrics": {
-    "views": 104480,
-    "change": 94882
+    "views": 97576,
+    "change": 5348
    }
   },
   {
@@ -266,47 +320,29 @@
    "summary": "2026 video game. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/46/Grand_Theft_Auto_VI.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 100229,
-   "rank": 15,
+   "hot": 95496,
+   "rank": 18,
    "metrics": {
-    "views": 100229,
-    "change": -8
+    "views": 95496,
+    "change": -5
    }
   },
   {
-   "rawId": "delta goodrem",
-   "title": "Delta Goodrem",
-   "url": "https://en.wikipedia.org/wiki/Delta_Goodrem",
+   "rawId": "2026 victorian state election",
+   "title": "2026 Victorian state election",
+   "url": "https://en.wikipedia.org/wiki/2026_Victorian_state_election",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Australian singer-songwriter (born 1984). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/ESC_2026_Delta_Goodrem_014_%28cropped%29.jpg/330px-ESC_2026_Delta_Goodrem_014_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "Election for the 61st Parliament of Victoria. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Jess_Wilson_0026_%28cropped%29.png/330px-Jess_Wilson_0026_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 89864,
-   "rank": 16,
+   "hot": 82665,
+   "rank": 19,
    "metrics": {
-    "views": 89864,
-    "change": 5968
-   }
-  },
-  {
-   "rawId": "mckenna grace",
-   "title": "Mckenna Grace",
-   "url": "https://en.wikipedia.org/wiki/Mckenna_Grace",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American actress and singer (born 2006). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/McKenna_Grace_at_WWD_Style_Awards_2026.jpg/330px-McKenna_Grace_at_WWD_Style_Awards_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 83547,
-   "rank": 17,
-   "metrics": {
-    "views": 83547,
-    "change": 90
+    "views": 82665,
+    "change": 781
    }
   },
   {
@@ -320,47 +356,11 @@
    "summary": "American entrepreneur. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 80963,
-   "rank": 18,
-   "metrics": {
-    "views": 80963,
-    "change": 34
-   }
-  },
-  {
-   "rawId": "the mosquito bowl",
-   "title": "The Mosquito Bowl",
-   "url": "https://en.wikipedia.org/wiki/The_Mosquito_Bowl",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 film by Peter Berg. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/72/The_Mosquito_Bowl_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 79161,
-   "rank": 19,
-   "metrics": {
-    "views": 79161,
-    "change": 15
-   }
-  },
-  {
-   "rawId": "drishyam: the conclusion",
-   "title": "Drishyam: The Conclusion",
-   "url": "https://en.wikipedia.org/wiki/Drishyam%3A_The_Conclusion",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 Indian film by Abhishek Pathak. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d9/Drishyam-_The_Conclusion_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 73223,
+   "hot": 80556,
    "rank": 20,
    "metrics": {
-    "views": 73223,
-    "change": 2
+    "views": 80556,
+    "change": 34
    }
   }
  ]
