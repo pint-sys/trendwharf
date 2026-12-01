@@ -1,255 +1,255 @@
 {
- "updated": "2026-11-30T15:52:23Z",
+ "updated": "2026-12-01T07:06:20Z",
  "source": "searches",
  "country": "US",
  "items": [
   {
-   "rawId": "flash flooding",
-   "query": "flash flooding",
-   "traffic": "200000+",
-   "trafficNum": 200000,
-   "publishedAt": "2026-11-30T14:30:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0a1urOoEP14rRrMzJf1gqHzFG3C2f0LagbGPD7k-WZmB7bzlOXUNC-bNFY1Q",
+   "rawId": "kate flannery",
+   "query": "kate flannery",
+   "traffic": "1000+",
+   "trafficNum": 1000,
+   "publishedAt": "2026-12-01T06:30:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9dQkJVd2LbIbyatV3xTuN1NR3FTqPJ_2El3DiXUVO-NTP2EsYyBvYFC2wlMc",
    "news": [
     {
-     "title": "Bass encourages L.A. residents to work from home Tuesday amid potentially 'life threatening' storm",
-     "url": "https://www.latimes.com/california/story/2026-11-29/big-storm-to-hit-southern-california-monday-night-into-tuesday-what-you-need-to-know",
+     "title": "‘The Office’ star Kate Flannery reveals secret fling with iconic ’60s musician",
+     "url": "https://pagesix.com/2026/11/29/celebrity-news/the-office-star-kate-flannery-reveals-secret-fling-with-iconic-60s-musician/",
+     "source": "Page Six"
+    },
+    {
+     "title": "The Office’s Meredith Admitted She Hooked Up With One Of The Monkees, And Fans Have The Same Comment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/office-meredith-admitted-she-hooked-000100579.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Kate Flannery Reveals Secret Romance With 1960s Music Star in New Memoir: ‘He Made Me Giddy’",
+     "url": "https://speaks.co.in/entertainment/kate-flannery-secret-romance-monkees-memoir/",
+     "source": "Speaks Media"
+    }
+   ]
+  },
+  {
+   "rawId": "phony hulu",
+   "query": "phony hulu",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-01T05:50:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRqmbXvrGDITG67AlsuTn4LFlU6rqom_nabvC-JOIRgvTGhwOtbIiB3KSE6lQ",
+   "news": [
+    {
+     "title": "Vermont native's Hulu show 'Phony' taps into vibe of his home state",
+     "url": "https://www.burlingtonfreepress.com/story/life/arts/2026/11/30/hulu-series-phony-by-vermont-native-evokes-images-of-his-home-state/92984251007/",
+     "source": "Burlington Free Press"
+    },
+    {
+     "title": "‘Phony’ Episode 7 Recap & Ending Explained: Is Sonny Stuck in a Different Reality?",
+     "url": "https://www.imdb.com/news/ni66125966/?ref_=int_nwr_1",
+     "source": "IMDb"
+    },
+    {
+     "title": "Hulu's New 8-Part Mystery Series With 94% RT Is 1 of the Most-Watched Shows",
+     "url": "https://www.cbr.com/phony-mystery-series-hulu-success-november-2026/",
+     "source": "Comic Book Resources"
+    }
+   ]
+  },
+  {
+   "rawId": "floyd mayweather",
+   "query": "floyd mayweather",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-01T05:40:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIhN7azZM1uOJAMTLt3fn48T11zLEJewZk0a6SECvTcJYFbvqO1ZKdEexs8iI",
+   "news": [
+    {
+     "title": "Ex-business manager alleges Mayweather ordered attack as both file lawsuits",
+     "url": "https://www.espn.com/boxing/story/_/id/50647741/mayweather-ex-business-manager-lawsuits-ordered-attack",
+     "source": "ESPN"
+    },
+    {
+     "title": "Floyd Mayweather Jr. accused of ordering brutal attack on ex-adviser in federal racketeering lawsuit",
+     "url": "https://sports.yahoo.com/boxing/article/floyd-mayweather-accused-of-ordering-brutal-attack-on-ex-adviser-in-federal-racketeering-lawsuit-002817806.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Floyd Mayweather accused of ordering attack, faces racketeering lawsuit",
+     "url": "https://www.badlefthook.com/boxing-news/120636/floyd-mayweather-accused-of-ordering-attack-faces-racketeering-lawsuit-boxing-news-2026",
+     "source": "Bad Left Hook"
+    }
+   ]
+  },
+  {
+   "rawId": "home alone mcdonalds meal",
+   "query": "home alone mcdonalds meal",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-01T06:40:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS64AI-8LfWx6DghmEUjoUm8UQ9pT004g3mv0V1bX8IIksDFTahimd5E76Jlb4",
+   "news": [
+    {
+     "title": "'Home Alone' Meal comes to McDonald's with collectible socks",
+     "url": "https://www.usatoday.com/story/food/dining/fast-food/2026/12/01/home-alone-meal-mcdonalds-socks/93020225007/",
+     "source": "USA Today"
+    },
+    {
+     "title": "You’re Invited To McDonald’s Home Alone Challenge",
+     "url": "https://sporked.com/article/youre-invited-to-mcdonalds-home-alone-challenge/",
+     "source": "Sporked"
+    },
+    {
+     "title": "McDonald’s redesigns drive-thru for Home Alone tie-up",
+     "url": "https://qsrmedia.com.au/design/news/mcdonalds-redesigns-drive-thru-home-alone-tie",
+     "source": "QSR Media Australia"
+    }
+   ]
+  },
+  {
+   "rawId": "cricket",
+   "query": "cricket",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-01T06:40:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmB1W5OQf0s_3nUENrWrN0lydj9WW6qak5q_QMj3Su3Q06VNm3kdaxz0Wyg4s",
+   "news": [
+    {
+     "title": "'Don't value their opinions in the dressing room': Gautam Gambhir fires back at critics and commentators after Test series draw in New Zealand",
+     "url": "https://sports.yahoo.com/cricket/articles/dont-value-opinions-dressing-room-042307654.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "'There are certain things we won't explain': India coach on Mohammed Siraj's exclusion",
+     "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/there-are-certain-things-we-wont-explain-india-coach-on-mohammed-sirajs-exclusion/articleshow/136288047.cms",
+     "source": "The Times of India"
+    },
+    {
+     "title": "Question my decision, never my intention: Gambhir hits back at detractors",
+     "url": "https://www.thehindu.com/sport/cricket/question-my-decision-never-my-intention-gambhir-hits-back-at-detractors/article71763910.ece",
+     "source": "The Hindu"
+    }
+   ]
+  },
+  {
+   "rawId": "canoga park accident",
+   "query": "canoga park accident",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-01T06:30:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGpARHXH0AO_0R7OBUX04etCZRyojyYkhwd3RIOvfTFKVzh619jv_LYYK_Su4",
+   "news": [
+    {
+     "title": "3 people killed, 1 hospitalized after multi-vehicle crash in Canoga Park, officials say",
+     "url": "https://abc7.com/post/multiple-killed-3-vehicle-crash-canoga-park-lafd-says/20104347/",
+     "source": "ABC7 Los Angeles"
+    },
+    {
+     "title": "Multiple fatalities in brutal three-car crash in Canoga Park",
+     "url": "https://www.latimes.com/california/story/2026-11-30/multiple-fatalities-in-three-car-crash-in-canoga-park",
      "source": "Los Angeles Times"
     },
     {
-     "title": "Los Angeles Faces ‘Life-Threatening’ Floods in 6-Inch Deluge",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-30/los-angeles-faces-life-threatening-floods-in-6-inch-deluge",
-     "source": "Bloomberg.com"
-    },
-    {
-     "title": "Rare Level 4 flash flood risk issued for Los Angeles as Super El Niño-fueled storm threatens 30+ million",
-     "url": "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december",
-     "source": "FOX Weather"
+     "title": "Three dead following multi-vehicle crash in Canoga Park",
+     "url": "https://www.foxla.com/news/canoga-park-car-crash-multiple-dead",
+     "source": "FOX 11 Los Angeles"
     }
    ]
   },
   {
-   "rawId": "russian ukraine war",
-   "query": "russian ukraine war",
-   "traffic": "1000+",
-   "trafficNum": 1000,
-   "publishedAt": "2026-11-30T14:50:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe3qqSMDC_Aqv4dw7Eiok4mCip8q4v0qCekIzNmfIeVqWYy5HfyzWERsxpOM4",
-   "news": [
-    {
-     "title": "Opinion | Russian missiles hit Poland. NATO should shoot down the next ones.",
-     "url": "https://www.washingtonpost.com/opinions/2026/11/30/nato-should-down-russian-missiles-over-ukraine-heading-poland/",
-     "source": "The Washington Post"
-    },
-    {
-     "title": "Polish national security chief calls for end to restrictions on shooting down Russian missiles",
-     "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065245/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "Ukraine-Russia war live: Russian soldier confronts commander in intercepted recording",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-rubicon-drone-base-strikes-putin-zelensky-b3093659.html",
-     "source": "The Independent"
-    }
-   ]
-  },
-  {
-   "rawId": "connor onion",
-   "query": "connor onion",
-   "traffic": "1000+",
-   "trafficNum": 1000,
-   "publishedAt": "2026-11-30T14:40:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTirMshOPbi5q90XyLUj3TklKfK-QKFXZJdMs5NRENWpRtVYegmvVK9m6UYFIU",
-   "news": [
-    {
-     "title": "White Sox hire La Grange native Connor Onion as their TV voice",
-     "url": "https://chicago.suntimes.com/white-sox/2026/11/30/chicago-white-sox-connor-onion-tv-voice-john-schriffen",
-     "source": "Chicago Sun-Times"
-    },
-    {
-     "title": "White Sox name Connor Onion new play-by-play announcer",
-     "url": "https://www.soxon35th.com/white-sox-name-connor-onion-new-play-by-play-announcer/",
-     "source": "Sox On 35th"
-    },
-    {
-     "title": "White Sox Hire Connor Onion as New Television Play by Play Voice",
-     "url": "https://demokratis.co.id/en/white-sox-hire-connor-onion",
-     "source": "Demokratis.co.id"
-    }
-   ]
-  },
-  {
-   "rawId": "fortnite infinite",
-   "query": "fortnite infinite",
-   "traffic": "1000+",
-   "trafficNum": 1000,
-   "publishedAt": "2026-11-30T14:40:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyo3-RDnXA05dv54uAHnkUJSBFmJGGX4dVNmrEscqU2tUTwYFJ9Ry460K7wIo",
-   "news": [
-    {
-     "title": "Fortnite Infinite Season 1 Revealed – First Look at the New Map and Skins",
-     "url": "https://www.vice.com/en/article/fortnite-infinite-season-1-new-map/",
-     "source": "VICE"
-    },
-    {
-     "title": "Fortnite Infinite Officially Announced with Massive Changes Teased",
-     "url": "https://www.polygon.com/fortnite-infinite-season-1-announcement-reveal/",
-     "source": "Polygon.com"
-    },
-    {
-     "title": "Epic Games Reveals Fortnite Infinite Season 1 and New Map",
-     "url": "https://demokratis.co.id/en/epic-games-fortnite-infinite-season",
-     "source": "Demokratis.co.id"
-    }
-   ]
-  },
-  {
-   "rawId": "ann wilson",
-   "query": "ann wilson",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-11-30T15:20:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSW5EIpjEs4zgMOKbu-jsfANYmSVomuAEghVcT1z6E38fBuBCnREP8Mk-tOX4",
-   "news": [
-    {
-     "title": "Ann Wilson Cancels Sydney Concerts After Breaking Her Leg",
-     "url": "https://www.rollingstone.com/music/music-news/ann-wilson-sydney-concert-cancellation-broken-leg-1235665909/",
-     "source": "Rolling Stone"
-    },
-    {
-     "title": "Rock legend cancels remaining 2026 concerts after breaking femur",
-     "url": "https://www.syracuse.com/entertainment/2026/11/rock-legend-cancels-remaining-2026-concerts-after-breaking-femur.html",
-     "source": "Syracuse.com"
-    },
-    {
-     "title": "Ann Wilson Cancels 2 Concerts After Suffering Freak Injury",
-     "url": "https://www.yahoo.com/entertainment/music/concerts/articles/ann-wilson-cancels-2-concerts-145608463.html",
-     "source": "Yahoo"
-    }
-   ]
-  },
-  {
-   "rawId": "the new york times",
-   "query": "the new york times",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-11-30T14:50:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6T2S8ImjztlGw8SxaLlltvu2GhTXJsCWdE6cPNIXj0F4nLHBOa6V1eIK9K4c",
-   "news": [
-    {
-     "title": "Gen Z New Yorkers Can’t Afford to Skip This Line",
-     "url": "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Early Addition: The latest Gen Z trend? Applying for jobs in person.",
-     "url": "https://gothamist.com/news/early-addition-the-latest-gen-z-trend-applying-for-jobs-in-person",
-     "source": "Gothamist"
-    },
-    {
-     "title": "Gen Z Job Seekers Return to In-Person Hiring Amid AI Frustrations",
-     "url": "https://wowo.com/gen-z-job-seekers-return-to-in-person-hiring-amid-ai-frustrations/",
-     "source": "WOWO"
-    }
-   ]
-  },
-  {
-   "rawId": "pltr",
-   "query": "pltr",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-11-30T14:40:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkRgy0QhlxChk4mRJX1NRoKndNZMSUTjWwoOLE3iJL0_njBVgrA4cT1ztLM4M",
-   "news": [
-    {
-     "title": "Palantir's Sales Multiple Has Nearly Halved This Year. Revenue, Not the Stock, Did the Work.",
-     "url": "https://www.fool.com/investing/2026/11/29/palantirs-sales-multiple-has-nearly-halved-this-year-revenue-not-the-stock-did-the-work/",
-     "source": "The Motley Fool"
-    },
-    {
-     "title": "Palantir Is Down 22% From Its October High. Dan Ives Puts It Among the Sell-Off’s “Clear Areas of Safety”",
-     "url": "https://www.tikr.com/blog/palantir-is-down-22-from-its-october-high-dan-ives-puts-it-among-the-sell-offs-clear-areas-of-safety",
-     "source": "TIKR.com"
-    },
-    {
-     "title": "Palantir: Looking Beyond The Multiples (NASDAQ:PLTR)",
-     "url": "https://seekingalpha.com/article/4973063-palantir-looking-beyond-the-multiples",
-     "source": "Seeking Alpha"
-    }
-   ]
-  },
-  {
-   "rawId": "ageing",
-   "query": "ageing",
+   "rawId": "attack on titan",
+   "query": "attack on titan",
    "traffic": "200+",
    "trafficNum": 200,
-   "publishedAt": "2026-11-30T15:30:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu0uqKQYBHvxNd4NOlpYi-1VMIVGnYV_soPzq1OrJpGSwmZm2DiJiyPhJOJeQ",
+   "publishedAt": "2026-12-01T06:10:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSusXqCN6KInSxuru9mQLh2QotJmlQfpDto4VdkyrB2qrPvZ_BdesAhMU2_JTY",
    "news": [
     {
-     "title": "China zoo stops diet for its ageing leopard",
-     "url": "https://www.hurriyetdailynews.com/china-zoo-stops-diet-for-its-ageing-leopard-230007",
-     "source": "Hürriyet Daily News"
+     "title": "Attack On Titan Is Officially Back This December",
+     "url": "https://screenrant.com/attack-on-titan-3-demo-december-2026/",
+     "source": "ScreenRant"
     },
     {
-     "title": "China's chubby 'Officer Clawhauser' goes viral, while zookeepers say no dieting for the aging big leopard",
-     "url": "https://www.globaltimes.cn/page/202611/1374894.shtml",
-     "source": "Global Times"
+     "title": "Attack on Titan 3 getting a demo on Nintendo Switch 2",
+     "url": "https://nintendoeverything.com/attack-on-titan-3-getting-a-demo-on-nintendo-switch-2/",
+     "source": "Nintendo Everything"
     },
     {
-     "title": "Viral body-positivity lardy leopard ditches weight-loss program, deemed too old to diet",
-     "url": "https://nypost.com/2026/11/26/world-news/viral-body-positivity-leopard-pan-baobao-deemed-too-old-to-diet/",
-     "source": "New York Post"
+     "title": "Attack on Titan 3 demo launches December 1, Gematsu reports",
+     "url": "https://digg.com/gaming/djkopxa2",
+     "source": "Digg"
     }
    ]
   },
   {
-   "rawId": "warship",
-   "query": "warship",
+   "rawId": "la times",
+   "query": "la times",
    "traffic": "200+",
    "trafficNum": 200,
-   "publishedAt": "2026-11-30T15:20:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8nsKChMJq7wgntdCf6PsdhX21xj2fCK2wvSvKl0zc5Cml2NAwmR7-FHwboTA",
+   "publishedAt": "2026-12-01T06:10:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjP3HaeQz3nT794CDJF2HdGeIXlVTV81doK-kd6m-nU3vUfPair41R0gSeVA8",
    "news": [
     {
-     "title": "Unusual Warship Spotted in Major Chinese Shipyard",
-     "url": "https://www.navalnews.com/naval-news/2026/11/unusual-warship-spotted-chinese-shipyard/",
-     "source": "Naval News"
+     "title": "Apple taps news publishers to power responses from Siri AI",
+     "url": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/",
+     "source": "Reuters"
     },
     {
-     "title": "The emergence of a second Chinese XLUUV mothership challenges US Navy strategy",
-     "url": "https://meta-defense.fr/en/2026/11/28/second-chinese-xluuv-mothership-us-navy-strategy/",
-     "source": "Meta-Defense"
+     "title": "Apple’s Rotten Source",
+     "url": "https://www.status.news/p/apple-newsmax-siri-ai-partnership-deal",
+     "source": "Status"
     },
     {
-     "title": "Unusual trimaran-hulled vessel spotted at China’s Jiangnan Shipyard",
-     "url": "https://envantermedya.com/en/jiangnan-shipyard-unusual-trimaran-vessel/",
-     "source": "Envanter Medya"
+     "title": "Apple Pays Publishers From a Revenue Pool to Improve its Siri AI News Answers",
+     "url": "https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers",
+     "source": "The Information"
     }
    ]
   },
   {
-   "rawId": "ildemaro vargas",
-   "query": "ildemaro vargas",
+   "rawId": "salli newman",
+   "query": "salli newman",
    "traffic": "200+",
    "trafficNum": 200,
-   "publishedAt": "2026-11-30T14:40:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzCAKl6h6L-Bwnbc-EmUVYs8BrHL7rSgGOAXA7vMsbv4Ynp8jxpE7gRVaMrgU",
+   "publishedAt": "2026-12-01T05:40:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPZdVkbtPWC0eT3dEXNuYX6nIyO_Dp7schpOtfaK-hDHHxPCcVRnW1W5PDRew",
    "news": [
     {
-     "title": "Marlins agree to 1-year deal with Ildemaro Vargas (source)",
-     "url": "https://www.mlb.com/news/ildemaro-vargas-deal-with-marlins",
-     "source": "MLB.com"
+     "title": "‘The Hunting Wives’ Dedicates Season 2 Finale Episode to Salli Newman",
+     "url": "https://people.com/hunting-wives-dedicates-season-2-finale-late-salli-newman-12277135",
+     "source": "People.com"
     },
     {
-     "title": "Marlins To Sign Ildemaro Vargas",
-     "url": "https://www.mlbtraderumors.com/2026/11/marlins-sign-ildemaro-vargas.html",
-     "source": "MLB Trade Rumors"
+     "title": "‘The Hunting Wives’ Pays Tribute To Lionsgate Exec Salli Newman",
+     "url": "https://deadline.com/2026/11/salli-newman-hunting-wives-tribute-1237234359/",
+     "source": "Deadline"
     },
     {
-     "title": "Report: Teams hesitant to trade for expiring players",
-     "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/report-teams-hesitant-to-trade-for-expiring-players",
-     "source": "NBC Sports"
+     "title": "Netflix star dies mid-shoot as show pays devastating tribute",
+     "url": "https://www.express.co.uk/celebrity-news/2270065/netflix-hunting-wives-salli-newman-dead",
+     "source": "Daily Express"
+    }
+   ]
+  },
+  {
+   "rawId": "grok build",
+   "query": "grok build",
+   "traffic": "100+",
+   "trafficNum": 100,
+   "publishedAt": "2026-12-01T06:40:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYGa9nKgtkS2BYTpYK2SWhjh-0Ggtt938bJ-h1CzSbbMch5em2d_OZ06ctMf4",
+   "news": [
+    {
+     "title": "SpaceX Rebrands Cursor As Grok Build in Its Push to Own AI Coding",
+     "url": "https://www.businessinsider.com/spacex-rebrands-cursor-as-grokbuild-push-to-own-ai-coding-2026-11",
+     "source": "Business Insider"
+    },
+    {
+     "title": "SpaceX’s AI Coding Tool Cursor Rebrands to Grok Build",
+     "url": "https://www.theinformation.com/briefings/spacexs-ai-coding-tool-cursor-rebrands-grok-build",
+     "source": "The Information"
+    },
+    {
+     "title": "SpaceXSI Unifies Cursor and Grok Build Around a New Agents Window",
+     "url": "https://www.unite.ai/spacexsi-unifies-cursor-and-grok-build-around-a-new-agents-window/",
+     "source": "Unite.AI"
     }
    ]
   }

@@ -1,179 +1,137 @@
 {
- "updated": "2026-11-30T15:52:23Z",
+ "updated": "2026-12-01T07:06:20Z",
  "source": "hackernews",
  "items": [
   {
-   "rawId": "50699217",
-   "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-   "url": "https://weights-as-code.pages.dev/",
+   "rawId": "50707834",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "url": "https://cirg.org/statements/1/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "weights-as-code.pages.dev"
+    "cirg.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-30T13:00:19Z",
-   "hot": 80.9,
+   "publishedAt": "2026-11-30T22:55:32Z",
+   "hot": 65.6,
    "rank": 1,
    "metrics": {
-    "points": 232,
-    "comments": 70,
-    "discussion": "https://news.ycombinator.com/item?id=50699217"
+    "points": 537,
+    "comments": 289,
+    "discussion": "https://news.ycombinator.com/item?id=50707834"
    }
   },
   {
-   "rawId": "50698834",
-   "title": "Roc version 0.1.0, eight years in the making",
-   "url": "https://rtfeldman.com/roc-0.1.0",
+   "rawId": "50707866",
+   "title": "Best Buy will officially sell physical media in stores again",
+   "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "rtfeldman.com"
+    "media4k.pages.dev"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-30T12:15:41Z",
-   "hot": 56.8,
+   "publishedAt": "2026-11-30T22:58:26Z",
+   "hot": 43.5,
    "rank": 2,
    "metrics": {
-    "points": 205,
-    "comments": 35,
-    "discussion": "https://news.ycombinator.com/item?id=50698834"
+    "points": 354,
+    "comments": 229,
+    "discussion": "https://news.ycombinator.com/item?id=50707866"
    }
   },
   {
-   "rawId": "50699057",
-   "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
-   "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+   "rawId": "50710269",
+   "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+   "url": "https://blog.cloudflare.com/open-clairic/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "ncase.me"
+    "blog.cloudflare.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-30T12:41:57Z",
-   "hot": 27.7,
+   "publishedAt": "2026-12-01T03:08:58Z",
+   "hot": 22.7,
    "rank": 3,
    "metrics": {
-    "points": 88,
-    "comments": 14,
-    "discussion": "https://news.ycombinator.com/item?id=50699057"
+    "points": 90,
+    "comments": 16,
+    "discussion": "https://news.ycombinator.com/item?id=50710269"
    }
   },
   {
-   "rawId": "50699391",
-   "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-   "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+   "rawId": "50707904",
+   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+   "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "cdn77.com"
+    "github.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-30T13:15:32Z",
-   "hot": 21.4,
+   "publishedAt": "2026-11-30T23:00:42Z",
+   "hot": 29.5,
    "rank": 4,
    "metrics": {
-    "points": 56,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=50699391"
+    "points": 239,
+    "comments": 121,
+    "discussion": "https://news.ycombinator.com/item?id=50707904"
    }
   },
   {
-   "rawId": "50698797",
-   "title": "People report Claude sabotages any ML-related projects/tasks",
-   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+   "rawId": "50709211",
+   "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+   "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "reddit.com"
+    "health.clevelandclinic.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-30T12:09:28Z",
-   "hot": 150.7,
+   "publishedAt": "2026-12-01T00:50:51Z",
+   "hot": 18.4,
    "rank": 5,
    "metrics": {
-    "points": 560,
-    "comments": 186,
-    "discussion": "https://news.ycombinator.com/item?id=50698797"
+    "points": 115,
+    "comments": 73,
+    "discussion": "https://news.ycombinator.com/item?id=50709211"
    }
   },
   {
-   "rawId": "50698903",
-   "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-   "url": "https://github.com/QuixiAI/nvdriver",
+   "rawId": "50705136",
+   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "url": "https://www.crowdgpt.net/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "github.com"
+    "crowdgpt.net"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-30T12:24:47Z",
-   "hot": 68.2,
+   "publishedAt": "2026-11-30T19:48:01Z",
+   "hot": 36.4,
    "rank": 6,
    "metrics": {
-    "points": 236,
-    "comments": 201,
-    "discussion": "https://news.ycombinator.com/item?id=50698903"
+    "points": 411,
+    "comments": 152,
+    "discussion": "https://news.ycombinator.com/item?id=50705136"
    }
   },
   {
-   "rawId": "50697631",
-   "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-   "url": "https://news.ycombinator.com/item?id=50697631",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-11-30T09:28:41Z",
-   "hot": 95.9,
-   "rank": 7,
-   "metrics": {
-    "points": 613,
-    "comments": 192,
-    "discussion": "https://news.ycombinator.com/item?id=50697631"
-   }
-  },
-  {
-   "rawId": "50700582",
-   "title": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
-   "url": "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "nelson.cloud"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-11-30T14:53:22Z",
-   "hot": 127.0,
-   "rank": 8,
-   "metrics": {
-    "points": 127,
-    "comments": 128,
-    "discussion": "https://news.ycombinator.com/item?id=50700582"
-   }
-  },
-  {
-   "rawId": "50698780",
-   "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
-   "url": "https://github.com/0xSufi/fieldforge",
+   "rawId": "50686422",
+   "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
+   "url": "https://github.com/Th0rgal/satmux",
    "videoUrl": null,
    "category": "news",
    "tags": [
@@ -182,244 +140,286 @@
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-30T12:05:44Z",
-   "hot": 8.5,
+   "publishedAt": "2026-11-29T09:50:16Z",
+   "hot": 1.9,
+   "rank": 7,
+   "metrics": {
+    "points": 88,
+    "comments": 5,
+    "discussion": "https://news.ycombinator.com/item?id=50686422"
+   }
+  },
+  {
+   "rawId": "50708657",
+   "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+   "url": "https://adventofpuzzles.io/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "adventofpuzzles.io"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-01T00:01:11Z",
+   "hot": 22.4,
+   "rank": 8,
+   "metrics": {
+    "points": 159,
+    "comments": 44,
+    "discussion": "https://news.ycombinator.com/item?id=50708657"
+   }
+  },
+  {
+   "rawId": "50706614",
+   "title": "Usb2shell: Root on Linux from a USB Plug-In",
+   "url": "https://usb2shell.com/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "usb2shell.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-11-30T21:26:04Z",
+   "hot": 22.5,
    "rank": 9,
    "metrics": {
-    "points": 32,
-    "comments": 4,
-    "discussion": "https://news.ycombinator.com/item?id=50698780"
+    "points": 218,
+    "comments": 92,
+    "discussion": "https://news.ycombinator.com/item?id=50706614"
    }
   },
   {
-   "rawId": "50699325",
-   "title": "Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance",
-   "url": "https://lieber.westpoint.edu/ready-soldier-one-video-game-incentives-law-armed-conflict-compliance/",
+   "rawId": "50699609",
+   "title": "We Must Pace the Frontier, Part 2",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "lieber.westpoint.edu"
+    "darioamodei.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-30T13:09:32Z",
-   "hot": 8.1,
+   "publishedAt": "2026-11-30T13:35:52Z",
+   "hot": 26.1,
    "rank": 10,
    "metrics": {
-    "points": 22,
-    "comments": 19,
-    "discussion": "https://news.ycombinator.com/item?id=50699325"
+    "points": 457,
+    "comments": 904,
+    "discussion": "https://news.ycombinator.com/item?id=50699609"
    }
   },
   {
-   "rawId": "50681949",
-   "title": "Zen of Palm (2003) [pdf]",
-   "url": "https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf",
+   "rawId": "50709585",
+   "title": "Post-quantum cryptography is still safe",
+   "url": "https://blog.cloudflare.com/pq-is-still-safe/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "aresluna.org"
+    "blog.cloudflare.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-28T20:57:03Z",
-   "hot": 1.2,
+   "publishedAt": "2026-12-01T01:34:31Z",
+   "hot": 16.5,
    "rank": 11,
    "metrics": {
-    "points": 51,
-    "comments": 8,
-    "discussion": "https://news.ycombinator.com/item?id=50681949"
+    "points": 91,
+    "comments": 14,
+    "discussion": "https://news.ycombinator.com/item?id=50709585"
    }
   },
   {
-   "rawId": "50695539",
-   "title": "Sudoku's Hidden Rule",
-   "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+   "rawId": "50707490",
+   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+   "url": "https://bel.belfortlabs.com/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "cyrusjavan.com"
+    "bel.belfortlabs.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-30T03:49:48Z",
-   "hot": 31.1,
+   "publishedAt": "2026-11-30T22:27:19Z",
+   "hot": 15.0,
    "rank": 12,
    "metrics": {
-    "points": 374,
-    "comments": 175,
-    "discussion": "https://news.ycombinator.com/item?id=50695539"
+    "points": 130,
+    "comments": 48,
+    "discussion": "https://news.ycombinator.com/item?id=50707490"
    }
   },
   {
-   "rawId": "50699102",
-   "title": "Letter to a Junior Technical Writer",
-   "url": "https://passo.uno/letter-to-a-junior-tech-writer/",
+   "rawId": "50704063",
+   "title": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "passo.uno"
+    "openai.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-30T12:48:22Z",
-   "hot": 8.2,
+   "publishedAt": "2026-11-30T18:49:06Z",
+   "hot": 17.2,
    "rank": 13,
    "metrics": {
-    "points": 25,
-    "comments": 15,
-    "discussion": "https://news.ycombinator.com/item?id=50699102"
+    "points": 211,
+    "comments": 331,
+    "discussion": "https://news.ycombinator.com/item?id=50704063"
    }
   },
   {
-   "rawId": "50700773",
-   "title": "The TV Mahjong Game: Straight and to the Point",
-   "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
+   "rawId": "50706635",
+   "title": "Writing a paper is no longer a signal",
+   "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "nicole.express"
+    "lemire.me"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-30T15:06:39Z",
-   "hot": 4.0,
+   "publishedAt": "2026-11-30T21:27:13Z",
+   "hot": 19.7,
    "rank": 14,
    "metrics": {
-    "points": 4,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=50700773"
+    "points": 190,
+    "comments": 177,
+    "discussion": "https://news.ycombinator.com/item?id=50706635"
    }
   },
   {
-   "rawId": "50693569",
-   "title": "Post-quantum encryption adoption",
-   "url": "https://radar.cloudflare.com/post-quantum",
+   "rawId": "50704184",
+   "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
+   "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "radar.cloudflare.com"
+    "netflixtechblog.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-29T23:31:48Z",
-   "hot": 22.7,
+   "publishedAt": "2026-11-30T18:56:37Z",
+   "hot": 13.3,
    "rank": 15,
    "metrics": {
-    "points": 371,
-    "comments": 191,
-    "discussion": "https://news.ycombinator.com/item?id=50693569"
+    "points": 162,
+    "comments": 122,
+    "discussion": "https://news.ycombinator.com/item?id=50704184"
    }
   },
   {
-   "rawId": "50676130",
-   "title": "The state of Rust allocators in 2026: stabilised",
-   "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+   "rawId": "50703563",
+   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+   "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "cetra3.github.io"
+    "careersatdoordash.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-28T09:42:09Z",
-   "hot": 3.0,
+   "publishedAt": "2026-11-30T18:11:45Z",
+   "hot": 16.2,
    "rank": 16,
    "metrics": {
-    "points": 161,
-    "comments": 64,
-    "discussion": "https://news.ycombinator.com/item?id=50676130"
+    "points": 209,
+    "comments": 174,
+    "discussion": "https://news.ycombinator.com/item?id=50703563"
    }
   },
   {
-   "rawId": "50693649",
-   "title": "Claude and I found a dwarf planet candidate",
-   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "rawId": "50708988",
+   "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
+   "url": "https://retrocomputing.stackexchange.com/questions/15611",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "joshuawolk.com"
+    "retrocomputing.stackexchange.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-29T23:39:37Z",
-   "hot": 28.1,
+   "publishedAt": "2026-12-01T00:27:51Z",
+   "hot": 8.7,
    "rank": 17,
    "metrics": {
-    "points": 456,
-    "comments": 169,
-    "discussion": "https://news.ycombinator.com/item?id=50693649"
+    "points": 58,
+    "comments": 13,
+    "discussion": "https://news.ycombinator.com/item?id=50708988"
    }
   },
   {
-   "rawId": "50689816",
-   "title": "If you want failover to work well, use it often",
-   "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+   "rawId": "50686737",
+   "title": "Krenov's Hand Planes",
+   "url": "https://www.thekrenovfoundation.org/krenov100/hand-planes",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "bencane.com"
+    "thekrenovfoundation.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-29T17:02:54Z",
-   "hot": 21.4,
+   "publishedAt": "2026-11-29T10:57:06Z",
+   "hot": 0.3,
    "rank": 18,
    "metrics": {
-    "points": 488,
-    "comments": 132,
-    "discussion": "https://news.ycombinator.com/item?id=50689816"
+    "points": 15,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=50686737"
    }
   },
   {
-   "rawId": "50693617",
-   "title": "Self-hosted software development factory",
-   "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+   "rawId": "50687036",
+   "title": "Fractal Cluster",
+   "url": "https://hasen.dev/fractal-cluster/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "kudmitry.com"
+    "hasen.dev"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-29T23:36:19Z",
-   "hot": 16.6,
+   "publishedAt": "2026-11-29T11:41:20Z",
+   "hot": 0.2,
    "rank": 19,
    "metrics": {
-    "points": 270,
-    "comments": 127,
-    "discussion": "https://news.ycombinator.com/item?id=50693617"
+    "points": 7,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=50687036"
    }
   },
   {
-   "rawId": "50670668",
-   "title": "Cloth Simulation with XBPD",
-   "url": "https://ricar.do/2026/11/26/cloth-sim.html",
+   "rawId": "50704595",
+   "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+   "url": "https://devicedaw.github.io/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "ricar.do"
+    "devicedaw.github.io"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-11-27T19:21:54Z",
-   "hot": 0.6,
+   "publishedAt": "2026-11-30T19:18:14Z",
+   "hot": 11.7,
    "rank": 20,
    "metrics": {
-    "points": 38,
-    "comments": 10,
-    "discussion": "https://news.ycombinator.com/item?id=50670668"
+    "points": 138,
+    "comments": 60,
+    "discussion": "https://news.ycombinator.com/item?id=50704595"
    }
   }
  ]
