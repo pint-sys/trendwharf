@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-02T04:46:40Z",
+ "updated": "2026-12-03T05:21:33Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
+  {
+   "rawId": "warren buffett",
+   "title": "Warren Buffett",
+   "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American investor and philanthropist (1930–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg/330px-Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 1903088,
+   "rank": 1,
+   "metrics": {
+    "views": 1903088,
+    "change": 461
+   }
+  },
   {
    "rawId": "michael caine",
    "title": "Michael Caine",
@@ -14,11 +32,29 @@
    "summary": "English actor (1933–2026). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped2%29.tif/lossy-page1-330px-Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped2%29.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 2148566,
-   "rank": 1,
+   "hot": 1542466,
+   "rank": 2,
    "metrics": {
-    "views": 2148566,
-    "change": 31925
+    "views": 1542466,
+    "change": -28
+   }
+  },
+  {
+   "rawId": "shakira caine",
+   "title": "Shakira Caine",
+   "url": "https://en.wikipedia.org/wiki/Shakira_Caine",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Guyanese-British actress and fashion model (born 1947). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Shakira_Caine_Allan_Warren_%28cropped%29.jpg/330px-Shakira_Caine_Allan_Warren_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 565097,
+   "rank": 3,
+   "metrics": {
+    "views": 565097,
+    "change": 150
    }
   },
   {
@@ -32,65 +68,29 @@
    "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Michael_Caine_-_Viennale_2012_b_cropped.jpg/330px-Michael_Caine_-_Viennale_2012_b_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 501481,
-   "rank": 2,
-   "metrics": {
-    "views": 501481,
-    "change": 48399
-   }
-  },
-  {
-   "rawId": "haloti ngata",
-   "title": "Haloti Ngata",
-   "url": "https://en.wikipedia.org/wiki/Haloti_Ngata",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American football player (1984–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Haloti_Ngata_2009_%28cropped%29.jpg/330px-Haloti_Ngata_2009_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 454711,
-   "rank": 3,
-   "metrics": {
-    "views": 454711,
-    "change": 100278
-   }
-  },
-  {
-   "rawId": "warren buffett",
-   "title": "Warren Buffett",
-   "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American investor and philanthropist (1930–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg/330px-Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 339423,
+   "hot": 301516,
    "rank": 4,
    "metrics": {
-    "views": 339423,
-    "change": 6627
+    "views": 301516,
+    "change": -40
    }
   },
   {
-   "rawId": "shakira caine",
-   "title": "Shakira Caine",
-   "url": "https://en.wikipedia.org/wiki/Shakira_Caine",
+   "rawId": "susan buffett",
+   "title": "Susan Buffett",
+   "url": "https://en.wikipedia.org/wiki/Susan_Buffett",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Guyanese-British former actress and fashion model (born 1947). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Shakira_Caine_Allan_Warren_%28cropped%29.jpg/330px-Shakira_Caine_Allan_Warren_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "American activist (1932–2004). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/90/Susan_Buffet_interview_clip.jpg/330px-Susan_Buffet_interview_clip.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 563786,
+   "hot": 244405,
    "rank": 5,
    "metrics": {
-    "views": 563786,
-    "change": 40873
+    "views": 244405,
+    "change": 711
    }
   },
   {
@@ -104,11 +104,47 @@
    "summary": "British actress (1932–1977). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/47/Actress_Patricia_Haines.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 217496,
+   "hot": 228938,
    "rank": 6,
    "metrics": {
-    "views": 217496,
-    "change": 45117
+    "views": 228938,
+    "change": 5
+   }
+  },
+  {
+   "rawId": "howard graham buffett",
+   "title": "Howard Graham Buffett",
+   "url": "https://en.wikipedia.org/wiki/Howard_Graham_Buffett",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American businessman (born 1954). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Howard_Buffett_unveiled_a_plaque_dedicated_to_himself%2C_as_an_American_philanthropist%2C_on_the_Walk_of_the_Brave_in_Kyiv%2C_Ukraine_on_18%3BDecember_2023_%28cropped%29.jpg/330px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 198497,
+   "rank": 7,
+   "metrics": {
+    "views": 198497,
+    "change": 642
+   }
+  },
+  {
+   "rawId": "berkshire hathaway",
+   "title": "Berkshire Hathaway",
+   "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American multinational conglomerate holding company. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/OmahaKiewitPlaza.jpg/330px-OmahaKiewitPlaza.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 184857,
+   "rank": 8,
+   "metrics": {
+    "views": 184857,
+    "change": 567
    }
   },
   {
@@ -122,11 +158,47 @@
    "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 171135,
-   "rank": 7,
+   "hot": 170921,
+   "rank": 9,
    "metrics": {
-    "views": 171135,
-    "change": 28
+    "views": 170921,
+    "change": 0
+   }
+  },
+  {
+   "rawId": "susan alice buffett",
+   "title": "Susan Alice Buffett",
+   "url": "https://en.wikipedia.org/wiki/Susan_Alice_Buffett",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American philanthropist (born 1953). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/The_future_USS_Omaha_%28LCS_12%29_is_christened._%2823282426864%29.jpg/330px-The_future_USS_Omaha_%28LCS_12%29_is_christened._%2823282426864%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 162308,
+   "rank": 10,
+   "metrics": {
+    "views": 162308,
+    "change": 672
+   }
+  },
+  {
+   "rawId": "peter buffett",
+   "title": "Peter Buffett",
+   "url": "https://en.wikipedia.org/wiki/Peter_Buffett",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American musician (born 1958). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
+   "publishedAt": null,
+   "hot": 141885,
+   "rank": 11,
+   "metrics": {
+    "views": 141885,
+    "change": 694
    }
   },
   {
@@ -140,11 +212,11 @@
    "summary": "Indian film by Nitesh Tiwari. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 202435,
-   "rank": 8,
+   "hot": 182886,
+   "rank": 12,
    "metrics": {
-    "views": 202435,
-    "change": -17
+    "views": 182886,
+    "change": -10
    }
   },
   {
@@ -158,47 +230,65 @@
    "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 126025,
-   "rank": 9,
+   "hot": 112481,
+   "rank": 13,
    "metrics": {
-    "views": 126025,
-    "change": -21
+    "views": 112481,
+    "change": -11
    }
   },
   {
-   "rawId": "nayirah testimony",
-   "title": "Nayirah testimony",
-   "url": "https://en.wikipedia.org/wiki/Nayirah_testimony",
+   "rawId": "chi mcbride",
+   "title": "Chi McBride",
+   "url": "https://en.wikipedia.org/wiki/Chi_McBride",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "False testimony about Iraq's invasion of Kuwait. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/30/Nayirah_%28testimony%29.jpg/330px-Nayirah_%28testimony%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "American actor (1961-2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Chi_McBride_2.jpg/330px-Chi_McBride_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 124392,
-   "rank": 10,
+   "hot": 100372,
+   "rank": 14,
    "metrics": {
-    "views": 124392,
-    "change": 86283
+    "views": 100372,
+    "change": 10906
    }
   },
   {
-   "rawId": "star wars: starfighter",
-   "title": "Star Wars: Starfighter",
-   "url": "https://en.wikipedia.org/wiki/Star_Wars%3A_Starfighter",
+   "rawId": "howard warren buffett",
+   "title": "Howard Warren Buffett",
+   "url": "https://en.wikipedia.org/wiki/Howard_Warren_Buffett",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Upcoming film directed by Shawn Levy. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/1e/Star_Wars%2C_Starfighter_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "summary": "American academic (born 1983). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Howard_Warren_Buffett.jpg/330px-Howard_Warren_Buffett.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 119915,
-   "rank": 11,
+   "hot": 93476,
+   "rank": 15,
    "metrics": {
-    "views": 119915,
-    "change": 1
+    "views": 93476,
+    "change": 647
+   }
+  },
+  {
+   "rawId": "charlie munger",
+   "title": "Charlie Munger",
+   "url": "https://en.wikipedia.org/wiki/Charlie_Munger",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American businessman (1924–2023). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Charlie_Munger_%28cropped%29.jpg/330px-Charlie_Munger_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 91378,
+   "rank": 16,
+   "metrics": {
+    "views": 91378,
+    "change": 703
    }
   },
   {
@@ -212,155 +302,65 @@
    "summary": "British actor (1935–2013). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/c/c8/Stanley_Caine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 97684,
-   "rank": 12,
-   "metrics": {
-    "views": 97684,
-    "change": 33013
-   }
-  },
-  {
-   "rawId": "2026 spanish general election",
-   "title": "2026 Spanish general election",
-   "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg/330px-Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 96436,
-   "rank": 13,
-   "metrics": {
-    "views": 96436,
-    "change": -70
-   }
-  },
-  {
-   "rawId": "huw edwards",
-   "title": "Huw Edwards",
-   "url": "https://en.wikipedia.org/wiki/Huw_Edwards",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Welsh news presenter (born 1961). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Huw_Edwards_%28James_Tamim_crop%29.jpg/330px-Huw_Edwards_%28James_Tamim_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 93825,
-   "rank": 14,
-   "metrics": {
-    "views": 93825,
-    "change": 60
-   }
-  },
-  {
-   "rawId": "the great escaper",
-   "title": "The Great Escaper",
-   "url": "https://en.wikipedia.org/wiki/The_Great_Escaper",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2023 biographical drama film by Oliver Parker. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/11/The_Great_Escaper_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 84948,
-   "rank": 15,
-   "metrics": {
-    "views": 84948,
-    "change": 15373
-   }
-  },
-  {
-   "rawId": "jason wilcox",
-   "title": "Jason Wilcox",
-   "url": "https://en.wikipedia.org/wiki/Jason_Wilcox",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "English footballer and executive (born 1971). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": null,
-   "publishedAt": null,
-   "hot": 83218,
-   "rank": 16,
-   "metrics": {
-    "views": 83218,
-    "change": 2828
-   }
-  },
-  {
-   "rawId": "elizabeth holmes",
-   "title": "Elizabeth Holmes",
-   "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American businesswoman and fraudster (born 1984). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Elizabeth_Holmes_2014_%28cropped_2%29.jpg/330px-Elizabeth_Holmes_2014_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 82317,
+   "hot": 88285,
    "rank": 17,
    "metrics": {
-    "views": 82317,
-    "change": -21
+    "views": 88285,
+    "change": -10
    }
   },
   {
-   "rawId": "hunter schafer",
-   "title": "Hunter Schafer",
-   "url": "https://en.wikipedia.org/wiki/Hunter_Schafer",
+   "rawId": "howard buffett",
+   "title": "Howard Buffett",
+   "url": "https://en.wikipedia.org/wiki/Howard_Buffett",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American actress and model (born 1998). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Hunter_Schafer-64188.jpg/330px-Hunter_Schafer-64188.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "American businessman (1903–1964). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Howard_Buffett.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 82143,
+   "hot": 86400,
    "rank": 18,
    "metrics": {
-    "views": 82143,
-    "change": -12
+    "views": 86400,
+    "change": 626
    }
   },
   {
-   "rawId": "you can see everything",
-   "title": "You Can See Everything",
-   "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything",
+   "rawId": "john wayne",
+   "title": "John Wayne",
+   "url": "https://en.wikipedia.org/wiki/John_Wayne",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "2026 documentary film. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/9d/You_Can_See_Everything_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "summary": "American actor (1907–1979). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/John_Wayne_-_still_portrait.jpg/330px-John_Wayne_-_still_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 80169,
+   "hot": 83731,
    "rank": 19,
    "metrics": {
-    "views": 80169,
-    "change": -14
+    "views": 83731,
+    "change": 105
    }
   },
   {
-   "rawId": "grand theft auto vi",
-   "title": "Grand Theft Auto VI",
-   "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
+   "rawId": "haloti ngata",
+   "title": "Haloti Ngata",
+   "url": "https://en.wikipedia.org/wiki/Haloti_Ngata",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "2026 video game. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/46/Grand_Theft_Auto_VI.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "summary": "American football player (1984–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Haloti_Ngata_2009_%28cropped%29.jpg/330px-Haloti_Ngata_2009_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 79450,
+   "hot": 83190,
    "rank": 20,
    "metrics": {
-    "views": 79450,
-    "change": -15
+    "views": 83190,
+    "change": -82
    }
   }
  ]
