@@ -1,255 +1,255 @@
 {
- "updated": "2026-12-04T15:09:01Z",
+ "updated": "2026-12-04T22:39:04Z",
  "source": "searches",
  "country": "US",
  "items": [
   {
-   "rawId": "computer security",
-   "query": "computer security",
-   "traffic": "1000+",
-   "trafficNum": 1000,
-   "publishedAt": "2026-12-04T14:20:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKuWoDqADyZVNM9xU28VMhg_qYf34GFD2pDI6dFV3wmfOlYm161_qddS0lLqk",
+   "rawId": "jax state vs liberty",
+   "query": "jax state vs liberty",
+   "traffic": "2000+",
+   "trafficNum": 2000,
+   "publishedAt": "2026-12-04T22:10:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9XOEur2m57v1zhizfhKetmDmI2TxcPPWIobItBVIB2TwNGCZFouRlfbJwvWo",
    "news": [
     {
-     "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
-     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-     "source": "National Security Agency (NSA) (.gov)"
-    },
-    {
-     "title": "'Do not ignore this': Key government agencies, & tech firms issue urgent warning over encryption security",
-     "url": "https://www.cnn.com/2026/12/04/business/video/digital-encryption-government-big-tech-warning",
-     "source": "CNN"
-    },
-    {
-     "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
-     "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
-     "source": "The New York Times"
-    }
-   ]
-  },
-  {
-   "rawId": "gabe harris",
-   "query": "gabe harris",
-   "traffic": "1000+",
-   "trafficNum": 1000,
-   "publishedAt": "2026-12-04T14:00:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5zeSLhZIk-2yhJ7B93BtKBFpm0reM35dvRiy6jsfhDa6nWOe3aWwmBrAP8jI",
-   "news": [
-    {
-     "title": "Georgia defensive end Gabe Harris arrested on driving charges including DUI, speeding",
-     "url": "https://247sports.com/college/georgia/article/georgia-defensive-end-gabe-harris-arrested-on-driving-charges-including-dui-speeding-293866778/",
-     "source": "247Sports"
-    },
-    {
-     "title": "Georgia defensive end Gabe Harris arrested on DUI, speeding charges",
-     "url": "https://www.on3.com/teams/georgia-bulldogs/news/georgia-defensive-end-gabe-harris-arrested-on-dui-speeding-charges/",
-     "source": "On3"
-    },
-    {
-     "title": "Georgia DE Gabe Harris Faces DUI and Speeding Charges",
-     "url": "https://demokratis.co.id/en/gabe-harris-dui-driving-charges",
-     "source": "Demokratis.co.id"
-    }
-   ]
-  },
-  {
-   "rawId": "shelter in place minneapolis",
-   "query": "shelter in place minneapolis",
-   "traffic": "1000+",
-   "trafficNum": 1000,
-   "publishedAt": "2026-12-04T13:30:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZXJFwhRUlw12Mk9t80Bntblp3a_-Opy7mo2UxmPCVZ6PNm7Ih2FJ72KKjJTY",
-   "news": [
-    {
-     "title": "Live updates: Off-duty officer shot in south Minneapolis, shelter-in-place issued",
-     "url": "https://www.fox9.com/live-blog/news/live-updates-off-duty-officer-shot-shelter-in-place-alert-minneapolis",
-     "source": "FOX 9 Minneapolis-St. Paul"
-    },
-    {
-     "title": "Off-duty officer critically injured in Minneapolis shooting; shelter-in-place issued",
-     "url": "https://kstp.com/kstp-news/top-news/off-duty-officer-critically-injured-in-minneapolis-shooting-shelter-in-place-issued/",
-     "source": "5 EYEWITNESS NEWS"
-    },
-    {
-     "title": "Major police response, shelter-in-place issued amid ‘imminent threat’ in south Minneapolis",
-     "url": "https://bringmethenews.com/minnesota-news/major-police-response-shelter-in-place-issued-amid-imminent-threat-in-south-minneapolis",
-     "source": "Bring Me The News"
-    }
-   ]
-  },
-  {
-   "rawId": "nasa",
-   "query": "nasa",
-   "traffic": "1000+",
-   "trafficNum": 1000,
-   "publishedAt": "2026-12-04T13:20:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQONlSPz8za-HuDZa8nIpA7jwLkjAUbC1rImp5YISa_vu0D2MAkWXenb7raqfc",
-   "news": [
-    {
-     "title": "Former NASA contractor pleads guilty to stealing wheel from moon rover",
-     "url": "https://www.cnn.com/2026/12/03/politics/man-pleads-guilty-stealing-wheel-from-moon-rover-viper-nasa",
-     "source": "CNN"
-    },
-    {
-     "title": "NASA contractor admits stealing lunar rover wheel and listing it on Facebook",
-     "url": "https://www.nbcnews.com/news/us-news/nasa-contractor-admits-stealing-lunar-rover-wheel-listing-facebook-rcna612784",
-     "source": "NBC News"
-    },
-    {
-     "title": "Ex-NASA contractor posts lunar rover wheel on Facebook Marketplace, admits theft",
-     "url": "https://www.washingtonpost.com/nation/2026/12/03/ex-nasa-contractor-posts-lunar-rover-wheel-facebook-marketplace-admits-theft/",
-     "source": "The Washington Post"
-    }
-   ]
-  },
-  {
-   "rawId": "wake forest football playoff season",
-   "query": "wake forest football playoff season",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-04T13:40:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTMyBlC9l2zt4GFsXFW_Hinz3vED-VRjeN76IClSVxuBILcQfJahpP12TrG0Y",
-   "news": [
-    {
-     "title": "The smallest school in major college football is on the verge of the biggest season in its history",
-     "url": "https://www.cnn.com/2026/12/04/sport/wake-forest-acc-championship",
-     "source": "CNN"
-    },
-    {
-     "title": "Game Day Kickoff: Wake Forest is a true Cinderella",
-     "url": "https://www.espn.com/college-football/story/_/page/gamedaykickoff120326/championship-week-top-games-preview-2026",
-     "source": "ESPN"
-    },
-    {
-     "title": "Wake Forest Demon Deacons head to ACC Championship Game",
-     "url": "https://myfox8.com/sports/football/college-football/wake-forest-heads-to-acc-championship-game/",
-     "source": "FOX8 WGHP"
-    }
-   ]
-  },
-  {
-   "rawId": "forex factory",
-   "query": "forex factory",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-04T13:30:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnPfsae4ZABr_iYb051dTtcqZzl2znIEUhSkGcS8cOVmbeqvuxjDkYV6HLkiU",
-   "news": [
-    {
-     "title": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits",
-     "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-     "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-     "source": "CNBC"
-    },
-    {
-     "title": "Trump has Nvidia CEO Jensen Huang’s back — for now",
-     "url": "https://www.washingtonpost.com/politics/2026/12/03/nvidia-ceo-jensen-huang-still-has-trump-his-corner-now/",
-     "source": "The Washington Post"
-    }
-   ]
-  },
-  {
-   "rawId": "kyler murray kirk cousins trade response",
-   "query": "kyler murray kirk cousins trade response",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-04T14:50:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRe41Zr6RXfdL1RbSBPt37wlabQRDMK19s03cndsgDBf25cAbySixiQPWXPSZY",
-   "news": [
-    {
-     "title": "QB Murray understands Vikings' decision to bring back Cousins",
-     "url": "https://www.espn.com/nfl/story/_/id/50678946/qb-murray-understands-vikings-decision-bring-back-cousins",
-     "source": "ESPN"
-    },
-    {
-     "title": "Kyler Murray says injury, not performance, was reason Vikings traded for Kirk Cousins",
-     "url": "https://www.nfl.com/news/kyler-murray-injury-reason-vikings-trade-kirk-cousins",
-     "source": "NFL.com"
-    },
-    {
-     "title": "Kyler Murray breaks silence on Vikings' trade for Kirk Cousins",
-     "url": "https://www.cbssports.com/nfl/news/kyler-murray-breaks-silence-vikings-trade-kirk-cousins/",
-     "source": "CBS Sports"
-    }
-   ]
-  },
-  {
-   "rawId": "class",
-   "query": "class",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-04T13:40:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrsvkZcXP9lOLsnPA5llLJxfyFkkJID-0cKsMa9vSo5Z6vNrf5fRkVk_yxZCw",
-   "news": [
-    {
-     "title": "Handing out superlatives for Ohio State's 2027 recruiting class",
-     "url": "https://247sports.com/college/ohio-state/longformarticle/handing-out-superlatives-for-ohio-state-football-2027-recruiting-class-293828931/",
-     "source": "247Sports"
-    },
-    {
-     "title": "Ohio State recruiting classes: Ranking the 10 best ever",
-     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-recruiting-classes-ranking-140128365.html",
+     "title": "How to watch Jacksonville State vs Liberty: Conference USA Championship, live stream, TV channel",
+     "url": "https://sports.yahoo.com/college-football/articles/watch-jacksonville-state-vs-liberty-220000586.html",
      "source": "Yahoo Sports"
     },
     {
-     "title": "5 things we learned about Ohio State football’s 2027 signing class",
-     "url": "https://www.dispatch.com/story/sports/college/football/2026/12/03/ohio-state-football-2027-signing-day-5-things-we-learned-about-class-osu-buckeyes/93068322007/",
-     "source": "The Columbus Dispatch"
+     "title": "Liberty vs. Jacksonville State prediction, odds: 2026 Conference USA Championship Game picks by proven model",
+     "url": "https://www.cbssports.com/betting/news/liberty-jacksonville-state-predictions-odds-start-time-2026-conference-usa-championship-game-picks-best-bets/",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "Novig Promo Code BCLABS: $50 Bonus for Jacksonville State vs. Liberty, CFB Today",
+     "url": "https://www.fantasylabs.com/articles/novig-promo-code-bclabs-50-bonus-for-jacksonville-state-vs-liberty-cfb-today/",
+     "source": "FantasyLabs"
     }
    ]
   },
   {
-   "rawId": "economic calendar",
-   "query": "economic calendar",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-04T13:30:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyezYBgR0WbJ1EhrQTMz08Zx6fwZpdfQ08YCSEFSfM2wIiDV40Ai-BjxfpAZw",
+   "rawId": "tom holland",
+   "query": "tom holland",
+   "traffic": "2000+",
+   "trafficNum": 2000,
+   "publishedAt": "2026-12-04T22:10:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw0UEShBwfCfsTOU_zopJByNmHJUgFwmPb05S2rBnX4u3shd0l1e6OREro-zw",
    "news": [
     {
-     "title": "What’s Happening in the Markets This Week",
-     "url": "https://www.morningstar.com/markets/whats-happening-markets-this-week-34",
-     "source": "Morningstar"
+     "title": "Zendaya says she fell in love with Tom Holland before 'Lip Sync Battle' performance",
+     "url": "https://abcnews.com/GMA/Culture/zendaya-fell-love-tom-holland-lip-sync-battle/story?id=138646230",
+     "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
-     "title": "Friday's Economic Calendar",
-     "url": "https://seekingalpha.com/news/4679135-fridays-economic-calendar",
-     "source": "Seeking Alpha"
+     "title": "Zendaya makes blunt confession on Tom Holland's drinking — and the strict rule for their marriage",
+     "url": "https://www.yahoo.com/lifestyle/videos/zendaya-makes-blunt-confession-tom-210109920.html",
+     "source": "Yahoo"
     },
     {
-     "title": "Inflation, economic growth and the mood of US consumers in focus last week",
-     "url": "https://www.devilslakejournal.com/news/15892/inflation-economic-growth-and-the-mood-of-us-consumers-in-focus-last-week/",
-     "source": "Devil's Lake Daily Journal"
+     "title": "Zendaya Says Tom Holland’s Relationship With Alcohol Was an “Issue” Before Sobriety",
+     "url": "https://www.eonline.com/news/1438576/zendaya-details-tom-hollands-issue-with-alcohol-before-sobriety",
+     "source": "E! News"
     }
    ]
   },
   {
-   "rawId": "tini younger",
-   "query": "tini younger",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-04T13:20:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCwHvGWr9T08ew7kyUsYI9J4G7kUQRmSoVRj1KxPIImsjc-TnaiN3_UD-9QSo",
+   "rawId": "winter storm warning",
+   "query": "winter storm warning",
+   "traffic": "2000+",
+   "trafficNum": 2000,
+   "publishedAt": "2026-12-04T22:00:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAXSsJoNR2nqEsaggcI34ydy2Rrw6Fqwzo9ZdQnzSLp2J2EYq2yIUwBR6c3eA",
    "news": [
     {
-     "title": "How Carnation Framed Its Mac And Cheese Campaign Left Out Black History",
-     "url": "https://www.forbes.com/sites/soniathompson/2026/11/25/carnations-mac-and-cheese-crown-was-a-snub-to-black-american-culture/",
+     "title": "Snowstorm poised to snarl travel in Denver and the Rockies",
+     "url": "https://www.accuweather.com/en/winter-weather/snowstorm-poised-to-snarl-travel-in-denver-and-the-rockies/1968555",
+     "source": "AccuWeather"
+    },
+    {
+     "title": "After 210 Days, Denver Finally Gets a Little Snow",
+     "url": "https://www.nytimes.com/2026/12/04/weather/colorado-denver-snow-el-nino.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Winter Storm Watch issued for heavy snow, gusty winds in Colorado | Weather Impact Alert",
+     "url": "https://www.9news.com/article/weather/weather-impact/winter-storm-watch-i-colorado-weather-impact-alert/73-4e2b046e-0202-44e5-a575-7047cba39945",
+     "source": "9News"
+    }
+   ]
+  },
+  {
+   "rawId": "cboe volatility index",
+   "query": "cboe volatility index",
+   "traffic": "1000+",
+   "trafficNum": 1000,
+   "publishedAt": "2026-12-04T22:20:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzgPjg2Gt88sQLmWN_063QM0ia5RsAseUjCBm4Yv_24nS8MgPvLkDdI7jIiAo",
+   "news": [
+    {
+     "title": "The 'VIX' just did something it hasn't done in 40 years",
+     "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+     "source": "CNBC"
+    },
+    {
+     "title": "The “Fear Index” Says Buy. This 8.3% Tech Payer Is Our Pick",
+     "url": "https://contrarianoutlook.com/the-fear-index-says-buy-this-8-3-tech-payer-is-our-pick/",
+     "source": "Contrarian Outlook"
+    },
+    {
+     "title": "A Wall Street bull says the collapse in the stock market’s fear gauge points to a major rally ahead",
+     "url": "https://www.businessinsider.com/vix-stock-market-signal-rally-prediction-fundstrat-2026-12",
+     "source": "Business Insider"
+    }
+   ]
+  },
+  {
+   "rawId": "vladimir tarasenko",
+   "query": "vladimir tarasenko",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-04T22:20:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMR4anlzSjQdeWix6hv3YrzFxQy6keU8h_WKewL1hEiLNr9VHLImjMPJpr9Aw",
+   "news": [
+    {
+     "title": "Five Potential NHL Landing Spots For Free Agent Vladimir Tarasenko",
+     "url": "https://sports.yahoo.com/nhl/articles/five-potential-nhl-landing-spots-211934133.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Rangers back off Vladimir Tarasenko only to see him court a hated division rival",
+     "url": "https://bluelinestation.com/rangers-back-off-vladimir-tarasenko-only-to-see-him-court-a-hated-division-rival-01m8w12hq0bn",
+     "source": "Blue Line Station"
+    },
+    {
+     "title": "Flyers Should Have Signed This Top NHL Free Agent Already",
+     "url": "https://thehockeynews.com/nhl/philadelphia-flyers/latest-news/flyers-should-have-signed-this-top-nhl-free-agent-already",
+     "source": "The Hockey News"
+    }
+   ]
+  },
+  {
+   "rawId": "jurickson profar",
+   "query": "jurickson profar",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-04T22:00:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzl7FWdvqete24B8Wu8F40yU-ZK5rhoRczTxL-HlrI0blMYGoP3GwQj5Rfu5U",
+   "news": [
+    {
+     "title": "Braves Outfielder Sparks Bench-Clearing Brawl in Winter League",
+     "url": "https://www.si.com/mlb/braves/onsi/braves-outfielder-sparks-bench-clearing-brawl-in-winter-league",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "Offseason open chat and discussion: What should the Braves do with Profar?",
+     "url": "https://bvmsports.com/2026/12/01/offseason-open-chat-and-discussion-what-should-the-braves-do-with-profar/",
+     "source": "BVM Sports"
+    },
+    {
+     "title": "Braves’ Jurickson Profar continues to dig even bigger hole for himself after Winter League brawl",
+     "url": "https://housethathankbuilt.com/braves-jurickson-profar-continues-to-dig-even-bigger-hole-for-himself-after-winter-league-brawl",
+     "source": "House That Hank Built"
+    }
+   ]
+  },
+  {
+   "rawId": "victor wembanyama stats",
+   "query": "victor wembanyama stats",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-04T22:00:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpvjtoEGZChk0If3M3LZDiWLuJq9RqWGuRJKnH_OPfWx8Lsob94dg7H_w6ho8",
+   "news": [
+    {
+     "title": "5 ways Victor Wembanyama has taken his game — and the Spurs — to another level",
+     "url": "https://sports.yahoo.com/nba/article/5-ways-victor-wembanyama-has-taken-his-game--and-the-spurs--to-another-level-165338562.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Victor Wembanyama delivering historic two-way impact for Spurs",
+     "url": "https://www.nba.com/news/spurs-victor-wembanyama-historic-two-way-impact",
+     "source": "NBA.com"
+    },
+    {
+     "title": "The Bounce: Even for Victor Wembanyama, this stretch is unreal",
+     "url": "https://www.nytimes.com/athletic/7827694/2026/12/01/victor-wembanyama-spurs-nba-stats-the-bounce/",
+     "source": "The New York Times"
+    }
+   ]
+  },
+  {
+   "rawId": "us travel association government shutdown warning",
+   "query": "us travel association government shutdown warning",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-04T21:50:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSG85TVxsQWseW7Aan9_ssdwd4-JbSlw-6xJnjQK5dDyvzAIxoEXhHMMZAqYl8",
+   "news": [
+    {
+     "title": "Potential government shutdown could derail holiday travel",
+     "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+     "source": "CNBC"
+    },
+    {
+     "title": "Aviation Industry Leaders Urge Congress to Prevent Government Shutdown",
+     "url": "https://www.c-span.org/event/news-conference/aviation-industry-leaders-urge-congress-to-prevent-government-shutdown/450090",
+     "source": "C-SPAN"
+    },
+    {
+     "title": "Could A Government Shutdown Disrupt Christmas Travel? What Flyers Need To Know",
+     "url": "https://www.forbes.com/sites/suzannerowankelleher/2026/12/04/government-shutdown-disrupt-christmas-travel-what-to-know/",
      "source": "Forbes"
+    }
+   ]
+  },
+  {
+   "rawId": "76ers vs hawks",
+   "query": "76ers vs hawks",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-04T22:20:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJH8jByOy8CWphBTDMEdFPqF42ZxOwq4vYwsu6wM8KVEcs62jjCetlHbwSVjU",
+   "news": [
+    {
+     "title": "Fantasy adds, NBA bets to make for Friday: Big night for Wembanyama, Vassell?",
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50681708/fantasy-basketball-tips-nba-betting-picks-today",
+     "source": "ESPN"
     },
     {
-     "title": "Yes, Baked Mac and Cheese Is a Black Dish, Not a TikTok Trend or New Recipe",
-     "url": "https://saobserver.com/yes-baked-mac-and-cheese-is-a-black-dish-not-a-tiktok-trend-or-new-recipe/",
-     "source": "saobserver.com"
+     "title": "Philadelphia 76ers vs. Atlanta Hawks Live NBA Cup Updates, Scores and Highlights",
+     "url": "https://bleacherreport.com/liveblogs/25541286-philadelphia-76ers-vs-atlanta-hawks-live-nba-cup-updates-scores-and-highlights",
+     "source": "Bleacher Report"
     },
     {
-     "title": "TikTok Creator Accuses Celebrity Chef Tini Younger of Stealing Black Culture With Viral Mac and Cheese — Then Drags Her Marriage Into It",
-     "url": "https://www.fashiontimes.co.uk/tini-younger-mac-cheese-cultural-appropriation-controversy-1768785",
-     "source": "Fashion Times UK"
+     "title": "Philadelphia 76ers vs. Atlanta Hawks Odds, Betting Lines, Expert picks, Game Projections, DFS Projections and Player Prop Projections - Friday 12/04 7:00 PM ET",
+     "url": "https://www.sportsline.com/nba/game-forecast/NBA_20261204_PHI@ATL/",
+     "source": "SportsLine"
+    }
+   ]
+  },
+  {
+   "rawId": "hula bowl",
+   "query": "hula bowl",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-04T22:10:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQysI572PTlkOQzGSnovbEISa2Qegs2h1Zl9A_fc92ayXCDXQoUvjoAyiX8Gs",
+   "news": [
+    {
+     "title": "Oregon State’s Maalik Murphy accepts all-star game invite",
+     "url": "https://www.oregonlive.com/beavers/2026/12/oregon-states-maalik-murphy-accepts-all-star-game-invite.html",
+     "source": "OregonLive.com"
+    },
+    {
+     "title": "Maalik Murphy accepts invitation to 2027 Hula Bowl All-Star Game",
+     "url": "https://247sports.com/college/oregon-state/article/maalik-murphy-accepts-invitation-to-2027-hula-bowl-all-star-game-293705288/",
+     "source": "247Sports"
+    },
+    {
+     "title": "Oregon State’s Maalik Murphy accepts all-star game invite",
+     "url": "https://sports.yahoo.com/college-football/articles/oregon-state-maalik-murphy-accepts-235504852.html",
+     "source": "Yahoo Sports"
     }
    ]
   }

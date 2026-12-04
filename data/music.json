@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:09:01Z",
+ "updated": "2026-12-04T22:39:04Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -96,6 +96,75 @@
    }
   },
   {
+   "rawId": "6842594051",
+   "title": "CENTERSTAGE",
+   "url": "https://music.apple.com/us/album/centerstage/6842594048?i=6842594051",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#5 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-04T00:00:00Z",
+   "hot": 21,
+   "rank": 5,
+   "metrics": {
+    "artist": "Don Toliver",
+    "rank": 5,
+    "change": "new"
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/centerstage/6842594048?i=6842594051"
+   }
+  },
+  {
+   "rawId": "6842594052",
+   "title": "VOGUE",
+   "url": "https://music.apple.com/us/album/vogue/6842594048?i=6842594052",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#6 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-04T00:00:00Z",
+   "hot": 20,
+   "rank": 6,
+   "metrics": {
+    "artist": "Don Toliver",
+    "rank": 6,
+    "change": "new"
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/vogue/6842594048?i=6842594052"
+   }
+  },
+  {
+   "rawId": "6842594054",
+   "title": "$100,000,000",
+   "url": "https://music.apple.com/us/album/%24100-000-000/6842594048?i=6842594054",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#7 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-04T00:00:00Z",
+   "hot": 19,
+   "rank": 7,
+   "metrics": {
+    "artist": "Don Toliver",
+    "rank": 7,
+    "change": "new"
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/%24100-000-000/6842594048?i=6842594054"
+   }
+  },
+  {
    "rawId": "6769568596",
    "title": "Janice STFU",
    "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
@@ -103,15 +172,15 @@
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#5 on Apple Music's most-played songs (US).",
+   "summary": "#8 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/400x400bb.jpg",
    "publishedAt": "2026-05-15T00:00:00Z",
-   "hot": 21,
-   "rank": 5,
+   "hot": 18,
+   "rank": 8,
    "metrics": {
     "artist": "Drake",
-    "rank": 5,
-    "change": 0
+    "rank": 8,
+    "change": -3
    },
    "embed": {
     "kind": "music",
@@ -127,15 +196,15 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#6 on Apple Music's most-played songs (US).",
+   "summary": "#9 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
    "publishedAt": "1963-11-22T00:00:00Z",
-   "hot": 20,
-   "rank": 6,
+   "hot": 17,
+   "rank": 9,
    "metrics": {
     "artist": "The Ronettes",
-    "rank": 6,
-    "change": 0
+    "rank": 9,
+    "change": -3
    },
    "embed": {
     "kind": "music",
@@ -143,26 +212,26 @@
    }
   },
   {
-   "rawId": "6796864754",
-   "title": "BbY WOW",
-   "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
+   "rawId": "6842594056",
+   "title": "NEW LIFE",
+   "url": "https://music.apple.com/us/album/new-life/6842594048?i=6842594056",
    "category": "music",
    "tags": [
-    "Latin"
+    "Hip-Hop/Rap"
    ],
-   "summary": "#7 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2026-08-05T00:00:00Z",
-   "hot": 19,
-   "rank": 7,
+   "summary": "#10 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-04T00:00:00Z",
+   "hot": 16,
+   "rank": 10,
    "metrics": {
-    "artist": "KAROL G, Judeline & rusowsky",
-    "rank": 7,
-    "change": 3
+    "artist": "Don Toliver",
+    "rank": 10,
+    "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/bby-wow/6796864741?i=6796864754"
+    "value": "https://embed.music.apple.com/us/album/new-life/6842594048?i=6842594056"
    }
   },
   {
@@ -173,19 +242,65 @@
    "tags": [
     "Country"
    ],
-   "summary": "#8 on Apple Music's most-played songs (US).",
+   "summary": "#11 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/400x400bb.jpg",
    "publishedAt": "2026-09-17T00:00:00Z",
-   "hot": 18,
-   "rank": 8,
+   "hot": 15,
+   "rank": 11,
    "metrics": {
     "artist": "Morgan Wallen",
-    "rank": 8,
-    "change": 0
+    "rank": 11,
+    "change": -3
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290"
+   }
+  },
+  {
+   "rawId": "6842594061",
+   "title": "MSG",
+   "url": "https://music.apple.com/us/album/msg/6842594048?i=6842594061",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#12 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-04T00:00:00Z",
+   "hot": 14,
+   "rank": 12,
+   "metrics": {
+    "artist": "Don Toliver",
+    "rank": 12,
+    "change": "new"
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/msg/6842594048?i=6842594061"
+   }
+  },
+  {
+   "rawId": "6796864754",
+   "title": "BbY WOW",
+   "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
+   "category": "music",
+   "tags": [
+    "Latin"
+   ],
+   "summary": "#13 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2026-08-05T00:00:00Z",
+   "hot": 13,
+   "rank": 13,
+   "metrics": {
+    "artist": "KAROL G, Judeline & rusowsky",
+    "rank": 13,
+    "change": -6
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/bby-wow/6796864741?i=6796864754"
    }
   },
   {
@@ -197,42 +312,19 @@
     "Holiday",
     "Country"
    ],
-   "summary": "#9 on Apple Music's most-played songs (US).",
+   "summary": "#14 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
    "publishedAt": "1958-01-01T00:00:00Z",
-   "hot": 17,
-   "rank": 9,
+   "hot": 12,
+   "rank": 14,
    "metrics": {
     "artist": "Brenda Lee",
-    "rank": 9,
-    "change": -2
+    "rank": 14,
+    "change": -5
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015"
-   }
-  },
-  {
-   "rawId": "1648587330",
-   "title": "In A Minute",
-   "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#10 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2022-04-08T00:00:00Z",
-   "hot": 16,
-   "rank": 10,
-   "metrics": {
-    "artist": "Lil Baby",
-    "rank": 10,
-    "change": 4
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
    }
   },
   {
@@ -244,65 +336,19 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#11 on Apple Music's most-played songs (US).",
+   "summary": "#15 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/400x400bb.jpg",
    "publishedAt": "1984-12-01T00:00:00Z",
-   "hot": 15,
-   "rank": 11,
+   "hot": 11,
+   "rank": 15,
    "metrics": {
     "artist": "Wham!",
-    "rank": 11,
-    "change": 0
+    "rank": 15,
+    "change": -4
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
-   }
-  },
-  {
-   "rawId": "1440929293",
-   "title": "Freestyle",
-   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#12 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2017-12-01T00:00:00Z",
-   "hot": 14,
-   "rank": 12,
-   "metrics": {
-    "artist": "Lil Baby",
-    "rank": 12,
-    "change": 3
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/freestyle/1440928174?i=1440929293"
-   }
-  },
-  {
-   "rawId": "1889992123",
-   "title": "the cure",
-   "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
-   "category": "music",
-   "tags": [
-    "Pop"
-   ],
-   "summary": "#13 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2026-05-22T00:00:00Z",
-   "hot": 13,
-   "rank": 13,
-   "metrics": {
-    "artist": "Olivia Rodrigo",
-    "rank": 13,
-    "change": 7
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/the-cure/1889992111?i=1889992123"
    }
   },
   {
@@ -313,15 +359,15 @@
    "tags": [
     "Country"
    ],
-   "summary": "#14 on Apple Music's most-played songs (US).",
+   "summary": "#16 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/400x400bb.jpg",
    "publishedAt": "2026-07-24T00:00:00Z",
-   "hot": 12,
-   "rank": 14,
+   "hot": 10,
+   "rank": 16,
    "metrics": {
     "artist": "Morgan Wallen",
-    "rank": 14,
-    "change": -5
+    "rank": 16,
+    "change": -2
    },
    "embed": {
     "kind": "music",
@@ -329,73 +375,49 @@
    }
   },
   {
-   "rawId": "6812477273",
-   "title": "Flower In A Hurricane",
-   "url": "https://music.apple.com/us/album/flower-in-a-hurricane/6812476961?i=6812477273",
-   "category": "music",
-   "tags": [
-    "Alternative",
-    "Pop"
-   ],
-   "summary": "#15 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/400x400bb.jpg",
-   "publishedAt": "2026-11-20T00:00:00Z",
-   "hot": 11,
-   "rank": 15,
-   "metrics": {
-    "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-    "rank": 15,
-    "change": 1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/flower-in-a-hurricane/6812476961?i=6812477273"
-   }
-  },
-  {
-   "rawId": "1889992115",
-   "title": "stupid song",
-   "url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115",
-   "category": "music",
-   "tags": [
-    "Pop"
-   ],
-   "summary": "#16 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2026-06-12T00:00:00Z",
-   "hot": 10,
-   "rank": 16,
-   "metrics": {
-    "artist": "Olivia Rodrigo",
-    "rank": 16,
-    "change": 3
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/stupid-song/1889992111?i=1889992115"
-   }
-  },
-  {
-   "rawId": "1621119447",
-   "title": "WAIT FOR U (feat. Drake & Tems)",
-   "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447",
+   "rawId": "1648587330",
+   "title": "In A Minute",
+   "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
    "category": "music",
    "tags": [
     "Hip-Hop/Rap"
    ],
    "summary": "#17 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/400x400bb.jpg",
-   "publishedAt": "2022-04-29T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2022-04-08T00:00:00Z",
    "hot": 9,
    "rank": 17,
    "metrics": {
-    "artist": "Future",
+    "artist": "Lil Baby",
     "rank": 17,
-    "change": 6
+    "change": -7
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447"
+    "value": "https://embed.music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
+   }
+  },
+  {
+   "rawId": "1440929293",
+   "title": "Freestyle",
+   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#18 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2017-12-01T00:00:00Z",
+   "hot": 8,
+   "rank": 18,
+   "metrics": {
+    "artist": "Lil Baby",
+    "rank": 18,
+    "change": -6
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/freestyle/1440928174?i=1440929293"
    }
   },
   {
@@ -406,42 +428,19 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#18 on Apple Music's most-played songs (US).",
+   "summary": "#19 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1955-11-15T00:00:00Z",
-   "hot": 8,
-   "rank": 18,
+   "hot": 7,
+   "rank": 19,
    "metrics": {
     "artist": "Nat \"King\" Cole",
-    "rank": 18,
-    "change": -6
+    "rank": 19,
+    "change": -1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062"
-   }
-  },
-  {
-   "rawId": "6822497774",
-   "title": "Housewife",
-   "url": "https://music.apple.com/us/album/housewife/6822497770?i=6822497774",
-   "category": "music",
-   "tags": [
-    "Pop"
-   ],
-   "summary": "#19 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/400x400bb.jpg",
-   "publishedAt": "2026-10-15T00:00:00Z",
-   "hot": 7,
-   "rank": 19,
-   "metrics": {
-    "artist": "Tate McRae",
-    "rank": 19,
-    "change": -2
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/housewife/6822497770?i=6822497774"
    }
   },
   {
@@ -460,7 +459,7 @@
    "metrics": {
     "artist": "Andy Williams",
     "rank": 20,
-    "change": -7
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -468,49 +467,73 @@
    }
   },
   {
-   "rawId": "1621803969",
-   "title": "LIKE ME (feat. 42 Dugg & Lil Baby)",
-   "url": "https://music.apple.com/us/album/like-me-feat-42-dugg-lil-baby/1621803882?i=1621803969",
+   "rawId": "6812477273",
+   "title": "Flower In A Hurricane",
+   "url": "https://music.apple.com/us/album/flower-in-a-hurricane/6812476961?i=6812477273",
    "category": "music",
    "tags": [
-    "Hip-Hop/Rap"
+    "Alternative",
+    "Pop"
    ],
    "summary": "#21 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c1/27/d1/c127d12a-d259-dbd9-7d02-75056e376fb6/196589131805.jpg/400x400bb.jpg",
-   "publishedAt": "2022-05-02T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/400x400bb.jpg",
+   "publishedAt": "2026-11-20T00:00:00Z",
    "hot": 5,
    "rank": 21,
    "metrics": {
-    "artist": "Future",
+    "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
     "rank": 21,
-    "change": 4
+    "change": -6
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/like-me-feat-42-dugg-lil-baby/1621803882?i=1621803969"
+    "value": "https://embed.music.apple.com/us/album/flower-in-a-hurricane/6812476961?i=6812477273"
    }
   },
   {
-   "rawId": "1452017954",
-   "title": "Best I Ever Had",
-   "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954",
+   "rawId": "6822497774",
+   "title": "Housewife",
+   "url": "https://music.apple.com/us/album/housewife/6822497770?i=6822497774",
    "category": "music",
    "tags": [
-    "Hip-Hop/Rap"
+    "Pop"
    ],
    "summary": "#22 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/b0/35/7eb0353b-8f25-32dd-5f5e-71d9ed700247/00602577524004.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2009-02-13T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/400x400bb.jpg",
+   "publishedAt": "2026-10-15T00:00:00Z",
    "hot": 4,
    "rank": 22,
    "metrics": {
-    "artist": "Drake",
+    "artist": "Tate McRae",
     "rank": 22,
-    "change": "new"
+    "change": -3
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954"
+    "value": "https://embed.music.apple.com/us/album/housewife/6822497770?i=6822497774"
+   }
+  },
+  {
+   "rawId": "1889992123",
+   "title": "the cure",
+   "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
+   "category": "music",
+   "tags": [
+    "Pop"
+   ],
+   "summary": "#23 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2026-05-22T00:00:00Z",
+   "hot": 3,
+   "rank": 23,
+   "metrics": {
+    "artist": "Olivia Rodrigo",
+    "rank": 23,
+    "change": -10
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/the-cure/1889992111?i=1889992123"
    }
   },
   {
@@ -521,15 +544,15 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#23 on Apple Music's most-played songs (US).",
+   "summary": "#24 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/400x400bb.jpg",
    "publishedAt": "2013-12-13T00:00:00Z",
-   "hot": 3,
-   "rank": 23,
+   "hot": 2,
+   "rank": 24,
    "metrics": {
     "artist": "Ariana Grande",
-    "rank": 23,
-    "change": -2
+    "rank": 24,
+    "change": -1
    },
    "embed": {
     "kind": "music",
@@ -537,49 +560,26 @@
    }
   },
   {
-   "rawId": "1869436845",
-   "title": "Be Her",
-   "url": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845",
+   "rawId": "1889992115",
+   "title": "stupid song",
+   "url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115",
    "category": "music",
    "tags": [
-    "Country"
-   ],
-   "summary": "#24 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/ba/64/a1ba6484-f462-1b88-ddff-d4c014d5f265/196874018361.jpg/400x400bb.jpg",
-   "publishedAt": "2026-02-13T00:00:00Z",
-   "hot": 2,
-   "rank": 24,
-   "metrics": {
-    "artist": "Ella Langley",
-    "rank": 24,
-    "change": -2
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/be-her/1869436835?i=1869436845"
-   }
-  },
-  {
-   "rawId": "1440830243",
-   "title": "Let It Snow! Let It Snow! Let It Snow!",
-   "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
-   "category": "music",
-   "tags": [
-    "Holiday"
+    "Pop"
    ],
    "summary": "#25 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1959-11-16T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2026-06-12T00:00:00Z",
    "hot": 1,
    "rank": 25,
    "metrics": {
-    "artist": "Dean Martin",
+    "artist": "Olivia Rodrigo",
     "rank": 25,
-    "change": -7
+    "change": -9
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243"
+    "value": "https://embed.music.apple.com/us/album/stupid-song/1889992111?i=1889992115"
    }
   }
  ]
