@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:21:33Z",
+ "updated": "2026-12-04T06:12:20Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -42,34 +42,11 @@
    "metrics": {
     "artist": "Ella Langley",
     "rank": 2,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
-   }
-  },
-  {
-   "rawId": "720861445",
-   "title": "Underneath the Tree",
-   "url": "https://music.apple.com/us/album/underneath-the-tree/720861443?i=720861445",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#3 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ee/40/2d/ee402d50-4a55-bcbe-b71c-6690784d4d37/886444201209.jpg/100x99bb.jpg",
-   "publishedAt": "2013-10-25T00:00:00Z",
-   "hot": 23,
-   "rank": 3,
-   "metrics": {
-    "artist": "Kelly Clarkson",
-    "rank": 3,
-    "change": -1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/underneath-the-tree/720861443?i=720861445"
    }
   },
   {
@@ -80,19 +57,42 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#4 on Apple Music's most-played songs (US).",
+   "summary": "#3 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1957-12-02T00:00:00Z",
-   "hot": 22,
-   "rank": 4,
+   "hot": 23,
+   "rank": 3,
    "metrics": {
     "artist": "Bobby Helms",
-    "rank": 4,
-    "change": -1
+    "rank": 3,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132"
+   }
+  },
+  {
+   "rawId": "1537216368",
+   "title": "Underneath the Tree",
+   "url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#4 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/400x400bb.jpg",
+   "publishedAt": "2013-10-25T00:00:00Z",
+   "hot": 22,
+   "rank": 4,
+   "metrics": {
+    "artist": "Kelly Clarkson",
+    "rank": 4,
+    "change": "new"
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368"
    }
   },
   {
@@ -111,34 +111,11 @@
    "metrics": {
     "artist": "Drake",
     "rank": 5,
-    "change": 9
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/janice-stfu/6769568449?i=6769568596"
-   }
-  },
-  {
-   "rawId": "6812477290",
-   "title": "Last Thing You Need",
-   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
-   "category": "music",
-   "tags": [
-    "Country"
-   ],
-   "summary": "#6 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/400x400bb.jpg",
-   "publishedAt": "2026-09-17T00:00:00Z",
-   "hot": 20,
-   "rank": 6,
-   "metrics": {
-    "artist": "Morgan Wallen",
-    "rank": 6,
     "change": 0
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290"
+    "value": "https://embed.music.apple.com/us/album/janice-stfu/6769568449?i=6769568596"
    }
   },
   {
@@ -150,42 +127,19 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#7 on Apple Music's most-played songs (US).",
+   "summary": "#6 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
    "publishedAt": "1963-11-22T00:00:00Z",
-   "hot": 19,
-   "rank": 7,
+   "hot": 20,
+   "rank": 6,
    "metrics": {
     "artist": "The Ronettes",
-    "rank": 7,
-    "change": -2
+    "rank": 6,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/sleigh-ride/336036941?i=336037282"
-   }
-  },
-  {
-   "rawId": "6792676860",
-   "title": "Been By Now",
-   "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
-   "category": "music",
-   "tags": [
-    "Country"
-   ],
-   "summary": "#8 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2026-07-24T00:00:00Z",
-   "hot": 18,
-   "rank": 8,
-   "metrics": {
-    "artist": "Morgan Wallen",
-    "rank": 8,
-    "change": 2
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/been-by-now/6792676858?i=6792676860"
    }
   },
   {
@@ -197,19 +151,65 @@
     "Holiday",
     "Country"
    ],
-   "summary": "#9 on Apple Music's most-played songs (US).",
+   "summary": "#7 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
    "publishedAt": "1958-01-01T00:00:00Z",
-   "hot": 17,
-   "rank": 9,
+   "hot": 19,
+   "rank": 7,
    "metrics": {
     "artist": "Brenda Lee",
-    "rank": 9,
-    "change": 9
+    "rank": 7,
+    "change": 2
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015"
+   }
+  },
+  {
+   "rawId": "6812477290",
+   "title": "Last Thing You Need",
+   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+   "category": "music",
+   "tags": [
+    "Country"
+   ],
+   "summary": "#8 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/400x400bb.jpg",
+   "publishedAt": "2026-09-17T00:00:00Z",
+   "hot": 18,
+   "rank": 8,
+   "metrics": {
+    "artist": "Morgan Wallen",
+    "rank": 8,
+    "change": -2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290"
+   }
+  },
+  {
+   "rawId": "6792676860",
+   "title": "Been By Now",
+   "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
+   "category": "music",
+   "tags": [
+    "Country"
+   ],
+   "summary": "#9 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2026-07-24T00:00:00Z",
+   "hot": 17,
+   "rank": 9,
+   "metrics": {
+    "artist": "Morgan Wallen",
+    "rank": 9,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/been-by-now/6792676858?i=6792676860"
    }
   },
   {
@@ -228,7 +228,7 @@
    "metrics": {
     "artist": "KAROL G, Judeline & rusowsky",
     "rank": 10,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -252,11 +252,34 @@
    "metrics": {
     "artist": "Wham!",
     "rank": 11,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
+   }
+  },
+  {
+   "rawId": "1435551062",
+   "title": "The Christmas Song (Merry Christmas to You)",
+   "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#12 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1955-11-15T00:00:00Z",
+   "hot": 14,
+   "rank": 12,
+   "metrics": {
+    "artist": "Nat \"King\" Cole",
+    "rank": 12,
+    "change": 2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062"
    }
   },
   {
@@ -267,14 +290,14 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#12 on Apple Music's most-played songs (US).",
+   "summary": "#13 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/400x400bb.jpg",
    "publishedAt": "1963-10-14T00:00:00Z",
-   "hot": 14,
-   "rank": 12,
+   "hot": 13,
+   "rank": 13,
    "metrics": {
     "artist": "Andy Williams",
-    "rank": 12,
+    "rank": 13,
     "change": -1
    },
    "embed": {
@@ -290,65 +313,19 @@
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#13 on Apple Music's most-played songs (US).",
+   "summary": "#14 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/400x400bb.jpg",
    "publishedAt": "2022-04-08T00:00:00Z",
-   "hot": 13,
-   "rank": 13,
+   "hot": 12,
+   "rank": 14,
    "metrics": {
     "artist": "Lil Baby",
-    "rank": 13,
-    "change": 4
+    "rank": 14,
+    "change": -1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
-   }
-  },
-  {
-   "rawId": "1435551062",
-   "title": "The Christmas Song (Merry Christmas to You)",
-   "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#14 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1955-11-15T00:00:00Z",
-   "hot": 12,
-   "rank": 14,
-   "metrics": {
-    "artist": "Nat \"King\" Cole",
-    "rank": 14,
-    "change": -7
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062"
-   }
-  },
-  {
-   "rawId": "6822497774",
-   "title": "Housewife",
-   "url": "https://music.apple.com/us/album/housewife/6822497770?i=6822497774",
-   "category": "music",
-   "tags": [
-    "Pop"
-   ],
-   "summary": "#15 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/400x400bb.jpg",
-   "publishedAt": "2026-10-15T00:00:00Z",
-   "hot": 11,
-   "rank": 15,
-   "metrics": {
-    "artist": "Tate McRae",
-    "rank": 15,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/housewife/6822497770?i=6822497774"
    }
   },
   {
@@ -359,15 +336,15 @@
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#16 on Apple Music's most-played songs (US).",
+   "summary": "#15 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/400x400bb.jpg",
    "publishedAt": "2017-12-01T00:00:00Z",
-   "hot": 10,
-   "rank": 16,
+   "hot": 11,
+   "rank": 15,
    "metrics": {
     "artist": "Lil Baby",
-    "rank": 16,
-    "change": 4
+    "rank": 15,
+    "change": 1
    },
    "embed": {
     "kind": "music",
@@ -375,49 +352,50 @@
    }
   },
   {
-   "rawId": "6819802968",
-   "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-   "url": "https://music.apple.com/us/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968",
+   "rawId": "6812477273",
+   "title": "Flower In A Hurricane",
+   "url": "https://music.apple.com/us/album/flower-in-a-hurricane/6812476961?i=6812477273",
    "category": "music",
    "tags": [
-    "Alternative"
+    "Alternative",
+    "Pop"
    ],
-   "summary": "#17 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/400x400bb.jpg",
-   "publishedAt": "2026-10-15T00:00:00Z",
-   "hot": 9,
-   "rank": 17,
+   "summary": "#16 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/400x400bb.jpg",
+   "publishedAt": "2026-11-20T00:00:00Z",
+   "hot": 10,
+   "rank": 16,
    "metrics": {
-    "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-    "rank": 17,
-    "change": -9
+    "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+    "rank": 16,
+    "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968"
+    "value": "https://embed.music.apple.com/us/album/flower-in-a-hurricane/6812476961?i=6812477273"
    }
   },
   {
-   "rawId": "1889992115",
-   "title": "stupid song",
-   "url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115",
+   "rawId": "6822497774",
+   "title": "Housewife",
+   "url": "https://music.apple.com/us/album/housewife/6822497770?i=6822497774",
    "category": "music",
    "tags": [
     "Pop"
    ],
-   "summary": "#18 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2026-06-12T00:00:00Z",
-   "hot": 8,
-   "rank": 18,
+   "summary": "#17 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/400x400bb.jpg",
+   "publishedAt": "2026-10-15T00:00:00Z",
+   "hot": 9,
+   "rank": 17,
    "metrics": {
-    "artist": "Olivia Rodrigo",
-    "rank": 18,
-    "change": 3
+    "artist": "Tate McRae",
+    "rank": 17,
+    "change": -2
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/stupid-song/1889992111?i=1889992115"
+    "value": "https://embed.music.apple.com/us/album/housewife/6822497770?i=6822497774"
    }
   },
   {
@@ -428,19 +406,42 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#19 on Apple Music's most-played songs (US).",
+   "summary": "#18 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1959-11-16T00:00:00Z",
-   "hot": 7,
-   "rank": 19,
+   "hot": 8,
+   "rank": 18,
    "metrics": {
     "artist": "Dean Martin",
-    "rank": 19,
-    "change": -7
+    "rank": 18,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243"
+   }
+  },
+  {
+   "rawId": "1889992115",
+   "title": "stupid song",
+   "url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115",
+   "category": "music",
+   "tags": [
+    "Pop"
+   ],
+   "summary": "#19 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2026-06-12T00:00:00Z",
+   "hot": 7,
+   "rank": 19,
+   "metrics": {
+    "artist": "Olivia Rodrigo",
+    "rank": 19,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/stupid-song/1889992111?i=1889992115"
    }
   },
   {
@@ -459,7 +460,7 @@
    "metrics": {
     "artist": "Olivia Rodrigo",
     "rank": 20,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -482,7 +483,7 @@
    "metrics": {
     "artist": "Ariana Grande",
     "rank": 21,
-    "change": -2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -505,7 +506,7 @@
    "metrics": {
     "artist": "Ella Langley",
     "rank": 22,
-    "change": "new"
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -528,7 +529,7 @@
    "metrics": {
     "artist": "Future",
     "rank": 23,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -551,7 +552,7 @@
    "metrics": {
     "artist": "Michael Bublé",
     "rank": 24,
-    "change": -8
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -574,7 +575,7 @@
    "metrics": {
     "artist": "Future",
     "rank": 25,
-    "change": "new"
+    "change": 0
    },
    "embed": {
     "kind": "music",
