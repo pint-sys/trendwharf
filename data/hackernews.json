@@ -1,7 +1,112 @@
 {
- "updated": "2026-12-05T04:32:32Z",
+ "updated": "2026-12-05T14:34:05Z",
  "source": "hackernews",
  "items": [
+  {
+   "rawId": "50772169",
+   "title": "Attention Costs $100k",
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "tornikeo.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-05T10:41:53Z",
+   "hot": 118.3,
+   "rank": 1,
+   "metrics": {
+    "points": 458,
+    "comments": 209,
+    "discussion": "https://news.ycombinator.com/item?id=50772169"
+   }
+  },
+  {
+   "rawId": "50770970",
+   "title": "Google Play Integrity locks out alternative operating systems",
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "consumerrights.wiki"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-05T06:44:19Z",
+   "hot": 56.1,
+   "rank": 2,
+   "metrics": {
+    "points": 439,
+    "comments": 193,
+    "discussion": "https://news.ycombinator.com/item?id=50770970"
+   }
+  },
+  {
+   "rawId": "50771319",
+   "title": "California to require businesses to provide customers with human support",
+   "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "calmatters.digitaldemocracy.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-05T08:00:58Z",
+   "hot": 38.2,
+   "rank": 3,
+   "metrics": {
+    "points": 250,
+    "comments": 148,
+    "discussion": "https://news.ycombinator.com/item?id=50771319"
+   }
+  },
+  {
+   "rawId": "50772977",
+   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+   "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-05T12:51:07Z",
+   "hot": 18.1,
+   "rank": 4,
+   "metrics": {
+    "points": 31,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=50772977"
+   }
+  },
+  {
+   "rawId": "50773224",
+   "title": "Why not rewrite ESLint in Rust?",
+   "url": "https://github.com/eslint/eslint/discussions/21626",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-05T13:19:55Z",
+   "hot": 49.3,
+   "rank": 5,
+   "metrics": {
+    "points": 61,
+    "comments": 56,
+    "discussion": "https://news.ycombinator.com/item?id=50773224"
+   }
+  },
   {
    "rawId": "50768834",
    "title": "My OpenAI Dot made a discovery without me asking",
@@ -15,18 +120,18 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-05T00:32:42Z",
-   "hot": 81.8,
-   "rank": 1,
+   "hot": 50.1,
+   "rank": 6,
    "metrics": {
-    "points": 327,
-    "comments": 137,
+    "points": 703,
+    "comments": 349,
     "discussion": "https://news.ycombinator.com/item?id=50768834"
    }
   },
   {
-   "rawId": "50769342",
-   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "rawId": "50772972",
+   "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+   "url": "https://github.com/microtun/microtun-boot",
    "videoUrl": null,
    "category": "news",
    "tags": [
@@ -35,13 +140,34 @@
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T01:56:13Z",
-   "hot": 45.7,
-   "rank": 2,
+   "publishedAt": "2026-12-05T12:50:49Z",
+   "hot": 7.0,
+   "rank": 7,
    "metrics": {
-    "points": 119,
-    "comments": 69,
-    "discussion": "https://news.ycombinator.com/item?id=50769342"
+    "points": 12,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=50772972"
+   }
+  },
+  {
+   "rawId": "50770393",
+   "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+   "url": "https://bspicesim.com/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "bspicesim.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-05T04:52:49Z",
+   "hot": 18.3,
+   "rank": 8,
+   "metrics": {
+    "points": 177,
+    "comments": 59,
+    "discussion": "https://news.ycombinator.com/item?id=50770393"
    }
   },
   {
@@ -57,243 +183,159 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-04T16:00:11Z",
-   "hot": 65.2,
-   "rank": 3,
+   "hot": 42.0,
+   "rank": 9,
    "metrics": {
-    "points": 818,
-    "comments": 577,
+    "points": 947,
+    "comments": 637,
     "discussion": "https://news.ycombinator.com/item?id=50762585"
    }
   },
   {
-   "rawId": "50767789",
-   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "rawId": "50770294",
+   "title": "What broke when I enabled PQC for Git and SSH",
+   "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "sethmlarson.dev"
+    "nordlenord.github.io"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-04T22:28:51Z",
-   "hot": 28.9,
-   "rank": 4,
-   "metrics": {
-    "points": 175,
-    "comments": 65,
-    "discussion": "https://news.ycombinator.com/item?id=50767789"
-   }
-  },
-  {
-   "rawId": "50769304",
-   "title": "Tinybrowser: A browser running directly in the browser",
-   "url": "https://tinybrowser.ericc.ch/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "tinybrowser.ericc.ch"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-05T01:48:41Z",
-   "hot": 19.4,
-   "rank": 5,
-   "metrics": {
-    "points": 53,
-    "comments": 32,
-    "discussion": "https://news.ycombinator.com/item?id=50769304"
-   }
-  },
-  {
-   "rawId": "50767519",
-   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "newscientist.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T22:01:24Z",
-   "hot": 17.9,
-   "rank": 6,
-   "metrics": {
-    "points": 117,
-    "comments": 16,
-    "discussion": "https://news.ycombinator.com/item?id=50767519"
-   }
-  },
-  {
-   "rawId": "50762368",
-   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-   "url": "https://cleanyour.tv",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "cleanyour.tv"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T15:44:29Z",
-   "hot": 35.2,
-   "rank": 7,
-   "metrics": {
-    "points": 450,
-    "comments": 163,
-    "discussion": "https://news.ycombinator.com/item?id=50762368"
-   }
-  },
-  {
-   "rawId": "50764235",
-   "title": "Into which trinitarian heresy hath ye fallen?",
-   "url": "https://blesswrong.com",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "blesswrong.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T17:48:54Z",
-   "hot": 38.5,
-   "rank": 8,
-   "metrics": {
-    "points": 413,
-    "comments": 312,
-    "discussion": "https://news.ycombinator.com/item?id=50764235"
-   }
-  },
-  {
-   "rawId": "50764475",
-   "title": "Claude still falls for old jailbreak exploits",
-   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "spectrum.ieee.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T18:03:19Z",
-   "hot": 31.5,
-   "rank": 9,
-   "metrics": {
-    "points": 330,
-    "comments": 187,
-    "discussion": "https://news.ycombinator.com/item?id=50764475"
-   }
-  },
-  {
-   "rawId": "50748207",
-   "title": "The Demise of Deno",
-   "url": "https://kitsonkelly.com/posts/demise-of-deno",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "kitsonkelly.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-03T16:25:15Z",
-   "hot": 0.2,
+   "publishedAt": "2026-12-05T04:34:53Z",
+   "hot": 16.2,
    "rank": 10,
    "metrics": {
-    "points": 7,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=50748207"
+    "points": 162,
+    "comments": 63,
+    "discussion": "https://news.ycombinator.com/item?id=50770294"
    }
   },
   {
-   "rawId": "50764364",
-   "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-   "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+   "rawId": "50770896",
+   "title": "NSA, NIST, and post-quantum cryptography",
+   "url": "https://blog.cr.yp.to/20220805-nsa.html",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "oaklandside.org"
+    "blog.cr.yp.to"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-04T17:56:12Z",
-   "hot": 21.3,
+   "publishedAt": "2026-12-05T06:29:36Z",
+   "hot": 18.7,
    "rank": 11,
    "metrics": {
-    "points": 226,
-    "comments": 69,
-    "discussion": "https://news.ycombinator.com/item?id=50764364"
+    "points": 151,
+    "comments": 18,
+    "discussion": "https://news.ycombinator.com/item?id=50770896"
    }
   },
   {
-   "rawId": "50739109",
-   "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
-   "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+   "rawId": "50772179",
+   "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+   "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "dbreunig.com"
+    "blog.euhe.eu"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-03T00:58:03Z",
-   "hot": 0.4,
+   "publishedAt": "2026-12-05T10:43:18Z",
+   "hot": 37.7,
    "rank": 12,
    "metrics": {
-    "points": 19,
-    "comments": 10,
-    "discussion": "https://news.ycombinator.com/item?id=50739109"
+    "points": 145,
+    "comments": 73,
+    "discussion": "https://news.ycombinator.com/item?id=50772179"
    }
   },
   {
-   "rawId": "50764602",
-   "title": "Our next chapter: Thunderbird Technologies Corporation",
-   "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+   "rawId": "50723145",
+   "title": "Making cement in seconds just needs a big microwave",
+   "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "blog.thunderbird.net"
+    "arstechnica.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-04T18:12:51Z",
-   "hot": 18.8,
+   "publishedAt": "2026-12-02T00:13:24Z",
+   "hot": 0.7,
    "rank": 13,
    "metrics": {
-    "points": 194,
-    "comments": 116,
-    "discussion": "https://news.ycombinator.com/item?id=50764602"
+    "points": 61,
+    "comments": 34,
+    "discussion": "https://news.ycombinator.com/item?id=50723145"
    }
   },
   {
-   "rawId": "50757517",
-   "title": "Intellectual Debt After Generative AI",
-   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "rawId": "50770612",
+   "title": "FreeHand",
+   "url": "https://microsoft.github.io/FreeHand/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "noemamag.com"
+    "microsoft.github.io"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-04T07:24:44Z",
-   "hot": 24.5,
+   "publishedAt": "2026-12-05T05:29:40Z",
+   "hot": 17.4,
    "rank": 14,
    "metrics": {
-    "points": 517,
-    "comments": 360,
-    "discussion": "https://news.ycombinator.com/item?id=50757517"
+    "points": 158,
+    "comments": 77,
+    "discussion": "https://news.ycombinator.com/item?id=50770612"
+   }
+  },
+  {
+   "rawId": "50773113",
+   "title": "EmuStudio 0.50 – write and debug code on vintage computers",
+   "url": "https://www.emustudio.net/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "emustudio.net"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-05T13:07:21Z",
+   "hot": 4.8,
+   "rank": 15,
+   "metrics": {
+    "points": 7,
+    "comments": 2,
+    "discussion": "https://news.ycombinator.com/item?id=50773113"
+   }
+  },
+  {
+   "rawId": "50772881",
+   "title": "OpenEMR Electronic Health Record Platform Under Siege",
+   "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "vulncheck.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-05T12:37:21Z",
+   "hot": 3.6,
+   "rank": 16,
+   "metrics": {
+    "points": 7,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50772881"
    }
   },
   {
@@ -309,117 +351,75 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-05T01:02:50Z",
-   "hot": 2.6,
-   "rank": 15,
+   "hot": 14.1,
+   "rank": 17,
    "metrics": {
-    "points": 9,
-    "comments": 2,
+    "points": 191,
+    "comments": 111,
     "discussion": "https://news.ycombinator.com/item?id=50769052"
    }
   },
   {
-   "rawId": "50765700",
-   "title": "Measuring model capabilities for pacing the frontier",
-   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "rawId": "50773516",
+   "title": "Website where an animated cat generates your password",
+   "url": "https://www.catpassword.com",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "anthropic.com"
+    "catpassword.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-04T19:32:35Z",
-   "hot": 17.3,
-   "rank": 16,
-   "metrics": {
-    "points": 156,
-    "comments": 72,
-    "discussion": "https://news.ycombinator.com/item?id=50765700"
-   }
-  },
-  {
-   "rawId": "50770069",
-   "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
-   "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "ubs.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-05T03:53:54Z",
-   "hot": 4.0,
-   "rank": 17,
-   "metrics": {
-    "points": 4,
-    "comments": 4,
-    "discussion": "https://news.ycombinator.com/item?id=50770069"
-   }
-  },
-  {
-   "rawId": "50764457",
-   "title": "Open Source Volumetric Capture",
-   "url": "https://ritmps.github.io/chumps/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "ritmps.github.io"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T18:01:59Z",
-   "hot": 13.2,
+   "publishedAt": "2026-12-05T13:49:49Z",
+   "hot": 17.0,
    "rank": 18,
    "metrics": {
-    "points": 139,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=50764457"
+    "points": 17,
+    "comments": 6,
+    "discussion": "https://news.ycombinator.com/item?id=50773516"
    }
   },
   {
-   "rawId": "50767100",
-   "title": "I just heard from a reliable source that ECC P-256 was broken",
-   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "rawId": "50762368",
+   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+   "url": "https://cleanyour.tv",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "schneier.com"
+    "cleanyour.tv"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-04T21:25:29Z",
-   "hot": 47.8,
+   "publishedAt": "2026-12-04T15:44:29Z",
+   "hot": 24.7,
    "rank": 19,
    "metrics": {
-    "points": 340,
-    "comments": 153,
-    "discussion": "https://news.ycombinator.com/item?id=50767100"
+    "points": 564,
+    "comments": 190,
+    "discussion": "https://news.ycombinator.com/item?id=50762368"
    }
   },
   {
-   "rawId": "50763084",
-   "title": "The spectrum between coding and vibe coding",
-   "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+   "rawId": "50767789",
+   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "dmitryfrank.com"
+    "sethmlarson.dev"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-04T16:33:53Z",
-   "hot": 14.0,
+   "publishedAt": "2026-12-04T22:28:51Z",
+   "hot": 19.4,
    "rank": 20,
    "metrics": {
-    "points": 168,
-    "comments": 102,
-    "discussion": "https://news.ycombinator.com/item?id=50763084"
+    "points": 312,
+    "comments": 111,
+    "discussion": "https://news.ycombinator.com/item?id=50767789"
    }
   }
  ]
