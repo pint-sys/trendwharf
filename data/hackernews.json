@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-04T22:39:04Z",
+ "updated": "2026-12-05T04:32:32Z",
  "source": "hackernews",
  "items": [
+  {
+   "rawId": "50768834",
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "echo.ls"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-05T00:32:42Z",
+   "hot": 81.8,
+   "rank": 1,
+   "metrics": {
+    "points": 327,
+    "comments": 137,
+    "discussion": "https://news.ycombinator.com/item?id=50768834"
+   }
+  },
+  {
+   "rawId": "50769342",
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-05T01:56:13Z",
+   "hot": 45.7,
+   "rank": 2,
+   "metrics": {
+    "points": 119,
+    "comments": 69,
+    "discussion": "https://news.ycombinator.com/item?id=50769342"
+   }
+  },
   {
    "rawId": "50762585",
    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
@@ -15,75 +57,75 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-04T16:00:11Z",
-   "hot": 97.3,
-   "rank": 1,
+   "hot": 65.2,
+   "rank": 3,
    "metrics": {
-    "points": 647,
-    "comments": 455,
+    "points": 818,
+    "comments": 577,
     "discussion": "https://news.ycombinator.com/item?id=50762585"
    }
   },
   {
-   "rawId": "50764475",
-   "title": "Claude still falls for old jailbreak exploits",
-   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "rawId": "50767789",
+   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "spectrum.ieee.org"
+    "sethmlarson.dev"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-04T18:03:19Z",
-   "hot": 50.0,
-   "rank": 2,
-   "metrics": {
-    "points": 230,
-    "comments": 115,
-    "discussion": "https://news.ycombinator.com/item?id=50764475"
-   }
-  },
-  {
-   "rawId": "50764364",
-   "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-   "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "oaklandside.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T17:56:12Z",
-   "hot": 36.1,
-   "rank": 3,
-   "metrics": {
-    "points": 170,
-    "comments": 50,
-    "discussion": "https://news.ycombinator.com/item?id=50764364"
-   }
-  },
-  {
-   "rawId": "50764235",
-   "title": "Into which trinitarian heresy hath ye fallen?",
-   "url": "https://blesswrong.com",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "blesswrong.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T17:48:54Z",
-   "hot": 53.3,
+   "publishedAt": "2026-12-04T22:28:51Z",
+   "hot": 28.9,
    "rank": 4,
    "metrics": {
-    "points": 258,
-    "comments": 172,
-    "discussion": "https://news.ycombinator.com/item?id=50764235"
+    "points": 175,
+    "comments": 65,
+    "discussion": "https://news.ycombinator.com/item?id=50767789"
+   }
+  },
+  {
+   "rawId": "50769304",
+   "title": "Tinybrowser: A browser running directly in the browser",
+   "url": "https://tinybrowser.ericc.ch/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "tinybrowser.ericc.ch"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-05T01:48:41Z",
+   "hot": 19.4,
+   "rank": 5,
+   "metrics": {
+    "points": 53,
+    "comments": 32,
+    "discussion": "https://news.ycombinator.com/item?id=50769304"
+   }
+  },
+  {
+   "rawId": "50767519",
+   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "newscientist.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-04T22:01:24Z",
+   "hot": 17.9,
+   "rank": 6,
+   "metrics": {
+    "points": 117,
+    "comments": 16,
+    "discussion": "https://news.ycombinator.com/item?id=50767519"
    }
   },
   {
@@ -99,12 +141,117 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-04T15:44:29Z",
-   "hot": 46.0,
-   "rank": 5,
+   "hot": 35.2,
+   "rank": 7,
    "metrics": {
-    "points": 318,
-    "comments": 125,
+    "points": 450,
+    "comments": 163,
     "discussion": "https://news.ycombinator.com/item?id=50762368"
+   }
+  },
+  {
+   "rawId": "50764235",
+   "title": "Into which trinitarian heresy hath ye fallen?",
+   "url": "https://blesswrong.com",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "blesswrong.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-04T17:48:54Z",
+   "hot": 38.5,
+   "rank": 8,
+   "metrics": {
+    "points": 413,
+    "comments": 312,
+    "discussion": "https://news.ycombinator.com/item?id=50764235"
+   }
+  },
+  {
+   "rawId": "50764475",
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "spectrum.ieee.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-04T18:03:19Z",
+   "hot": 31.5,
+   "rank": 9,
+   "metrics": {
+    "points": 330,
+    "comments": 187,
+    "discussion": "https://news.ycombinator.com/item?id=50764475"
+   }
+  },
+  {
+   "rawId": "50748207",
+   "title": "The Demise of Deno",
+   "url": "https://kitsonkelly.com/posts/demise-of-deno",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "kitsonkelly.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-03T16:25:15Z",
+   "hot": 0.2,
+   "rank": 10,
+   "metrics": {
+    "points": 7,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=50748207"
+   }
+  },
+  {
+   "rawId": "50764364",
+   "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+   "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "oaklandside.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-04T17:56:12Z",
+   "hot": 21.3,
+   "rank": 11,
+   "metrics": {
+    "points": 226,
+    "comments": 69,
+    "discussion": "https://news.ycombinator.com/item?id=50764364"
+   }
+  },
+  {
+   "rawId": "50739109",
+   "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+   "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "dbreunig.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-03T00:58:03Z",
+   "hot": 0.4,
+   "rank": 12,
+   "metrics": {
+    "points": 19,
+    "comments": 10,
+    "discussion": "https://news.ycombinator.com/item?id=50739109"
    }
   },
   {
@@ -120,75 +267,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-04T18:12:51Z",
-   "hot": 28.8,
-   "rank": 6,
+   "hot": 18.8,
+   "rank": 13,
    "metrics": {
-    "points": 128,
-    "comments": 68,
+    "points": 194,
+    "comments": 116,
     "discussion": "https://news.ycombinator.com/item?id=50764602"
-   }
-  },
-  {
-   "rawId": "50765700",
-   "title": "Measuring model capabilities for pacing the frontier",
-   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "anthropic.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T19:32:35Z",
-   "hot": 27.0,
-   "rank": 7,
-   "metrics": {
-    "points": 84,
-    "comments": 35,
-    "discussion": "https://news.ycombinator.com/item?id=50765700"
-   }
-  },
-  {
-   "rawId": "50767100",
-   "title": "Bruce Schneier: I just heard from a reliable source that ECC P-256 was broken",
-   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "schneier.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T21:25:29Z",
-   "hot": 95.4,
-   "rank": 8,
-   "metrics": {
-    "points": 117,
-    "comments": 37,
-    "discussion": "https://news.ycombinator.com/item?id=50767100"
-   }
-  },
-  {
-   "rawId": "50764457",
-   "title": "Open Source Volumetric Capture",
-   "url": "https://ritmps.github.io/chumps/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "ritmps.github.io"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T18:01:59Z",
-   "hot": 17.3,
-   "rank": 9,
-   "metrics": {
-    "points": 80,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=50764457"
    }
   },
   {
@@ -204,75 +288,117 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-04T07:24:44Z",
-   "hot": 28.0,
-   "rank": 10,
+   "hot": 24.5,
+   "rank": 14,
    "metrics": {
-    "points": 426,
-    "comments": 311,
+    "points": 517,
+    "comments": 360,
     "discussion": "https://news.ycombinator.com/item?id=50757517"
    }
   },
   {
-   "rawId": "50765708",
-   "title": "C64 3D first person game written in assembly by an LLM",
-   "url": "https://github.com/needlestack/lest-c64",
+   "rawId": "50769052",
+   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+   "url": "https://andonlabs.com/evals/mmm-bench",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "github.com"
+    "andonlabs.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-04T19:33:25Z",
-   "hot": 24.6,
-   "rank": 11,
+   "publishedAt": "2026-12-05T01:02:50Z",
+   "hot": 2.6,
+   "rank": 15,
    "metrics": {
-    "points": 76,
-    "comments": 27,
-    "discussion": "https://news.ycombinator.com/item?id=50765708"
+    "points": 9,
+    "comments": 2,
+    "discussion": "https://news.ycombinator.com/item?id=50769052"
    }
   },
   {
-   "rawId": "50763308",
-   "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-   "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+   "rawId": "50765700",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "harmonique.one"
+    "anthropic.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-04T16:47:29Z",
-   "hot": 25.3,
-   "rank": 12,
+   "publishedAt": "2026-12-04T19:32:35Z",
+   "hot": 17.3,
+   "rank": 16,
    "metrics": {
-    "points": 148,
-    "comments": 42,
-    "discussion": "https://news.ycombinator.com/item?id=50763308"
+    "points": 156,
+    "comments": 72,
+    "discussion": "https://news.ycombinator.com/item?id=50765700"
    }
   },
   {
-   "rawId": "50758542",
-   "title": "An OS with no threads: The Actor Model",
-   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "rawId": "50770069",
+   "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+   "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "timdbg.com"
+    "ubs.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-04T09:34:13Z",
-   "hot": 20.8,
-   "rank": 13,
+   "publishedAt": "2026-12-05T03:53:54Z",
+   "hot": 4.0,
+   "rank": 17,
    "metrics": {
-    "points": 272,
-    "comments": 141,
-    "discussion": "https://news.ycombinator.com/item?id=50758542"
+    "points": 4,
+    "comments": 4,
+    "discussion": "https://news.ycombinator.com/item?id=50770069"
+   }
+  },
+  {
+   "rawId": "50764457",
+   "title": "Open Source Volumetric Capture",
+   "url": "https://ritmps.github.io/chumps/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "ritmps.github.io"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-04T18:01:59Z",
+   "hot": 13.2,
+   "rank": 18,
+   "metrics": {
+    "points": 139,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=50764457"
+   }
+  },
+  {
+   "rawId": "50767100",
+   "title": "I just heard from a reliable source that ECC P-256 was broken",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "schneier.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-04T21:25:29Z",
+   "hot": 47.8,
+   "rank": 19,
+   "metrics": {
+    "points": 340,
+    "comments": 153,
+    "discussion": "https://news.ycombinator.com/item?id=50767100"
    }
   },
   {
@@ -288,138 +414,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-04T16:33:53Z",
-   "hot": 17.3,
-   "rank": 14,
-   "metrics": {
-    "points": 105,
-    "comments": 71,
-    "discussion": "https://news.ycombinator.com/item?id=50763084"
-   }
-  },
-  {
-   "rawId": "50761885",
-   "title": "Wax: A User-Friendly Syntax for WebAssembly",
-   "url": "https://tarides.com/blog/2026-11-26-wax/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "tarides.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T15:12:21Z",
-   "hot": 20.8,
-   "rank": 15,
-   "metrics": {
-    "points": 155,
-    "comments": 39,
-    "discussion": "https://news.ycombinator.com/item?id=50761885"
-   }
-  },
-  {
-   "rawId": "50767154",
-   "title": "Post-Quantum GitHub SSH",
-   "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "bauer.codes"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T21:29:43Z",
-   "hot": 7.8,
-   "rank": 16,
-   "metrics": {
-    "points": 9,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=50767154"
-   }
-  },
-  {
-   "rawId": "50759568",
-   "title": "Got PQC?",
-   "url": "https://www.gotpqc.com",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "gotpqc.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T11:50:20Z",
-   "hot": 26.5,
-   "rank": 17,
-   "metrics": {
-    "points": 286,
-    "comments": 151,
-    "discussion": "https://news.ycombinator.com/item?id=50759568"
-   }
-  },
-  {
-   "rawId": "50762625",
-   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-   "url": "https://github.com/weavon/weavon",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T16:03:19Z",
-   "hot": 28.5,
-   "rank": 18,
-   "metrics": {
-    "points": 188,
-    "comments": 93,
-    "discussion": "https://news.ycombinator.com/item?id=50762625"
-   }
-  },
-  {
-   "rawId": "50764816",
-   "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-   "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "blog.darlinghq.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T18:28:08Z",
-   "hot": 23.2,
-   "rank": 19,
-   "metrics": {
-    "points": 97,
-    "comments": 17,
-    "discussion": "https://news.ycombinator.com/item?id=50764816"
-   }
-  },
-  {
-   "rawId": "50763626",
-   "title": "Icewind Dale",
-   "url": "https://www.filfre.net/2026/12/icewind-dale/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "filfre.net"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T17:08:25Z",
-   "hot": 27.6,
+   "hot": 14.0,
    "rank": 20,
    "metrics": {
-    "points": 152,
-    "comments": 103,
-    "discussion": "https://news.ycombinator.com/item?id=50763626"
+    "points": 168,
+    "comments": 102,
+    "discussion": "https://news.ycombinator.com/item?id=50763084"
    }
   }
  ]
