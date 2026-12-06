@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-05T22:24:34Z",
+ "updated": "2026-12-06T04:05:52Z",
  "source": "hackernews",
  "items": [
+  {
+   "rawId": "50761662",
+   "title": "Owls in Towels",
+   "url": "https://owlsintowels.org/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "owlsintowels.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-04T14:55:21Z",
+   "hot": 7.6,
+   "rank": 1,
+   "metrics": {
+    "points": 283,
+    "comments": 34,
+    "discussion": "https://news.ycombinator.com/item?id=50761662"
+   }
+  },
   {
    "rawId": "50775641",
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -15,54 +36,117 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-05T17:22:31Z",
-   "hot": 138.7,
-   "rank": 1,
+   "hot": 90.7,
+   "rank": 2,
    "metrics": {
-    "points": 698,
-    "comments": 544,
+    "points": 972,
+    "comments": 694,
     "discussion": "https://news.ycombinator.com/item?id=50775641"
    }
   },
   {
-   "rawId": "50778105",
-   "title": "RSS Still Works",
-   "url": "https://toolbox.rss.here.now/",
+   "rawId": "50779419",
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "toolbox.rss.here.now"
+    "hatchery.build"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T21:37:19Z",
-   "hot": 79.0,
-   "rank": 2,
+   "publishedAt": "2026-12-06T00:06:28Z",
+   "hot": 41.6,
+   "rank": 3,
    "metrics": {
-    "points": 79,
-    "comments": 24,
-    "discussion": "https://news.ycombinator.com/item?id=50778105"
+    "points": 166,
+    "comments": 52,
+    "discussion": "https://news.ycombinator.com/item?id=50779419"
    }
   },
   {
-   "rawId": "50777949",
-   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "rawId": "50780145",
+   "title": "Open Music Theory",
+   "url": "https://viva.pressbooks.pub/openmusictheory/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "latinamericanpost.com"
+    "viva.pressbooks.pub"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T21:20:56Z",
-   "hot": 50.0,
-   "rank": 3,
+   "publishedAt": "2026-12-06T02:03:12Z",
+   "hot": 25.4,
+   "rank": 4,
    "metrics": {
-    "points": 53,
-    "comments": 12,
-    "discussion": "https://news.ycombinator.com/item?id=50777949"
+    "points": 52,
+    "comments": 9,
+    "discussion": "https://news.ycombinator.com/item?id=50780145"
+   }
+  },
+  {
+   "rawId": "50779630",
+   "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+   "url": "https://github.com/ActionRetro/nugget-linux",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-06T00:37:45Z",
+   "hot": 22.8,
+   "rank": 5,
+   "metrics": {
+    "points": 79,
+    "comments": 20,
+    "discussion": "https://news.ycombinator.com/item?id=50779630"
+   }
+  },
+  {
+   "rawId": "50780292",
+   "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+   "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "nsf.gov"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-06T02:29:31Z",
+   "hot": 19.3,
+   "rank": 6,
+   "metrics": {
+    "points": 31,
+    "comments": 30,
+    "discussion": "https://news.ycombinator.com/item?id=50780292"
+   }
+  },
+  {
+   "rawId": "50778976",
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "oleksgorpynich.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-05T23:13:03Z",
+   "hot": 15.8,
+   "rank": 7,
+   "metrics": {
+    "points": 77,
+    "comments": 20,
+    "discussion": "https://news.ycombinator.com/item?id=50778976"
    }
   },
   {
@@ -78,75 +162,75 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-05T21:31:51Z",
-   "hot": 36.0,
-   "rank": 4,
+   "hot": 34.3,
+   "rank": 8,
    "metrics": {
-    "points": 36,
-    "comments": 4,
+    "points": 225,
+    "comments": 38,
     "discussion": "https://news.ycombinator.com/item?id=50778049"
    }
   },
   {
-   "rawId": "50776787",
-   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-   "url": "https://dreamstation.systems/personal/dkimdebian.html",
+   "rawId": "50780204",
+   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "dreamstation.systems"
+    "esa.int"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T19:12:56Z",
-   "hot": 37.3,
-   "rank": 5,
+   "publishedAt": "2026-12-06T02:14:12Z",
+   "hot": 11.3,
+   "rank": 9,
    "metrics": {
-    "points": 119,
-    "comments": 22,
-    "discussion": "https://news.ycombinator.com/item?id=50776787"
+    "points": 21,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50780204"
    }
   },
   {
-   "rawId": "50774578",
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "url": "https://mistral.ai/products/vibe/",
+   "rawId": "50772169",
+   "title": "Your Attention Costs $100k",
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "mistral.ai"
+    "tornikeo.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T15:38:36Z",
-   "hot": 38.7,
-   "rank": 6,
+   "publishedAt": "2026-12-05T10:41:53Z",
+   "hot": 62.4,
+   "rank": 10,
    "metrics": {
-    "points": 262,
-    "comments": 97,
-    "discussion": "https://news.ycombinator.com/item?id=50774578"
+    "points": 1086,
+    "comments": 456,
+    "discussion": "https://news.ycombinator.com/item?id=50772169"
    }
   },
   {
-   "rawId": "50777899",
-   "title": "I'm Archiving the GTK Bindings",
-   "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+   "rawId": "50780294",
+   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "forum.crystal-lang.org"
+    "hazyresearch.stanford.edu"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T21:14:57Z",
-   "hot": 19.8,
-   "rank": 7,
+   "publishedAt": "2026-12-06T02:30:00Z",
+   "hot": 10.6,
+   "rank": 11,
    "metrics": {
-    "points": 23,
-    "comments": 7,
-    "discussion": "https://news.ycombinator.com/item?id=50777899"
+    "points": 17,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50780294"
    }
   },
   {
@@ -162,117 +246,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-05T12:51:07Z",
-   "hot": 50.7,
-   "rank": 8,
-   "metrics": {
-    "points": 485,
-    "comments": 256,
-    "discussion": "https://news.ycombinator.com/item?id=50772977"
-   }
-  },
-  {
-   "rawId": "50777858",
-   "title": "Science Fiction for People Who Hate Science Fiction",
-   "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "classicsofsciencefiction.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-05T21:10:19Z",
-   "hot": 18.6,
-   "rank": 9,
-   "metrics": {
-    "points": 23,
-    "comments": 19,
-    "discussion": "https://news.ycombinator.com/item?id=50777858"
-   }
-  },
-  {
-   "rawId": "50775795",
-   "title": "Yes, P-256 is probably cooked",
-   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "int08h.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-05T17:37:21Z",
-   "hot": 29.7,
-   "rank": 10,
-   "metrics": {
-    "points": 142,
-    "comments": 74,
-    "discussion": "https://news.ycombinator.com/item?id=50775795"
-   }
-  },
-  {
-   "rawId": "50770970",
-   "title": "Google Play Integrity locks out alternative operating systems",
-   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "consumerrights.wiki"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-05T06:44:19Z",
-   "hot": 48.6,
-   "rank": 11,
-   "metrics": {
-    "points": 762,
-    "comments": 390,
-    "discussion": "https://news.ycombinator.com/item?id=50770970"
-   }
-  },
-  {
-   "rawId": "50777628",
-   "title": "Anthropic is not living up to its ideals",
-   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "lesswrong.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-05T20:43:01Z",
-   "hot": 93.4,
+   "hot": 38.0,
    "rank": 12,
    "metrics": {
-    "points": 158,
-    "comments": 94,
-    "discussion": "https://news.ycombinator.com/item?id=50777628"
-   }
-  },
-  {
-   "rawId": "50778103",
-   "title": "Royal Society Publishing Photography Competition Finalists 2026",
-   "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "royalsociety.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-05T21:37:08Z",
-   "hot": 10.0,
-   "rank": 13,
-   "metrics": {
-    "points": 10,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=50778103"
+    "points": 580,
+    "comments": 291,
+    "discussion": "https://news.ycombinator.com/item?id=50772977"
    }
   },
   {
@@ -288,39 +267,60 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-05T19:30:07Z",
-   "hot": 10.3,
-   "rank": 14,
+   "hot": 18.7,
+   "rank": 13,
    "metrics": {
-    "points": 30,
-    "comments": 19,
+    "points": 161,
+    "comments": 120,
     "discussion": "https://news.ycombinator.com/item?id=50776982"
    }
   },
   {
-   "rawId": "50777765",
-   "title": "Cryptography rumors are getting more specific",
-   "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+   "rawId": "50774578",
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "johndcook.com"
+    "mistral.ai"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T20:59:58Z",
-   "hot": 12.1,
-   "rank": 15,
+   "publishedAt": "2026-12-05T15:38:36Z",
+   "hot": 27.9,
+   "rank": 14,
    "metrics": {
-    "points": 17,
-    "comments": 4,
-    "discussion": "https://news.ycombinator.com/item?id=50777765"
+    "points": 348,
+    "comments": 122,
+    "discussion": "https://news.ycombinator.com/item?id=50774578"
    }
   },
   {
-   "rawId": "50773224",
-   "title": "Why not rewrite ESLint in Rust?",
-   "url": "https://github.com/eslint/eslint/discussions/21626",
+   "rawId": "50776787",
+   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+   "url": "https://dreamstation.systems/personal/dkimdebian.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "dreamstation.systems"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-05T19:12:56Z",
+   "hot": 21.2,
+   "rank": 15,
+   "metrics": {
+    "points": 188,
+    "comments": 31,
+    "discussion": "https://news.ycombinator.com/item?id=50776787"
+   }
+  },
+  {
+   "rawId": "50780464",
+   "title": "Practical Quantum Safe Bitcoin",
+   "url": "https://github.com/EspressoSystems/PQSB",
    "videoUrl": null,
    "category": "news",
    "tags": [
@@ -329,97 +329,97 @@
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T13:19:55Z",
-   "hot": 22.3,
+   "publishedAt": "2026-12-06T03:01:19Z",
+   "hot": 7.4,
    "rank": 16,
    "metrics": {
-    "points": 202,
-    "comments": 197,
-    "discussion": "https://news.ycombinator.com/item?id=50773224"
+    "points": 8,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=50780464"
    }
   },
   {
-   "rawId": "50773827",
-   "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-   "url": "https://rlvrbook.com/",
+   "rawId": "50775795",
+   "title": "Yes, P-256 is probably cooked",
+   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "rlvrbook.com"
+    "int08h.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T14:18:04Z",
-   "hot": 12.0,
+   "publishedAt": "2026-12-05T17:37:21Z",
+   "hot": 24.2,
    "rank": 17,
    "metrics": {
-    "points": 97,
-    "comments": 9,
-    "discussion": "https://news.ycombinator.com/item?id=50773827"
+    "points": 253,
+    "comments": 137,
+    "discussion": "https://news.ycombinator.com/item?id=50775795"
    }
   },
   {
-   "rawId": "50773867",
-   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "rawId": "50717499",
+   "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+   "url": "https://github.com/baidu/Unlimited-SVG/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "journals.sagepub.com"
+    "github.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T14:23:49Z",
-   "hot": 11.4,
+   "publishedAt": "2026-12-01T16:59:41Z",
+   "hot": 0.1,
    "rank": 18,
    "metrics": {
-    "points": 91,
-    "comments": 39,
-    "discussion": "https://news.ycombinator.com/item?id=50773867"
+    "points": 8,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50717499"
    }
   },
   {
-   "rawId": "50772881",
-   "title": "OpenEMR Electronic Health Record Platform Under Siege",
-   "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+   "rawId": "50777858",
+   "title": "Science fiction for people who hate science fiction",
+   "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "vulncheck.com"
+    "classicsofsciencefiction.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T12:37:21Z",
-   "hot": 12.0,
+   "publishedAt": "2026-12-05T21:10:19Z",
+   "hot": 12.6,
    "rank": 19,
    "metrics": {
-    "points": 117,
-    "comments": 40,
-    "discussion": "https://news.ycombinator.com/item?id=50772881"
+    "points": 87,
+    "comments": 149,
+    "discussion": "https://news.ycombinator.com/item?id=50777858"
    }
   },
   {
-   "rawId": "50777717",
-   "title": "All-Attention Transformer",
-   "url": "https://arxiv.org/abs/1907.01470",
+   "rawId": "50778581",
+   "title": "“I know better than you”: Evaluating silent instruction overrides",
+   "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "arxiv.org"
+    "roboticscenter.ai"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T20:52:00Z",
-   "hot": 7.8,
+   "publishedAt": "2026-12-05T22:28:18Z",
+   "hot": 7.6,
    "rank": 20,
    "metrics": {
-    "points": 12,
-    "comments": 2,
-    "discussion": "https://news.ycombinator.com/item?id=50777717"
+    "points": 43,
+    "comments": 27,
+    "discussion": "https://news.ycombinator.com/item?id=50778581"
    }
   }
  ]
