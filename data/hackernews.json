@@ -1,26 +1,68 @@
 {
- "updated": "2026-12-06T04:05:52Z",
+ "updated": "2026-12-06T13:46:14Z",
  "source": "hackernews",
  "items": [
   {
-   "rawId": "50761662",
-   "title": "Owls in Towels",
-   "url": "https://owlsintowels.org/",
+   "rawId": "50781297",
+   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "owlsintowels.org"
+    "github.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-04T14:55:21Z",
-   "hot": 7.6,
+   "publishedAt": "2026-12-06T05:37:18Z",
+   "hot": 32.8,
    "rank": 1,
    "metrics": {
-    "points": 283,
-    "comments": 34,
-    "discussion": "https://news.ycombinator.com/item?id=50761662"
+    "points": 267,
+    "comments": 62,
+    "discussion": "https://news.ycombinator.com/item?id=50781297"
+   }
+  },
+  {
+   "rawId": "50716565",
+   "title": "How Hot Are Mitochondria?",
+   "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "matthewleighton.substack.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-01T15:58:51Z",
+   "hot": 0.4,
+   "rank": 2,
+   "metrics": {
+    "points": 46,
+    "comments": 5,
+    "discussion": "https://news.ycombinator.com/item?id=50716565"
+   }
+  },
+  {
+   "rawId": "50780836",
+   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "microsoft.ai"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-06T04:03:56Z",
+   "hot": 30.3,
+   "rank": 3,
+   "metrics": {
+    "points": 294,
+    "comments": 90,
+    "discussion": "https://news.ycombinator.com/item?id=50780836"
    }
   },
   {
@@ -36,138 +78,96 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-05T17:22:31Z",
-   "hot": 90.7,
-   "rank": 2,
+   "hot": 56.8,
+   "rank": 4,
    "metrics": {
-    "points": 972,
-    "comments": 694,
+    "points": 1159,
+    "comments": 765,
     "discussion": "https://news.ycombinator.com/item?id=50775641"
    }
   },
   {
-   "rawId": "50779419",
-   "title": "The bitter lesson for agent memory",
-   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "rawId": "50781892",
+   "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+   "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "hatchery.build"
+    "tldrdailynews.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-06T00:06:28Z",
-   "hot": 41.6,
-   "rank": 3,
-   "metrics": {
-    "points": 166,
-    "comments": 52,
-    "discussion": "https://news.ycombinator.com/item?id=50779419"
-   }
-  },
-  {
-   "rawId": "50780145",
-   "title": "Open Music Theory",
-   "url": "https://viva.pressbooks.pub/openmusictheory/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "viva.pressbooks.pub"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-06T02:03:12Z",
-   "hot": 25.4,
-   "rank": 4,
-   "metrics": {
-    "points": 52,
-    "comments": 9,
-    "discussion": "https://news.ycombinator.com/item?id=50780145"
-   }
-  },
-  {
-   "rawId": "50779630",
-   "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-   "url": "https://github.com/ActionRetro/nugget-linux",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-06T00:37:45Z",
-   "hot": 22.8,
+   "publishedAt": "2026-12-06T07:53:47Z",
+   "hot": 29.6,
    "rank": 5,
    "metrics": {
-    "points": 79,
-    "comments": 20,
-    "discussion": "https://news.ycombinator.com/item?id=50779630"
+    "points": 174,
+    "comments": 84,
+    "discussion": "https://news.ycombinator.com/item?id=50781892"
    }
   },
   {
-   "rawId": "50780292",
-   "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
-   "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+   "rawId": "50722008",
+   "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+   "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "nsf.gov"
+    "sciencefocus.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-06T02:29:31Z",
-   "hot": 19.3,
+   "publishedAt": "2026-12-01T22:32:34Z",
+   "hot": 2.0,
    "rank": 6,
    "metrics": {
-    "points": 31,
-    "comments": 30,
-    "discussion": "https://news.ycombinator.com/item?id=50780292"
+    "points": 218,
+    "comments": 44,
+    "discussion": "https://news.ycombinator.com/item?id=50722008"
    }
   },
   {
-   "rawId": "50778976",
-   "title": "I gave Claude a $100 drone and some instructions",
-   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "rawId": "50781605",
+   "title": "Minisign 2 Is Here",
+   "url": "https://00f.net/2026/12/04/minisign2/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "oleksgorpynich.com"
+    "00f.net"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T23:13:03Z",
-   "hot": 15.8,
+   "publishedAt": "2026-12-06T06:49:14Z",
+   "hot": 16.8,
    "rank": 7,
    "metrics": {
-    "points": 77,
-    "comments": 20,
-    "discussion": "https://news.ycombinator.com/item?id=50778976"
+    "points": 117,
+    "comments": 14,
+    "discussion": "https://news.ycombinator.com/item?id=50781605"
    }
   },
   {
-   "rawId": "50778049",
-   "title": "OpenBridge, a modern standard for industrial UIs",
-   "url": "https://www.openbridge.no",
+   "rawId": "50728683",
+   "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+   "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "openbridge.no"
+    "academia.edu"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T21:31:51Z",
-   "hot": 34.3,
+   "publishedAt": "2026-12-02T13:18:58Z",
+   "hot": 0.8,
    "rank": 8,
    "metrics": {
-    "points": 225,
-    "comments": 38,
-    "discussion": "https://news.ycombinator.com/item?id=50778049"
+    "points": 76,
+    "comments": 4,
+    "discussion": "https://news.ycombinator.com/item?id=50728683"
    }
   },
   {
@@ -183,75 +183,75 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-06T02:14:12Z",
-   "hot": 11.3,
+   "hot": 19.8,
    "rank": 9,
    "metrics": {
-    "points": 21,
-    "comments": 0,
+    "points": 228,
+    "comments": 93,
     "discussion": "https://news.ycombinator.com/item?id=50780204"
    }
   },
   {
-   "rawId": "50772169",
-   "title": "Your Attention Costs $100k",
-   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "rawId": "50779419",
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "tornikeo.com"
+    "hatchery.build"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T10:41:53Z",
-   "hot": 62.4,
+   "publishedAt": "2026-12-06T00:06:28Z",
+   "hot": 29.1,
    "rank": 10,
    "metrics": {
-    "points": 1086,
-    "comments": 456,
-    "discussion": "https://news.ycombinator.com/item?id=50772169"
+    "points": 397,
+    "comments": 130,
+    "discussion": "https://news.ycombinator.com/item?id=50779419"
    }
   },
   {
-   "rawId": "50780294",
-   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "rawId": "50778049",
+   "title": "OpenBridge, a modern standard for industrial UIs",
+   "url": "https://www.openbridge.no",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "hazyresearch.stanford.edu"
+    "openbridge.no"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-06T02:30:00Z",
-   "hot": 10.6,
+   "publishedAt": "2026-12-05T21:31:51Z",
+   "hot": 22.5,
    "rank": 11,
    "metrics": {
-    "points": 17,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=50780294"
+    "points": 366,
+    "comments": 87,
+    "discussion": "https://news.ycombinator.com/item?id=50778049"
    }
   },
   {
-   "rawId": "50772977",
-   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-   "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+   "rawId": "50765632",
+   "title": "The Busy Beaver Frontier (2020) [pdf]",
+   "url": "https://www.scottaaronson.com/papers/bb.pdf",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "github.com"
+    "scottaaronson.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T12:51:07Z",
-   "hot": 38.0,
+   "publishedAt": "2026-12-04T19:27:47Z",
+   "hot": 0.4,
    "rank": 12,
    "metrics": {
-    "points": 580,
-    "comments": 291,
-    "discussion": "https://news.ycombinator.com/item?id=50772977"
+    "points": 15,
+    "comments": 2,
+    "discussion": "https://news.ycombinator.com/item?id=50765632"
    }
   },
   {
@@ -267,12 +267,96 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-05T19:30:07Z",
-   "hot": 18.7,
+   "hot": 18.4,
    "rank": 13,
    "metrics": {
-    "points": 161,
-    "comments": 120,
+    "points": 336,
+    "comments": 275,
     "discussion": "https://news.ycombinator.com/item?id=50776982"
+   }
+  },
+  {
+   "rawId": "50755200",
+   "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+   "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+   "videoUrl": "https://www.youtube.com/watch?v=-1AajkwngqM",
+   "category": "news",
+   "tags": [
+    "tech",
+    "youtube.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-04T01:36:36Z",
+   "hot": 2.1,
+   "rank": 14,
+   "metrics": {
+    "points": 127,
+    "comments": 31,
+    "discussion": "https://news.ycombinator.com/item?id=50755200"
+   }
+  },
+  {
+   "rawId": "50719589",
+   "title": "Dexterity assessment of hospital workers: prospective comparative study",
+   "url": "https://www.bmj.com/content/387/bmj-2024-081814",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "bmj.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-01T19:14:12Z",
+   "hot": 0.0,
+   "rank": 15,
+   "metrics": {
+    "points": 4,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50719589"
+   }
+  },
+  {
+   "rawId": "50778976",
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "oleksgorpynich.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-05T23:13:03Z",
+   "hot": 16.6,
+   "rank": 16,
+   "metrics": {
+    "points": 241,
+    "comments": 95,
+    "discussion": "https://news.ycombinator.com/item?id=50778976"
+   }
+  },
+  {
+   "rawId": "50780145",
+   "title": "Open Music Theory",
+   "url": "https://viva.pressbooks.pub/openmusictheory/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "viva.pressbooks.pub"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-06T02:03:12Z",
+   "hot": 17.0,
+   "rank": 17,
+   "metrics": {
+    "points": 199,
+    "comments": 48,
+    "discussion": "https://news.ycombinator.com/item?id=50780145"
    }
   },
   {
@@ -288,39 +372,18 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-05T15:38:36Z",
-   "hot": 27.9,
-   "rank": 14,
+   "hot": 19.9,
+   "rank": 18,
    "metrics": {
-    "points": 348,
-    "comments": 122,
+    "points": 441,
+    "comments": 152,
     "discussion": "https://news.ycombinator.com/item?id=50774578"
    }
   },
   {
-   "rawId": "50776787",
-   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-   "url": "https://dreamstation.systems/personal/dkimdebian.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "dreamstation.systems"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-05T19:12:56Z",
-   "hot": 21.2,
-   "rank": 15,
-   "metrics": {
-    "points": 188,
-    "comments": 31,
-    "discussion": "https://news.ycombinator.com/item?id=50776787"
-   }
-  },
-  {
-   "rawId": "50780464",
-   "title": "Practical Quantum Safe Bitcoin",
-   "url": "https://github.com/EspressoSystems/PQSB",
+   "rawId": "50779630",
+   "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+   "url": "https://github.com/ActionRetro/nugget-linux",
    "videoUrl": null,
    "category": "news",
    "tags": [
@@ -329,97 +392,34 @@
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-06T03:01:19Z",
-   "hot": 7.4,
-   "rank": 16,
-   "metrics": {
-    "points": 8,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=50780464"
-   }
-  },
-  {
-   "rawId": "50775795",
-   "title": "Yes, P-256 is probably cooked",
-   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "int08h.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-05T17:37:21Z",
-   "hot": 24.2,
-   "rank": 17,
-   "metrics": {
-    "points": 253,
-    "comments": 137,
-    "discussion": "https://news.ycombinator.com/item?id=50775795"
-   }
-  },
-  {
-   "rawId": "50717499",
-   "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-   "url": "https://github.com/baidu/Unlimited-SVG/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-01T16:59:41Z",
-   "hot": 0.1,
-   "rank": 18,
-   "metrics": {
-    "points": 8,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=50717499"
-   }
-  },
-  {
-   "rawId": "50777858",
-   "title": "Science fiction for people who hate science fiction",
-   "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "classicsofsciencefiction.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-05T21:10:19Z",
-   "hot": 12.6,
+   "publishedAt": "2026-12-06T00:37:45Z",
+   "hot": 12.1,
    "rank": 19,
    "metrics": {
-    "points": 87,
-    "comments": 149,
-    "discussion": "https://news.ycombinator.com/item?id=50777858"
+    "points": 159,
+    "comments": 43,
+    "discussion": "https://news.ycombinator.com/item?id=50779630"
    }
   },
   {
-   "rawId": "50778581",
-   "title": "“I know better than you”: Evaluating silent instruction overrides",
-   "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+   "rawId": "50743840",
+   "title": "Handling dates and times in SQL queries with PostgreSQL",
+   "url": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "roboticscenter.ai"
+    "mon-code.net"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-05T22:28:18Z",
-   "hot": 7.6,
+   "publishedAt": "2026-12-03T10:59:21Z",
+   "hot": 0.2,
    "rank": 20,
    "metrics": {
-    "points": 43,
-    "comments": 27,
-    "discussion": "https://news.ycombinator.com/item?id=50778581"
+    "points": 12,
+    "comments": 7,
+    "discussion": "https://news.ycombinator.com/item?id=50743840"
    }
   }
  ]
