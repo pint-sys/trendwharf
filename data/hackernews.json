@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-06T21:58:49Z",
+ "updated": "2026-12-07T03:39:44Z",
  "source": "hackernews",
  "items": [
+  {
+   "rawId": "50790089",
+   "title": "Anonymous Lean proof of resolution of singularities",
+   "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "math.ias.edu"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-07T01:58:58Z",
+   "hot": 70.3,
+   "rank": 1,
+   "metrics": {
+    "points": 118,
+    "comments": 32,
+    "discussion": "https://news.ycombinator.com/item?id=50790089"
+   }
+  },
   {
    "rawId": "50784883",
    "title": "Making open-source models reliable research assistants for mathematicians",
@@ -15,12 +36,75 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-06T16:04:41Z",
-   "hot": 112.2,
-   "rank": 1,
+   "hot": 70.7,
+   "rank": 2,
    "metrics": {
-    "points": 662,
-    "comments": 255,
+    "points": 819,
+    "comments": 297,
     "discussion": "https://news.ycombinator.com/item?id=50784883"
+   }
+  },
+  {
+   "rawId": "50790538",
+   "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+   "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "cnas.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-07T03:10:45Z",
+   "hot": 11.0,
+   "rank": 3,
+   "metrics": {
+    "points": 11,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=50790538"
+   }
+  },
+  {
+   "rawId": "50788025",
+   "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+   "url": "https://github.com/matu6968/open-mt7601u-fw",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-06T21:33:36Z",
+   "hot": 20.6,
+   "rank": 4,
+   "metrics": {
+    "points": 126,
+    "comments": 35,
+    "discussion": "https://news.ycombinator.com/item?id=50788025"
+   }
+  },
+  {
+   "rawId": "50787397",
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "reuters.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-06T20:29:13Z",
+   "hot": 27.3,
+   "rank": 5,
+   "metrics": {
+    "points": 196,
+    "comments": 179,
+    "discussion": "https://news.ycombinator.com/item?id=50787397"
    }
   },
   {
@@ -36,59 +120,17 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-06T16:20:37Z",
-   "hot": 58.9,
-   "rank": 2,
+   "hot": 39.9,
+   "rank": 6,
    "metrics": {
-    "points": 332,
-    "comments": 58,
+    "points": 452,
+    "comments": 76,
     "discussion": "https://news.ycombinator.com/item?id=50785014"
    }
   },
   {
-   "rawId": "50785772",
-   "title": "How fast can you break an elliptic curve?",
-   "url": "https://ecdlp.live/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "ecdlp.live"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-06T17:44:04Z",
-   "hot": 39.8,
-   "rank": 3,
-   "metrics": {
-    "points": 169,
-    "comments": 50,
-    "discussion": "https://news.ycombinator.com/item?id=50785772"
-   }
-  },
-  {
-   "rawId": "50787332",
-   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "newrepublic.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-06T20:21:36Z",
-   "hot": 105.5,
-   "rank": 4,
-   "metrics": {
-    "points": 171,
-    "comments": 81,
-    "discussion": "https://news.ycombinator.com/item?id=50787332"
-   }
-  },
-  {
    "rawId": "50716851",
-   "title": "I Randomly Started Caring About Coconut Water",
+   "title": "I randomly started caring about coconut water",
    "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
    "videoUrl": null,
    "category": "news",
@@ -99,17 +141,38 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-01T16:14:11Z",
-   "hot": 1.6,
-   "rank": 5,
+   "hot": 2.8,
+   "rank": 7,
    "metrics": {
-    "points": 204,
-    "comments": 131,
+    "points": 366,
+    "comments": 236,
     "discussion": "https://news.ycombinator.com/item?id=50716851"
    }
   },
   {
+   "rawId": "50758346",
+   "title": "The Arraylist That Never Moves",
+   "url": "https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "shkhuz.github.io"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-04T09:11:26Z",
+   "hot": 0.2,
+   "rank": 8,
+   "metrics": {
+    "points": 13,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=50758346"
+   }
+  },
+  {
    "rawId": "50783703",
-   "title": "LLM UI Smells and How to Avoid Them",
+   "title": "LLM UI smells and how to avoid them",
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
    "videoUrl": null,
    "category": "news",
@@ -120,54 +183,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-06T13:36:11Z",
-   "hot": 62.4,
-   "rank": 6,
+   "hot": 57.2,
+   "rank": 9,
    "metrics": {
-    "points": 523,
-    "comments": 242,
+    "points": 804,
+    "comments": 288,
     "discussion": "https://news.ycombinator.com/item?id=50783703"
-   }
-  },
-  {
-   "rawId": "50736518",
-   "title": "Quantization Everywhere with Rotated Fourier Surrogate",
-   "url": "https://arxiv.org/abs/2612.00568",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "arxiv.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-02T21:29:11Z",
-   "hot": 0.2,
-   "rank": 7,
-   "metrics": {
-    "points": 18,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=50736518"
-   }
-  },
-  {
-   "rawId": "50784058",
-   "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-   "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "blog.everstrike.io"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-06T14:28:54Z",
-   "hot": 26.9,
-   "rank": 8,
-   "metrics": {
-    "points": 202,
-    "comments": 125,
-    "discussion": "https://news.ycombinator.com/item?id=50784058"
    }
   },
   {
@@ -183,54 +204,159 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-06T21:36:50Z",
-   "hot": 4.0,
-   "rank": 9,
+   "hot": 14.9,
+   "rank": 10,
    "metrics": {
-    "points": 4,
-    "comments": 0,
+    "points": 90,
+    "comments": 8,
     "discussion": "https://news.ycombinator.com/item?id=50788058"
    }
   },
   {
-   "rawId": "50785178",
-   "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
-   "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+   "rawId": "50788834",
+   "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+   "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "issei.space"
+    "unseen-japan.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-06T16:38:31Z",
-   "hot": 12.9,
-   "rank": 10,
+   "publishedAt": "2026-12-06T22:59:51Z",
+   "hot": 10.1,
+   "rank": 11,
    "metrics": {
-    "points": 69,
-    "comments": 49,
-    "discussion": "https://news.ycombinator.com/item?id=50785178"
+    "points": 47,
+    "comments": 9,
+    "discussion": "https://news.ycombinator.com/item?id=50788834"
    }
   },
   {
-   "rawId": "50787125",
-   "title": "Learnings from running an LLM honeypot network",
-   "url": "https://vectoral.com/blog/llm-honeypot-network",
+   "rawId": "50766658",
+   "title": "Style in body is now valid HTML",
+   "url": "https://olliewilliams.xyz/blog/style-in-body-now-valid/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "vectoral.com"
+    "olliewilliams.xyz"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-06T20:02:17Z",
-   "hot": 14.4,
-   "rank": 11,
+   "publishedAt": "2026-12-04T20:50:07Z",
+   "hot": 0.8,
+   "rank": 12,
    "metrics": {
-    "points": 28,
-    "comments": 5,
-    "discussion": "https://news.ycombinator.com/item?id=50787125"
+    "points": 42,
+    "comments": 20,
+    "discussion": "https://news.ycombinator.com/item?id=50766658"
+   }
+  },
+  {
+   "rawId": "50784058",
+   "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+   "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "blog.everstrike.io"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-06T14:28:54Z",
+   "hot": 21.2,
+   "rank": 13,
+   "metrics": {
+    "points": 280,
+    "comments": 187,
+    "discussion": "https://news.ycombinator.com/item?id=50784058"
+   }
+  },
+  {
+   "rawId": "50787332",
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "newrepublic.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-06T20:21:36Z",
+   "hot": 70.1,
+   "rank": 14,
+   "metrics": {
+    "points": 512,
+    "comments": 304,
+    "discussion": "https://news.ycombinator.com/item?id=50787332"
+   }
+  },
+  {
+   "rawId": "50787943",
+   "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+   "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "ashutoshai.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-06T21:26:22Z",
+   "hot": 15.1,
+   "rank": 15,
+   "metrics": {
+    "points": 94,
+    "comments": 29,
+    "discussion": "https://news.ycombinator.com/item?id=50787943"
+   }
+  },
+  {
+   "rawId": "50785772",
+   "title": "How fast can you break an elliptic curve?",
+   "url": "https://ecdlp.live/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "ecdlp.live"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-06T17:44:04Z",
+   "hot": 24.0,
+   "rank": 16,
+   "metrics": {
+    "points": 238,
+    "comments": 69,
+    "discussion": "https://news.ycombinator.com/item?id=50785772"
+   }
+  },
+  {
+   "rawId": "50788769",
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "videoUrl": "https://twitter.com/game00dev/status/2129709935953076495",
+   "category": "news",
+   "tags": [
+    "tech",
+    "twitter.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-06T22:53:09Z",
+   "hot": 42.5,
+   "rank": 17,
+   "metrics": {
+    "points": 203,
+    "comments": 50,
+    "discussion": "https://news.ycombinator.com/item?id=50788769"
    }
   },
   {
@@ -246,159 +372,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-01T15:58:51Z",
-   "hot": 2.0,
-   "rank": 12,
+   "hot": 2.4,
+   "rank": 18,
    "metrics": {
-    "points": 255,
-    "comments": 104,
+    "points": 313,
+    "comments": 124,
     "discussion": "https://news.ycombinator.com/item?id=50716565"
    }
   },
   {
-   "rawId": "50786310",
-   "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
-   "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+   "rawId": "50790124",
+   "title": "The Proof in the Code",
+   "url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "japannews.yomiuri.co.jp"
+    "quantabooks.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-06T18:38:33Z",
-   "hot": 7.5,
-   "rank": 13,
-   "metrics": {
-    "points": 25,
-    "comments": 36,
-    "discussion": "https://news.ycombinator.com/item?id=50786310"
-   }
-  },
-  {
-   "rawId": "50781297",
-   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-06T05:37:18Z",
-   "hot": 24.0,
-   "rank": 14,
-   "metrics": {
-    "points": 393,
-    "comments": 142,
-    "discussion": "https://news.ycombinator.com/item?id=50781297"
-   }
-  },
-  {
-   "rawId": "50759372",
-   "title": "OpenAI trails internal targets in year-end push to increase revenue",
-   "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "wsj.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T11:26:34Z",
-   "hot": 0.3,
-   "rank": 15,
-   "metrics": {
-    "points": 15,
-    "comments": 6,
-    "discussion": "https://news.ycombinator.com/item?id=50759372"
-   }
-  },
-  {
-   "rawId": "50785139",
-   "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
-   "url": "https://cactuscompute.com/blog/mirage",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "cactuscompute.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-06T16:35:19Z",
-   "hot": 8.9,
-   "rank": 16,
-   "metrics": {
-    "points": 48,
-    "comments": 10,
-    "discussion": "https://news.ycombinator.com/item?id=50785139"
-   }
-  },
-  {
-   "rawId": "50722008",
-   "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-   "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "sciencefocus.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-01T22:32:34Z",
-   "hot": 3.9,
-   "rank": 17,
-   "metrics": {
-    "points": 471,
-    "comments": 81,
-    "discussion": "https://news.ycombinator.com/item?id=50722008"
-   }
-  },
-  {
-   "rawId": "50785466",
-   "title": "Mid-conversation system instructions in the Gemini API",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "blog.google"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-06T17:08:35Z",
-   "hot": 14.5,
-   "rank": 18,
-   "metrics": {
-    "points": 70,
-    "comments": 24,
-    "discussion": "https://news.ycombinator.com/item?id=50785466"
-   }
-  },
-  {
-   "rawId": "50780836",
-   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "microsoft.ai"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-06T04:03:56Z",
-   "hot": 22.2,
+   "publishedAt": "2026-12-07T02:03:46Z",
+   "hot": 2.5,
    "rank": 19,
    "metrics": {
-    "points": 398,
-    "comments": 121,
-    "discussion": "https://news.ycombinator.com/item?id=50780836"
+    "points": 4,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50790124"
+   }
+  },
+  {
+   "rawId": "50779419",
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "hatchery.build"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-06T00:06:28Z",
+   "hot": 21.2,
+   "rank": 20,
+   "metrics": {
+    "points": 584,
+    "comments": 180,
+    "discussion": "https://news.ycombinator.com/item?id=50779419"
    }
   }
  ]

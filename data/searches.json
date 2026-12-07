@@ -1,245 +1,255 @@
 {
- "updated": "2026-12-06T21:58:49Z",
+ "updated": "2026-12-07T03:39:44Z",
  "source": "searches",
  "country": "US",
  "items": [
   {
-   "rawId": "bears nfl standings",
-   "query": "bears nfl standings",
-   "traffic": "20000+",
-   "trafficNum": 20000,
-   "publishedAt": "2026-12-06T21:30:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc261jIS5978dpG4g6i6O9FXNT44geQm62i5q-_uNmPS9NFgcq2EhByHjmaM0",
+   "rawId": "chris boswell",
+   "query": "chris boswell",
+   "traffic": "10000+",
+   "trafficNum": 10000,
+   "publishedAt": "2026-12-07T02:40:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8Snkk3fv6Mu6sYL-N-ycBPYtN0-aeGt_vJoqRPbRR6pb5GMLxgZWvD4SOrY8",
    "news": [
     {
-     "title": "NFL Week 13 inactives: Players ruled out for Sunday's 12 games",
-     "url": "https://www.nfl.com/news/nfl-week-13-inactives-players-ruled-out-sunday-2026-season",
-     "source": "NFL.com"
-    },
-    {
-     "title": "Fantasy football Week 13 inactives: Who's in and who's out?",
-     "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
-     "source": "ESPN"
-    },
-    {
-     "title": "NFL injury tracker Week 13: Latest news, fantasy implications as Cam Skattebo ruled out; Malik Nabers (heel), Brock Purdy (ankle) questionable; Justin Herbert (concussion) clears protocol",
-     "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-malik-nabers-heel-brock-purdy-ankle-questionable-justin-herbert-concussion-clears-protocol-174242783.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "rawId": "eli raridon",
-   "query": "eli raridon",
-   "traffic": "5000+",
-   "trafficNum": 5000,
-   "publishedAt": "2026-12-06T21:30:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIX9MM8rheNgEBqRYNGV0Q2vc1sqp3cZwCUJWh_W_IEqG0LFhkVlis8hrNd0Q",
-   "news": [
-    {
-     "title": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
-     "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging",
-     "source": "ESPN"
-    },
-    {
-     "title": "Dynasty Rookie Report Card: Eli Raridon and Sam Roush",
-     "url": "https://dynastyleaguefootball.com/2026/12/05/dynasty-rookie-report-card-eli-raridon-and-sam-roush/",
-     "source": "Dynasty League Football"
-    },
-    {
-     "title": "Patriots Rookies Made Their Presence Felt in Chargers Win",
-     "url": "https://nesn.com/new-england-patriots/news/patriots-rookies-made-their-presence-felt-chargers-win/dee757fced312bb4313a2912",
-     "source": "NESN"
-    }
-   ]
-  },
-  {
-   "rawId": "nfc east",
-   "query": "nfc east",
-   "traffic": "2000+",
-   "trafficNum": 2000,
-   "publishedAt": "2026-12-06T21:40:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPk9WfvxEq6XHbu-qQV4d4SXR7d9ebiLz-buMJamjg65lDS6rbyuLWlc0dnaM",
-   "news": [
-    {
-     "title": "Where the Cowboys stand in the NFC East and playoff picture right now",
-     "url": "https://sports.yahoo.com/nfl/articles/where-cowboys-stand-nfc-east-211354098.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Spagnola: No other choice but to run the table",
-     "url": "https://www.dallascowboys.com/news/spagnola-no-other-choice-but-to-run-the-table",
-     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys"
-    },
-    {
-     "title": "Where Cowboys playoff chances stand entering NFL Week 13, according to Kalshi",
-     "url": "https://www.cbssports.com/prediction/news/where-cowboys-playoff-chances-stand-entering-nfl-week-13-kalshi/",
-     "source": "CBS Sports"
-    }
-   ]
-  },
-  {
-   "rawId": "super bowl 2027",
-   "query": "super bowl 2027",
-   "traffic": "2000+",
-   "trafficNum": 2000,
-   "publishedAt": "2026-12-06T21:40:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoDmTOEsdHlaWQ8pAD3_5ZkfTI22_0ArrQSwFfxGhiYYZoA6Sz2QwDGECp6ps",
-   "news": [
-    {
-     "title": "NFL reveals its L.A. Super Bowl plans: Here’s everything you need to know",
-     "url": "https://www.latimes.com/sports/story/2026-12-04/super-bowl-in-l-a-everything-you-need-to-know-about-nfls-plans",
-     "source": "Los Angeles Times"
-    },
-    {
-     "title": "NFL unveils official lineup of Super Bowl LXI events across Los Angeles",
-     "url": "https://www.nfl.com/news/nfl-unveils-official-lineup-of-super-bowl-lxi-events-across-los-angeles",
-     "source": "NFL.com"
-    },
-    {
-     "title": "ESPN Beach brings together ESPN, ABC and Disney for an unprecedented Super Bowl week destination",
-     "url": "https://espnpressroom.com/press-release/espn-beach-brings-together-espn-abc-and-disney-for-an-unprecedented-super-bowl-week-destination/",
-     "source": "ESPN Press Room"
-    }
-   ]
-  },
-  {
-   "rawId": "ollie gordon",
-   "query": "ollie gordon",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-06T21:40:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuetS6HetOtmlAtFcwW2jVF6ObiOH-P27rMVvkzSEFe_QyvdjNkYhz0-11SLI",
-   "news": [
-    {
-     "title": "Ollie Gordon (ankle) practices in full on Thursday",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-03/ollie-gordon-ankle-practices-in-full-on-thursday",
-     "source": "NBC Sports"
-    },
-    {
-     "title": "Dolphins’ Ollie Gordon II gets notable injury upgrade for Broncos game",
-     "url": "https://clutchpoints.com/nfl/nfl-stories/dolphins-news-ollie-gordon-ii-injury-upgrade-broncos-game",
-     "source": "ClutchPoints"
-    },
-    {
-     "title": "Ollie Gordon II (knee) questionable to return Sunday",
-     "url": "https://www.fantasypros.com/nfl/news/623353/ollie-gordon-ii-knee-questionable-to-return-sunday.php",
-     "source": "FantasyPros"
-    }
-   ]
-  },
-  {
-   "rawId": "khalil shakir",
-   "query": "khalil shakir",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-06T21:40:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRinqf7lf4YkilNN-oYGSgAOL3HVw4M8rdXgvINGhRkpQ8m7D4d2abHMC160U0",
-   "news": [
-    {
-     "title": "Fantasy Football Start or Sit Week 13: Dalton Kincaid, DJ Moore, Khalil Shakir",
-     "url": "https://www.si.com/nfl/bills/onsi/fantasy-football-start-or-sit-week-13-dalton-kincaid-dj-moore-khalil-shakir",
-     "source": "Sports Illustrated"
-    },
-    {
-     "title": "Kincaid (thumb/ankle) limited in Wed. practice",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-02/kincaid-thumb-ankle-limited-in-wed-practice",
-     "source": "NBC Sports"
-    },
-    {
-     "title": "Dalton Kincaid Week 13 Outlook - Bills at Patriots",
-     "url": "https://www.fantasypros.com/nfl/notes/511248/dalton-kincaid-2026-week-13-outlook.php",
-     "source": "FantasyPros"
-    }
-   ]
-  },
-  {
-   "rawId": "s&p 500 weekly drop history",
-   "query": "s&p 500 weekly drop history",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-06T21:40:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYFwSfnXDvNtOdiWQQ8mBtnlShvmGi0gVCIPEEOd1jCMqReyZCYEc7xWXTOFE",
-   "news": [
-    {
-     "title": "The Stock Market Dropped Into Correction Territory. Investors Should Do This Right Now.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-dropped-correction-territory-102702889.html",
-     "source": "Yahoo Finance"
-    },
-    {
-     "title": "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels",
-     "url": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "AI trade's wild November ride batters Nasdaq",
-     "url": "https://www.reuters.com/legal/transactional/ai-trades-wild-november-ride-batters-nasdaq-2026-11-30/",
-     "source": "Reuters"
-    }
-   ]
-  },
-  {
-   "rawId": "mizzou basketball",
-   "query": "mizzou basketball",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-06T21:40:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_cfrd0N25Yf6PCqkKt24IEmKqLXQ2SLvyIjrd8yKzK5IWJktX9yn52xX_S7M",
-   "news": [
-    {
-     "title": "Tiger Tip-Off Preview: Border War",
-     "url": "https://247sports.com/college/missouri/article/mizzou-kansas-basketball-tiger-tip-off-preview-border-war-293965147/",
-     "source": "247Sports"
-    },
-    {
-     "title": "Border War basketball, KU vs. MU: Probable starters, tipoff, TV, notes",
-     "url": "https://www.kansascity.com/sports/college/big-12/university-of-kansas/article318415456.html",
-     "source": "Kansas City Star"
-    },
-    {
-     "title": "Live Thread: Mizzou men’s basketball battles Kansas in KC",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/live-thread-mizzou-men-basketball-210000960.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "rawId": "kevin harlan",
-   "query": "kevin harlan",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-06T21:40:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXu71d7u9yvNz9XthoznLCKZdqlT6IWOETx8_50sd8xbZoe5MHz4jNJU0GjSw",
-   "news": [
-    {
-     "title": "\"It was kind of like he was floating\" – Kevin Harlan on what made Michael Jordan so different",
-     "url": "https://sports.yahoo.com/nba/articles/kind-floating-kevin-harlan-made-233200112.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "rawId": "pittsburgh steelers schedule",
-   "query": "pittsburgh steelers schedule",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-06T21:40:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW08J6ld-A2Rly77kpiv0aVPHH4dTLq6XZ42gzLicDqsMbErBQ7y8VMlIYqyY",
-   "news": [
-    {
-     "title": "Steelers make roster moves ahead of Texans game",
-     "url": "https://www.steelers.com/news/steelers-make-roster-moves-ahead-of-texans-game",
+     "title": "Boswell breaks Steelers all-time scoring record",
+     "url": "https://www.steelers.com/news/boswell-breaks-steelers-all-time-scoring-record",
      "source": "Steelers.com"
     },
     {
-     "title": "Steelers activate rookie guard Gennings Dunker from injured reserve",
-     "url": "https://triblive.com/sports/steelers-activate-rookie-guard-gennings-dunker-from-injured-reserve/",
-     "source": "TribLIVE.com"
+     "title": "Chris Boswell Breaks Steelers Franchise Record",
+     "url": "https://sports.yahoo.com/nfl/articles/chris-boswell-breaks-steelers-franchise-024429264.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "Steelers activate OG Gennings Dunker off IR",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-activate-og-gennings-dunker-off-ir",
-     "source": "NBC Sports"
+     "title": "Chris Boswell makes all five kicks in Week 12",
+     "url": "https://www.fantasypros.com/nfl/news/623586/chris-boswell-makes-all-five-kicks-week-12.php",
+     "source": "FantasyPros"
+    }
+   ]
+  },
+  {
+   "rawId": "gilded age season 4",
+   "query": "gilded age season 4",
+   "traffic": "5000+",
+   "trafficNum": 5000,
+   "publishedAt": "2026-12-07T03:10:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT0CNB4aVQ6yAQsM4g5U_vftTajEodS9YkeriNSu3wK8e7dVNu5jjIz_O6Od0",
+   "news": [
+    {
+     "title": "‘The Gilded Age’ Episode-6 Recap: A Woman on the Rise",
+     "url": "https://www.vulture.com/article/the-gilded-age-recap-season-4-episode-6-hbo.html",
+     "source": "Vulture"
+    },
+    {
+     "title": "‘The Gilded Age’ Season 4, Episode 6 Images, Plot Shared By HBO",
+     "url": "https://www.imdb.com/news/ni66138720/?ref_=int_nwr_1",
+     "source": "IMDb"
+    },
+    {
+     "title": "‘The Gilded Age’ Hits Series High of 5.2 Million Viewers in Three Days",
+     "url": "https://variety.com/2026/tv/news/the-gilded-age-episode-5-ratings-1236964703/",
+     "source": "Variety"
+    }
+   ]
+  },
+  {
+   "rawId": "vanderbilt vs california",
+   "query": "vanderbilt vs california",
+   "traffic": "1000+",
+   "trafficNum": 1000,
+   "publishedAt": "2026-12-07T03:00:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlfDQ_kuEMDgZoOu19M8E6gUQWoUtbGu9bPTJQSxwUK7je9ACUow_djmdbEjg",
+   "news": [
+    {
+     "title": "Vanderbilt Commodores vs. California Golden Bears: Game Highlights",
+     "url": "https://www.espn.com/video/clip/_/id/50710718/game-highlights",
+     "source": "ESPN"
+    },
+    {
+     "title": "Ace Glass scores 18 and No. 12 Vanderbilt stays unbeaten by beating California 87-70",
+     "url": "https://abc7news.com/post/ace-glass-scores-18-no-12-vanderbilt-stays-unbeaten-beating-california-87-70/20126733/",
+     "source": "ABC7 Bay Area"
+    },
+    {
+     "title": "Vanderbilt Men's Basketball | California Clash",
+     "url": "https://vucommodores.com/news/2026/12/05/california-clash",
+     "source": "Vanderbilt Commodores"
+    }
+   ]
+  },
+  {
+   "rawId": "lee ho-jae",
+   "query": "lee ho-jae",
+   "traffic": "1000+",
+   "trafficNum": 1000,
+   "publishedAt": "2026-12-07T02:50:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1TOT_oXbKr9zpRBPK8v3uIhvxDOEqvIEGevUnUwqlyx9MzEFYZcjGPVQ_8eE",
+   "news": [
+    {
+     "title": "Veteran actor Lee Ho-jae dies at 85",
+     "url": "https://www.koreatimes.co.kr/lifestyle/arts-theater/20261206/veteran-actor-lee-ho-jae-dies-at-85",
+     "source": "The Korea Times"
+    },
+    {
+     "title": "He Was on Stage Until the Day Before His Death... Tributes Pour In for the Late Lee Ho-jae From Moon Hee-kyung, Nam Myeong-ryeol and the National Theater Company of Korea",
+     "url": "https://www.sportschosun.com/en/celebrity/2026-12-06/202612060100036630002631",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "Kim Tae-ri Visits Funeral for South Korean Theater Great Lee Ho-jae",
+     "url": "https://www.mk.co.kr/en/hot-issues/12227405",
+     "source": "매일경제"
+    }
+   ]
+  },
+  {
+   "rawId": "clowney",
+   "query": "clowney",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-07T03:10:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZMuPlHSv_T3AGyRdaCCReSqafP13_L1-oMfT0kubum-Em1U7asEi-qRYwII4",
+   "news": [
+    {
+     "title": "Noah Clowney’s hot shooting for Nets continues even with move inside",
+     "url": "https://nypost.com/2026/12/03/sports/noah-clowneys-hot-shooting-for-nets-continues/",
+     "source": "New York Post"
+    },
+    {
+     "title": "Nets’ Clowney Bouncing Back in Contract Year",
+     "url": "https://sports.yahoo.com/nba/articles/nets-clowney-bouncing-back-contract-034811929.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Noah Clowney News: Drains four triples in defeat",
+     "url": "https://www.rotowire.com/basketball/headlines/noah-clowney-news-drains-four-triples-in-defeat-541858",
+     "source": "RotoWire"
+    }
+   ]
+  },
+  {
+   "rawId": "sonni pacheco",
+   "query": "sonni pacheco",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-07T03:10:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4jl4kCcg6E_AEPbuXC9KjxhQ6meM2k2zTMOiy3NMtQKlCLa8rquKCgurpm98",
+   "news": [
+    {
+     "title": "Who Is Sonni Pacheco? Meet Jeremy Renner’s Ex-Wife Who Joined ‘Selling Sunset’ Season 10",
+     "url": "https://www.imdb.com/news/ni66141298/?ref_=int_nwr_1",
+     "source": "IMDb"
+    },
+    {
+     "title": "Every Time ‘Selling Sunset’ Mentioned Jeremy Renner After His Ex-Wife Sonni Pacheco Joined the Show",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/every-time-selling-sunset-mentioned-230044101.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Meet the 4 Agents in ‘Selling Sunset’ Season 10, Including a ‘Selling the City’ Alum and Jeremy Renner’s Ex",
+     "url": "https://www.cosmopolitan.com/entertainment/tv/a74614608/selling-sunset-new-cast-members-season-10/",
+     "source": "Cosmopolitan"
+    }
+   ]
+  },
+  {
+   "rawId": "ben roethlisberger",
+   "query": "ben roethlisberger",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-07T02:50:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdCH-c-WXCsYK8N6cP7k5BIrAiZ-S738pXXQwQcHPAnQDlbcxFqroEoBhVpXc",
+   "news": [
+    {
+     "title": "Steelers Once Considered Patrick Mahomes",
+     "url": "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-once-considered-patrick-mahomes",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "‘We chose not to do it’: Patrick Mahomes was almost Ben Roethlisberger’s replacement",
+     "url": "https://www.wpxi.com/sports/nfl/pittsburgh-steelers/we-chose-not-do-it-patrick-mahomes-was-almost-ben-roethlisbergers-replacement/6R57K5WNQREEBJJKMJLILIW55U/",
+     "source": "WPXI"
+    },
+    {
+     "title": "'Everybody Loved Him': Todd Haley Explains How Close Steelers Came To Drafting Patrick Mahomes",
+     "url": "https://steelersdepot.com/2026/12/everybody-loved-him-todd-haley-explains-how-close-steelers-came-to-drafting-patrick-mahomes/",
+     "source": "Steelers Depot"
+    }
+   ]
+  },
+  {
+   "rawId": "argentine primera división",
+   "query": "argentine primera división",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-07T03:00:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOblM6Ri96l7oxhT1f4FlTROGGTWGLDBblciAfMA-ffqkXlXrUVzZZxieECFk",
+   "news": [
+    {
+     "title": "👀Why was the Clausura semi-final schedule delayed?",
+     "url": "https://sports.yahoo.com/soccer/articles/why-clausura-semi-final-schedule-021100522.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Watch Rosario Central vs Boca Juniors live today: Who is broadcasting the match on TV and via live stream?",
+     "url": "https://www.goal.com/en-us/news/live-stream-online-tv-where-to-watch-rosario-central-v-boca-juniors/blt1d4beb2d5c113791",
+     "source": "Goal.com"
+    },
+    {
+     "title": "Pitchside: El camino de River Plate hacia las semifinales del Clausura",
+     "url": "https://onefootball.com/en/video/pitchside-el-camino-de-river-plate-hacia-las-semifinales-del-clausura-43875002",
+     "source": "OneFootball"
+    }
+   ]
+  },
+  {
+   "rawId": "spacex ipo lockup expiration date",
+   "query": "spacex ipo lockup expiration date",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-07T03:00:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT60h7lBgubZTvUhkl5RjPunrmddNhO9PzOLyZoKjvYOZ3yRhgO_6FiGo9dK44",
+   "news": [
+    {
+     "title": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/spacexs-180-day-ipo-lockup-235802771.html",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
+     "url": "https://www.fool.com/investing/2026/12/05/is-it-too-late-for-spacex-stock-to-make-you-a-millionaire/",
+     "source": "The Motley Fool"
+    },
+    {
+     "title": "US Stock Market Update | SpaceX (SPCX.US) Falls Over 5% as Merger with Tesla Enters Evaluation Stage Without Agreement Reached",
+     "url": "https://www.moomoo.com/news/post/1006722471/us-stock-market-update-spacex-spcxus-falls-over-5-as",
+     "source": "Moomoo"
+    }
+   ]
+  },
+  {
+   "rawId": "texans coach",
+   "query": "texans coach",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-07T02:50:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwhx-lHQxPQuRe07mhaGP3RMmD-e1T_bFEBnym6reBZyeJH8aNtF7ZoO1-ESY",
+   "news": [
+    {
+     "title": "Eagles Lose Coach to Texas A&M Before Cardinals Game",
+     "url": "https://sports.yahoo.com/nfl/articles/eagles-lose-coach-texas-m-222306100.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Jerrod Johnson returning to Aggieland as QB Coach",
+     "url": "https://www.goodbullhunting.com/texas-am-aggie-football/41595/jerrod-johnson-returning-to-aggieland-as-qb-coach",
+     "source": "Good Bull Hunting"
+    },
+    {
+     "title": "Eagles assistant coach reportedly leaving Philly",
+     "url": "https://www.bleedinggreennation.com/news/192506/eagles-assistant-coach-reportedly-leaving-philly",
+     "source": "Bleeding Green Nation"
     }
    ]
   }
