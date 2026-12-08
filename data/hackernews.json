@@ -1,31 +1,367 @@
 {
- "updated": "2026-12-07T15:51:20Z",
+ "updated": "2026-12-08T05:14:32Z",
  "source": "hackernews",
  "items": [
   {
-   "rawId": "50795676",
-   "title": "Materia-UI: A Final Fantasy VII UI component library",
-   "url": "https://www.materia-ui.com/",
+   "rawId": "50803268",
+   "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "materia-ui.com"
+    "techcrunch.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-07T14:32:15Z",
-   "hot": 139.6,
+   "publishedAt": "2026-12-08T01:43:08Z",
+   "hot": 36.9,
    "rank": 1,
    "metrics": {
-    "points": 184,
-    "comments": 32,
-    "discussion": "https://news.ycombinator.com/item?id=50795676"
+    "points": 130,
+    "comments": 61,
+    "discussion": "https://news.ycombinator.com/item?id=50803268"
+   }
+  },
+  {
+   "rawId": "50800677",
+   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "openwall.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-07T21:06:26Z",
+   "hot": 61.2,
+   "rank": 2,
+   "metrics": {
+    "points": 498,
+    "comments": 116,
+    "discussion": "https://news.ycombinator.com/item?id=50800677"
+   }
+  },
+  {
+   "rawId": "50798828",
+   "title": "Thank You HN: Six Years of Mathematics",
+   "url": "https://news.ycombinator.com/item?id=50798828",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-07T18:46:09Z",
+   "hot": 76.2,
+   "rank": 3,
+   "metrics": {
+    "points": 798,
+    "comments": 88,
+    "discussion": "https://news.ycombinator.com/item?id=50798828"
+   }
+  },
+  {
+   "rawId": "50803168",
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "url": "https://mrbruh.com/zoom/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "mrbruh.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-08T01:32:55Z",
+   "hot": 21.4,
+   "rank": 4,
+   "metrics": {
+    "points": 79,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=50803168"
+   }
+  },
+  {
+   "rawId": "50803387",
+   "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+   "url": "https://zhoujingyu.com/nedo/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "zhoujingyu.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-08T02:03:23Z",
+   "hot": 18.5,
+   "rank": 5,
+   "metrics": {
+    "points": 59,
+    "comments": 5,
+    "discussion": "https://news.ycombinator.com/item?id=50803387"
+   }
+  },
+  {
+   "rawId": "50797973",
+   "title": "Ask HN: Is learning a waste of time?",
+   "url": "https://news.ycombinator.com/item?id=50797973",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-07T17:37:36Z",
+   "hot": 41.2,
+   "rank": 6,
+   "metrics": {
+    "points": 478,
+    "comments": 447,
+    "discussion": "https://news.ycombinator.com/item?id=50797973"
+   }
+  },
+  {
+   "rawId": "50800830",
+   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "orca.security"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-07T21:20:41Z",
+   "hot": 26.1,
+   "rank": 7,
+   "metrics": {
+    "points": 206,
+    "comments": 59,
+    "discussion": "https://news.ycombinator.com/item?id=50800830"
+   }
+  },
+  {
+   "rawId": "50797510",
+   "title": "They are vibecoding in the field",
+   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "fig.blue"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-07T17:00:54Z",
+   "hot": 40.5,
+   "rank": 8,
+   "metrics": {
+    "points": 495,
+    "comments": 282,
+    "discussion": "https://news.ycombinator.com/item?id=50797510"
+   }
+  },
+  {
+   "rawId": "50799662",
+   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "cohere.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-07T19:49:54Z",
+   "hot": 32.3,
+   "rank": 9,
+   "metrics": {
+    "points": 304,
+    "comments": 99,
+    "discussion": "https://news.ycombinator.com/item?id=50799662"
+   }
+  },
+  {
+   "rawId": "50796504",
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-07T15:39:06Z",
+   "hot": 18.5,
+   "rank": 10,
+   "metrics": {
+    "points": 252,
+    "comments": 228,
+    "discussion": "https://news.ycombinator.com/item?id=50796504"
+   }
+  },
+  {
+   "rawId": "50802361",
+   "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+   "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "thereader.mitpress.mit.edu"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-07T23:50:44Z",
+   "hot": 1.9,
+   "rank": 11,
+   "metrics": {
+    "points": 10,
+    "comments": 5,
+    "discussion": "https://news.ycombinator.com/item?id=50802361"
+   }
+  },
+  {
+   "rawId": "50767286",
+   "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
+   "url": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "thedrive.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-04T21:40:33Z",
+   "hot": 0.2,
+   "rank": 12,
+   "metrics": {
+    "points": 17,
+    "comments": 8,
+    "discussion": "https://news.ycombinator.com/item?id=50767286"
+   }
+  },
+  {
+   "rawId": "50802424",
+   "title": "Beyond the Theorem Economy",
+   "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "davidbessis.substack.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-07T23:56:19Z",
+   "hot": 13.8,
+   "rank": 13,
+   "metrics": {
+    "points": 73,
+    "comments": 19,
+    "discussion": "https://news.ycombinator.com/item?id=50802424"
+   }
+  },
+  {
+   "rawId": "50797321",
+   "title": "Small acts of kindness matter more than you think (2023)",
+   "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "vox.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-07T16:44:34Z",
+   "hot": 25.9,
+   "rank": 14,
+   "metrics": {
+    "points": 324,
+    "comments": 193,
+    "discussion": "https://news.ycombinator.com/item?id=50797321"
+   }
+  },
+  {
+   "rawId": "50780079",
+   "title": "First footage of an anglerfish sucking prey into its toothed maw",
+   "url": "https://www.cbc.ca/lite/story/9.7447059",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "cbc.ca"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-06T01:50:05Z",
+   "hot": 1.4,
+   "rank": 15,
+   "metrics": {
+    "points": 70,
+    "comments": 16,
+    "discussion": "https://news.ycombinator.com/item?id=50780079"
+   }
+  },
+  {
+   "rawId": "50803342",
+   "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+   "url": "https://postbirdapp.com/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "postbirdapp.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-08T01:55:52Z",
+   "hot": 9.4,
+   "rank": 16,
+   "metrics": {
+    "points": 31,
+    "comments": 5,
+    "discussion": "https://news.ycombinator.com/item?id=50803342"
+   }
+  },
+  {
+   "rawId": "50802312",
+   "title": "Let's Make a Theremin",
+   "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "blog.coredump.cx"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-07T23:45:13Z",
+   "hot": 4.7,
+   "rank": 17,
+   "metrics": {
+    "points": 26,
+    "comments": 8,
+    "discussion": "https://news.ycombinator.com/item?id=50802312"
    }
   },
   {
    "rawId": "50793983",
-   "title": "RCE Exploit in TeamViewer",
+   "title": "Critical Vulnerability Chain in TeamViewer Clients",
    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
    "videoUrl": null,
    "category": "news",
@@ -36,390 +372,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-07T11:35:17Z",
-   "hot": 77.3,
-   "rank": 2,
+   "hot": 30.5,
+   "rank": 18,
    "metrics": {
-    "points": 330,
-    "comments": 89,
+    "points": 538,
+    "comments": 146,
     "discussion": "https://news.ycombinator.com/item?id=50793983"
    }
   },
   {
-   "rawId": "50793627",
-   "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-   "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+   "rawId": "50799160",
+   "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+   "url": "https://defyallchallenges.com/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "jakobmaier.at"
+    "defyallchallenges.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-07T10:46:20Z",
-   "hot": 55.9,
-   "rank": 3,
-   "metrics": {
-    "points": 284,
-    "comments": 92,
-    "discussion": "https://news.ycombinator.com/item?id=50793627"
-   }
-  },
-  {
-   "rawId": "50795410",
-   "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
-   "url": "https://news.ycombinator.com/item?id=50795410",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-07T14:06:55Z",
-   "hot": 108.6,
-   "rank": 4,
-   "metrics": {
-    "points": 189,
-    "comments": 56,
-    "discussion": "https://news.ycombinator.com/item?id=50795410"
-   }
-  },
-  {
-   "rawId": "50796407",
-   "title": "Bento: Take Software Apart",
-   "url": "https://takeitapart.app/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "takeitapart.app"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-07T15:30:00Z",
-   "hot": 16.0,
-   "rank": 5,
-   "metrics": {
-    "points": 16,
-    "comments": 2,
-    "discussion": "https://news.ycombinator.com/item?id=50796407"
-   }
-  },
-  {
-   "rawId": "50794140",
-   "title": "The smooth 4D Poincaré conjecture is false",
-   "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "kim-em.github.io"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-07T11:53:21Z",
-   "hot": 23.4,
-   "rank": 6,
-   "metrics": {
-    "points": 93,
-    "comments": 55,
-    "discussion": "https://news.ycombinator.com/item?id=50794140"
-   }
-  },
-  {
-   "rawId": "50795092",
-   "title": "The Flattening of Culture Enters the A.I. Era",
-   "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "newyorker.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-07T13:37:15Z",
-   "hot": 28.6,
-   "rank": 7,
-   "metrics": {
-    "points": 64,
-    "comments": 31,
-    "discussion": "https://news.ycombinator.com/item?id=50795092"
-   }
-  },
-  {
-   "rawId": "50792971",
-   "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-   "url": "https://wasmdroid.dev/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "wasmdroid.dev"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-07T09:06:27Z",
-   "hot": 27.0,
-   "rank": 8,
-   "metrics": {
-    "points": 182,
-    "comments": 37,
-    "discussion": "https://news.ycombinator.com/item?id=50792971"
-   }
-  },
-  {
-   "rawId": "50794287",
-   "title": "Tesla and SpaceX end talks over blockbuster merger",
-   "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "ft.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-07T12:12:10Z",
-   "hot": 17.2,
-   "rank": 9,
-   "metrics": {
-    "points": 63,
-    "comments": 45,
-    "discussion": "https://news.ycombinator.com/item?id=50794287"
-   }
-  },
-  {
-   "rawId": "50753954",
-   "title": "Hardware design rules you should never break",
-   "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "predictabledesigns.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-03T23:23:49Z",
-   "hot": 5.2,
-   "rank": 10,
-   "metrics": {
-    "points": 458,
-    "comments": 138,
-    "discussion": "https://news.ycombinator.com/item?id=50753954"
-   }
-  },
-  {
-   "rawId": "50724117",
-   "title": "When your kids cut snowflakes this December, teach them prime factorization",
-   "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "moultano.wordpress.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-02T02:10:43Z",
-   "hot": 0.7,
-   "rank": 11,
-   "metrics": {
-    "points": 95,
-    "comments": 53,
-    "discussion": "https://news.ycombinator.com/item?id=50724117"
-   }
-  },
-  {
-   "rawId": "50757849",
-   "title": "Volumetric 3D based on two-frequency upconversion of Er3-doped Tellurite (2024)",
-   "url": "https://opg.optica.org/ao/abstract.cfm?uri=ao-63-31-8054",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "opg.optica.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T08:08:11Z",
-   "hot": 0.1,
-   "rank": 12,
-   "metrics": {
-    "points": 10,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=50757849"
-   }
-  },
-  {
-   "rawId": "50766189",
-   "title": "Optimizing beyond the compiler with kernel‑checked equivalence proofs",
-   "url": "https://tacitresearch.com/blog/proved-faster-machine-code/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "tacitresearch.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T20:13:25Z",
-   "hot": 0.3,
-   "rank": 13,
-   "metrics": {
-    "points": 23,
-    "comments": 5,
-    "discussion": "https://news.ycombinator.com/item?id=50766189"
-   }
-  },
-  {
-   "rawId": "50723401",
-   "title": "Z86_PC – Full PC Platform and FPGA SoC for Z86",
-   "url": "https://github.com/nand2mario/z86_pc",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-02T00:41:12Z",
-   "hot": 0.3,
-   "rank": 14,
-   "metrics": {
-    "points": 40,
-    "comments": 4,
-    "discussion": "https://news.ycombinator.com/item?id=50723401"
-   }
-  },
-  {
-   "rawId": "50761432",
-   "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
-   "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "dashbit.co"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-04T14:40:18Z",
-   "hot": 1.7,
-   "rank": 15,
-   "metrics": {
-    "points": 125,
-    "comments": 18,
-    "discussion": "https://news.ycombinator.com/item?id=50761432"
-   }
-  },
-  {
-   "rawId": "50792109",
-   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "vitalik.eth.limo"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-07T07:08:03Z",
-   "hot": 18.5,
-   "rank": 16,
-   "metrics": {
-    "points": 161,
-    "comments": 47,
-    "discussion": "https://news.ycombinator.com/item?id=50792109"
-   }
-  },
-  {
-   "rawId": "50790663",
-   "title": "FreeCAD 26.3 released, moving to three releases a year",
-   "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-07T03:31:52Z",
-   "hot": 21.5,
-   "rank": 17,
-   "metrics": {
-    "points": 265,
-    "comments": 168,
-    "discussion": "https://news.ycombinator.com/item?id=50790663"
-   }
-  },
-  {
-   "rawId": "50787397",
-   "title": "NSA weighing restrictions on AI-powered cryptography work",
-   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "reuters.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-06T20:29:13Z",
-   "hot": 21.8,
-   "rank": 18,
-   "metrics": {
-    "points": 423,
-    "comments": 424,
-    "discussion": "https://news.ycombinator.com/item?id=50787397"
-   }
-  },
-  {
-   "rawId": "50792703",
-   "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-   "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "doubleai.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-07T08:28:33Z",
-   "hot": 10.7,
+   "publishedAt": "2026-12-07T19:11:24Z",
+   "hot": 23.3,
    "rank": 19,
    "metrics": {
-    "points": 79,
-    "comments": 24,
-    "discussion": "https://news.ycombinator.com/item?id=50792703"
+    "points": 234,
+    "comments": 54,
+    "discussion": "https://news.ycombinator.com/item?id=50799160"
    }
   },
   {
-   "rawId": "50794603",
-   "title": "I Found an RCE on www.google.com",
-   "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
+   "rawId": "50802686",
+   "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+   "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "simonkoeck.com"
+    "github.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-07T12:47:01Z",
-   "hot": 27.7,
+   "publishedAt": "2026-12-08T00:30:19Z",
+   "hot": 10.8,
    "rank": 20,
    "metrics": {
-    "points": 85,
+    "points": 51,
     "comments": 21,
-    "discussion": "https://news.ycombinator.com/item?id=50794603"
+    "discussion": "https://news.ycombinator.com/item?id=50802686"
    }
   }
  ]
