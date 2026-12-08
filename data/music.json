@@ -1,31 +1,8 @@
 {
- "updated": "2026-12-08T05:14:32Z",
+ "updated": "2026-12-08T16:56:53Z",
  "source": "music",
  "country": "US",
  "items": [
-  {
-   "rawId": "585972803",
-   "title": "All I Want for Christmas Is You",
-   "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#1 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/400x400bb.jpg",
-   "publishedAt": "1994-10-28T00:00:00Z",
-   "hot": 25,
-   "rank": 1,
-   "metrics": {
-    "artist": "Mariah Carey",
-    "rank": 1,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
-   }
-  },
   {
    "rawId": "6842594052",
    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
@@ -34,15 +11,15 @@
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#2 on Apple Music's most-played songs (US).",
+   "summary": "#1 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
    "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 24,
-   "rank": 2,
+   "hot": 25,
+   "rank": 1,
    "metrics": {
     "artist": "Don Toliver",
-    "rank": 2,
-    "change": 0
+    "rank": 1,
+    "change": 1
    },
    "embed": {
     "kind": "music",
@@ -50,49 +27,26 @@
    }
   },
   {
-   "rawId": "1358462132",
-   "title": "Jingle Bell Rock",
-   "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
+   "rawId": "585972803",
+   "title": "All I Want for Christmas Is You",
+   "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
    "category": "music",
    "tags": [
     "Holiday"
    ],
-   "summary": "#3 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1957-12-02T00:00:00Z",
-   "hot": 23,
-   "rank": 3,
+   "summary": "#2 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/400x400bb.jpg",
+   "publishedAt": "1994-10-28T00:00:00Z",
+   "hot": 24,
+   "rank": 2,
    "metrics": {
-    "artist": "Bobby Helms",
-    "rank": 3,
-    "change": 0
+    "artist": "Mariah Carey",
+    "rank": 2,
+    "change": -1
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132"
-   }
-  },
-  {
-   "rawId": "1537216368",
-   "title": "Underneath the Tree",
-   "url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#4 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/400x400bb.jpg",
-   "publishedAt": "2013-10-25T00:00:00Z",
-   "hot": 22,
-   "rank": 4,
-   "metrics": {
-    "artist": "Kelly Clarkson",
-    "rank": 4,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368"
+    "value": "https://embed.music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
    }
   },
   {
@@ -103,15 +57,15 @@
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#5 on Apple Music's most-played songs (US).",
+   "summary": "#3 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
    "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 21,
-   "rank": 5,
+   "hot": 23,
+   "rank": 3,
    "metrics": {
     "artist": "Don Toliver",
-    "rank": 5,
-    "change": 1
+    "rank": 3,
+    "change": 2
    },
    "embed": {
     "kind": "music",
@@ -126,15 +80,15 @@
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#6 on Apple Music's most-played songs (US).",
+   "summary": "#4 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
    "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 20,
-   "rank": 6,
+   "hot": 22,
+   "rank": 4,
    "metrics": {
     "artist": "Don Toliver",
-    "rank": 6,
-    "change": -1
+    "rank": 4,
+    "change": 2
    },
    "embed": {
     "kind": "music",
@@ -142,26 +96,72 @@
    }
   },
   {
-   "rawId": "6842594054",
+   "rawId": "1358462132",
+   "title": "Jingle Bell Rock",
+   "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#5 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1957-12-02T00:00:00Z",
+   "hot": 21,
+   "rank": 5,
+   "metrics": {
+    "artist": "Bobby Helms",
+    "rank": 5,
+    "change": -2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132"
+   }
+  },
+  {
+   "rawId": "6842660844",
    "title": "$100,000,000",
-   "url": "https://music.apple.com/us/album/%24100-000-000/6842594048?i=6842594054",
+   "url": "https://music.apple.com/us/album/%24100-000-000/6842660821?i=6842660844",
    "category": "music",
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#7 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "summary": "#6 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/3e/c1/0f3ec178-a800-8770-1321-42c12bbec400/075679541666.jpg/400x400bb.jpg",
    "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 19,
-   "rank": 7,
+   "hot": 20,
+   "rank": 6,
    "metrics": {
     "artist": "Don Toliver",
-    "rank": 7,
-    "change": 0
+    "rank": 6,
+    "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/%24100-000-000/6842594048?i=6842594054"
+    "value": "https://embed.music.apple.com/us/album/%24100-000-000/6842660821?i=6842660844"
+   }
+  },
+  {
+   "rawId": "1537216368",
+   "title": "Underneath the Tree",
+   "url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#7 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/400x400bb.jpg",
+   "publishedAt": "2013-10-25T00:00:00Z",
+   "hot": 19,
+   "rank": 7,
+   "metrics": {
+    "artist": "Kelly Clarkson",
+    "rank": 7,
+    "change": -3
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368"
    }
   },
   {
@@ -180,11 +180,34 @@
    "metrics": {
     "artist": "Don Toliver",
     "rank": 8,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/new-life-feat-ye/6842594048?i=6842594056"
+   }
+  },
+  {
+   "rawId": "6842594063",
+   "title": "DONCHELLA",
+   "url": "https://music.apple.com/us/album/donchella/6842594048?i=6842594063",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#9 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-03T00:00:00Z",
+   "hot": 17,
+   "rank": 9,
+   "metrics": {
+    "artist": "Don Toliver",
+    "rank": 9,
+    "change": 2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/donchella/6842594048?i=6842594063"
    }
   },
   {
@@ -195,14 +218,14 @@
    "tags": [
     "Country"
    ],
-   "summary": "#9 on Apple Music's most-played songs (US).",
+   "summary": "#10 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/400x400bb.jpg",
    "publishedAt": "2025-10-17T00:00:00Z",
-   "hot": 17,
-   "rank": 9,
+   "hot": 16,
+   "rank": 10,
    "metrics": {
     "artist": "Ella Langley",
-    "rank": 9,
+    "rank": 10,
     "change": -1
    },
    "embed": {
@@ -211,32 +234,9 @@
    }
   },
   {
-   "rawId": "6842594065",
-   "title": "Crème Brûlée (feat. YoungBoy Never Broke Again)",
-   "url": "https://music.apple.com/us/album/cr%C3%A8me-br%C3%BBl%C3%A9e-feat-youngboy-never-broke-again/6842594048?i=6842594065",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#10 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
-   "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 16,
-   "rank": 10,
-   "metrics": {
-    "artist": "Don Toliver",
-    "rank": 10,
-    "change": 1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/cr%C3%A8me-br%C3%BBl%C3%A9e-feat-youngboy-never-broke-again/6842594048?i=6842594065"
-   }
-  },
-  {
-   "rawId": "6842594063",
-   "title": "DONCHELLA",
-   "url": "https://music.apple.com/us/album/donchella/6842594048?i=6842594063",
+   "rawId": "6842594070",
+   "title": "2 MUCH $ (feat. THE-DREAM)",
+   "url": "https://music.apple.com/us/album/2-much-%24-feat-the-dream/6842594048?i=6842594070",
    "category": "music",
    "tags": [
     "Hip-Hop/Rap"
@@ -249,17 +249,17 @@
    "metrics": {
     "artist": "Don Toliver",
     "rank": 11,
-    "change": 1
+    "change": 2
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/donchella/6842594048?i=6842594063"
+    "value": "https://embed.music.apple.com/us/album/2-much-%24-feat-the-dream/6842594048?i=6842594070"
    }
   },
   {
-   "rawId": "6842594062",
-   "title": "Are You In Love?",
-   "url": "https://music.apple.com/us/album/are-you-in-love/6842594048?i=6842594062",
+   "rawId": "6842594065",
+   "title": "Crème Brûlée (feat. YoungBoy Never Broke Again)",
+   "url": "https://music.apple.com/us/album/cr%C3%A8me-br%C3%BBl%C3%A9e-feat-youngboy-never-broke-again/6842594048?i=6842594065",
    "category": "music",
    "tags": [
     "Hip-Hop/Rap"
@@ -272,34 +272,103 @@
    "metrics": {
     "artist": "Don Toliver",
     "rank": 12,
-    "change": 3
+    "change": -2
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/are-you-in-love/6842594048?i=6842594062"
+    "value": "https://embed.music.apple.com/us/album/cr%C3%A8me-br%C3%BBl%C3%A9e-feat-youngboy-never-broke-again/6842594048?i=6842594065"
    }
   },
   {
-   "rawId": "6842594070",
-   "title": "2 MUCH $ (feat. THE-DREAM)",
-   "url": "https://music.apple.com/us/album/2-much-%24-feat-the-dream/6842594048?i=6842594070",
+   "rawId": "6842661080",
+   "title": "Are You In Love?",
+   "url": "https://music.apple.com/us/album/are-you-in-love/6842660821?i=6842661080",
    "category": "music",
    "tags": [
     "Hip-Hop/Rap"
    ],
    "summary": "#13 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/3e/c1/0f3ec178-a800-8770-1321-42c12bbec400/075679541666.jpg/400x400bb.jpg",
    "publishedAt": "2026-12-03T00:00:00Z",
    "hot": 13,
    "rank": 13,
    "metrics": {
     "artist": "Don Toliver",
     "rank": 13,
-    "change": 0
+    "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/2-much-%24-feat-the-dream/6842594048?i=6842594070"
+    "value": "https://embed.music.apple.com/us/album/are-you-in-love/6842660821?i=6842661080"
+   }
+  },
+  {
+   "rawId": "6834158434",
+   "title": "Party With The Boys",
+   "url": "https://music.apple.com/us/album/party-with-the-boys/6834158209?i=6834158434",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#14 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/a4/0c/8fa40cc9-4fcd-2b1c-5d9a-718917370a71/075679549983.jpg/400x400bb.jpg",
+   "publishedAt": "2026-10-29T00:00:00Z",
+   "hot": 12,
+   "rank": 14,
+   "metrics": {
+    "artist": "Don Toliver",
+    "rank": 14,
+    "change": "new"
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/party-with-the-boys/6834158209?i=6834158434"
+   }
+  },
+  {
+   "rawId": "6842594072",
+   "title": "SURREAL (feat. SAILORR)",
+   "url": "https://music.apple.com/us/album/surreal-feat-sailorr/6842594048?i=6842594072",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#15 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-03T00:00:00Z",
+   "hot": 11,
+   "rank": 15,
+   "metrics": {
+    "artist": "Don Toliver",
+    "rank": 15,
+    "change": 2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/surreal-feat-sailorr/6842594048?i=6842594072"
+   }
+  },
+  {
+   "rawId": "6842594073",
+   "title": "Company Pt. 4 (feat. USHER)",
+   "url": "https://music.apple.com/us/album/company-pt-4-feat-usher/6842594048?i=6842594073",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#16 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-03T00:00:00Z",
+   "hot": 10,
+   "rank": 16,
+   "metrics": {
+    "artist": "Don Toliver",
+    "rank": 16,
+    "change": 4
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/company-pt-4-feat-usher/6842594048?i=6842594073"
    }
   },
   {
@@ -311,15 +380,15 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#14 on Apple Music's most-played songs (US).",
+   "summary": "#17 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
    "publishedAt": "1963-11-22T00:00:00Z",
-   "hot": 12,
-   "rank": 14,
+   "hot": 9,
+   "rank": 17,
    "metrics": {
     "artist": "The Ronettes",
-    "rank": 14,
-    "change": -4
+    "rank": 17,
+    "change": -3
    },
    "embed": {
     "kind": "music",
@@ -327,80 +396,9 @@
    }
   },
   {
-   "rawId": "1444032015",
-   "title": "Rockin' Around the Christmas Tree (Single)",
-   "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
-   "category": "music",
-   "tags": [
-    "Holiday",
-    "Country"
-   ],
-   "summary": "#15 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
-   "publishedAt": "1958-01-01T00:00:00Z",
-   "hot": 11,
-   "rank": 15,
-   "metrics": {
-    "artist": "Brenda Lee",
-    "rank": 15,
-    "change": -1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015"
-   }
-  },
-  {
-   "rawId": "202117984",
-   "title": "Last Christmas (Single Version)",
-   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
-   "category": "music",
-   "tags": [
-    "Holiday",
-    "Pop"
-   ],
-   "summary": "#16 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/400x400bb.jpg",
-   "publishedAt": "1984-12-01T00:00:00Z",
-   "hot": 10,
-   "rank": 16,
-   "metrics": {
-    "artist": "Wham!",
-    "rank": 16,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
-   }
-  },
-  {
-   "rawId": "6842594072",
-   "title": "SURREAL (feat. SAILORR)",
-   "url": "https://music.apple.com/us/album/surreal-feat-sailorr/6842594048?i=6842594072",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#17 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
-   "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 9,
-   "rank": 17,
-   "metrics": {
-    "artist": "Don Toliver",
-    "rank": 17,
-    "change": 7
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/surreal-feat-sailorr/6842594048?i=6842594072"
-   }
-  },
-  {
-   "rawId": "6842594064",
-   "title": "Headache",
-   "url": "https://music.apple.com/us/album/headache/6842594048?i=6842594064",
+   "rawId": "6842594075",
+   "title": "War Hero",
+   "url": "https://music.apple.com/us/album/war-hero/6842594048?i=6842594075",
    "category": "music",
    "tags": [
     "Hip-Hop/Rap"
@@ -417,36 +415,37 @@
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/headache/6842594048?i=6842594064"
+    "value": "https://embed.music.apple.com/us/album/war-hero/6842594048?i=6842594075"
    }
   },
   {
-   "rawId": "171434594",
-   "title": "It's the Most Wonderful Time of the Year",
-   "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
+   "rawId": "1444032015",
+   "title": "Rockin' Around the Christmas Tree (Single)",
+   "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
    "category": "music",
    "tags": [
-    "Holiday"
+    "Holiday",
+    "Country"
    ],
    "summary": "#19 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/400x400bb.jpg",
-   "publishedAt": "1963-10-14T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
+   "publishedAt": "1958-01-01T00:00:00Z",
    "hot": 7,
    "rank": 19,
    "metrics": {
-    "artist": "Andy Williams",
+    "artist": "Brenda Lee",
     "rank": 19,
-    "change": -2
+    "change": -4
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
+    "value": "https://embed.music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015"
    }
   },
   {
-   "rawId": "6842594073",
-   "title": "Company Pt. 4 (feat. USHER)",
-   "url": "https://music.apple.com/us/album/company-pt-4-feat-usher/6842594048?i=6842594073",
+   "rawId": "6842594064",
+   "title": "Headache",
+   "url": "https://music.apple.com/us/album/headache/6842594048?i=6842594064",
    "category": "music",
    "tags": [
     "Hip-Hop/Rap"
@@ -459,126 +458,127 @@
    "metrics": {
     "artist": "Don Toliver",
     "rank": 20,
-    "change": 5
+    "change": -2
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/company-pt-4-feat-usher/6842594048?i=6842594073"
+    "value": "https://embed.music.apple.com/us/album/headache/6842594048?i=6842594064"
    }
   },
   {
-   "rawId": "1485796558",
-   "title": "Like It's Christmas",
-   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
+   "rawId": "202117984",
+   "title": "Last Christmas (Single Version)",
+   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
    "category": "music",
    "tags": [
-    "Holiday"
+    "Holiday",
+    "Pop"
    ],
    "summary": "#21 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2019-11-08T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/400x400bb.jpg",
+   "publishedAt": "1984-12-01T00:00:00Z",
    "hot": 5,
    "rank": 21,
    "metrics": {
-    "artist": "Jonas Brothers",
+    "artist": "Wham!",
     "rank": 21,
-    "change": -3
+    "change": -5
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558"
+    "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
    }
   },
   {
-   "rawId": "6842594075",
-   "title": "War Hero",
-   "url": "https://music.apple.com/us/album/war-hero/6842594048?i=6842594075",
+   "rawId": "6769568596",
+   "title": "Janice STFU",
+   "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
    "category": "music",
    "tags": [
     "Hip-Hop/Rap"
    ],
    "summary": "#22 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
-   "publishedAt": "2026-12-03T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2026-05-15T00:00:00Z",
    "hot": 4,
    "rank": 22,
    "metrics": {
-    "artist": "Don Toliver",
+    "artist": "Drake",
     "rank": 22,
     "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/war-hero/6842594048?i=6842594075"
+    "value": "https://embed.music.apple.com/us/album/janice-stfu/6769568449?i=6769568596"
    }
   },
   {
-   "rawId": "1444319982",
-   "title": "Santa Tell Me",
-   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
+   "rawId": "6796864754",
+   "title": "BbY WOW",
+   "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
    "category": "music",
    "tags": [
-    "Holiday"
+    "Latin"
    ],
    "summary": "#23 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2013-12-13T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2026-08-05T00:00:00Z",
    "hot": 3,
    "rank": 23,
    "metrics": {
-    "artist": "Ariana Grande",
+    "artist": "KAROL G, Judeline & rusowsky",
     "rank": 23,
-    "change": -3
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982"
-   }
-  },
-  {
-   "rawId": "6842594067",
-   "title": "Party With The Boys",
-   "url": "https://music.apple.com/us/album/party-with-the-boys/6842594048?i=6842594067",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#24 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
-   "publishedAt": "2026-10-29T00:00:00Z",
-   "hot": 2,
-   "rank": 24,
-   "metrics": {
-    "artist": "Don Toliver",
-    "rank": 24,
     "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/party-with-the-boys/6842594048?i=6842594067"
+    "value": "https://embed.music.apple.com/us/album/bby-wow/6796864741?i=6796864754"
    }
   },
   {
-   "rawId": "1435551062",
-   "title": "The Christmas Song (Merry Christmas to You)",
-   "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
+   "rawId": "171434594",
+   "title": "It's the Most Wonderful Time of the Year",
+   "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
    "category": "music",
    "tags": [
     "Holiday"
    ],
-   "summary": "#25 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1955-11-15T00:00:00Z",
-   "hot": 1,
-   "rank": 25,
+   "summary": "#24 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/400x400bb.jpg",
+   "publishedAt": "1963-10-14T00:00:00Z",
+   "hot": 2,
+   "rank": 24,
    "metrics": {
-    "artist": "Nat \"King\" Cole",
-    "rank": 25,
-    "change": -6
+    "artist": "Andy Williams",
+    "rank": 24,
+    "change": -5
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062"
+    "value": "https://embed.music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
+   }
+  },
+  {
+   "rawId": "6842594076",
+   "title": "Leave This Moment (feat. Malcolm Todd)",
+   "url": "https://music.apple.com/us/album/leave-this-moment-feat-malcolm-todd/6842594048?i=6842594076",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#25 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-03T00:00:00Z",
+   "hot": 1,
+   "rank": 25,
+   "metrics": {
+    "artist": "Don Toliver",
+    "rank": 25,
+    "change": "new"
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/leave-this-moment-feat-malcolm-todd/6842594048?i=6842594076"
    }
   }
  ]
