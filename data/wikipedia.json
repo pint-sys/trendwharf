@@ -1,8 +1,44 @@
 {
- "updated": "2026-12-09T02:48:41Z",
+ "updated": "2026-12-09T17:04:49Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
+  {
+   "rawId": "primitive accumulation",
+   "title": "Primitive accumulation",
+   "url": "https://en.wikipedia.org/wiki/Primitive_accumulation",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Marxist theory of the origin of capitalism. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
+   "publishedAt": null,
+   "hot": 329428,
+   "rank": 1,
+   "metrics": {
+    "views": 329428,
+    "change": 329328
+   }
+  },
+  {
+   "rawId": "frank miller",
+   "title": "Frank Miller",
+   "url": "https://en.wikipedia.org/wiki/Frank_Miller",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American writer, artist and director (1957–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Frank_Miller_-_Lucca_Comics_%26_Games_2016.jpg/330px-Frank_Miller_-_Lucca_Comics_%26_Games_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 233380,
+   "rank": 2,
+   "metrics": {
+    "views": 233380,
+    "change": 26511
+   }
+  },
   {
    "rawId": "killing of jacky jie cai liang",
    "title": "Killing of Jacky Jie Cai Liang",
@@ -14,47 +50,29 @@
    "summary": "2026 killing in Brooklyn, New York. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/fc/Jacky_Liang.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 164728,
-   "rank": 1,
-   "metrics": {
-    "views": 164728,
-    "change": 139
-   }
-  },
-  {
-   "rawId": "eetha",
-   "title": "Eetha",
-   "url": "https://en.wikipedia.org/wiki/Eetha",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 Indian film by Laxman Utekar. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 160269,
-   "rank": 2,
-   "metrics": {
-    "views": 160269,
-    "change": -4
-   }
-  },
-  {
-   "rawId": "ramayana (2026 film)",
-   "title": "Ramayana (2026 film)",
-   "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Indian film by Nitesh Tiwari. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 146048,
+   "hot": 185803,
    "rank": 3,
    "metrics": {
-    "views": 146048,
-    "change": -6
+    "views": 185803,
+    "change": 13
+   }
+  },
+  {
+   "rawId": "alexandria ocasio-cortez",
+   "title": "Alexandria Ocasio-Cortez",
+   "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American politician and activist (born 1989). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alexandria_Ocasio-Cortez_Official_Portrait.jpg/330px-Alexandria_Ocasio-Cortez_Official_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 182299,
+   "rank": 4,
+   "metrics": {
+    "views": 182299,
+    "change": 451
    }
   },
   {
@@ -68,11 +86,47 @@
    "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 144175,
-   "rank": 4,
+   "hot": 146353,
+   "rank": 5,
    "metrics": {
-    "views": 144175,
-    "change": 4
+    "views": 146353,
+    "change": 2
+   }
+  },
+  {
+   "rawId": "ramayana (2026 film)",
+   "title": "Ramayana (2026 film)",
+   "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Indian film by Nitesh Tiwari. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 125585,
+   "rank": 6,
+   "metrics": {
+    "views": 125585,
+    "change": -14
+   }
+  },
+  {
+   "rawId": "eetha",
+   "title": "Eetha",
+   "url": "https://en.wikipedia.org/wiki/Eetha",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "2026 Indian film by Laxman Utekar. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 119595,
+   "rank": 7,
+   "metrics": {
+    "views": 119595,
+    "change": -25
    }
   },
   {
@@ -86,119 +140,11 @@
    "summary": "2026 Indian film by Apoorva Lakhia. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/f0/Maatrubhumi_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 141419,
-   "rank": 5,
-   "metrics": {
-    "views": 141419,
-    "change": -19
-   }
-  },
-  {
-   "rawId": "nidal hasan",
-   "title": "Nidal Hasan",
-   "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American mass murderer and Army officer (1970–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nidal_Hasan%2C_2007.jpg/330px-Nidal_Hasan%2C_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 136427,
-   "rank": 6,
-   "metrics": {
-    "views": 136427,
-    "change": -70
-   }
-  },
-  {
-   "rawId": "tommy devito (american football)",
-   "title": "Tommy DeVito (American football)",
-   "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American football player (born 1998). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tommy_DeVito_Jun_2024.png/330px-Tommy_DeVito_Jun_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 134079,
-   "rank": 7,
-   "metrics": {
-    "views": 134079,
-    "change": 115
-   }
-  },
-  {
-   "rawId": "kevin godley",
-   "title": "Kevin Godley",
-   "url": "https://en.wikipedia.org/wiki/Kevin_Godley",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "English singer, songwriter and musician (1945–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kevin_Godley_%285%C3%976_cropped%29.jpg/330px-Kevin_Godley_%285%C3%976_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 118389,
+   "hot": 117620,
    "rank": 8,
    "metrics": {
-    "views": 118389,
-    "change": 125
-   }
-  },
-  {
-   "rawId": "list of highest-grossing indian films",
-   "title": "List of highest-grossing Indian films",
-   "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": null,
-   "publishedAt": null,
-   "hot": 101499,
-   "rank": 9,
-   "metrics": {
-    "views": 101499,
-    "change": -2
-   }
-  },
-  {
-   "rawId": "gadi eisenkot",
-   "title": "Gadi Eisenkot",
-   "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Israeli general and politician (born 1960). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/330px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 86775,
-   "rank": 10,
-   "metrics": {
-    "views": 86775,
-    "change": 64
-   }
-  },
-  {
-   "rawId": "michael caine",
-   "title": "Michael Caine",
-   "url": "https://en.wikipedia.org/wiki/Michael_Caine",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "English actor (1933–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Michael_Caine_1967_further_crop.tif/lossless-page1-330px-Michael_Caine_1967_further_crop.tif.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 85481,
-   "rank": 11,
-   "metrics": {
-    "views": 85481,
-    "change": -21
+    "views": 117620,
+    "change": -17
    }
   },
   {
@@ -212,65 +158,11 @@
    "summary": "Upcoming Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 85396,
-   "rank": 12,
+   "hot": 105352,
+   "rank": 9,
    "metrics": {
-    "views": 85396,
-    "change": 11
-   }
-  },
-  {
-   "rawId": "marlyne barrett",
-   "title": "Marlyne Barrett",
-   "url": "https://en.wikipedia.org/wiki/Marlyne_Barrett",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American actress (1978–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/eb/Marlyne_Barrett.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 85371,
-   "rank": 13,
-   "metrics": {
-    "views": 85371,
-    "change": -70
-   }
-  },
-  {
-   "rawId": "missionary position",
-   "title": "Missionary position",
-   "url": "https://en.wikipedia.org/wiki/Missionary_position",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Sex position. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Wiki-missionary.png/330px-Wiki-missionary.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 81041,
-   "rank": 14,
-   "metrics": {
-    "views": 81041,
-    "change": 1610
-   }
-  },
-  {
-   "rawId": "jontay porter",
-   "title": "Jontay Porter",
-   "url": "https://en.wikipedia.org/wiki/Jontay_Porter",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American basketball player (born 1999). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": null,
-   "publishedAt": null,
-   "hot": 79260,
-   "rank": 15,
-   "metrics": {
-    "views": 79260,
-    "change": 829
+    "views": 105352,
+    "change": 23
    }
   },
   {
@@ -284,11 +176,65 @@
    "summary": "American businessman (born 1964). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg/330px-260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 78734,
-   "rank": 16,
+   "hot": 86166,
+   "rank": 10,
    "metrics": {
-    "views": 78734,
-    "change": 176
+    "views": 86166,
+    "change": 9
+   }
+  },
+  {
+   "rawId": "list of highest-grossing indian films",
+   "title": "List of highest-grossing Indian films",
+   "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
+   "publishedAt": null,
+   "hot": 84757,
+   "rank": 11,
+   "metrics": {
+    "views": 84757,
+    "change": -16
+   }
+  },
+  {
+   "rawId": "presley gerber",
+   "title": "Presley Gerber",
+   "url": "https://en.wikipedia.org/wiki/Presley_Gerber",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American model (1999–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/b7/Presley_Walker_Gerber.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 83732,
+   "rank": 12,
+   "metrics": {
+    "views": 83732,
+    "change": 241
+   }
+  },
+  {
+   "rawId": "ulrich siegmund",
+   "title": "Ulrich Siegmund",
+   "url": "https://en.wikipedia.org/wiki/Ulrich_Siegmund",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "German politician (born 1990). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/%282026%29_AfD_Ulrich_Siegmund_160856370_cropped.jpg/330px-%282026%29_AfD_Ulrich_Siegmund_160856370_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 74056,
+   "rank": 13,
+   "metrics": {
+    "views": 74056,
+    "change": 4775
    }
   },
   {
@@ -302,11 +248,83 @@
    "summary": "Internet top-level domain. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/.xyz_logo.svg/330px-.xyz_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 78162,
+   "hot": 70221,
+   "rank": 14,
+   "metrics": {
+    "views": 70221,
+    "change": -10
+   }
+  },
+  {
+   "rawId": "michael caine",
+   "title": "Michael Caine",
+   "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "English actor (1933–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Michael_Caine_1967_further_crop.tif/lossless-page1-330px-Michael_Caine_1967_further_crop.tif.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 69508,
+   "rank": 15,
+   "metrics": {
+    "views": 69508,
+    "change": -19
+   }
+  },
+  {
+   "rawId": "ansel adams",
+   "title": "Ansel Adams",
+   "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American photographer and environmentalist (1902–1984). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ansel_Adams_and_camera.jpg/330px-Ansel_Adams_and_camera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 68964,
+   "rank": 16,
+   "metrics": {
+    "views": 68964,
+    "change": -2
+   }
+  },
+  {
+   "rawId": "jun maeda",
+   "title": "Jun Maeda",
+   "url": "https://en.wikipedia.org/wiki/Jun_Maeda",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Japanese screenwriter, lyricist and composer (1975–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/db/Jun_Maeda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 67962,
    "rank": 17,
    "metrics": {
-    "views": 78162,
-    "change": -1
+    "views": 67962,
+    "change": 34398
+   }
+  },
+  {
+   "rawId": "ruby franke",
+   "title": "Ruby Franke",
+   "url": "https://en.wikipedia.org/wiki/Ruby_Franke",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American vlogger and convicted child abuser (born 1982). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
+   "publishedAt": null,
+   "hot": 67611,
+   "rank": 18,
+   "metrics": {
+    "views": 67611,
+    "change": 347
    }
   },
   {
@@ -320,47 +338,29 @@
    "summary": "American businesswoman and fraudster (born 1984). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Elizabeth_Holmes_2014_%28cropped_2%29.jpg/330px-Elizabeth_Holmes_2014_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 75137,
-   "rank": 18,
-   "metrics": {
-    "views": 75137,
-    "change": -26
-   }
-  },
-  {
-   "rawId": "scene (2026 film)",
-   "title": "Scene (2026 film)",
-   "url": "https://en.wikipedia.org/wiki/Scene_(2026_film)",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Indian film by Jithu Madhavan. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/3b/Scene_%282026_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 74799,
+   "hot": 60839,
    "rank": 19,
    "metrics": {
-    "views": 74799,
-    "change": -31
+    "views": 60839,
+    "change": -19
    }
   },
   {
-   "rawId": "leigh francis",
-   "title": "Leigh Francis",
-   "url": "https://en.wikipedia.org/wiki/Leigh_Francis",
+   "rawId": "you can see everything",
+   "title": "You Can See Everything",
+   "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "English actor and comedian (born 1973). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Leigh_Francis_at_Avatar_fire_and_ash_premiere_London_2025.jpg/330px-Leigh_Francis_at_Avatar_fire_and_ash_premiere_London_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "2026 documentary film. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/9d/You_Can_See_Everything_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 74094,
+   "hot": 55182,
    "rank": 20,
    "metrics": {
-    "views": 74094,
-    "change": 134
+    "views": 55182,
+    "change": -21
    }
   }
  ]

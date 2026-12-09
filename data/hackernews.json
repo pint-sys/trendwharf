@@ -1,7 +1,154 @@
 {
- "updated": "2026-12-09T02:48:41Z",
+ "updated": "2026-12-09T17:04:49Z",
  "source": "hackernews",
  "items": [
+  {
+   "rawId": "50823377",
+   "title": "Theta. The first foundation model of neural networks",
+   "url": "https://weightspacelabs.ai/theta/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "weightspacelabs.ai"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-09T14:59:58Z",
+   "hot": 85.1,
+   "rank": 1,
+   "metrics": {
+    "points": 177,
+    "comments": 84,
+    "discussion": "https://news.ycombinator.com/item?id=50823377"
+   }
+  },
+  {
+   "rawId": "50822944",
+   "title": "Why are we taking AI executives seriously?",
+   "url": "https://news.ycombinator.com/item?id=50822944",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-09T14:23:33Z",
+   "hot": 157.0,
+   "rank": 2,
+   "metrics": {
+    "points": 422,
+    "comments": 328,
+    "discussion": "https://news.ycombinator.com/item?id=50822944"
+   }
+  },
+  {
+   "rawId": "50818064",
+   "title": "Anneal – Formal verification for Rust programs in Lean 4",
+   "url": "https://github.com/google/anneal",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-09T03:30:24Z",
+   "hot": 46.0,
+   "rank": 3,
+   "metrics": {
+    "points": 625,
+    "comments": 187,
+    "discussion": "https://news.ycombinator.com/item?id=50818064"
+   }
+  },
+  {
+   "rawId": "50774622",
+   "title": "Understanding the VP ≠ VNP Proof",
+   "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "daniellowengrub.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-05T15:42:57Z",
+   "hot": 0.4,
+   "rank": 4,
+   "metrics": {
+    "points": 36,
+    "comments": 7,
+    "discussion": "https://news.ycombinator.com/item?id=50774622"
+   }
+  },
+  {
+   "rawId": "50818663",
+   "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+   "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "kodak.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-09T05:08:06Z",
+   "hot": 31.0,
+   "rank": 5,
+   "metrics": {
+    "points": 370,
+    "comments": 167,
+    "discussion": "https://news.ycombinator.com/item?id=50818663"
+   }
+  },
+  {
+   "rawId": "50823972",
+   "title": "Hetzner threatened to lock out BetterStack",
+   "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "betterstack.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-09T15:41:11Z",
+   "hot": 75.3,
+   "rank": 6,
+   "metrics": {
+    "points": 105,
+    "comments": 56,
+    "discussion": "https://news.ycombinator.com/item?id=50823972"
+   }
+  },
+  {
+   "rawId": "50824941",
+   "title": "AI's water use is colossal – scientists are now revealing just how big",
+   "url": "https://www.nature.com/articles/d41586-026-04017-8",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "nature.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-09T16:43:20Z",
+   "hot": 30.0,
+   "rank": 7,
+   "metrics": {
+    "points": 30,
+    "comments": 15,
+    "discussion": "https://news.ycombinator.com/item?id=50824941"
+   }
+  },
   {
    "rawId": "50810966",
    "title": "Nano Banana 3",
@@ -15,33 +162,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-08T17:03:55Z",
-   "hot": 89.9,
-   "rank": 1,
+   "hot": 51.3,
+   "rank": 8,
    "metrics": {
-    "points": 876,
-    "comments": 433,
+    "points": 1232,
+    "comments": 566,
     "discussion": "https://news.ycombinator.com/item?id=50810966"
    }
   },
   {
-   "rawId": "50813672",
-   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "rawId": "50780575",
+   "title": "The 10 Levels of Shader Math",
+   "url": "https://fragcoord.xyz/t/tf1bv2g5",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "web.eecs.umich.edu"
+    "fragcoord.xyz"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-08T19:57:30Z",
-   "hot": 32.5,
-   "rank": 2,
+   "publishedAt": "2026-12-06T03:20:29Z",
+   "hot": 3.0,
+   "rank": 9,
    "metrics": {
-    "points": 223,
-    "comments": 77,
-    "discussion": "https://news.ycombinator.com/item?id=50813672"
+    "points": 256,
+    "comments": 59,
+    "discussion": "https://news.ycombinator.com/item?id=50780575"
+   }
+  },
+  {
+   "rawId": "50814786",
+   "title": "How the Telephone Changed the World",
+   "url": "https://newrepublic.com/article/218036/telephone-changed-world",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "newrepublic.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-08T21:23:13Z",
+   "hot": 0.7,
+   "rank": 10,
+   "metrics": {
+    "points": 14,
+    "comments": 2,
+    "discussion": "https://news.ycombinator.com/item?id=50814786"
    }
   },
   {
@@ -57,33 +225,180 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-08T14:48:53Z",
-   "hot": 57.7,
-   "rank": 3,
+   "hot": 38.4,
+   "rank": 11,
    "metrics": {
-    "points": 692,
-    "comments": 494,
+    "points": 1009,
+    "comments": 649,
     "discussion": "https://news.ycombinator.com/item?id=50809071"
    }
   },
   {
-   "rawId": "50813095",
-   "title": "Vega",
-   "url": "https://www.nianticspatial.com/blog/vega",
+   "rawId": "50783705",
+   "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
+   "url": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "nianticspatial.com"
+    "cia.gov"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-08T19:19:10Z",
-   "hot": 40.4,
-   "rank": 4,
+   "publishedAt": "2026-12-06T13:36:30Z",
+   "hot": 0.8,
+   "rank": 12,
    "metrics": {
-    "points": 303,
-    "comments": 80,
-    "discussion": "https://news.ycombinator.com/item?id=50813095"
+    "points": 58,
+    "comments": 16,
+    "discussion": "https://news.ycombinator.com/item?id=50783705"
+   }
+  },
+  {
+   "rawId": "50813672",
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "web.eecs.umich.edu"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-08T19:57:30Z",
+   "hot": 21.3,
+   "rank": 13,
+   "metrics": {
+    "points": 449,
+    "comments": 183,
+    "discussion": "https://news.ycombinator.com/item?id=50813672"
+   }
+  },
+  {
+   "rawId": "50819142",
+   "title": "The Intel 8087 chip: logarithm algorithms",
+   "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "righto.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-09T06:28:47Z",
+   "hot": 13.4,
+   "rank": 14,
+   "metrics": {
+    "points": 142,
+    "comments": 29,
+    "discussion": "https://news.ycombinator.com/item?id=50819142"
+   }
+  },
+  {
+   "rawId": "50771154",
+   "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+   "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+   "videoUrl": "https://twitter.com/paulmillr/status/2129049156719427881",
+   "category": "news",
+   "tags": [
+    "tech",
+    "twitter.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-05T07:26:42Z",
+   "hot": 2.0,
+   "rank": 15,
+   "metrics": {
+    "points": 214,
+    "comments": 61,
+    "discussion": "https://news.ycombinator.com/item?id=50771154"
+   }
+  },
+  {
+   "rawId": "50822639",
+   "title": "SwiftCrossUI",
+   "url": "https://swiftcrossui.dev",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "swiftcrossui.dev"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-09T13:57:57Z",
+   "hot": 3.5,
+   "rank": 16,
+   "metrics": {
+    "points": 11,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50822639"
+   }
+  },
+  {
+   "rawId": "50814216",
+   "title": "The Unruh effect, without the acceleration",
+   "url": "https://physics.aps.org/articles/pdf/10.1103/Physics.19.160",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "physics.aps.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-08T20:36:42Z",
+   "hot": 1.6,
+   "rank": 17,
+   "metrics": {
+    "points": 33,
+    "comments": 7,
+    "discussion": "https://news.ycombinator.com/item?id=50814216"
+   }
+  },
+  {
+   "rawId": "50818230",
+   "title": "Building a networking switch ASIC chip",
+   "url": "https://essenceia.github.io/projects/expresso/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "essenceia.github.io"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-09T03:59:54Z",
+   "hot": 13.4,
+   "rank": 18,
+   "metrics": {
+    "points": 175,
+    "comments": 20,
+    "discussion": "https://news.ycombinator.com/item?id=50818230"
+   }
+  },
+  {
+   "rawId": "50812260",
+   "title": "I am curious about the anti-AI motivations",
+   "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "videoUrl": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "category": "news",
+   "tags": [
+    "tech",
+    "twitter.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-08T18:25:27Z",
+   "hot": 16.7,
+   "rank": 19,
+   "metrics": {
+    "points": 379,
+    "comments": 953,
+    "discussion": "https://news.ycombinator.com/item?id=50812260"
    }
   },
   {
@@ -99,327 +414,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-08T17:00:16Z",
-   "hot": 34.0,
-   "rank": 5,
-   "metrics": {
-    "points": 333,
-    "comments": 120,
-    "discussion": "https://news.ycombinator.com/item?id=50810899"
-   }
-  },
-  {
-   "rawId": "50816784",
-   "title": "GameStop exits its entire Bitcoin position at below purchase price",
-   "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "coindesk.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-09T00:32:14Z",
-   "hot": 58.9,
-   "rank": 6,
-   "metrics": {
-    "points": 134,
-    "comments": 70,
-    "discussion": "https://news.ycombinator.com/item?id=50816784"
-   }
-  },
-  {
-   "rawId": "50773150",
-   "title": "Why did big pharmaceutical companies abandon antibiotics?",
-   "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "construction-physics.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-05T13:10:58Z",
-   "hot": 1.1,
-   "rank": 7,
-   "metrics": {
-    "points": 96,
-    "comments": 74,
-    "discussion": "https://news.ycombinator.com/item?id=50773150"
-   }
-  },
-  {
-   "rawId": "50804628",
-   "title": "The New Autodidacts",
-   "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "yalereview.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-08T05:33:10Z",
-   "hot": 5.6,
-   "rank": 8,
-   "metrics": {
-    "points": 118,
-    "comments": 56,
-    "discussion": "https://news.ycombinator.com/item?id=50804628"
-   }
-  },
-  {
-   "rawId": "50810573",
-   "title": "Life has seven secrets but I can only remember one at a time",
-   "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "experimental-history.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-08T16:36:12Z",
-   "hot": 20.5,
-   "rank": 9,
-   "metrics": {
-    "points": 209,
-    "comments": 79,
-    "discussion": "https://news.ycombinator.com/item?id=50810573"
-   }
-  },
-  {
-   "rawId": "50806994",
-   "title": "Local LLM development is here?",
-   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "blog.klabbet.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-08T11:43:29Z",
-   "hot": 17.5,
-   "rank": 10,
-   "metrics": {
-    "points": 264,
-    "comments": 286,
-    "discussion": "https://news.ycombinator.com/item?id=50806994"
-   }
-  },
-  {
-   "rawId": "50814491",
-   "title": "After the Lead Detonation in Iowa",
-   "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "science.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-08T20:58:32Z",
-   "hot": 50.9,
-   "rank": 11,
-   "metrics": {
-    "points": 297,
-    "comments": 195,
-    "discussion": "https://news.ycombinator.com/item?id=50814491"
-   }
-  },
-  {
-   "rawId": "50808749",
-   "title": "Ask HN: I'm burned out",
-   "url": "https://news.ycombinator.com/item?id=50808749",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-08T14:25:02Z",
-   "hot": 54.0,
-   "rank": 12,
-   "metrics": {
-    "points": 669,
-    "comments": 372,
-    "discussion": "https://news.ycombinator.com/item?id=50808749"
-   }
-  },
-  {
-   "rawId": "50814250",
-   "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-   "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "developers.cloudflare.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-08T20:39:37Z",
-   "hot": 14.0,
-   "rank": 13,
-   "metrics": {
-    "points": 86,
-    "comments": 30,
-    "discussion": "https://news.ycombinator.com/item?id=50814250"
-   }
-  },
-  {
-   "rawId": "50780499",
-   "title": "The Impossible Dance: Proving Saari's four-body conjecture after 56 years",
-   "url": "https://saariproject.web.illinois.edu/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "saariproject.web.illinois.edu"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-06T03:08:48Z",
-   "hot": 0.1,
-   "rank": 14,
-   "metrics": {
-    "points": 5,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=50780499"
-   }
-  },
-  {
-   "rawId": "50800730",
-   "title": "The War Thunder Forum Closure",
-   "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "forum.warthunder.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-07T21:11:10Z",
-   "hot": 4.7,
-   "rank": 15,
-   "metrics": {
-    "points": 138,
-    "comments": 236,
-    "discussion": "https://news.ycombinator.com/item?id=50800730"
-   }
-  },
-  {
-   "rawId": "50811208",
-   "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "claude.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-08T17:19:39Z",
-   "hot": 13.1,
-   "rank": 16,
-   "metrics": {
-    "points": 124,
-    "comments": 70,
-    "discussion": "https://news.ycombinator.com/item?id=50811208"
-   }
-  },
-  {
-   "rawId": "50807594",
-   "title": "Security Update Regarding HashiCorp CI Systems",
-   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "discuss.hashicorp.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-08T12:57:15Z",
-   "hot": 54.5,
-   "rank": 17,
-   "metrics": {
-    "points": 755,
-    "comments": 328,
-    "discussion": "https://news.ycombinator.com/item?id=50807594"
-   }
-  },
-  {
-   "rawId": "50810882",
-   "title": "The EU is sneaking Chat Control through the backdoor",
-   "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "thomasfazi.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-08T16:59:41Z",
-   "hot": 69.5,
-   "rank": 18,
-   "metrics": {
-    "points": 682,
-    "comments": 280,
-    "discussion": "https://news.ycombinator.com/item?id=50810882"
-   }
-  },
-  {
-   "rawId": "50745221",
-   "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
-   "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "kyle.cascade.family"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-03T13:21:09Z",
-   "hot": 0.8,
-   "rank": 19,
-   "metrics": {
-    "points": 110,
-    "comments": 20,
-    "discussion": "https://news.ycombinator.com/item?id=50745221"
-   }
-  },
-  {
-   "rawId": "50811152",
-   "title": "Frank Miller has died",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "hollywoodreporter.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-08T17:15:28Z",
-   "hot": 27.6,
+   "hot": 23.5,
    "rank": 20,
    "metrics": {
-    "points": 264,
-    "comments": 108,
-    "discussion": "https://news.ycombinator.com/item?id=50811152"
+    "points": 566,
+    "comments": 191,
+    "discussion": "https://news.ycombinator.com/item?id=50810899"
    }
   }
  ]
