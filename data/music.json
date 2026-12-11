@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:00:48Z",
+ "updated": "2026-12-11T00:26:22Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -66,7 +66,7 @@
    "metrics": {
     "artist": "Bobby Helms",
     "rank": 3,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -89,7 +89,7 @@
    "metrics": {
     "artist": "Kelly Clarkson",
     "rank": 4,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -112,7 +112,7 @@
    "metrics": {
     "artist": "Don Toliver",
     "rank": 5,
-    "change": -2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -135,34 +135,11 @@
    "metrics": {
     "artist": "Don Toliver",
     "rank": 6,
-    "change": -2
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/centerstage/6842594048?i=6842594051"
-   }
-  },
-  {
-   "rawId": "6842594054",
-   "title": "$100,000,000",
-   "url": "https://music.apple.com/us/album/%24100-000-000/6842594048?i=6842594054",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#7 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
-   "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 19,
-   "rank": 7,
-   "metrics": {
-    "artist": "Don Toliver",
-    "rank": 7,
     "change": 0
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/%24100-000-000/6842594048?i=6842594054"
+    "value": "https://embed.music.apple.com/us/album/centerstage/6842594048?i=6842594051"
    }
   },
   {
@@ -173,19 +150,42 @@
    "tags": [
     "Country"
    ],
-   "summary": "#8 on Apple Music's most-played songs (US).",
+   "summary": "#7 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/400x400bb.jpg",
    "publishedAt": "2025-10-17T00:00:00Z",
-   "hot": 18,
-   "rank": 8,
+   "hot": 19,
+   "rank": 7,
    "metrics": {
     "artist": "Ella Langley",
-    "rank": 8,
+    "rank": 7,
     "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
+   }
+  },
+  {
+   "rawId": "6842594054",
+   "title": "$100,000,000",
+   "url": "https://music.apple.com/us/album/%24100-000-000/6842594048?i=6842594054",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#8 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-03T00:00:00Z",
+   "hot": 18,
+   "rank": 8,
+   "metrics": {
+    "artist": "Don Toliver",
+    "rank": 8,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/%24100-000-000/6842594048?i=6842594054"
    }
   },
   {
@@ -205,7 +205,7 @@
    "metrics": {
     "artist": "The Ronettes",
     "rank": 9,
-    "change": 7
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -229,34 +229,11 @@
    "metrics": {
     "artist": "Brenda Lee",
     "rank": 10,
-    "change": 7
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015"
-   }
-  },
-  {
-   "rawId": "6842594063",
-   "title": "DONCHELLA",
-   "url": "https://music.apple.com/us/album/donchella/6842594048?i=6842594063",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#11 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
-   "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 15,
-   "rank": 11,
-   "metrics": {
-    "artist": "Don Toliver",
-    "rank": 11,
-    "change": -3
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/donchella/6842594048?i=6842594063"
    }
   },
   {
@@ -267,9 +244,32 @@
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#12 on Apple Music's most-played songs (US).",
+   "summary": "#11 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
    "publishedAt": "2026-10-29T00:00:00Z",
+   "hot": 15,
+   "rank": 11,
+   "metrics": {
+    "artist": "Don Toliver",
+    "rank": 11,
+    "change": 1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/party-with-the-boys/6842594048?i=6842594067"
+   }
+  },
+  {
+   "rawId": "6842594063",
+   "title": "DONCHELLA",
+   "url": "https://music.apple.com/us/album/donchella/6842594048?i=6842594063",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#12 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-03T00:00:00Z",
    "hot": 14,
    "rank": 12,
    "metrics": {
@@ -279,7 +279,7 @@
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/party-with-the-boys/6842594048?i=6842594067"
+    "value": "https://embed.music.apple.com/us/album/donchella/6842594048?i=6842594063"
    }
   },
   {
@@ -298,7 +298,7 @@
    "metrics": {
     "artist": "Don Toliver",
     "rank": 13,
-    "change": -3
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -321,7 +321,7 @@
    "metrics": {
     "artist": "Don Toliver",
     "rank": 14,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -344,34 +344,11 @@
    "metrics": {
     "artist": "Don Toliver",
     "rank": 15,
-    "change": -3
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/new-life-feat-ye/6842594048?i=6842594056"
-   }
-  },
-  {
-   "rawId": "6842594062",
-   "title": "Are You In Love?",
-   "url": "https://music.apple.com/us/album/are-you-in-love/6842594048?i=6842594062",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#16 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
-   "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 10,
-   "rank": 16,
-   "metrics": {
-    "artist": "Don Toliver",
-    "rank": 16,
-    "change": -2
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/are-you-in-love/6842594048?i=6842594062"
    }
   },
   {
@@ -383,19 +360,42 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#17 on Apple Music's most-played songs (US).",
+   "summary": "#16 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/400x400bb.jpg",
    "publishedAt": "1984-12-01T00:00:00Z",
-   "hot": 9,
-   "rank": 17,
+   "hot": 10,
+   "rank": 16,
    "metrics": {
     "artist": "Wham!",
-    "rank": 17,
-    "change": 4
+    "rank": 16,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
+   }
+  },
+  {
+   "rawId": "6842594062",
+   "title": "Are You In Love?",
+   "url": "https://music.apple.com/us/album/are-you-in-love/6842594048?i=6842594062",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#17 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-03T00:00:00Z",
+   "hot": 9,
+   "rank": 17,
+   "metrics": {
+    "artist": "Don Toliver",
+    "rank": 17,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/are-you-in-love/6842594048?i=6842594062"
    }
   },
   {
@@ -414,57 +414,11 @@
    "metrics": {
     "artist": "Gene Autry",
     "rank": 18,
-    "change": "new"
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291"
-   }
-  },
-  {
-   "rawId": "1440830243",
-   "title": "Let It Snow! Let It Snow! Let It Snow!",
-   "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#19 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1959-11-16T00:00:00Z",
-   "hot": 7,
-   "rank": 19,
-   "metrics": {
-    "artist": "Dean Martin",
-    "rank": 19,
-    "change": "new"
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243"
-   }
-  },
-  {
-   "rawId": "6842594072",
-   "title": "SURREAL (feat. SAILORR)",
-   "url": "https://music.apple.com/us/album/surreal-feat-sailorr/6842594048?i=6842594072",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#20 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
-   "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 6,
-   "rank": 20,
-   "metrics": {
-    "artist": "Don Toliver",
-    "rank": 20,
-    "change": -5
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/surreal-feat-sailorr/6842594048?i=6842594072"
    }
   },
   {
@@ -475,19 +429,65 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#21 on Apple Music's most-played songs (US).",
+   "summary": "#19 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/400x400bb.jpg",
    "publishedAt": "1963-10-14T00:00:00Z",
-   "hot": 5,
-   "rank": 21,
+   "hot": 7,
+   "rank": 19,
    "metrics": {
     "artist": "Andy Williams",
-    "rank": 21,
-    "change": "new"
+    "rank": 19,
+    "change": 2
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
+   }
+  },
+  {
+   "rawId": "1440830243",
+   "title": "Let It Snow! Let It Snow! Let It Snow!",
+   "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#20 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1959-11-16T00:00:00Z",
+   "hot": 6,
+   "rank": 20,
+   "metrics": {
+    "artist": "Dean Martin",
+    "rank": 20,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243"
+   }
+  },
+  {
+   "rawId": "6812477290",
+   "title": "Last Thing You Need",
+   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+   "category": "music",
+   "tags": [
+    "Country"
+   ],
+   "summary": "#21 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/400x400bb.jpg",
+   "publishedAt": "2026-09-17T00:00:00Z",
+   "hot": 5,
+   "rank": 21,
+   "metrics": {
+    "artist": "Morgan Wallen",
+    "rank": 21,
+    "change": 4
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290"
    }
   },
   {
@@ -506,7 +506,7 @@
    "metrics": {
     "artist": "Ariana Grande",
     "rank": 22,
-    "change": 3
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -529,7 +529,7 @@
    "metrics": {
     "artist": "Drake",
     "rank": 23,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -552,7 +552,7 @@
    "metrics": {
     "artist": "Nat \"King\" Cole",
     "rank": 24,
-    "change": "new"
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -560,26 +560,26 @@
    }
   },
   {
-   "rawId": "6812477290",
-   "title": "Last Thing You Need",
-   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+   "rawId": "6842594072",
+   "title": "SURREAL (feat. SAILORR)",
+   "url": "https://music.apple.com/us/album/surreal-feat-sailorr/6842594048?i=6842594072",
    "category": "music",
    "tags": [
-    "Country"
+    "Hip-Hop/Rap"
    ],
    "summary": "#25 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/400x400bb.jpg",
-   "publishedAt": "2026-09-17T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-03T00:00:00Z",
    "hot": 1,
    "rank": 25,
    "metrics": {
-    "artist": "Morgan Wallen",
+    "artist": "Don Toliver",
     "rank": 25,
-    "change": -1
+    "change": -5
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290"
+    "value": "https://embed.music.apple.com/us/album/surreal-feat-sailorr/6842594048?i=6842594072"
    }
   }
  ]
