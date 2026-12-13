@@ -1,7 +1,196 @@
 {
- "updated": "2026-12-13T01:21:48Z",
+ "updated": "2026-12-13T14:46:23Z",
  "source": "hackernews",
  "items": [
+  {
+   "rawId": "50875702",
+   "title": "Apple's password reset is offline with error 503",
+   "url": "https://iforgot.apple.com/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "iforgot.apple.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-13T12:37:27Z",
+   "hot": 31.6,
+   "rank": 1,
+   "metrics": {
+    "points": 68,
+    "comments": 22,
+    "discussion": "https://news.ycombinator.com/item?id=50875702"
+   }
+  },
+  {
+   "rawId": "50876802",
+   "title": "First Steps on a New Server",
+   "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "david.alvarezrosa.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-13T14:28:14Z",
+   "hot": 18.0,
+   "rank": 2,
+   "metrics": {
+    "points": 18,
+    "comments": 5,
+    "discussion": "https://news.ycombinator.com/item?id=50876802"
+   }
+  },
+  {
+   "rawId": "50875205",
+   "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+   "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "kaust.edu.sa"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-13T11:30:43Z",
+   "hot": 20.9,
+   "rank": 3,
+   "metrics": {
+    "points": 68,
+    "comments": 38,
+    "discussion": "https://news.ycombinator.com/item?id=50875205"
+   }
+  },
+  {
+   "rawId": "50875995",
+   "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+   "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "arstechnica.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-13T13:10:05Z",
+   "hot": 156.4,
+   "rank": 4,
+   "metrics": {
+    "points": 251,
+    "comments": 175,
+    "discussion": "https://news.ycombinator.com/item?id=50875995"
+   }
+  },
+  {
+   "rawId": "50872798",
+   "title": "Ask HN: What are you optimistic about?",
+   "url": "https://news.ycombinator.com/item?id=50872798",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-13T04:16:47Z",
+   "hot": 30.4,
+   "rank": 5,
+   "metrics": {
+    "points": 319,
+    "comments": 652,
+    "discussion": "https://news.ycombinator.com/item?id=50872798"
+   }
+  },
+  {
+   "rawId": "50874752",
+   "title": "Disappearing White Christmas",
+   "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "adriankrebs.ch"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-13T10:33:27Z",
+   "hot": 35.6,
+   "rank": 6,
+   "metrics": {
+    "points": 150,
+    "comments": 80,
+    "discussion": "https://news.ycombinator.com/item?id=50874752"
+   }
+  },
+  {
+   "rawId": "50876644",
+   "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+   "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "quesma.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-13T14:14:38Z",
+   "hot": 11.0,
+   "rank": 7,
+   "metrics": {
+    "points": 11,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=50876644"
+   }
+  },
+  {
+   "rawId": "50809004",
+   "title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
+   "url": "https://garo-lang.interjectedfuture.com/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "garo-lang.interjectedfuture.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-08T14:44:02Z",
+   "hot": 0.2,
+   "rank": 8,
+   "metrics": {
+    "points": 19,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=50809004"
+   }
+  },
+  {
+   "rawId": "50873078",
+   "title": "Memory safe C and C++, checked at compile time",
+   "url": "https://safe-c-project.github.io/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "safe-c-project.github.io"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-13T05:21:47Z",
+   "hot": 26.2,
+   "rank": 9,
+   "metrics": {
+    "points": 247,
+    "comments": 136,
+    "discussion": "https://news.ycombinator.com/item?id=50873078"
+   }
+  },
   {
    "rawId": "50870018",
    "title": "I found re-used images in Alzheimer's papers",
@@ -15,17 +204,17 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-12T21:44:48Z",
-   "hot": 74.7,
-   "rank": 1,
+   "hot": 35.4,
+   "rank": 10,
    "metrics": {
-    "points": 270,
-    "comments": 122,
+    "points": 603,
+    "comments": 273,
     "discussion": "https://news.ycombinator.com/item?id=50870018"
    }
   },
   {
    "rawId": "50870672",
-   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+   "title": "The extended Riemann hypothesis",
    "url": "https://math.mit.edu/~drew/erh/",
    "videoUrl": null,
    "category": "news",
@@ -36,12 +225,96 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-12T22:48:46Z",
-   "hot": 47.4,
-   "rank": 2,
+   "hot": 26.0,
+   "rank": 11,
    "metrics": {
-    "points": 121,
-    "comments": 76,
+    "points": 415,
+    "comments": 226,
     "discussion": "https://news.ycombinator.com/item?id=50870672"
+   }
+  },
+  {
+   "rawId": "50814615",
+   "title": "A patching playbook built from 500 merged fixes",
+   "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "blog.trailofbits.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-08T21:08:35Z",
+   "hot": 0.3,
+   "rank": 12,
+   "metrics": {
+    "points": 39,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=50814615"
+   }
+  },
+  {
+   "rawId": "50859485",
+   "title": "Periodic Table of Endangered Elements",
+   "url": "https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "acs.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-11T21:26:20Z",
+   "hot": 0.4,
+   "rank": 13,
+   "metrics": {
+    "points": 18,
+    "comments": 10,
+    "discussion": "https://news.ycombinator.com/item?id=50859485"
+   }
+  },
+  {
+   "rawId": "50805616",
+   "title": "The CertiRocq Verified Compiler",
+   "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "zoep.github.io"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-08T08:16:49Z",
+   "hot": 0.3,
+   "rank": 14,
+   "metrics": {
+    "points": 42,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=50805616"
+   }
+  },
+  {
+   "rawId": "50876124",
+   "title": "Ask HN: Best Podcasts of 2026?",
+   "url": "https://news.ycombinator.com/item?id=50876124",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-13T13:22:22Z",
+   "hot": 12.9,
+   "rank": 15,
+   "metrics": {
+    "points": 18,
+    "comments": 30,
+    "discussion": "https://news.ycombinator.com/item?id=50876124"
    }
   },
   {
@@ -57,39 +330,18 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-12T18:11:14Z",
-   "hot": 66.1,
-   "rank": 3,
+   "hot": 28.4,
+   "rank": 16,
    "metrics": {
-    "points": 474,
-    "comments": 460,
+    "points": 584,
+    "comments": 544,
     "discussion": "https://news.ycombinator.com/item?id=50867875"
    }
   },
   {
-   "rawId": "50869674",
-   "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-   "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "tunbury.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-12T21:13:04Z",
-   "hot": 19.3,
-   "rank": 4,
-   "metrics": {
-    "points": 80,
-    "comments": 5,
-    "discussion": "https://news.ycombinator.com/item?id=50869674"
-   }
-  },
-  {
-   "rawId": "50867196",
-   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-   "url": "https://github.com/McFredward/TableTop-Beamer",
+   "rawId": "50872883",
+   "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+   "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
    "videoUrl": null,
    "category": "news",
    "tags": [
@@ -98,97 +350,13 @@
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-12T17:02:50Z",
-   "hot": 32.2,
-   "rank": 5,
+   "publishedAt": "2026-12-13T04:34:55Z",
+   "hot": 13.8,
+   "rank": 17,
    "metrics": {
-    "points": 268,
-    "comments": 57,
-    "discussion": "https://news.ycombinator.com/item?id=50867196"
-   }
-  },
-  {
-   "rawId": "50871407",
-   "title": "Installing PWA just became way easier",
-   "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "blogs.windows.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-13T00:21:40Z",
-   "hot": 25.9,
-   "rank": 6,
-   "metrics": {
-    "points": 26,
-    "comments": 2,
-    "discussion": "https://news.ycombinator.com/item?id=50871407"
-   }
-  },
-  {
-   "rawId": "50867581",
-   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "openwall.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-12T17:42:47Z",
-   "hot": 35.3,
-   "rank": 7,
-   "metrics": {
-    "points": 270,
-    "comments": 71,
-    "discussion": "https://news.ycombinator.com/item?id=50867581"
-   }
-  },
-  {
-   "rawId": "50861722",
-   "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-   "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "bbc.co.uk"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-12T01:44:48Z",
-   "hot": 6.4,
-   "rank": 8,
-   "metrics": {
-    "points": 150,
-    "comments": 36,
-    "discussion": "https://news.ycombinator.com/item?id=50861722"
-   }
-  },
-  {
-   "rawId": "50870327",
-   "title": "BMDS – Bare Metal Do Stuff",
-   "url": "https://github.com/jthwho/bmds",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-12T22:17:45Z",
-   "hot": 10.8,
-   "rank": 9,
-   "metrics": {
-    "points": 33,
-    "comments": 9,
-    "discussion": "https://news.ycombinator.com/item?id=50870327"
+    "points": 141,
+    "comments": 21,
+    "discussion": "https://news.ycombinator.com/item?id=50872883"
    }
   },
   {
@@ -204,222 +372,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-12T20:19:27Z",
-   "hot": 17.1,
-   "rank": 10,
+   "hot": 20.3,
+   "rank": 18,
    "metrics": {
-    "points": 86,
-    "comments": 50,
+    "points": 375,
+    "comments": 121,
     "discussion": "https://news.ycombinator.com/item?id=50869171"
    }
   },
   {
-   "rawId": "50867211",
-   "title": "Critical security update in Home Assistant 2026.12.2",
-   "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+   "rawId": "50871407",
+   "title": "Installing PWA just became way easier",
+   "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "home-assistant.io"
+    "blogs.windows.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-12T17:04:55Z",
-   "hot": 18.4,
-   "rank": 11,
-   "metrics": {
-    "points": 152,
-    "comments": 127,
-    "discussion": "https://news.ycombinator.com/item?id=50867211"
-   }
-  },
-  {
-   "rawId": "50796581",
-   "title": "Building a 3″ 1S Toothpick FPV Drone",
-   "url": "https://www.jakobmaier.at/posts/3-inch-toothpick-drone/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "jakobmaier.at"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-07T15:44:50Z",
-   "hot": 0.2,
-   "rank": 12,
-   "metrics": {
-    "points": 30,
-    "comments": 5,
-    "discussion": "https://news.ycombinator.com/item?id=50796581"
-   }
-  },
-  {
-   "rawId": "50839265",
-   "title": "How I spent 20 months making an ultra-cheap SLAM camera",
-   "url": "https://mightycamera.com/story",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "mightycamera.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-10T15:13:11Z",
-   "hot": 0.2,
-   "rank": 13,
-   "metrics": {
-    "points": 13,
-    "comments": 2,
-    "discussion": "https://news.ycombinator.com/item?id=50839265"
-   }
-  },
-  {
-   "rawId": "50870425",
-   "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-12T22:26:36Z",
-   "hot": 9.9,
-   "rank": 14,
-   "metrics": {
-    "points": 29,
-    "comments": 7,
-    "discussion": "https://news.ycombinator.com/item?id=50870425"
-   }
-  },
-  {
-   "rawId": "50865757",
-   "title": "Ask HN: What are your favorite niche books?",
-   "url": "https://news.ycombinator.com/item?id=50865757",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-12T14:19:14Z",
-   "hot": 20.7,
-   "rank": 15,
-   "metrics": {
-    "points": 229,
-    "comments": 296,
-    "discussion": "https://news.ycombinator.com/item?id=50865757"
-   }
-  },
-  {
-   "rawId": "50842627",
-   "title": "A Brain Tumor Patient's Journey",
-   "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "denizcemonduygu.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-10T19:07:16Z",
-   "hot": 1.2,
-   "rank": 16,
-   "metrics": {
-    "points": 64,
-    "comments": 10,
-    "discussion": "https://news.ycombinator.com/item?id=50842627"
-   }
-  },
-  {
-   "rawId": "50868134",
-   "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-   "url": "https://github.com/tuct/alpstuga-esphome",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-12T18:35:46Z",
-   "hot": 9.2,
-   "rank": 17,
-   "metrics": {
-    "points": 62,
-    "comments": 18,
-    "discussion": "https://news.ycombinator.com/item?id=50868134"
-   }
-  },
-  {
-   "rawId": "50869295",
-   "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-   "url": "https://github.com/Pauli1Go/a12z-linux",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-12T20:33:39Z",
-   "hot": 7.1,
-   "rank": 18,
-   "metrics": {
-    "points": 34,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=50869295"
-   }
-  },
-  {
-   "rawId": "50861500",
-   "title": "How Diplomats See the World",
-   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "asteriskmag.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-12T01:09:04Z",
-   "hot": 26.6,
+   "publishedAt": "2026-12-13T00:21:40Z",
+   "hot": 16.7,
    "rank": 19,
    "metrics": {
-    "points": 643,
-    "comments": 169,
-    "discussion": "https://news.ycombinator.com/item?id=50861500"
+    "points": 241,
+    "comments": 111,
+    "discussion": "https://news.ycombinator.com/item?id=50871407"
    }
   },
   {
-   "rawId": "50854703",
-   "title": "Stop the STOP CSAM Act",
-   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "rawId": "50874099",
+   "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+   "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "blog.cryptographyengineering.com"
+    "jnidzwetzki.github.io"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-11T15:49:40Z",
-   "hot": 26.8,
+   "publishedAt": "2026-12-13T08:54:24Z",
+   "hot": 5.8,
    "rank": 20,
    "metrics": {
-    "points": 900,
-    "comments": 279,
-    "discussion": "https://news.ycombinator.com/item?id=50854703"
+    "points": 34,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50874099"
    }
   }
  ]
