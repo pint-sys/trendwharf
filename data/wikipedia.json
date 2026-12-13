@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:53:00Z",
+ "updated": "2026-12-13T01:21:48Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
@@ -138,7 +138,7 @@
     "wikipedia"
    ],
    "summary": "American actress (born 1992). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Dylan_Rourke_and_Manni_L._Perez.jpg/330px-Dylan_Rourke_and_Manni_L._Perez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "thumbnail": null,
    "publishedAt": null,
    "hot": 155217,
    "rank": 8,
