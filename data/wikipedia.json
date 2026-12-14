@@ -1,42 +1,24 @@
 {
- "updated": "2026-12-13T14:46:23Z",
+ "updated": "2026-12-14T05:46:27Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
   {
-   "rawId": "anthony joshua",
-   "title": "Anthony Joshua",
-   "url": "https://en.wikipedia.org/wiki/Anthony_Joshua",
+   "rawId": "lee majors",
+   "title": "Lee Majors",
+   "url": "https://en.wikipedia.org/wiki/Lee_Majors",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "British boxer (born 1989). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Anthony_Joshua_Press_Conference_%28cropped%29.jpg/330px-Anthony_Joshua_Press_Conference_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "American actor (1939–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Lee_Majors_1973.JPG/330px-Lee_Majors_1973.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 440358,
+   "hot": 735726,
    "rank": 1,
    "metrics": {
-    "views": 440358,
-    "change": 301
-   }
-  },
-  {
-   "rawId": "tyson fury",
-   "title": "Tyson Fury",
-   "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "British boxer (born 1988). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tyson_Fury_at_Place_Bell%2C_Laval_Quebec%2C_Canada_-_Dec_16_2017_%28cropped%29.jpg/330px-Tyson_Fury_at_Place_Bell%2C_Laval_Quebec%2C_Canada_-_Dec_16_2017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 384550,
-   "rank": 2,
-   "metrics": {
-    "views": 384550,
-    "change": 240
+    "views": 735726,
+    "change": 26751
    }
   },
   {
@@ -50,83 +32,47 @@
    "summary": "1996 unsolved murder in Boulder, Colorado, US. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/88/Jonbenet-ramsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 262032,
+   "hot": 305916,
+   "rank": 2,
+   "metrics": {
+    "views": 305916,
+    "change": 17
+   }
+  },
+  {
+   "rawId": "ufc 335",
+   "title": "UFC 335",
+   "url": "https://en.wikipedia.org/wiki/UFC_335",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Mixed martial arts event in 2026. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/55/UFC_335_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 211554,
    "rank": 3,
    "metrics": {
-    "views": 262032,
-    "change": 16
+    "views": 211554,
+    "change": 308
    }
   },
   {
-   "rawId": "martin bakole",
-   "title": "Martin Bakole",
-   "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
+   "rawId": "deen castronovo",
+   "title": "Deen Castronovo",
+   "url": "https://en.wikipedia.org/wiki/Deen_Castronovo",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Congolese boxer (born 1993). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": null,
+   "summary": "American drummer and singer (1964–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Deen_Castronovo_2018_%28cropped%29.png/330px-Deen_Castronovo_2018_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 231750,
+   "hot": 150053,
    "rank": 4,
    "metrics": {
-    "views": 231750,
-    "change": 686
-   }
-  },
-  {
-   "rawId": "deontay wilder",
-   "title": "Deontay Wilder",
-   "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American boxer (born 1985). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Deontay_Wilder_2018_%28cropped%29.jpg/330px-Deontay_Wilder_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 215453,
-   "rank": 5,
-   "metrics": {
-    "views": 215453,
-    "change": 582
-   }
-  },
-  {
-   "rawId": "wrestlepalooza (2026)",
-   "title": "Wrestlepalooza (2026)",
-   "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "WWE professional wrestling event. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/65/WWE_Wrestlepalooza_2026_Poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 206907,
-   "rank": 6,
-   "metrics": {
-    "views": 206907,
-    "change": 331
-   }
-  },
-  {
-   "rawId": "oleksandr usyk",
-   "title": "Oleksandr Usyk",
-   "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Ukrainian boxer (born 1987). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/2022_-_Centre_Stage_EN1_4500_%2852471602047%29_%28cropped%29.jpg/330px-2022_-_Centre_Stage_EN1_4500_%2852471602047%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 171394,
-   "rank": 7,
-   "metrics": {
-    "views": 171394,
-    "change": 288
+    "views": 150053,
+    "change": 13629
    }
   },
   {
@@ -140,11 +86,11 @@
    "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 132011,
-   "rank": 8,
+   "hot": 149864,
+   "rank": 5,
    "metrics": {
-    "views": 132011,
-    "change": -12
+    "views": 149864,
+    "change": 14
    }
   },
   {
@@ -158,11 +104,11 @@
    "summary": "2026 killing in Brooklyn, New York. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/fc/Jacky_Liang.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 120297,
-   "rank": 9,
+   "hot": 137892,
+   "rank": 6,
    "metrics": {
-    "views": 120297,
-    "change": -5
+    "views": 137892,
+    "change": 15
    }
   },
   {
@@ -176,29 +122,83 @@
    "summary": "Upcoming Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 115046,
-   "rank": 10,
+   "hot": 134678,
+   "rank": 7,
    "metrics": {
-    "views": 115046,
-    "change": -2
+    "views": 134678,
+    "change": 17
    }
   },
   {
-   "rawId": "gadi eisenkot",
-   "title": "Gadi Eisenkot",
-   "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+   "rawId": "diego lopes (fighter)",
+   "title": "Diego Lopes (fighter)",
+   "url": "https://en.wikipedia.org/wiki/Diego_Lopes_(fighter)",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Prime Minister of Israel since 2026. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/330px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "Brazilian mixed martial artist (born 1994). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/UFC_Freedom_250%2C_the_mixed_martial_arts_event_produced_by_the_Ultimate_Fighting_Championship%2C_Sunday%2C_June_14%2C_2026%2C_in_the_Grand_Foyer_of_the_White_House_-_31%28cropped%29.jpg/330px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 113072,
+   "hot": 131677,
+   "rank": 8,
+   "metrics": {
+    "views": 131677,
+    "change": 1171
+   }
+  },
+  {
+   "rawId": "dick van dyke",
+   "title": "Dick Van Dyke",
+   "url": "https://en.wikipedia.org/wiki/Dick_Van_Dyke",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American actor and comedian (born 1925). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Dick_Van_Dyke_May_2024.jpg/330px-Dick_Van_Dyke_May_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 130299,
+   "rank": 9,
+   "metrics": {
+    "views": 130299,
+    "change": 695
+   }
+  },
+  {
+   "rawId": "farrah fawcett",
+   "title": "Farrah Fawcett",
+   "url": "https://en.wikipedia.org/wiki/Farrah_Fawcett",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American actress (1947–2009). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Farrah_Fawcett_1977.JPG/330px-Farrah_Fawcett_1977.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 105455,
+   "rank": 10,
+   "metrics": {
+    "views": 105455,
+    "change": 2232
+   }
+  },
+  {
+   "rawId": "list of playboy playmates of 1984",
+   "title": "List of Playboy Playmates of 1984",
+   "url": "https://en.wikipedia.org/wiki/List_of_Playboy_Playmates_of_1984",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
+   "publishedAt": null,
+   "hot": 104816,
    "rank": 11,
    "metrics": {
-    "views": 113072,
-    "change": -70
+    "views": 104816,
+    "change": 30194
    }
   },
   {
@@ -212,29 +212,11 @@
    "summary": "American photographer and environmentalist (1902–1984). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ansel_Adams_and_camera.jpg/330px-Ansel_Adams_and_camera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 110812,
+   "hot": 101411,
    "rank": 12,
    "metrics": {
-    "views": 110812,
-    "change": 45
-   }
-  },
-  {
-   "rawId": "don mclean",
-   "title": "Don McLean",
-   "url": "https://en.wikipedia.org/wiki/Don_McLean",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American musician (1945–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Don_McLean_1976.JPG/330px-Don_McLean_1976.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 101258,
-   "rank": 13,
-   "metrics": {
-    "views": 101258,
-    "change": -74
+    "views": 101411,
+    "change": -8
    }
   },
   {
@@ -248,29 +230,11 @@
    "summary": "Indian film by Nitesh Tiwari. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 97483,
-   "rank": 14,
+   "hot": 100676,
+   "rank": 13,
    "metrics": {
-    "views": 97483,
-    "change": -10
-   }
-  },
-  {
-   "rawId": "eetha",
-   "title": "Eetha",
-   "url": "https://en.wikipedia.org/wiki/Eetha",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 Indian film by Laxman Utekar. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 87381,
-   "rank": 15,
-   "metrics": {
-    "views": 87381,
-    "change": 9
+    "views": 100676,
+    "change": 3
    }
   },
   {
@@ -284,29 +248,29 @@
    "summary": "American beauty pageant winner (1956–2006). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/a7/Patsy_Ramsey.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 86513,
-   "rank": 16,
+   "hot": 100486,
+   "rank": 14,
    "metrics": {
-    "views": 86513,
-    "change": 20
+    "views": 100486,
+    "change": 16
    }
   },
   {
-   "rawId": "john nellis",
-   "title": "John Nellis",
-   "url": "https://en.wikipedia.org/wiki/John_Nellis",
+   "rawId": "jake lang",
+   "title": "Jake Lang",
+   "url": "https://en.wikipedia.org/wiki/Jake_Lang",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Northern Irish social media personality (born 1993). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/John_Nellis_in_2024.jpg/330px-John_Nellis_in_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "American far-right activist (born 1995). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Jake_Lang_2026_%28crop%29.png/330px-Jake_Lang_2026_%28crop%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 85612,
-   "rank": 17,
+   "hot": 99408,
+   "rank": 15,
    "metrics": {
-    "views": 85612,
-    "change": 10778
+    "views": 99408,
+    "change": 122
    }
   },
   {
@@ -320,47 +284,83 @@
    "summary": "American businessman and father of JonBenèt Ramsey (born 1943). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 81746,
-   "rank": 18,
+   "hot": 95503,
+   "rank": 16,
    "metrics": {
-    "views": 81746,
-    "change": 26
+    "views": 95503,
+    "change": 17
    }
   },
   {
-   "rawId": "2026 milwaukee islamic dawa center shooting",
-   "title": "2026 Milwaukee Islamic Dawa Center shooting",
-   "url": "https://en.wikipedia.org/wiki/2026_Milwaukee_Islamic_Dawa_Center_shooting",
+   "rawId": "slayyyter",
+   "title": "Slayyyter",
+   "url": "https://en.wikipedia.org/wiki/Slayyyter",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Shooting at a mosque in Wisconsin, US. Among the most-read articles on Wikipedia yesterday.",
+   "summary": "American singer-songwriter (born 1996). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Slayyyter_performing_in_Edmonton_2.png/330px-Slayyyter_performing_in_Edmonton_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 93621,
+   "rank": 17,
+   "metrics": {
+    "views": 93621,
+    "change": 844
+   }
+  },
+  {
+   "rawId": "xxx",
+   "title": "XXX",
+   "url": "https://en.wikipedia.org/wiki/XXX",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Topics referred to by the same term. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 79982,
-   "rank": 19,
+   "hot": 90320,
+   "rank": 18,
    "metrics": {
-    "views": 79982,
-    "change": 2989
+    "views": 90320,
+    "change": 41
    }
   },
   {
-   "rawId": "daniel dubois",
-   "title": "Daniel Dubois",
-   "url": "https://en.wikipedia.org/wiki/Daniel_Dubois",
+   "rawId": "eetha",
+   "title": "Eetha",
+   "url": "https://en.wikipedia.org/wiki/Eetha",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "British boxer (born 1997). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Daniel_Dubois_walkout_%28cropped%29.jpg/330px-Daniel_Dubois_walkout_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "2026 Indian film by Laxman Utekar. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 75893,
+   "hot": 90067,
+   "rank": 19,
+   "metrics": {
+    "views": 90067,
+    "change": 3
+   }
+  },
+  {
+   "rawId": "alex pereira",
+   "title": "Alex Pereira",
+   "url": "https://en.wikipedia.org/wiki/Alex_Pereira",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Brazilian kickboxer and mixed martial artist (born 1987). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Freedom_250_press_conference_at_the_Lincoln_Memorial_on_June_12%2C_2026_-_26%28cropped%29.jpg/330px-Freedom_250_press_conference_at_the_Lincoln_Memorial_on_June_12%2C_2026_-_26%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 82706,
    "rank": 20,
    "metrics": {
-    "views": 75893,
-    "change": 334
+    "views": 82706,
+    "change": 799
    }
   }
  ]
