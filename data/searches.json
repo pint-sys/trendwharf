@@ -1,255 +1,245 @@
 {
- "updated": "2026-12-15T02:19:32Z",
+ "updated": "2026-12-15T21:56:23Z",
  "source": "searches",
  "country": "US",
  "items": [
   {
-   "rawId": "jk dobbins",
-   "query": "jk dobbins",
-   "traffic": "5000+",
-   "trafficNum": 5000,
-   "publishedAt": "2026-12-15T01:40:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6v-iv6QUTx1ICdMYzw1ULFOTWyhKWRWRvhwTTvPBbIBZXdKvBkyfcHn3g13s",
-   "news": [
-    {
-     "title": "NFL news roundup: J.K. Dobbins set to make Jaguars debut; Eagles waiving A.J. Epenesa",
-     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-12",
-     "source": "NFL.com"
-    },
-    {
-     "title": "Jaguars make huge running back decision ahead of Week 14 vs. Steelers",
-     "url": "https://sports.yahoo.com/nfl/articles/jaguars-huge-running-back-decision-175530191.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "New Jaguars RB J.K. Dobbins tries to set record straight on Broncos suspension",
-     "url": "https://www.espn.com/nfl/story/_/id/50744982/jaguars-jk-dobbins-talks-1-game-broncos-suspension",
-     "source": "ESPN"
-    }
-   ]
-  },
-  {
-   "rawId": "chris boswell",
-   "query": "chris boswell",
+   "rawId": "mary moriarty",
+   "query": "mary moriarty",
    "traffic": "1000+",
    "trafficNum": 1000,
-   "publishedAt": "2026-12-15T02:00:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_RS7Z2OeQoW7arM4MH3EC43H4H5SXDzTiraKyMR0qqysGvP_vD4mdJu711-0",
+   "publishedAt": "2026-12-15T21:20:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQO-fbK9Zo14ro9YUSGS2mXjzrvAvNXGEV3dm09J-kEcxHQDe9C25DgsMkelI",
    "news": [
     {
-     "title": "Steelers 13-10 Texans (Dec 6, 2026) Game Recap",
-     "url": "https://www.espn.com/nfl/recap/_/gameId/401873107",
-     "source": "ESPN"
-    },
-    {
-     "title": "Can't-Miss Play: Walk-off field goal! Chris Boswell's 32-yard kick lifts Steelers to 13-10 win over Texans",
-     "url": "https://www.nfl.com/videos/can-t-miss-play-walk-off-field-goal-chris-boswell-s-32-yard-kick-lifts-steelers-to-13-10-win-over-texans",
-     "source": "NFL.com"
-    },
-    {
-     "title": "Labriola on the win over the Texans",
-     "url": "https://www.steelers.com/news/labriola-on-the-win-over-the-texans-x5704",
-     "source": "Steelers.com"
+     "title": "Minneapolis Prosecutor Has Pushed for Answers in Immigration Crackdown Cases",
+     "url": "https://www.nytimes.com/2026/12/15/us/mary-moriarty-prosecutor-minnesota-pretti.html",
+     "source": "The New York Times"
     }
    ]
   },
   {
-   "rawId": "izzi dame",
-   "query": "izzi dame",
+   "rawId": "television co-anchors announce retirement together",
+   "query": "television co-anchors announce retirement together",
    "traffic": "1000+",
    "trafficNum": 1000,
-   "publishedAt": "2026-12-15T01:50:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFekaLctxLbk1FKAYLm7Uefru8k31RfhXlTmedQPNGLUHPr505GYwzZzgKNW4",
+   "publishedAt": "2026-12-15T21:20:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgMEynUZYdBR4OIPDl2OgSqJLHH6OSbv_qMijRz7ySbq0ZtmKd_HiZwjPxjL4",
    "news": [
     {
-     "title": "Charlotte Flair vs. NXT Women’s North American Champion Izzi Dame",
-     "url": "https://www.wwe.com/shows/the-john-cena-classic/2026/charlotte-flair-vs-izzi-dame",
-     "source": "WWE"
+     "title": "Twin Cities media personalities pay tribute to Frank and Amelia ahead of WCCO departures",
+     "url": "https://bringmethenews.com/minnesota-lifestyle/twin-cities-media-personalities-pay-tribute-to-frank-and-amelia-ahead-of-wcco-departures",
+     "source": "Bring Me The News"
     },
     {
-     "title": "Charlotte Flair Confident in Her Own Style Ahead of WWE's John Cena Classic [Exclusive]",
-     "url": "https://www.si.com/fannation/wrestling/features/charlotte-flair-confident-in-her-own-style-ahead-of-wwe-john-cena-classic-exclusive",
-     "source": "Sports Illustrated"
-    },
-    {
-     "title": "WWE star Charlotte Flair treating the John Cena Classic 'like it's WrestleMania'",
-     "url": "https://www.foxnews.com/outkick-sports/wwe-star-charlotte-flair-treating-john-cena-classic-like-wrestlemania",
-     "source": "Fox News"
-    }
-   ]
-  },
-  {
-   "rawId": "travon walker",
-   "query": "travon walker",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-15T02:00:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6z5RPb9U9Zbxk-0hzUMffiq31JNalH4FPW-vIWqU8QalAd2-12k91TFNctGE",
-   "news": [
-    {
-     "title": "Travon Walker Named Jacksonville Jaguars' Club Winner for Walter Payton NFL Man of the Year Award Presented by Nationwide",
-     "url": "https://www.jaguars.com/news/travon-walker-named-jacksonville-jaguars-club-winner-for-walter-payton-nfl-man-of-the-year-award-presented-by-nationwide",
-     "source": "Jacksonville Jaguars"
-    },
-    {
-     "title": "JACKSONVILLE JAGUARS",
-     "url": "https://www.nfl.com/honors/man-of-the-year/nominees/2026/jaguars",
-     "source": "NFL.com"
-    },
-    {
-     "title": "Travon Walker pledged 44 $4,400 donations to Georgia, honoring his jersey number; he has made 10, worth $44,000",
-     "url": "https://sports.yahoo.com/nfl/articles/travon-walker-pledged-44-4-000345686.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "rawId": "the rookie: north",
-   "query": "the rookie: north",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-15T02:00:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVdL05HBeJpBlXp5L6oYxVaiUkL23ka-77ImRFZQqiWPqt9UKjQD-D_7OeGM0",
-   "news": [
-    {
-     "title": "‘The Rookie North’ Stars Reveal What Makes It Different From ‘The Rookie’",
-     "url": "https://www.tvinsider.com/1326106/the-rookie-north-cast-characters-differences/",
-     "source": "TV Insider"
-    },
-    {
-     "title": "ABC Is Replacing Its Canceled Rookie Spinoff With Something Better",
-     "url": "https://www.cbr.com/abc-the-rookie-north-beats-the-rookie-feds/",
-     "source": "Comic Book Resources"
-    },
-    {
-     "title": "All About ‘The Rookie North,’ the Much-Awaited New Addition to ‘The Rookie’ Universe",
-     "url": "https://people.com/the-rookie-north-everything-to-know-11997274",
+     "title": "Husband and Wife Co-Anchors Announce They’ll Retire Together After Over 20 Years on the Air",
+     "url": "https://people.com/husband-and-wife-co-anchors-announce-theyll-retire-together-after-over-20-years-on-the-air-12382858",
      "source": "People.com"
+    },
+    {
+     "title": "Longtime WCCO anchors Amelia Santaniello and Frank Vascellaro retiring",
+     "url": "https://www.mprnews.org/story/2026/12/15/longtime-wcco-anchors-amelia-santaniello-frank-vascellaro-announce-leaving-station",
+     "source": "MPR News"
     }
    ]
   },
   {
-   "rawId": "cam little",
-   "query": "cam little",
+   "rawId": "rj luis",
+   "query": "rj luis",
    "traffic": "500+",
    "trafficNum": 500,
-   "publishedAt": "2026-12-15T01:40:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe5rst_OouvfD55J2LMu7dA4lBnTl_vWTLkba2ffHyKQu7g7gn3i723nmjanY",
+   "publishedAt": "2026-12-15T21:20:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2Wn94GKISdZliJqsLHmrlC1SmXgg6mjLz8ES-_MkLGlYDDBfbevyyM2hYt28",
    "news": [
     {
-     "title": "Fantasy football rankings for Week 14: Kicker",
-     "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50712030/nfl-fantasy-football-rankings-2026-k-kicker",
+     "title": "LSU vacates win from game played by RJ Luis, after SEC agreement",
+     "url": "https://www.espn.com/mens-college-basketball/story/_/id/50791215/lsu-removes-win-which-rj-luis-played-dropping-10-0",
      "source": "ESPN"
     },
     {
-     "title": "NFL Fantasy 2026 Start 'Em, Sit 'Em: Kickers for Week 14",
-     "url": "https://www.nfl.com/news/nfl-fantasy-2026-start-em-sit-em-kickers-for-week-14",
-     "source": "NFL.com"
+     "title": "LSU vacates win over UL Monroe amid RJ Luis Jr. fallout: Tigers move up in NET despite self-imposed penalty",
+     "url": "https://www.cbssports.com/college-basketball/news/lsu-vacates-win-over-ul-monroe-amid-rj-luis-jr-fallout/",
+     "source": "CBS Sports"
     },
     {
-     "title": "Trey Smack or Tyrell Shavers: Who Should I Start in Week 14? Fantasy Football",
-     "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-trey-smack-tyrell-shavers",
-     "source": "RotoBaller"
+     "title": "NCAA strikes 1-win from LSU’s undefeated record after RJ Luis Jr. drama – and there’s a hilarious consequence",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/ncaa-strikes-1-win-lsu-195336426.html",
+     "source": "Yahoo Sports"
     }
    ]
   },
   {
-   "rawId": "météo demain",
-   "query": "météo demain",
+   "rawId": "galileo broadway",
+   "query": "galileo broadway",
    "traffic": "500+",
    "trafficNum": 500,
-   "publishedAt": "2026-12-15T01:40:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVN_p4F3U0MGZXjsctsQUYW7bgdEoq1npEes1cBBtZ4KORYCyVt8HoNJiEEgw",
+   "publishedAt": "2026-12-15T21:20:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPCZrDnJFAERt7g-SSkJ4f1TzWxavxsg59Uq90XfpGtzeQs1BvbTNfrNc5nEA",
    "news": [
     {
-     "title": "Météo demain en Quebec, lundi 14 décembre 2026",
-     "url": "https://periskopi.com/fr/meteo-demain-canada",
-     "source": "Periskopi"
-    },
-    {
-     "title": "Météo demain en Quebec, lundi 14 décembre 2026",
-     "url": "https://www.dukagjini.com/fr/meteo-demain-canada/",
-     "source": "www.dukagjini.com"
-    },
-    {
-     "title": "Prévisions météo du mardi 15 décembre 2026 à Marseille",
-     "url": "https://www.20minutes.fr/planete/previsions-meteo/4270088-20261215-meteo-marseille-previsions-mardi-15-decembre-2026",
-     "source": "20 Minutes"
-    }
-   ]
-  },
-  {
-   "rawId": "bernie sanders",
-   "query": "bernie sanders",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-15T02:00:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTprQy9LGK_UNk4yslG_Ts41UYNp9LYG5k_G0tczsClt4h4RRU26V-fo6B1buU",
-   "news": [
-    {
-     "title": "Alexandria Ocasio-Cortez read the polls right",
-     "url": "https://thehill.com/opinion/campaign/6275802-ocasio-cortez-schumer-senate-run/",
-     "source": "The Hill"
-    },
-    {
-     "title": "Video: Opinion | A.O.C. Doesn’t Need the White House",
-     "url": "https://www.nytimes.com/video/opinion/100000011335500/aoc-doesnt-need-the-white-house.html",
+     "title": "‘Galileo,’ Broadway’s Latest Casualty, to Close 5 Weeks After Opening",
+     "url": "https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html",
      "source": "The New York Times"
     },
     {
-     "title": "\"We want the field\": Inside the left's 2028 backup plan",
-     "url": "https://www.axios.com/2026/12/13/we-want-the-field-inside-the-lefts-2028-backup-plan",
-     "source": "Axios"
+     "title": "GALILEO Sets Broadway Closing Date",
+     "url": "https://www.broadwayworld.com/article/GALILEO-Sets-Broadway-Closing-Date-20261215",
+     "source": "BroadwayWorld"
+    },
+    {
+     "title": "Raúl Esparza on Trading the Courtroom for the Cosmos in His Broadway Return as Galileo",
+     "url": "https://www.hollywoodreporter.com/lifestyle/arts/raul-esparza-galileo-musical-broadway-return-interview-1236768851/",
+     "source": "The Hollywood Reporter"
     }
    ]
   },
   {
-   "rawId": "jalen ramsey",
-   "query": "jalen ramsey",
+   "rawId": "winter 2027 anime lineup",
+   "query": "winter 2027 anime lineup",
    "traffic": "200+",
    "trafficNum": 200,
-   "publishedAt": "2026-12-15T01:50:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSSh2K15rZWqWpldVaH7QLtaSUGmRoSaWwSKS6r2bc6LDOymiQsfBlhV-ewMU",
+   "publishedAt": "2026-12-15T21:40:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSbg5SVxvkq3BwjEi5Hi9mgKrATlM-EPeGixuDx17AS4jIYGERJswE78hw4uQ",
    "news": [
     {
-     "title": "Jalen Ramsey Given High Steelers Honor in Return to Jacksonville",
-     "url": "https://sports.yahoo.com/nfl/articles/jalen-ramsey-given-high-steelers-012508071.html",
+     "title": "Crunchyroll Winter 2027 Anime Season Lineup Announced!",
+     "url": "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+     "source": "Crunchyroll"
+    },
+    {
+     "title": "10 Most Anticipated New Anime of 2027 That Aren't Sequels",
+     "url": "https://www.cbr.com/most-anticipated-new-anime-2027-no-sequels/",
+     "source": "Comic Book Resources"
+    },
+    {
+     "title": "Winter 2027 Anime Guide: Premiere Dates For Mashle Sakamoto Days One-Punch Man And More",
+     "url": "https://animemojo.com/shonen/winter-2027-anime-guide-premiere-dates-for-mashle-sakamoto-days-one-punch-man-and-more-a21334",
+     "source": "AnimeMojo.com"
+    }
+   ]
+  },
+  {
+   "rawId": "cael sanderson",
+   "query": "cael sanderson",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-15T21:40:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS34BLJywYdC2j59KkcAPQ35KtV0gXQMQ3iiIntwZKJI2ktc1a0zwI1rVMXOao",
+   "news": [
+    {
+     "title": "OSU coach David Taylor offers $250k in winner-take-all dual with Penn State",
+     "url": "https://247sports.com/college/virginia-tech/article/osu-cowboys-wrestling-david-taylor-challenges-penn-state-prize-money-294370190/",
+     "source": "247Sports"
+    },
+    {
+     "title": "Penn State wrestling coach Cael Sanderson responds to Oklahoma State challenge",
+     "url": "https://sports.yahoo.com/wrestling/articles/penn-state-wrestling-coach-cael-190607809.html",
      "source": "Yahoo Sports"
     },
     {
-     "title": "Jalen Ramsey Opens Up on Return to Jacksonville",
-     "url": "https://steelersnow.com/jalen-ramsey-opens-up-on-return-to-jacksonville/",
-     "source": "Steelers Now"
-    },
-    {
-     "title": "Jalen Ramsey returns to Jacksonville. Does anybody care?",
-     "url": "https://www.miamiherald.com/sports/article318521068.html",
-     "source": "Miami Herald"
+     "title": "Penn State Coach Cael Sanderson Responds to David Taylor’s $250,000 Callout",
+     "url": "https://pistolsfiringblog.com/penn-state-coach-cael-sanderson-responds-to-david-taylors-250000-callout/",
+     "source": "Pistols Firing"
     }
    ]
   },
   {
-   "rawId": "lewis pullman",
-   "query": "lewis pullman",
+   "rawId": "keith ellison",
+   "query": "keith ellison",
    "traffic": "200+",
    "trafficNum": 200,
-   "publishedAt": "2026-12-15T01:50:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNdbbQet--Bzhk9P9r0X_EaLxn9nxATtbExozQN80h4LXhXyYfiU1AoMxgeuA",
+   "publishedAt": "2026-12-15T21:30:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCYy7NKvFu1sueoKuF-Hx6-zgOApLvMOS6rSmv108BeeWrp3bMr2cEz_lkQRg",
    "news": [
     {
-     "title": "Pope Leo celebrates Immaculate Conception feast near Spanish Steps in Rome",
-     "url": "https://www.osvnews.com/pope-leo-celebrates-immaculate-conception-feast-near-spanish-steps-in-rome/",
-     "source": "OSV News"
+     "title": "it's amazing how after two years of watching Trump fall asleep in meetings, his White House aides continue to subject him to unending, three-hour-long events for him where he falls asleep",
+     "url": "https://x.com/atrupar/status/2132534840096403724/video/1",
+     "source": "X"
     },
     {
-     "title": "Pope at Angelus: God frees us from what dehumanizes us",
-     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-immaculate-conception-virgin-mary-solemnity.html",
-     "source": "Vatican News"
+     "title": "Meloni: \"We have just heard President Putin speaking about growth and peace. But the hardest blow to global growth and peace in recent years, came from Russia's choice to unjustly invade Ukraine.\"",
+     "url": "https://x.com/atrupar/status/2132535477047558349/video/1",
+     "source": "X"
     },
     {
-     "title": "Pope Leo XIV’s prayer to the Immaculate Conception",
-     "url": "https://aleteia.org/2026/12/10/pope-leo-xivs-prayer-to-the-immaculate-conception/",
-     "source": "Aleteia EN"
+     "title": "Trump to the G20: \"We had a military conflict that was over very quickly, and we are now in working with the government and very much in control of what's happening in Venezuela. And we're taking out literally millions and millions of barrels of oil a week. It's q",
+     "url": "https://x.com/atrupar/status/2132873086772916707/video/1",
+     "source": "X"
+    }
+   ]
+  },
+  {
+   "rawId": "olivia quinn",
+   "query": "olivia quinn",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-15T21:30:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWZHWKnTNjmL3uQ2eW4lLpeo7ozeUocb4GK_rfXE5gS_Sp5uzWCCy80MvfK3Y",
+   "news": [
+    {
+     "title": "New video shows moments before San Francisco educator Olivia Kim Quinn was fatally shot by off-duty border patrol agent",
+     "url": "https://abc7news.com/post/new-video-shows-moments-before-san-francisco-educator-olivia-kim-quinn-was-fatally-shot-off-duty-border-patrol-agent/20165966/",
+     "source": "ABC7 Bay Area"
+    },
+    {
+     "title": "Off-duty Border Patrol officer said he feared for his life before fatally shooting woman in SF",
+     "url": "https://www.kcra.com/article/san-francisco-border-patrol-officer-road-rage-shooting/74712863",
+     "source": "KCRA"
+    },
+    {
+     "title": "VIDEO: Dashcam shows SF woman hitting car with umbrella before being shot by CBP officer",
+     "url": "https://www.ktvu.com/news/olivia-quinn-cbp-shooting-san-francisco-video",
+     "source": "KTVU"
+    }
+   ]
+  },
+  {
+   "rawId": "joe rittenhouse",
+   "query": "joe rittenhouse",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-15T21:30:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEwFW78C_0KjwQQwURUKOMtvyHwkKCwB1K-iowd7pYhBQv2y5hZbNHcUUwsfg",
+   "news": [
+    {
+     "title": "Trump official who revoked visas charged with stealing passport database information",
+     "url": "https://www.theguardian.com/us-news/2026/dec/15/state-department-joe-rittenhouse-charges-stealing",
+     "source": "The Guardian"
+    },
+    {
+     "title": "A Pennsylvania man appointed by Trump to the State Department was charged with stealing government data",
+     "url": "https://www.inquirer.com/news/trump-appointed-joseph-rittenhouse-charged-stealing-passport-data-20261212.html",
+     "source": "Inquirer.com"
+    },
+    {
+     "title": "Trump Official Dumped After FBI Arrest",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-official-dumped-fbi-arrest-180247398.html",
+     "source": "Yahoo"
+    }
+   ]
+  },
+  {
+   "rawId": "nyu",
+   "query": "nyu",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-15T21:20:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbB9BPyRIjAg0dll0SgN4dEw7DYhGhRjsxAEwLKzYP2uZpzOqg6mmqoaS435I",
+   "news": [
+    {
+     "title": "NYU students find conservative community at Turning Point USA",
+     "url": "https://nyunews.com/news/2026/12/15/turning-point-usa-conservative-charlie-kirk/",
+     "source": "Washington Square News"
+    },
+    {
+     "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+     "url": "https://techxplore.com/news/2026-12-ai-creatively-scientists-fed-fake.html",
+     "source": "Tech Xplore"
+    },
+    {
+     "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes To Find Out",
+     "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+     "source": "Simons Foundation"
     }
    ]
   }
