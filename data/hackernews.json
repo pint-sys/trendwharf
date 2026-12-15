@@ -1,425 +1,425 @@
 {
- "updated": "2026-12-14T05:46:27Z",
+ "updated": "2026-12-15T02:19:32Z",
  "source": "hackernews",
  "items": [
   {
-   "rawId": "50883914",
-   "title": "Young viewers are losing interest in AI-made content",
-   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "rawId": "50899404",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "kidscreen.com"
+    "simonwillison.net"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-14T01:37:28Z",
-   "hot": 68.0,
+   "publishedAt": "2026-12-15T00:41:50Z",
+   "hot": 68.2,
    "rank": 1,
    "metrics": {
-    "points": 282,
-    "comments": 309,
-    "discussion": "https://news.ycombinator.com/item?id=50883914"
+    "points": 111,
+    "comments": 42,
+    "discussion": "https://news.ycombinator.com/item?id=50899404"
    }
   },
   {
-   "rawId": "50883369",
-   "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+   "rawId": "50895017",
+   "title": "Skydive",
+   "url": "https://openai.com/index/meet-skydive/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "nvd.nist.gov"
+    "openai.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-14T00:31:21Z",
-   "hot": 37.9,
+   "publishedAt": "2026-12-14T19:02:44Z",
+   "hot": 149.2,
    "rank": 2,
    "metrics": {
-    "points": 199,
-    "comments": 72,
-    "discussion": "https://news.ycombinator.com/item?id=50883369"
+    "points": 1086,
+    "comments": 992,
+    "discussion": "https://news.ycombinator.com/item?id=50895017"
    }
   },
   {
-   "rawId": "50882876",
-   "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-   "url": "https://vurt.org/articles/leaving-canonical/",
+   "rawId": "50889013",
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "vurt.org"
+    "api-docs.deepseek.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-13T23:31:19Z",
-   "hot": 39.2,
+   "publishedAt": "2026-12-14T12:40:17Z",
+   "hot": 138.7,
    "rank": 3,
    "metrics": {
-    "points": 245,
-    "comments": 50,
-    "discussion": "https://news.ycombinator.com/item?id=50882876"
+    "points": 1894,
+    "comments": 819,
+    "discussion": "https://news.ycombinator.com/item?id=50889013"
    }
   },
   {
-   "rawId": "50880229",
-   "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-   "url": "https://gravitylinux.org/blog/m4-release/",
+   "rawId": "50895419",
+   "title": "Technical Review at Oxide",
+   "url": "https://rfd.shared.oxide.computer/rfd/0801",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "gravitylinux.org"
+    "rfd.shared.oxide.computer"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-13T19:39:58Z",
-   "hot": 43.7,
+   "publishedAt": "2026-12-14T19:25:33Z",
+   "hot": 28.3,
    "rank": 4,
    "metrics": {
-    "points": 442,
-    "comments": 201,
-    "discussion": "https://news.ycombinator.com/item?id=50880229"
+    "points": 195,
+    "comments": 56,
+    "discussion": "https://news.ycombinator.com/item?id=50895419"
    }
   },
   {
-   "rawId": "50880426",
-   "title": "Ask HN: What are you working on? (December 2026)",
-   "url": "https://news.ycombinator.com/item?id=50880426",
+   "rawId": "50896804",
+   "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+   "url": "https://github.com/ds-kimi/keytremor",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "Ask HN"
+    "github.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-13T19:58:37Z",
-   "hot": 22.6,
+   "publishedAt": "2026-12-14T20:43:21Z",
+   "hot": 33.2,
    "rank": 5,
    "metrics": {
-    "points": 221,
-    "comments": 716,
-    "discussion": "https://news.ycombinator.com/item?id=50880426"
+    "points": 186,
+    "comments": 65,
+    "discussion": "https://news.ycombinator.com/item?id=50896804"
    }
   },
   {
-   "rawId": "50788156",
-   "title": "Slatedb, Etcd in Rust",
-   "url": "https://github.com/slatedb/slatedb",
+   "rawId": "50897197",
+   "title": "Unauthorized access to the information system of France's Ministry of Finance",
+   "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "github.com"
+    "presse.economie.gouv.fr"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-06T21:47:15Z",
-   "hot": 0.1,
+   "publishedAt": "2026-12-14T21:12:33Z",
+   "hot": 26.2,
    "rank": 6,
    "metrics": {
-    "points": 15,
-    "comments": 2,
-    "discussion": "https://news.ycombinator.com/item?id=50788156"
+    "points": 134,
+    "comments": 28,
+    "discussion": "https://news.ycombinator.com/item?id=50897197"
    }
   },
   {
-   "rawId": "50798138",
-   "title": "The Tiny Chip That Powers Montreal Subway Tickets (2024)",
-   "url": "https://www.righto.com/2024/06/montreal-mifare-ultralight-nfc.html",
+   "rawId": "50894248",
+   "title": "No home",
+   "url": "https://ethanmarcotte.com/wrote/no-home/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "righto.com"
+    "ethanmarcotte.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-07T17:51:24Z",
-   "hot": 0.3,
+   "publishedAt": "2026-12-14T18:15:13Z",
+   "hot": 41.1,
    "rank": 7,
    "metrics": {
-    "points": 43,
-    "comments": 6,
-    "discussion": "https://news.ycombinator.com/item?id=50798138"
+    "points": 332,
+    "comments": 124,
+    "discussion": "https://news.ycombinator.com/item?id=50894248"
    }
   },
   {
-   "rawId": "50883499",
-   "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-   "url": "https://colo.to/vtv.html",
+   "rawId": "50893169",
+   "title": "Gemini Agent",
+   "url": "https://gemini.google/overview/agent/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "colo.to"
+    "gemini.google"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-14T00:45:48Z",
-   "hot": 11.4,
+   "publishedAt": "2026-12-14T17:12:31Z",
+   "hot": 45.7,
    "rank": 8,
    "metrics": {
-    "points": 57,
-    "comments": 9,
-    "discussion": "https://news.ycombinator.com/item?id=50883499"
+    "points": 417,
+    "comments": 209,
+    "discussion": "https://news.ycombinator.com/item?id=50893169"
    }
   },
   {
-   "rawId": "50851402",
-   "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-   "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+   "rawId": "50893962",
+   "title": "I cut GTA Online loading times by 70% (2021)",
+   "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "arstechnica.com"
+    "nee.lv"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-11T11:08:44Z",
-   "hot": 2.0,
+   "publishedAt": "2026-12-14T18:00:33Z",
+   "hot": 32.2,
    "rank": 9,
    "metrics": {
-    "points": 133,
-    "comments": 62,
-    "discussion": "https://news.ycombinator.com/item?id=50851402"
+    "points": 268,
+    "comments": 109,
+    "discussion": "https://news.ycombinator.com/item?id=50893962"
    }
   },
   {
-   "rawId": "50839932",
-   "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-   "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+   "rawId": "50889233",
+   "title": "HashiCorp HCP Terraform is still down after the weekend",
+   "url": "https://status.hashicorp.com",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "thedrive.com"
+    "status.hashicorp.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-10T15:54:36Z",
-   "hot": 3.4,
+   "publishedAt": "2026-12-14T12:58:59Z",
+   "hot": 42.5,
    "rank": 10,
    "metrics": {
-    "points": 292,
-    "comments": 135,
-    "discussion": "https://news.ycombinator.com/item?id=50839932"
+    "points": 567,
+    "comments": 345,
+    "discussion": "https://news.ycombinator.com/item?id=50889233"
    }
   },
   {
-   "rawId": "50884989",
-   "title": "MIT professors envision a new university to address engineer shortage",
-   "url": "https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57",
+   "rawId": "50899866",
+   "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+   "url": "https://taggart-tech.com/edge/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "unionleader.com"
+    "taggart-tech.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-14T03:58:33Z",
-   "hot": 7.8,
+   "publishedAt": "2026-12-15T01:44:10Z",
+   "hot": 7.0,
    "rank": 11,
    "metrics": {
-    "points": 14,
-    "comments": 7,
-    "discussion": "https://news.ycombinator.com/item?id=50884989"
+    "points": 7,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=50899866"
    }
   },
   {
-   "rawId": "50881180",
-   "title": "Native macOS on OnePlus Pad 2 Pro",
-   "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+   "rawId": "50895210",
+   "title": "I got hacked and now treat local security with more care",
+   "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "github.com"
+    "mrlokans.work"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-13T21:00:41Z",
-   "hot": 18.4,
+   "publishedAt": "2026-12-14T19:14:50Z",
+   "hot": 25.1,
    "rank": 12,
    "metrics": {
-    "points": 161,
-    "comments": 58,
-    "discussion": "https://news.ycombinator.com/item?id=50881180"
+    "points": 178,
+    "comments": 68,
+    "discussion": "https://news.ycombinator.com/item?id=50895210"
    }
   },
   {
-   "rawId": "50885546",
-   "title": "TortoiseGit for Everyone",
-   "url": "https://github.com/TurkeyMan/tortilla",
+   "rawId": "50893491",
+   "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+   "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "github.com"
+    "lighthousereports.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-14T05:10:43Z",
-   "hot": 7.0,
+   "publishedAt": "2026-12-14T17:30:31Z",
+   "hot": 23.9,
    "rank": 13,
    "metrics": {
-    "points": 7,
-    "comments": 4,
-    "discussion": "https://news.ycombinator.com/item?id=50885546"
+    "points": 211,
+    "comments": 24,
+    "discussion": "https://news.ycombinator.com/item?id=50893491"
    }
   },
   {
-   "rawId": "50872748",
-   "title": "A guide through civil court for people who show up alone",
-   "url": "https://free.law/justice-initiatives/litigant-portal/",
+   "rawId": "50899849",
+   "title": "Haiku Activity and Contract Report, November 2026",
+   "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "free.law"
+    "haiku-os.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-13T04:08:35Z",
-   "hot": 5.5,
+   "publishedAt": "2026-12-15T01:41:33Z",
+   "hot": 5.0,
    "rank": 14,
    "metrics": {
-    "points": 141,
-    "comments": 33,
-    "discussion": "https://news.ycombinator.com/item?id=50872748"
+    "points": 5,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50899849"
    }
   },
   {
-   "rawId": "50876802",
-   "title": "First steps on a new server",
-   "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+   "rawId": "50891904",
+   "title": "LLM Memory Calculator",
+   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "david.alvarezrosa.com"
+    "sebastianraschka.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-13T14:28:14Z",
-   "hot": 29.9,
+   "publishedAt": "2026-12-14T16:01:18Z",
+   "hot": 4.9,
    "rank": 15,
    "metrics": {
-    "points": 458,
-    "comments": 214,
-    "discussion": "https://news.ycombinator.com/item?id=50876802"
+    "points": 50,
+    "comments": 6,
+    "discussion": "https://news.ycombinator.com/item?id=50891904"
    }
   },
   {
-   "rawId": "50883376",
-   "title": "Be sure to clean up your SPF records when moving hosts",
-   "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+   "rawId": "50894458",
+   "title": "Permission received from Arm to keep running this site",
+   "url": "https://arm.jonpalmisc.com/?date=20261214",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "darrelherbst.com"
+    "arm.jonpalmisc.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-14T00:33:06Z",
-   "hot": 7.7,
+   "publishedAt": "2026-12-14T18:28:49Z",
+   "hot": 90.0,
    "rank": 16,
    "metrics": {
-    "points": 40,
-    "comments": 15,
-    "discussion": "https://news.ycombinator.com/item?id=50883376"
+    "points": 706,
+    "comments": 80,
+    "discussion": "https://news.ycombinator.com/item?id=50894458"
    }
   },
   {
-   "rawId": "50876124",
-   "title": "Ask HN: Best podcasts of 2026?",
-   "url": "https://news.ycombinator.com/item?id=50876124",
+   "rawId": "50894740",
+   "title": "Simulating iOS and Android",
+   "url": "https://peachsim.com/why",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "Ask HN"
+    "peachsim.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-13T13:22:22Z",
-   "hot": 16.8,
+   "publishedAt": "2026-12-14T18:45:56Z",
+   "hot": 20.8,
    "rank": 17,
    "metrics": {
-    "points": 276,
-    "comments": 352,
-    "discussion": "https://news.ycombinator.com/item?id=50876124"
+    "points": 157,
+    "comments": 24,
+    "discussion": "https://news.ycombinator.com/item?id=50894740"
    }
   },
   {
-   "rawId": "50854572",
-   "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
-   "url": "https://lasergrid.app/?from=rd-hn2",
+   "rawId": "50891222",
+   "title": "Service Degradation on Microsoft 365",
+   "url": "https://status.cloud.microsoft/#2026-12-14",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "lasergrid.app"
+    "status.cloud.microsoft"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-11T15:41:03Z",
-   "hot": 0.2,
+   "publishedAt": "2026-12-14T15:21:29Z",
+   "hot": 23.5,
    "rank": 18,
    "metrics": {
-    "points": 15,
-    "comments": 11,
-    "discussion": "https://news.ycombinator.com/item?id=50854572"
+    "points": 258,
+    "comments": 108,
+    "discussion": "https://news.ycombinator.com/item?id=50891222"
    }
   },
   {
-   "rawId": "50869724",
-   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "rawId": "50884634",
+   "title": "Multiple Return Values, Without Boxing",
+   "url": "https://jnkr.tech/blog/unboxed-multiple-returns",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "mlq.ai"
+    "jnkr.tech"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-12T21:18:38Z",
-   "hot": 15.9,
+   "publishedAt": "2026-12-14T03:13:49Z",
+   "hot": 0.8,
    "rank": 19,
    "metrics": {
-    "points": 516,
-    "comments": 177,
-    "discussion": "https://news.ycombinator.com/item?id=50869724"
+    "points": 18,
+    "comments": 5,
+    "discussion": "https://news.ycombinator.com/item?id=50884634"
    }
   },
   {
-   "rawId": "50876644",
-   "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-   "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+   "rawId": "50897868",
+   "title": "360-JEPA: Latent Prediction Is All You Need (2026)",
+   "url": "https://deepcybo-physai.github.io/360-JEPA/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "quesma.com"
+    "deepcybo-physai.github.io"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-13T14:14:38Z",
-   "hot": 21.3,
+   "publishedAt": "2026-12-14T22:02:43Z",
+   "hot": 8.2,
    "rank": 20,
    "metrics": {
-    "points": 331,
-    "comments": 151,
-    "discussion": "https://news.ycombinator.com/item?id=50876644"
+    "points": 35,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=50897868"
    }
   }
  ]
