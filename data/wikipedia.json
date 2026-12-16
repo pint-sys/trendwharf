@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-15T21:56:23Z",
+ "updated": "2026-12-16T09:54:17Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
   {
-   "rawId": "lee majors",
-   "title": "Lee Majors",
-   "url": "https://en.wikipedia.org/wiki/Lee_Majors",
+   "rawId": "avengers: doomsday",
+   "title": "Avengers: Doomsday",
+   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American actor (1939–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Lee_Majors_1973.JPG/330px-Lee_Majors_1973.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "2026 Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 385034,
+   "hot": 595017,
    "rank": 1,
    "metrics": {
-    "views": 385034,
-    "change": -48
+    "views": 595017,
+    "change": 208
    }
   },
   {
@@ -32,47 +32,11 @@
    "summary": "1996 unsolved murder in Boulder, Colorado, US. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/88/Jonbenet-ramsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 275118,
+   "hot": 238596,
    "rank": 2,
    "metrics": {
-    "views": 275118,
-    "change": -10
-   }
-  },
-  {
-   "rawId": "avengers: doomsday",
-   "title": "Avengers: Doomsday",
-   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 193043,
-   "rank": 3,
-   "metrics": {
-    "views": 193043,
-    "change": 43
-   }
-  },
-  {
-   "rawId": "deen castronovo",
-   "title": "Deen Castronovo",
-   "url": "https://en.wikipedia.org/wiki/Deen_Castronovo",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American drummer and singer (1964–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Deen_Castronovo_2018_%28cropped%29.png/330px-Deen_Castronovo_2018_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 162964,
-   "rank": 4,
-   "metrics": {
-    "views": 162964,
-    "change": 9
+    "views": 238596,
+    "change": -13
    }
   },
   {
@@ -86,11 +50,11 @@
    "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 156043,
-   "rank": 5,
+   "hot": 144993,
+   "rank": 3,
    "metrics": {
-    "views": 156043,
-    "change": 4
+    "views": 144993,
+    "change": -7
    }
   },
   {
@@ -104,29 +68,11 @@
    "summary": "Upcoming fantasy film. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 130078,
-   "rank": 6,
+   "hot": 140450,
+   "rank": 4,
    "metrics": {
-    "views": 130078,
-    "change": 2340
-   }
-  },
-  {
-   "rawId": "dick van dyke",
-   "title": "Dick Van Dyke",
-   "url": "https://en.wikipedia.org/wiki/Dick_Van_Dyke",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American actor and comedian (born 1925). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Dick_Van_Dyke_May_2024.jpg/330px-Dick_Van_Dyke_May_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 119991,
-   "rank": 7,
-   "metrics": {
-    "views": 119991,
-    "change": -8
+    "views": 140450,
+    "change": 8
    }
   },
   {
@@ -140,11 +86,47 @@
    "summary": "2026 killing in Brooklyn, New York. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/fc/Jacky_Liang.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 119127,
-   "rank": 8,
+   "hot": 133012,
+   "rank": 5,
    "metrics": {
-    "views": 119127,
-    "change": -14
+    "views": 133012,
+    "change": 12
+   }
+  },
+  {
+   "rawId": "jeff bezos",
+   "title": "Jeff Bezos",
+   "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American businessman (born 1964). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg/330px-260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 124754,
+   "rank": 6,
+   "metrics": {
+    "views": 124754,
+    "change": 110
+   }
+  },
+  {
+   "rawId": "lee majors",
+   "title": "Lee Majors",
+   "url": "https://en.wikipedia.org/wiki/Lee_Majors",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American actor (1939–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Lee_Majors_1973.JPG/330px-Lee_Majors_1973.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 121015,
+   "rank": 7,
+   "metrics": {
+    "views": 121015,
+    "change": -69
    }
   },
   {
@@ -158,29 +140,101 @@
    "summary": "Intergovernmental forum. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/G20_2023_map.svg/330px-G20_2023_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 107176,
-   "rank": 9,
+   "hot": 114516,
+   "rank": 8,
    "metrics": {
-    "views": 107176,
-    "change": 310
+    "views": 114516,
+    "change": 7
    }
   },
   {
-   "rawId": "paul martin",
-   "title": "Paul Martin",
-   "url": "https://en.wikipedia.org/wiki/Paul_Martin",
+   "rawId": "king (2026 film)",
+   "title": "King (2026 film)",
+   "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Prime Minister of Canada from 2003 to 2006. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Canadian_Prime_Minister_Paul_Martin_respond_to_questions_from_the_press_corps_in_the_Rose_Garden_after_a_meeting_at_the_White_House_%283x4_cropped%29.jpg/330px-Canadian_Prime_Minister_Paul_Martin_respond_to_questions_from_the_press_corps_in_the_Rose_Garden_after_a_meeting_at_the_White_House_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "Upcoming Indian film by Siddharth Anand. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 105055,
+   "hot": 108216,
+   "rank": 9,
+   "metrics": {
+    "views": 108216,
+    "change": 356
+   }
+  },
+  {
+   "rawId": "dune: part three",
+   "title": "Dune: Part Three",
+   "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "2026 film by Denis Villeneuve. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 106709,
    "rank": 10,
    "metrics": {
-    "views": 105055,
-    "change": 119
+    "views": 106709,
+    "change": 59
+   }
+  },
+  {
+   "rawId": "raoni metuktire",
+   "title": "Raoni Metuktire",
+   "url": "https://en.wikipedia.org/wiki/Raoni_Metuktire",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Indigenous Brazilian leader (died 2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Cacique_Raoni_%282013%29.jpg/330px-Cacique_Raoni_%282013%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 85061,
+   "rank": 11,
+   "metrics": {
+    "views": 85061,
+    "change": 821
+   }
+  },
+  {
+   "rawId": ".xyz",
+   "title": ".xyz",
+   "url": "https://en.wikipedia.org/wiki/.xyz",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Internet top-level domain. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/.xyz_logo.svg/330px-.xyz_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 82752,
+   "rank": 12,
+   "metrics": {
+    "views": 82752,
+    "change": 67
+   }
+  },
+  {
+   "rawId": "warren buffett",
+   "title": "Warren Buffett",
+   "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American investor and philanthropist (1930–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg/330px-Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 81524,
+   "rank": 13,
+   "metrics": {
+    "views": 81524,
+    "change": 166
    }
   },
   {
@@ -194,10 +248,10 @@
    "summary": "American beauty pageant winner (1956–2006). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/a7/Patsy_Ramsey.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 86761,
-   "rank": 11,
+   "hot": 74624,
+   "rank": 14,
    "metrics": {
-    "views": 86761,
+    "views": 74624,
     "change": -14
    }
   },
@@ -212,11 +266,11 @@
    "summary": "Indian film by Nitesh Tiwari. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 84349,
-   "rank": 12,
+   "hot": 73536,
+   "rank": 15,
    "metrics": {
-    "views": 84349,
-    "change": -16
+    "views": 73536,
+    "change": -13
    }
   },
   {
@@ -230,65 +284,47 @@
    "summary": "American businessman and father of JonBenèt Ramsey (born 1943). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 83376,
-   "rank": 13,
-   "metrics": {
-    "views": 83376,
-    "change": -13
-   }
-  },
-  {
-   "rawId": "eetha",
-   "title": "Eetha",
-   "url": "https://en.wikipedia.org/wiki/Eetha",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 Indian film by Laxman Utekar. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 81542,
-   "rank": 14,
-   "metrics": {
-    "views": 81542,
-    "change": -9
-   }
-  },
-  {
-   "rawId": "dario amodei",
-   "title": "Dario Amodei",
-   "url": "https://en.wikipedia.org/wiki/Dario_Amodei",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American businessman (born 1983). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg/330px-Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 80885,
-   "rank": 15,
-   "metrics": {
-    "views": 80885,
-    "change": 223
-   }
-  },
-  {
-   "rawId": "farrah fawcett",
-   "title": "Farrah Fawcett",
-   "url": "https://en.wikipedia.org/wiki/Farrah_Fawcett",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American actress (1947–2009). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Farrah_Fawcett_1977.JPG/330px-Farrah_Fawcett_1977.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 75179,
+   "hot": 70960,
    "rank": 16,
    "metrics": {
-    "views": 75179,
-    "change": -29
+    "views": 70960,
+    "change": -15
+   }
+  },
+  {
+   "rawId": "2027 pdc world darts championship",
+   "title": "2027 PDC World Darts Championship",
+   "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Darts tournament. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
+   "publishedAt": null,
+   "hot": 68057,
+   "rank": 17,
+   "metrics": {
+    "views": 68057,
+    "change": 24
+   }
+  },
+  {
+   "rawId": "anya taylor-joy",
+   "title": "Anya Taylor-Joy",
+   "url": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Actress (born 1996). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_%28cropped%29.jpg/330px-Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 66902,
+   "rank": 18,
+   "metrics": {
+    "views": 66902,
+    "change": 76
    }
   },
   {
@@ -302,65 +338,29 @@
    "summary": "American photographer and environmentalist (1902–1984). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ansel_Adams_and_camera.jpg/330px-Ansel_Adams_and_camera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 67748,
-   "rank": 17,
-   "metrics": {
-    "views": 67748,
-    "change": -33
-   }
-  },
-  {
-   "rawId": "dune: part three",
-   "title": "Dune: Part Three",
-   "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 film by Denis Villeneuve. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 67225,
-   "rank": 18,
-   "metrics": {
-    "views": 67225,
-    "change": 17
-   }
-  },
-  {
-   "rawId": "gadi eisenkot",
-   "title": "Gadi Eisenkot",
-   "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Prime Minister of Israel since 2026. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/330px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 67059,
+   "hot": 66716,
    "rank": 19,
    "metrics": {
-    "views": 67059,
-    "change": -11
+    "views": 66716,
+    "change": -2
    }
   },
   {
-   "rawId": "eamonn holmes",
-   "title": "Eamonn Holmes",
-   "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes",
+   "rawId": "eetha",
+   "title": "Eetha",
+   "url": "https://en.wikipedia.org/wiki/Eetha",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Northern Irish television presenter (1959–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Eamon_Holmes_%28cropped%29.jpg/330px-Eamon_Holmes_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "2026 Indian film by Laxman Utekar. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 65065,
+   "hot": 61520,
    "rank": 20,
    "metrics": {
-    "views": 65065,
-    "change": 199
+    "views": 61520,
+    "change": -25
    }
   }
  ]

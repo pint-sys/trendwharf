@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:56:23Z",
+ "updated": "2026-12-16T09:54:17Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -121,29 +121,6 @@
    }
   },
   {
-   "rawId": "200299291",
-   "title": "Rudolph the Red-Nosed Reindeer",
-   "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#6 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/400x400bb.jpg",
-   "publishedAt": "1949-09-01T00:00:00Z",
-   "hot": 20,
-   "rank": 6,
-   "metrics": {
-    "artist": "Gene Autry",
-    "rank": 6,
-    "change": 1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291"
-   }
-  },
-  {
    "rawId": "6842594052",
    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
    "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
@@ -151,19 +128,42 @@
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#7 on Apple Music's most-played songs (US).",
+   "summary": "#6 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
    "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 19,
-   "rank": 7,
+   "hot": 20,
+   "rank": 6,
    "metrics": {
     "artist": "Don Toliver",
-    "rank": 7,
-    "change": 4
+    "rank": 6,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
+   }
+  },
+  {
+   "rawId": "200299291",
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#7 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/400x400bb.jpg",
+   "publishedAt": "1949-09-01T00:00:00Z",
+   "hot": 19,
+   "rank": 7,
+   "metrics": {
+    "artist": "Gene Autry",
+    "rank": 7,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291"
    }
   },
   {
@@ -182,7 +182,7 @@
    "metrics": {
     "artist": "Nat \"King\" Cole",
     "rank": 8,
-    "change": -2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -205,7 +205,7 @@
    "metrics": {
     "artist": "Dean Martin",
     "rank": 9,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -228,7 +228,7 @@
    "metrics": {
     "artist": "Ella Langley",
     "rank": 10,
-    "change": 3
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -251,7 +251,7 @@
    "metrics": {
     "artist": "Andy Williams",
     "rank": 11,
-    "change": -2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -298,7 +298,7 @@
    "metrics": {
     "artist": "Jonas Brothers",
     "rank": 13,
-    "change": -3
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -321,34 +321,11 @@
    "metrics": {
     "artist": "Ariana Grande",
     "rank": 14,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982"
-   }
-  },
-  {
-   "rawId": "6842594061",
-   "title": "MSG (feat. SZA)",
-   "url": "https://music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#15 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
-   "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 11,
-   "rank": 15,
-   "metrics": {
-    "artist": "Don Toliver",
-    "rank": 15,
-    "change": 6
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061"
    }
   },
   {
@@ -359,15 +336,15 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#16 on Apple Music's most-played songs (US).",
+   "summary": "#15 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/400x400bb.jpg",
    "publishedAt": "2011-10-14T00:00:00Z",
-   "hot": 10,
-   "rank": 16,
+   "hot": 11,
+   "rank": 15,
    "metrics": {
     "artist": "Michael Bublé",
-    "rank": 16,
-    "change": -2
+    "rank": 15,
+    "change": 1
    },
    "embed": {
     "kind": "music",
@@ -382,19 +359,42 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#17 on Apple Music's most-played songs (US).",
+   "summary": "#16 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/b9/49/71b9493c-57d3-c2dc-0ef0-d38417d7e937/11UMGIM34123.rgb.jpg/400x400bb.jpg",
    "publishedAt": "2011-10-17T00:00:00Z",
-   "hot": 9,
-   "rank": 17,
+   "hot": 10,
+   "rank": 16,
    "metrics": {
     "artist": "Justin Bieber",
-    "rank": 17,
+    "rank": 16,
     "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/mistletoe/1440640693?i=1440640717"
+   }
+  },
+  {
+   "rawId": "6842594061",
+   "title": "MSG (feat. SZA)",
+   "url": "https://music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#17 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-03T00:00:00Z",
+   "hot": 9,
+   "rank": 17,
+   "metrics": {
+    "artist": "Don Toliver",
+    "rank": 17,
+    "change": -2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061"
    }
   },
   {
@@ -414,34 +414,11 @@
    "metrics": {
     "artist": "Darlene Love",
     "rank": 18,
-    "change": -2
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344"
-   }
-  },
-  {
-   "rawId": "1648587330",
-   "title": "In A Minute",
-   "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#19 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2022-04-08T00:00:00Z",
-   "hot": 7,
-   "rank": 19,
-   "metrics": {
-    "artist": "Lil Baby",
-    "rank": 19,
-    "change": "new"
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
    }
   },
   {
@@ -452,15 +429,15 @@
    "tags": [
     "Pop"
    ],
-   "summary": "#20 on Apple Music's most-played songs (US).",
+   "summary": "#19 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1973-10-05T00:00:00Z",
-   "hot": 6,
-   "rank": 20,
+   "hot": 7,
+   "rank": 19,
    "metrics": {
     "artist": "Elton John",
-    "rank": 20,
-    "change": -3
+    "rank": 19,
+    "change": 1
    },
    "embed": {
     "kind": "music",
@@ -468,26 +445,49 @@
    }
   },
   {
-   "rawId": "1440929293",
-   "title": "Freestyle",
-   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
+   "rawId": "6769568596",
+   "title": "Janice STFU",
+   "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#20 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2026-05-15T00:00:00Z",
+   "hot": 6,
+   "rank": 20,
+   "metrics": {
+    "artist": "Drake",
+    "rank": 20,
+    "change": 5
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/janice-stfu/6769568449?i=6769568596"
+   }
+  },
+  {
+   "rawId": "1648587330",
+   "title": "In A Minute",
+   "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
    "category": "music",
    "tags": [
     "Hip-Hop/Rap"
    ],
    "summary": "#21 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2017-12-01T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2022-04-08T00:00:00Z",
    "hot": 5,
    "rank": 21,
    "metrics": {
     "artist": "Lil Baby",
     "rank": 21,
-    "change": "new"
+    "change": -2
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/freestyle/1440928174?i=1440929293"
+    "value": "https://embed.music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
    }
   },
   {
@@ -507,7 +507,7 @@
    "metrics": {
     "artist": "Burl Ives",
     "rank": 22,
-    "change": -3
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -515,26 +515,49 @@
    }
   },
   {
-   "rawId": "6812477290",
-   "title": "Last Thing You Need",
-   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+   "rawId": "1440929293",
+   "title": "Freestyle",
+   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
    "category": "music",
    "tags": [
-    "Country"
+    "Hip-Hop/Rap"
    ],
    "summary": "#23 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/400x400bb.jpg",
-   "publishedAt": "2026-09-17T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2017-12-01T00:00:00Z",
    "hot": 3,
    "rank": 23,
    "metrics": {
-    "artist": "Morgan Wallen",
+    "artist": "Lil Baby",
     "rank": 23,
+    "change": -2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/freestyle/1440928174?i=1440929293"
+   }
+  },
+  {
+   "rawId": "6796864754",
+   "title": "BbY WOW",
+   "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
+   "category": "music",
+   "tags": [
+    "Latin"
+   ],
+   "summary": "#24 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2026-08-05T00:00:00Z",
+   "hot": 2,
+   "rank": 24,
+   "metrics": {
+    "artist": "KAROL G, Judeline & rusowsky",
+    "rank": 24,
     "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290"
+    "value": "https://embed.music.apple.com/us/album/bby-wow/6796864741?i=6796864754"
    }
   },
   {
@@ -545,42 +568,19 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#24 on Apple Music's most-played songs (US).",
+   "summary": "#25 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/400x400bb.jpg",
    "publishedAt": "1978-11-27T00:00:00Z",
-   "hot": 2,
-   "rank": 24,
+   "hot": 1,
+   "rank": 25,
    "metrics": {
     "artist": "Eagles",
-    "rank": 24,
-    "change": -4
+    "rank": 25,
+    "change": -1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759"
-   }
-  },
-  {
-   "rawId": "6769568596",
-   "title": "Janice STFU",
-   "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#25 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2026-05-15T00:00:00Z",
-   "hot": 1,
-   "rank": 25,
-   "metrics": {
-    "artist": "Drake",
-    "rank": 25,
-    "change": "new"
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/janice-stfu/6769568449?i=6769568596"
    }
   }
  ]
