@@ -1,7 +1,91 @@
 {
- "updated": "2026-12-17T08:39:14Z",
+ "updated": "2026-12-17T15:54:50Z",
  "source": "hackernews",
  "items": [
+  {
+   "rawId": "50936183",
+   "title": "Bill C-22's passage is a generational mistake",
+   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "openmedia.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-17T14:24:52Z",
+   "hot": 239.4,
+   "rank": 1,
+   "metrics": {
+    "points": 359,
+    "comments": 62,
+    "discussion": "https://news.ycombinator.com/item?id=50936183"
+   }
+  },
+  {
+   "rawId": "50936753",
+   "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "opencode.ai"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-17T15:01:06Z",
+   "hot": 107.0,
+   "rank": 2,
+   "metrics": {
+    "points": 107,
+    "comments": 66,
+    "discussion": "https://news.ycombinator.com/item?id=50936753"
+   }
+  },
+  {
+   "rawId": "50936130",
+   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+   "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-17T14:22:02Z",
+   "hot": 60.1,
+   "rank": 3,
+   "metrics": {
+    "points": 93,
+    "comments": 22,
+    "discussion": "https://news.ycombinator.com/item?id=50936130"
+   }
+  },
+  {
+   "rawId": "50936177",
+   "title": "Gmail is still locking accounts out of the blue",
+   "url": "https://news.ycombinator.com/item?id=50936177",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-17T14:24:41Z",
+   "hot": 114.5,
+   "rank": 4,
+   "metrics": {
+    "points": 172,
+    "comments": 68,
+    "discussion": "https://news.ycombinator.com/item?id=50936177"
+   }
+  },
   {
    "rawId": "50927980",
    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
@@ -15,11 +99,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-16T23:44:46Z",
-   "hot": 156.0,
-   "rank": 1,
+   "hot": 138.5,
+   "rank": 5,
    "metrics": {
-    "points": 1390,
-    "comments": 552,
+    "points": 2240,
+    "comments": 900,
     "discussion": "https://news.ycombinator.com/item?id=50927980"
    }
   },
@@ -36,12 +120,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-16T18:58:40Z",
-   "hot": 222.5,
-   "rank": 2,
+   "hot": 173.8,
+   "rank": 6,
    "metrics": {
-    "points": 3043,
-    "comments": 738,
+    "points": 3638,
+    "comments": 948,
     "discussion": "https://news.ycombinator.com/item?id=50924202"
+   }
+  },
+  {
+   "rawId": "50933107",
+   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-17T09:18:12Z",
+   "hot": 72.8,
+   "rank": 7,
+   "metrics": {
+    "points": 481,
+    "comments": 220,
+    "discussion": "https://news.ycombinator.com/item?id=50933107"
    }
   },
   {
@@ -57,12 +162,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-16T19:58:25Z",
-   "hot": 89.7,
-   "rank": 3,
+   "hot": 78.1,
+   "rank": 8,
    "metrics": {
-    "points": 1137,
-    "comments": 304,
+    "points": 1558,
+    "comments": 438,
     "discussion": "https://news.ycombinator.com/item?id=50925154"
+   }
+  },
+  {
+   "rawId": "50936494",
+   "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+   "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "michaelgeist.ca"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-17T14:45:10Z",
+   "hot": 43.1,
+   "rank": 9,
+   "metrics": {
+    "points": 50,
+    "comments": 2,
+    "discussion": "https://news.ycombinator.com/item?id=50936494"
    }
   },
   {
@@ -78,33 +204,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-13T15:43:51Z",
-   "hot": 0.4,
-   "rank": 4,
+   "hot": 2.7,
+   "rank": 10,
    "metrics": {
-    "points": 39,
-    "comments": 7,
+    "points": 255,
+    "comments": 59,
     "discussion": "https://news.ycombinator.com/item?id=50877720"
    }
   },
   {
-   "rawId": "50928210",
-   "title": "Linux privilege escalation on every kernel from v4.20",
-   "url": "https://seclists.org/oss-sec/2026/q4/1214",
+   "rawId": "50936068",
+   "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+   "url": "https://news.ycombinator.com/item?id=50936068",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "seclists.org"
+    "Ask HN"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-17T00:04:32Z",
-   "hot": 43.5,
-   "rank": 5,
+   "publishedAt": "2026-12-17T14:18:13Z",
+   "hot": 32.3,
+   "rank": 11,
    "metrics": {
-    "points": 373,
-    "comments": 133,
-    "discussion": "https://news.ycombinator.com/item?id=50928210"
+    "points": 52,
+    "comments": 14,
+    "discussion": "https://news.ycombinator.com/item?id=50936068"
    }
   },
   {
@@ -120,33 +246,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-16T22:05:48Z",
-   "hot": 36.9,
-   "rank": 6,
+   "hot": 40.0,
+   "rank": 12,
    "metrics": {
-    "points": 390,
-    "comments": 62,
+    "points": 713,
+    "comments": 151,
     "discussion": "https://news.ycombinator.com/item?id=50926931"
    }
   },
   {
-   "rawId": "50900902",
-   "title": "FreeBSD 15.2",
-   "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+   "rawId": "50928210",
+   "title": "Linux privilege escalation on every kernel from v4.20",
+   "url": "https://seclists.org/oss-sec/2026/q4/1214",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "freebsd.org"
+    "seclists.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-15T04:20:48Z",
-   "hot": 1.4,
-   "rank": 7,
+   "publishedAt": "2026-12-17T00:04:32Z",
+   "hot": 35.3,
+   "rank": 13,
    "metrics": {
-    "points": 73,
-    "comments": 20,
-    "discussion": "https://news.ycombinator.com/item?id=50900902"
+    "points": 559,
+    "comments": 236,
+    "discussion": "https://news.ycombinator.com/item?id=50928210"
+   }
+  },
+  {
+   "rawId": "50936201",
+   "title": "JavaScript: Designing a Language in 10 Days",
+   "url": "https://www.computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "computer.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-17T14:26:09Z",
+   "hot": 4.7,
+   "rank": 14,
+   "metrics": {
+    "points": 7,
+    "comments": 12,
+    "discussion": "https://news.ycombinator.com/item?id=50936201"
    }
   },
   {
@@ -162,33 +309,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-12T15:31:38Z",
-   "hot": 0.4,
-   "rank": 8,
+   "hot": 1.4,
+   "rank": 15,
    "metrics": {
-    "points": 41,
-    "comments": 1,
+    "points": 168,
+    "comments": 26,
     "discussion": "https://news.ycombinator.com/item?id=50866380"
    }
   },
   {
-   "rawId": "50928992",
-   "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-   "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+   "rawId": "50900902",
+   "title": "FreeBSD 15.2",
+   "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "pgbouncer.org"
+    "freebsd.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-17T01:12:08Z",
-   "hot": 22.5,
-   "rank": 9,
+   "publishedAt": "2026-12-15T04:20:48Z",
+   "hot": 3.5,
+   "rank": 16,
    "metrics": {
-    "points": 168,
-    "comments": 29,
-    "discussion": "https://news.ycombinator.com/item?id=50928992"
+    "points": 210,
+    "comments": 60,
+    "discussion": "https://news.ycombinator.com/item?id=50900902"
    }
   },
   {
@@ -204,33 +351,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-16T19:19:40Z",
-   "hot": 32.8,
-   "rank": 10,
+   "hot": 26.3,
+   "rank": 17,
    "metrics": {
-    "points": 437,
-    "comments": 125,
+    "points": 542,
+    "comments": 146,
     "discussion": "https://news.ycombinator.com/item?id=50924548"
    }
   },
   {
-   "rawId": "50925121",
-   "title": "Upcoming Critical PHP Security Release",
-   "url": "https://www.php.net/archive/2026.php",
+   "rawId": "50935927",
+   "title": "The campaign to push Northstar web browser into Linux distributions",
+   "url": "https://lwn.net/Articles/1102738/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "php.net"
+    "lwn.net"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-16T19:56:01Z",
-   "hot": 19.6,
-   "rank": 11,
+   "publishedAt": "2026-12-17T14:06:34Z",
+   "hot": 7.2,
+   "rank": 18,
    "metrics": {
-    "points": 249,
-    "comments": 145,
-    "discussion": "https://news.ycombinator.com/item?id=50925121"
+    "points": 13,
+    "comments": 7,
+    "discussion": "https://news.ycombinator.com/item?id=50935927"
    }
   },
   {
@@ -246,180 +393,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-16T23:02:25Z",
-   "hot": 28.1,
-   "rank": 12,
+   "hot": 24.7,
+   "rank": 19,
    "metrics": {
-    "points": 270,
-    "comments": 60,
+    "points": 417,
+    "comments": 117,
     "discussion": "https://news.ycombinator.com/item?id=50927560"
    }
   },
   {
-   "rawId": "50923985",
-   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "rawId": "50932698",
+   "title": "The case of the bug that caused network cards to catch fire",
+   "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "redis.io"
+    "devblogs.microsoft.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-16T18:45:47Z",
-   "hot": 25.1,
-   "rank": 13,
-   "metrics": {
-    "points": 348,
-    "comments": 85,
-    "discussion": "https://news.ycombinator.com/item?id=50923985"
-   }
-  },
-  {
-   "rawId": "50925298",
-   "title": "Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "blog.google"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-16T20:07:25Z",
-   "hot": 23.8,
-   "rank": 14,
-   "metrics": {
-    "points": 298,
-    "comments": 117,
-    "discussion": "https://news.ycombinator.com/item?id=50925298"
-   }
-  },
-  {
-   "rawId": "50921804",
-   "title": "AI undermines decades of research on effective problem solving",
-   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "fast.ai"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-16T16:23:17Z",
-   "hot": 30.0,
-   "rank": 15,
-   "metrics": {
-    "points": 488,
-    "comments": 206,
-    "discussion": "https://news.ycombinator.com/item?id=50921804"
-   }
-  },
-  {
-   "rawId": "50929378",
-   "title": "A woman buried in France 23k years ago carried Siberian DNA",
-   "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "theconversation.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-17T01:49:38Z",
-   "hot": 11.6,
-   "rank": 16,
-   "metrics": {
-    "points": 79,
-    "comments": 23,
-    "discussion": "https://news.ycombinator.com/item?id=50929378"
-   }
-  },
-  {
-   "rawId": "50920167",
-   "title": "Micron and Apple expand partnership with American-made memory",
-   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "apple.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-16T14:29:14Z",
-   "hot": 25.9,
-   "rank": 17,
-   "metrics": {
-    "points": 471,
-    "comments": 224,
-    "discussion": "https://news.ycombinator.com/item?id=50920167"
-   }
-  },
-  {
-   "rawId": "50932572",
-   "title": "Our buildings have grown uglier",
-   "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "worksinprogress.news"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-17T08:09:41Z",
-   "hot": 3.0,
-   "rank": 18,
-   "metrics": {
-    "points": 3,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=50932572"
-   }
-  },
-  {
-   "rawId": "50920909",
-   "title": "Opensky – Open-source alternative to OpenAI Skydive",
-   "url": "https://github.com/saadkamal/opensky",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-16T15:19:06Z",
-   "hot": 29.4,
-   "rank": 19,
-   "metrics": {
-    "points": 509,
-    "comments": 123,
-    "discussion": "https://news.ycombinator.com/item?id=50920909"
-   }
-  },
-  {
-   "rawId": "50931374",
-   "title": "Reflections on xkcd's “Internet Friends”",
-   "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "standingpad.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-17T05:55:27Z",
-   "hot": 29.3,
+   "publishedAt": "2026-12-17T08:25:49Z",
+   "hot": 7.8,
    "rank": 20,
    "metrics": {
-    "points": 80,
+    "points": 58,
     "comments": 26,
-    "discussion": "https://news.ycombinator.com/item?id=50931374"
+    "discussion": "https://news.ycombinator.com/item?id=50932698"
    }
   }
  ]

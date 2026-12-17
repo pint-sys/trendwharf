@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:39:14Z",
+ "updated": "2026-12-17T15:54:50Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -121,6 +121,29 @@
    }
   },
   {
+   "rawId": "6842594052",
+   "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+   "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#6 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-03T00:00:00Z",
+   "hot": 20,
+   "rank": 6,
+   "metrics": {
+    "artist": "Don Toliver",
+    "rank": 6,
+    "change": 2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
+   }
+  },
+  {
    "rawId": "200299291",
    "title": "Rudolph the Red-Nosed Reindeer",
    "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291",
@@ -128,15 +151,15 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#6 on Apple Music's most-played songs (US).",
+   "summary": "#7 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/400x400bb.jpg",
    "publishedAt": "1949-09-01T00:00:00Z",
-   "hot": 20,
-   "rank": 6,
+   "hot": 19,
+   "rank": 7,
    "metrics": {
     "artist": "Gene Autry",
-    "rank": 6,
-    "change": 0
+    "rank": 7,
+    "change": -1
    },
    "embed": {
     "kind": "music",
@@ -151,15 +174,15 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#7 on Apple Music's most-played songs (US).",
+   "summary": "#8 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1955-11-15T00:00:00Z",
-   "hot": 19,
-   "rank": 7,
+   "hot": 18,
+   "rank": 8,
    "metrics": {
     "artist": "Nat \"King\" Cole",
-    "rank": 7,
-    "change": 0
+    "rank": 8,
+    "change": -1
    },
    "embed": {
     "kind": "music",
@@ -167,26 +190,26 @@
    }
   },
   {
-   "rawId": "6842594052",
-   "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-   "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
+   "rawId": "1844932150",
+   "title": "Choosin' Texas",
+   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
    "category": "music",
    "tags": [
-    "Hip-Hop/Rap"
+    "Country"
    ],
-   "summary": "#8 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
-   "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 18,
-   "rank": 8,
+   "summary": "#9 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/400x400bb.jpg",
+   "publishedAt": "2025-10-17T00:00:00Z",
+   "hot": 17,
+   "rank": 9,
    "metrics": {
-    "artist": "Don Toliver",
-    "rank": 8,
-    "change": 0
+    "artist": "Ella Langley",
+    "rank": 9,
+    "change": 3
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
+    "value": "https://embed.music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
    }
   },
   {
@@ -197,42 +220,19 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#9 on Apple Music's most-played songs (US).",
+   "summary": "#10 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/400x400bb.jpg",
    "publishedAt": "1963-10-14T00:00:00Z",
-   "hot": 17,
-   "rank": 9,
+   "hot": 16,
+   "rank": 10,
    "metrics": {
     "artist": "Andy Williams",
-    "rank": 9,
-    "change": 0
+    "rank": 10,
+    "change": -1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
-   }
-  },
-  {
-   "rawId": "1440830243",
-   "title": "Let It Snow! Let It Snow! Let It Snow!",
-   "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#10 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1959-11-16T00:00:00Z",
-   "hot": 16,
-   "rank": 10,
-   "metrics": {
-    "artist": "Dean Martin",
-    "rank": 10,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243"
    }
   },
   {
@@ -252,7 +252,7 @@
    "metrics": {
     "artist": "Wham!",
     "rank": 11,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -260,26 +260,26 @@
    }
   },
   {
-   "rawId": "1844932150",
-   "title": "Choosin' Texas",
-   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
+   "rawId": "1440830243",
+   "title": "Let It Snow! Let It Snow! Let It Snow!",
+   "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
    "category": "music",
    "tags": [
-    "Country"
+    "Holiday"
    ],
    "summary": "#12 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/400x400bb.jpg",
-   "publishedAt": "2025-10-17T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1959-11-16T00:00:00Z",
    "hot": 14,
    "rank": 12,
    "metrics": {
-    "artist": "Ella Langley",
+    "artist": "Dean Martin",
     "rank": 12,
-    "change": -1
+    "change": -2
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
+    "value": "https://embed.music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243"
    }
   },
   {
@@ -399,29 +399,6 @@
    }
   },
   {
-   "rawId": "1484999360",
-   "title": "Step into Christmas",
-   "url": "https://music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360",
-   "category": "music",
-   "tags": [
-    "Pop"
-   ],
-   "summary": "#18 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1973-10-05T00:00:00Z",
-   "hot": 8,
-   "rank": 18,
-   "metrics": {
-    "artist": "Elton John",
-    "rank": 18,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360"
-   }
-  },
-  {
    "rawId": "6842594061",
    "title": "MSG (feat. SZA)",
    "url": "https://music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061",
@@ -429,15 +406,15 @@
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#19 on Apple Music's most-played songs (US).",
+   "summary": "#18 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
    "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 7,
-   "rank": 19,
+   "hot": 8,
+   "rank": 18,
    "metrics": {
     "artist": "Don Toliver",
-    "rank": 19,
-    "change": 0
+    "rank": 18,
+    "change": 1
    },
    "embed": {
     "kind": "music",
@@ -445,50 +422,26 @@
    }
   },
   {
-   "rawId": "1444213351",
-   "title": "A Holly Jolly Christmas (Single Version)",
-   "url": "https://music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351",
+   "rawId": "1484999360",
+   "title": "Step into Christmas",
+   "url": "https://music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360",
    "category": "music",
    "tags": [
-    "Holiday",
-    "Soundtrack"
+    "Pop"
    ],
-   "summary": "#20 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1964-11-01T00:00:00Z",
-   "hot": 6,
-   "rank": 20,
+   "summary": "#19 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1973-10-05T00:00:00Z",
+   "hot": 7,
+   "rank": 19,
    "metrics": {
-    "artist": "Burl Ives",
-    "rank": 20,
-    "change": 0
+    "artist": "Elton John",
+    "rank": 19,
+    "change": -1
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351"
-   }
-  },
-  {
-   "rawId": "635815759",
-   "title": "Please Come Home for Christmas",
-   "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#21 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/400x400bb.jpg",
-   "publishedAt": "1978-11-27T00:00:00Z",
-   "hot": 5,
-   "rank": 21,
-   "metrics": {
-    "artist": "Eagles",
-    "rank": 21,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759"
+    "value": "https://embed.music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360"
    }
   },
   {
@@ -499,19 +452,65 @@
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#22 on Apple Music's most-played songs (US).",
+   "summary": "#20 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/400x400bb.jpg",
    "publishedAt": "2026-05-15T00:00:00Z",
-   "hot": 4,
-   "rank": 22,
+   "hot": 6,
+   "rank": 20,
    "metrics": {
     "artist": "Drake",
-    "rank": 22,
+    "rank": 20,
     "change": 2
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/janice-stfu/6769568449?i=6769568596"
+   }
+  },
+  {
+   "rawId": "1648587330",
+   "title": "In A Minute",
+   "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#21 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2022-04-08T00:00:00Z",
+   "hot": 5,
+   "rank": 21,
+   "metrics": {
+    "artist": "Lil Baby",
+    "rank": 21,
+    "change": 4
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
+   }
+  },
+  {
+   "rawId": "1440929293",
+   "title": "Freestyle",
+   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#22 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2017-12-01T00:00:00Z",
+   "hot": 4,
+   "rank": 22,
+   "metrics": {
+    "artist": "Lil Baby",
+    "rank": 22,
+    "change": "new"
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/freestyle/1440928174?i=1440929293"
    }
   },
   {
@@ -530,7 +529,7 @@
    "metrics": {
     "artist": "KAROL G, Judeline & rusowsky",
     "rank": 23,
-    "change": "new"
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -538,49 +537,50 @@
    }
   },
   {
-   "rawId": "6812477290",
-   "title": "Last Thing You Need",
-   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+   "rawId": "1444213351",
+   "title": "A Holly Jolly Christmas (Single Version)",
+   "url": "https://music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351",
    "category": "music",
    "tags": [
-    "Country"
+    "Holiday",
+    "Soundtrack"
    ],
    "summary": "#24 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/400x400bb.jpg",
-   "publishedAt": "2026-09-17T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1964-11-01T00:00:00Z",
    "hot": 2,
    "rank": 24,
    "metrics": {
-    "artist": "Morgan Wallen",
+    "artist": "Burl Ives",
     "rank": 24,
-    "change": -2
+    "change": -4
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290"
+    "value": "https://embed.music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351"
    }
   },
   {
-   "rawId": "1648587330",
-   "title": "In A Minute",
-   "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
+   "rawId": "1889992123",
+   "title": "the cure",
+   "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
    "category": "music",
    "tags": [
-    "Hip-Hop/Rap"
+    "Pop"
    ],
    "summary": "#25 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2022-04-08T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2026-05-22T00:00:00Z",
    "hot": 1,
    "rank": 25,
    "metrics": {
-    "artist": "Lil Baby",
+    "artist": "Olivia Rodrigo",
     "rank": 25,
-    "change": -2
+    "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
+    "value": "https://embed.music.apple.com/us/album/the-cure/1889992111?i=1889992123"
    }
   }
  ]
