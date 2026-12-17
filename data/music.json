@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:54:50Z",
+ "updated": "2026-12-17T20:39:46Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -121,29 +121,6 @@
    }
   },
   {
-   "rawId": "6842594052",
-   "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-   "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#6 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
-   "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 20,
-   "rank": 6,
-   "metrics": {
-    "artist": "Don Toliver",
-    "rank": 6,
-    "change": 2
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
-   }
-  },
-  {
    "rawId": "200299291",
    "title": "Rudolph the Red-Nosed Reindeer",
    "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291",
@@ -151,15 +128,15 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#7 on Apple Music's most-played songs (US).",
+   "summary": "#6 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/400x400bb.jpg",
    "publishedAt": "1949-09-01T00:00:00Z",
-   "hot": 19,
-   "rank": 7,
+   "hot": 20,
+   "rank": 6,
    "metrics": {
     "artist": "Gene Autry",
-    "rank": 7,
-    "change": -1
+    "rank": 6,
+    "change": 1
    },
    "embed": {
     "kind": "music",
@@ -174,19 +151,42 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#8 on Apple Music's most-played songs (US).",
+   "summary": "#7 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1955-11-15T00:00:00Z",
-   "hot": 18,
-   "rank": 8,
+   "hot": 19,
+   "rank": 7,
    "metrics": {
     "artist": "Nat \"King\" Cole",
-    "rank": 8,
-    "change": -1
+    "rank": 7,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062"
+   }
+  },
+  {
+   "rawId": "6842594052",
+   "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+   "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#8 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-03T00:00:00Z",
+   "hot": 18,
+   "rank": 8,
+   "metrics": {
+    "artist": "Don Toliver",
+    "rank": 8,
+    "change": -2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
    }
   },
   {
@@ -205,7 +205,7 @@
    "metrics": {
     "artist": "Ella Langley",
     "rank": 9,
-    "change": 3
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -228,7 +228,7 @@
    "metrics": {
     "artist": "Andy Williams",
     "rank": 10,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -275,7 +275,7 @@
    "metrics": {
     "artist": "Dean Martin",
     "rank": 12,
-    "change": -2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -414,7 +414,7 @@
    "metrics": {
     "artist": "Don Toliver",
     "rank": 18,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -437,7 +437,7 @@
    "metrics": {
     "artist": "Elton John",
     "rank": 19,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -460,7 +460,7 @@
    "metrics": {
     "artist": "Drake",
     "rank": 20,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -483,7 +483,7 @@
    "metrics": {
     "artist": "Lil Baby",
     "rank": 21,
-    "change": 4
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -506,11 +506,34 @@
    "metrics": {
     "artist": "Lil Baby",
     "rank": 22,
-    "change": "new"
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/freestyle/1440928174?i=1440929293"
+   }
+  },
+  {
+   "rawId": "6812477290",
+   "title": "Last Thing You Need",
+   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+   "category": "music",
+   "tags": [
+    "Country"
+   ],
+   "summary": "#23 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/400x400bb.jpg",
+   "publishedAt": "2026-09-17T00:00:00Z",
+   "hot": 3,
+   "rank": 23,
+   "metrics": {
+    "artist": "Morgan Wallen",
+    "rank": 23,
+    "change": "new"
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290"
    }
   },
   {
@@ -521,15 +544,15 @@
    "tags": [
     "Latin"
    ],
-   "summary": "#23 on Apple Music's most-played songs (US).",
+   "summary": "#24 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/400x400bb.jpg",
    "publishedAt": "2026-08-05T00:00:00Z",
-   "hot": 3,
-   "rank": 23,
+   "hot": 2,
+   "rank": 24,
    "metrics": {
     "artist": "KAROL G, Judeline & rusowsky",
-    "rank": 23,
-    "change": 0
+    "rank": 24,
+    "change": -1
    },
    "embed": {
     "kind": "music",
@@ -545,42 +568,19 @@
     "Holiday",
     "Soundtrack"
    ],
-   "summary": "#24 on Apple Music's most-played songs (US).",
+   "summary": "#25 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1964-11-01T00:00:00Z",
-   "hot": 2,
-   "rank": 24,
+   "hot": 1,
+   "rank": 25,
    "metrics": {
     "artist": "Burl Ives",
-    "rank": 24,
-    "change": -4
+    "rank": 25,
+    "change": -1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351"
-   }
-  },
-  {
-   "rawId": "1889992123",
-   "title": "the cure",
-   "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
-   "category": "music",
-   "tags": [
-    "Pop"
-   ],
-   "summary": "#25 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2026-05-22T00:00:00Z",
-   "hot": 1,
-   "rank": 25,
-   "metrics": {
-    "artist": "Olivia Rodrigo",
-    "rank": 25,
-    "change": "new"
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/the-cure/1889992111?i=1889992123"
    }
   }
  ]
