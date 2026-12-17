@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:29:07Z",
+ "updated": "2026-12-17T08:39:14Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -136,7 +136,7 @@
    "metrics": {
     "artist": "Gene Autry",
     "rank": 6,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -159,7 +159,7 @@
    "metrics": {
     "artist": "Nat \"King\" Cole",
     "rank": 7,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -182,7 +182,7 @@
    "metrics": {
     "artist": "Don Toliver",
     "rank": 8,
-    "change": -2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -205,7 +205,7 @@
    "metrics": {
     "artist": "Andy Williams",
     "rank": 9,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -228,34 +228,11 @@
    "metrics": {
     "artist": "Dean Martin",
     "rank": 10,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243"
-   }
-  },
-  {
-   "rawId": "1844932150",
-   "title": "Choosin' Texas",
-   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
-   "category": "music",
-   "tags": [
-    "Country"
-   ],
-   "summary": "#11 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/400x400bb.jpg",
-   "publishedAt": "2025-10-17T00:00:00Z",
-   "hot": 15,
-   "rank": 11,
-   "metrics": {
-    "artist": "Ella Langley",
-    "rank": 11,
-    "change": -3
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
    }
   },
   {
@@ -267,19 +244,42 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#12 on Apple Music's most-played songs (US).",
+   "summary": "#11 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/400x400bb.jpg",
    "publishedAt": "1984-12-01T00:00:00Z",
-   "hot": 14,
-   "rank": 12,
+   "hot": 15,
+   "rank": 11,
    "metrics": {
     "artist": "Wham!",
-    "rank": 12,
-    "change": -2
+    "rank": 11,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
+   }
+  },
+  {
+   "rawId": "1844932150",
+   "title": "Choosin' Texas",
+   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
+   "category": "music",
+   "tags": [
+    "Country"
+   ],
+   "summary": "#12 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/400x400bb.jpg",
+   "publishedAt": "2025-10-17T00:00:00Z",
+   "hot": 14,
+   "rank": 12,
+   "metrics": {
+    "artist": "Ella Langley",
+    "rank": 12,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
    }
   },
   {
@@ -344,7 +344,7 @@
    "metrics": {
     "artist": "Michael Bublé",
     "rank": 15,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -367,7 +367,7 @@
    "metrics": {
     "artist": "Justin Bieber",
     "rank": 16,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -391,7 +391,7 @@
    "metrics": {
     "artist": "Darlene Love",
     "rank": 17,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -414,7 +414,7 @@
    "metrics": {
     "artist": "Elton John",
     "rank": 18,
-    "change": 4
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -437,7 +437,7 @@
    "metrics": {
     "artist": "Don Toliver",
     "rank": 19,
-    "change": -4
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -461,7 +461,7 @@
    "metrics": {
     "artist": "Burl Ives",
     "rank": 20,
-    "change": "new"
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -484,11 +484,57 @@
    "metrics": {
     "artist": "Eagles",
     "rank": 21,
-    "change": "new"
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759"
+   }
+  },
+  {
+   "rawId": "6769568596",
+   "title": "Janice STFU",
+   "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#22 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2026-05-15T00:00:00Z",
+   "hot": 4,
+   "rank": 22,
+   "metrics": {
+    "artist": "Drake",
+    "rank": 22,
+    "change": 2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/janice-stfu/6769568449?i=6769568596"
+   }
+  },
+  {
+   "rawId": "6796864754",
+   "title": "BbY WOW",
+   "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
+   "category": "music",
+   "tags": [
+    "Latin"
+   ],
+   "summary": "#23 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2026-08-05T00:00:00Z",
+   "hot": 3,
+   "rank": 23,
+   "metrics": {
+    "artist": "KAROL G, Judeline & rusowsky",
+    "rank": 23,
+    "change": "new"
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/bby-wow/6796864741?i=6796864754"
    }
   },
   {
@@ -499,15 +545,15 @@
    "tags": [
     "Country"
    ],
-   "summary": "#22 on Apple Music's most-played songs (US).",
+   "summary": "#24 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/400x400bb.jpg",
    "publishedAt": "2026-09-17T00:00:00Z",
-   "hot": 4,
-   "rank": 22,
+   "hot": 2,
+   "rank": 24,
    "metrics": {
     "artist": "Morgan Wallen",
-    "rank": 22,
-    "change": 2
+    "rank": 24,
+    "change": -2
    },
    "embed": {
     "kind": "music",
@@ -522,65 +568,19 @@
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#23 on Apple Music's most-played songs (US).",
+   "summary": "#25 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/400x400bb.jpg",
    "publishedAt": "2022-04-08T00:00:00Z",
-   "hot": 3,
-   "rank": 23,
-   "metrics": {
-    "artist": "Lil Baby",
-    "rank": 23,
-    "change": -5
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
-   }
-  },
-  {
-   "rawId": "6769568596",
-   "title": "Janice STFU",
-   "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#24 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2026-05-15T00:00:00Z",
-   "hot": 2,
-   "rank": 24,
-   "metrics": {
-    "artist": "Drake",
-    "rank": 24,
-    "change": -3
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/janice-stfu/6769568449?i=6769568596"
-   }
-  },
-  {
-   "rawId": "1440929293",
-   "title": "Freestyle",
-   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#25 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2017-12-01T00:00:00Z",
    "hot": 1,
    "rank": 25,
    "metrics": {
     "artist": "Lil Baby",
     "rank": 25,
-    "change": -5
+    "change": -2
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/freestyle/1440928174?i=1440929293"
+    "value": "https://embed.music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
    }
   }
  ]
