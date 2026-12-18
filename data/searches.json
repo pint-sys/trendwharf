@@ -1,125 +1,50 @@
 {
- "updated": "2026-12-18T06:50:32Z",
+ "updated": "2026-12-18T14:08:42Z",
  "source": "searches",
  "country": "US",
  "items": [
   {
-   "rawId": "tom hiddleston",
-   "query": "tom hiddleston",
+   "rawId": "netflix",
+   "query": "netflix",
+   "traffic": "5000+",
+   "trafficNum": 5000,
+   "publishedAt": "2026-12-18T13:30:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQCVxKw4O2hAYpkN5CX17uStXbhBDzlWHU4Nkm649oBsufMOghgKAy_klqZuc",
+   "news": [
+    {
+     "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
+     "url": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
+     "source": "ESPN"
+    },
+    {
+     "title": "U.S. Congressional reps question FIFA over Netflix World Cup deal",
+     "url": "https://www.nytimes.com/athletic/7871644/2026/12/18/netflix-fifa-world-cup-congress-moments-caucus/",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+     "url": "https://www.bbc.com/sport/football/articles/cmy9771elvwjo",
+     "source": "BBC"
+    }
+   ]
+  },
+  {
+   "rawId": "world chess",
+   "query": "world chess",
    "traffic": "500+",
    "trafficNum": 500,
-   "publishedAt": "2026-12-18T05:30:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiv3jXqlkKW8ewPcEGhVz2_3ZLn_XLVHNm65laTnUpXk9IJ3axrUrqMz4nOcE",
+   "publishedAt": "2026-12-18T13:40:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzEsM-WdxW0jBwxUq9c9aNDj1cqVuG7ODdL1Rj0r6XGN2oMu6myl2ogV0sYNI",
    "news": [
-    {
-     "title": "All About Tom Hiddleston’s Black Fiance Zawe Ashton’s Love Story",
-     "url": "https://www.theroot.com/all-about-tom-hiddlestons-black-fiance-zawe-ashtons-lov-2000140407",
-     "source": "The Root"
-    },
-    {
-     "title": "Are Zawe Ashton and Tom Hiddleston Married? Clearing Up Their Relationship Status for Anyone Confused",
-     "url": "https://www.cosmopolitan.com/entertainment/celebs/a74736040/are-tom-hiddleston-and-zawe-ashton-married/",
-     "source": "Cosmopolitan"
-    },
-    {
-     "title": "Hiddleston and Ashton Maintain Engagement While Raising Two Children",
-     "url": "https://demokratis.co.id/en/hiddleston-ashton-engagement-two-children",
-     "source": "Demokratis.co.id"
-    }
-   ]
-  },
-  {
-   "rawId": "james marsden",
-   "query": "james marsden",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-18T06:20:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjiEyZis8Dn8vQQ1wxPrQtDhIUVyZq5TLwlps3mc5jQg8Mc1X3WMdXw-YP1WY",
-   "news": [
-    {
-     "title": "James Marsden’s Kids Make a Rare Red Carpet Appearance at Avengers: Doomsday Premiere in Los Angeles",
-     "url": "https://people.com/james-marsden-makes-rare-appearance-with-his-kids-at-avengers-doomsday-premiere-12382584",
-     "source": "People.com"
-    },
-    {
-     "title": "Avengers: Doomsday - James Marsden, Rebecca Romijn and Kelsey Grammer Say Goodbye to X-Men",
-     "url": "https://www.denofgeek.com/movies/avengers-doomsday-james-marsden-rebecca-romijn-kelsey-grammer-goodybe-x-men/",
-     "source": "Den of Geek"
-    },
-    {
-     "title": "X-Men Reboot Gains Stars as Actors Discuss Their Roles",
-     "url": "https://cwibc.co.id/en/x-men-reboot-cast-actors",
-     "source": "cwibc.co.id"
-    }
-   ]
-  },
-  {
-   "rawId": "lluvia",
-   "query": "lluvia",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-18T06:10:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMGb5hsYR_IeQMX6mIfJZ4jMxXRSzj2H5NFkjGsVy553JsH2JWcerpwXAxkBg",
-   "news": [
-    {
-     "title": "El temporal de lluvias deja 40 incidencias y dos carreteras cortadas en Sevilla y Huelva con hasta 48 litros",
-     "url": "https://www.moncloa.com/2026/12/17/temporal-lluvias-sevilla-huelva-carreteras-3488753/",
-     "source": "MONCLOA.COM"
-    },
-    {
-     "title": "La lluvia inunda varias viviendas y el túnel de la autovía de Coria y deja dos acciones de tráfico en la A-49 y la A-92",
-     "url": "https://www.abc.es/sevilla/provincia/lluvia-inunda-varias-viviendas-tunel-autovia-coria-20261217165324-nts.html",
-     "source": "ABC"
-    },
-    {
-     "title": "Un accidente de madrugada corta un carril de la A-92 en Alcalá",
-     "url": "https://www.lavozdealcala.com/noticias/147195-un-accidente-de-madrugada-corta-un-carril-de-la-a-92-en-alcala/",
-     "source": "La Voz de Alcalá"
-    }
-   ]
-  },
-  {
-   "rawId": "seth meyers",
-   "query": "seth meyers",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-18T05:50:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGqdEdSOGX5FHT9cvInYpPK_LPSraJpWfZJVJ_hPMwoM52c7S1AUJ3KiTLTd4",
-   "news": [
-    {
-     "title": "Seth Meyers on Mar-a-Lago G20: ‘The corruption of Trumpism was on full display’",
-     "url": "https://www.theguardian.com/culture/2026/dec/17/late-night-seth-meyers-trump-g20-mar-a-lago-epstein-files-bill",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Seth Meyers recaps Trump's G20 summit including constant napping, Trump merch, and $3 tap water",
-     "url": "https://mashable.com/entertainment/seth-meyers-trump-g20-summit-recap",
-     "source": "Mashable"
-    },
-    {
-     "title": "From Trump’s logos to US$4,000 dress, things you may have missed from G20",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3378290/trumps-logos-us4000-dress-things-you-may-have-missed-g20-miami",
-     "source": "South China Morning Post"
-    }
-   ]
-  },
-  {
-   "rawId": "gukesh",
-   "query": "gukesh",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-18T05:50:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk_5J3s16EXgHUvlp9aM575vj-c2wlHuPahFplspQ5WBOBaJwpcsZrbUyysqY",
-   "news": [
-    {
-     "title": "Is She Gukesh's Girlfriend?",
-     "url": "https://www.rediff.com/sports/report/is-she-gukeshs-girlfriend/20261218.htm",
-     "source": "Rediff.com"
-    },
     {
      "title": "No Stalemate In Love: D Gukesh's Pictures With Hungarian Chess Star Kata Karacsonyi Stump Internet",
      "url": "https://sports.ndtv.com/chess/d-gukesh-shares-picture-with-hungarian-chess-prodigy-kata-karacsonyi-fans-are-curious-12480771",
      "source": "NDTV Sports"
+    },
+    {
+     "title": "'Calm through the storm': FIDE shares Gukesh's viral post, offers glimpse into his free time",
+     "url": "https://timesofindia.indiatimes.com/sports/chess/calm-through-the-storm-fide-shares-gukeshs-viral-post-offers-glimpse-into-his-free-time/articleshow/136850902.cms",
+     "source": "The Times of India"
     },
     {
      "title": "‘Calm through the storm’: D Gukesh hints at relationship with Hungarian chess player Kata Karácsonyi | Hindustan Times",
@@ -129,117 +54,202 @@
    ]
   },
   {
-   "rawId": "dexter resurrection season 2 episode 8",
-   "query": "dexter resurrection season 2 episode 8",
+   "rawId": "hbomax",
+   "query": "hbomax",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-18T13:30:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7T14ONoJ9iezzJpWRFg0CPVZsF1a0hvL0sZSPS8kFHURKQieK0mvU7z7xtj4",
+   "news": [
+    {
+     "title": "An R-Rated Batman Movie Is Climbing The HBO Max Streaming Charts",
+     "url": "https://www.bgr.com/2348078/batman-knightfall-part-1-r-rated-movie-streaming-hbo-max/",
+     "source": "BGR"
+    },
+    {
+     "title": "‘Batman: Knightfall Part 2: Knightquest’ Review: DC’s Most Brutal Batman Movie in Years Is Nearly Perfect",
+     "url": "https://collider.com/batman-knightfall-part-2-knightquest-review/",
+     "source": "Collider"
+    },
+    {
+     "title": "DC Studios' 76-Minute R-Rated Batman Sequel Is a Streaming Hit After Just 1 Day",
+     "url": "https://www.cbr.com/batman-knightfall-part-2-knightquest-superhero-success-pvod-december-2026/",
+     "source": "Comic Book Resources"
+    }
+   ]
+  },
+  {
+   "rawId": "jeremiah smith reacts teammate exit",
+   "query": "jeremiah smith reacts teammate exit",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-18T13:00:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2jOqVQ2q6De_-8g-s8cdr4dO1pcpvAohV7a6wOjh6JHU4hnTS0ihcOSXUL3E",
+   "news": [
+    {
+     "title": "Jeremiah Smith Responds After Ohio State WR Announces Departure",
+     "url": "https://www.yardbarker.com/college_football/articles/jeremiah_smith_responds_after_ohio_state_wr_announces_departure/s1_17615_44729994",
+     "source": "Yardbarker"
+    },
+    {
+     "title": "Jeremiah Smith Responds After Ohio State WR Announces Departure",
+     "url": "https://athlonsports.com/college-football/jeremiah-smith-responds-after-ohio-state-wr-announces-departure",
+     "source": "Athlon Sports"
+    },
+    {
+     "title": "Ohio State QB Luke Fahey Responds After Jermaine Mathews’ Career Announcement",
+     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-qb-luke-fahey-150500227.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "rawId": "japan earthquake",
+   "query": "japan earthquake",
    "traffic": "200+",
    "trafficNum": 200,
-   "publishedAt": "2026-12-18T05:40:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHcp6BKIpXaAMpp1CvXQz0u-mMA_4topmjMfpqmx0VEHqSPs9fU_qciGN_wuE",
+   "publishedAt": "2026-12-18T13:50:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyxytuQ4aGf2BOxfux9vnLUnsxmXV6_4vU1gfZLf7dr_vdaPit7PYKHCUsALk",
    "news": [
     {
-     "title": "Dexter: Resurrection Recap: Good Cop, Bad Cop",
-     "url": "https://www.vulture.com/article/dexter-resurrection-recap-season-10-episode-7-showtime.html",
-     "source": "Vulture"
+     "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
+     "url": "https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68",
+     "source": "AP News"
     },
     {
-     "title": "Briefly, a Flaw in Dexter's Plan and a Theory about FBK",
-     "url": "https://www.pajiba.com/tv_reviews/briefly-a-flaw-in-dexters-plan-and-a-theory-about-fbk.php",
-     "source": "Pajiba"
+     "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
+     "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
+     "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
-     "title": "Dexter Resurrection Theory Shock: Quinn Is Not Hunting Dexter, He Is Testing His Loyalty — So What Closure Is He Really After?",
-     "url": "https://www.mcgoo.com.au/dexter-resurrection-theory-shock-quinn-is-not-hunting-dexter-he-is-testing-his-loyalty-so-what-closure-is-he-really-after/",
-     "source": "www.mcgoo.com.au"
+     "title": "Powerful earthquake of magnitude 7.2 strikes Japan; tsunami warning issued",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/powerful-earthquake-of-magnitude-7-2-strikes-japan-tsunami-warning-issued/articleshow/136853549.cms",
+     "source": "The Times of India"
     }
    ]
   },
   {
-   "rawId": "kendall jenner",
-   "query": "kendall jenner",
+   "rawId": "stranger things",
+   "query": "stranger things",
    "traffic": "200+",
    "trafficNum": 200,
-   "publishedAt": "2026-12-18T05:30:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSOyMaw3tIHucrE8yiXR1azQd0rQjSP1pFqkkWwlT80CnXeOXd644RqY4UDM4",
+   "publishedAt": "2026-12-18T13:20:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSoc7kyQVBocz6wkqtoxBxPFBh7pXWVFk8tN2Nu9FvJFMelk_M27JJW-SEfZA",
    "news": [
     {
-     "title": "Kendall Jenner and Jacob Elordi Enjoy Ski Date in Aspen",
-     "url": "https://www.tmz.com/2026/12/17/kendall-jenner-jacob-elordi-aspen-ski-date/",
-     "source": "TMZ"
+     "title": "Stranger Things Meets It: Welcome To Derry In Netflix’s 26-Part Sci-Fi Masterpiece",
+     "url": "https://screenrant.com/netflix-dark-stranger-things-meets-welcome-to-derry/",
+     "source": "ScreenRant"
     },
     {
-     "title": "Kendall Jenner and Jacob Elordi Look Cozy and in Love on Romantic Winter Getaway",
-     "url": "https://parade.com/news/kendall-jenner-and-jacob-elordi-look-cozy-and-in-love-on-romantic-winter-getaway",
-     "source": "Parade Magazine"
+     "title": "Stranger Things Season 6: Netflix Reveals What's Next for the Franchise After the Finale",
+     "url": "https://aktualita.co/en/entertainment/stranger-things-season-6-netflix-spinoff",
+     "source": "Aktualita.co"
     },
     {
-     "title": "Jacob Elordi goes the extra mile for Kendall Jenner in Aspen",
-     "url": "https://www.thenews.com.pk/latest/1428090-jacob-elordi-goes-the-extra-mile-for-kendall-jenner-in-aspen",
-     "source": "The News International"
+     "title": "Stranger Things Ends as Derry and Magic Expand Fantasy Entertainment",
+     "url": "https://demokratis.co.id/en/stranger-things-fantasy-expansion",
+     "source": "Demokratis.co.id"
     }
    ]
   },
   {
-   "rawId": "trisha paytas",
-   "query": "trisha paytas",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2026-12-18T06:30:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz24tNrkKJFGXfBl_wzPX3O_qxMJMUXSVx0UHsMZygjtq-F5EKWWUFbJem7lo",
+   "rawId": "sam altman",
+   "query": "sam altman",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-18T13:20:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC9CpKsS6iQhnMW124dXmJA4t0s8CHE6J88cuKY6oEieftgyqGPU2CQevsR6k",
    "news": [
     {
-     "title": "Trisha Paytas reveals what appearing in Eminem video as 'fat Jessica Simpson' was like",
-     "url": "https://www.ladbible.com/entertainment/music/trisha-paytas-eminem-music-video-241154-20261217",
-     "source": "LADbible"
+     "title": "Andrew Garfield Can’t Help but Laugh as Humanity’s Future Rests in the Hands of AI",
+     "url": "https://www.thewrap.com/industry-news/tech/andrew-garfield-artificial-intelligence-sam-altman-ai-future/",
+     "source": "TheWrap"
+    },
+    {
+     "title": "Andrew Garfield Reveals Why It Was ‘Harder’ Playing OpenAI’s Sam Altman Than Facebook Co-Founder",
+     "url": "https://people.com/andrew-garfield-says-playing-sam-altman-was-harder-than-eduardo-saverin-12385753",
+     "source": "People.com"
+    },
+    {
+     "title": "Andrew Garfield Says Playing Sam Altman Was Harder Than Role In The Social Network",
+     "url": "https://www.yahoo.com/entertainment/videos/andrew-garfield-says-playing-sam-110000400.html",
+     "source": "Yahoo"
     }
    ]
   },
   {
-   "rawId": "anthropic ceo frontier ai risks",
-   "query": "anthropic ceo frontier ai risks",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2026-12-18T06:10:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5rOPp9Od9WffPu2llDA7KZD2wZlTV7ZIvbX2CBC3LEICbFWG-rH_89rPi-Zs",
+   "rawId": "denny hamlin",
+   "query": "denny hamlin",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-18T13:20:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDUd0wPCParN5FOxX37vFK4VJPcdNnOMYckWU2vBSPIFZJ3z1Chnsk-XvHcm4",
    "news": [
     {
-     "title": "Hugging Face’s CEO raises a disturbing question about Anthropic and safety",
-     "url": "https://www.fastcompany.com/91659411/hugging-faces-ceo-raises-a-disturbing-question-about-anthropic-and-safety",
-     "source": "Fast Company"
+     "title": "Denny Hamlin 2026 season in review",
+     "url": "https://www.nascar.com/news-media/2026/12/15/denny-hamlin-2026-season-in-review/",
+     "source": "NASCAR.com"
     },
     {
-     "title": "Forget the Terminator — Anthropic’s CEO warns that AI could become so persuasive that we voluntarily hand over control",
-     "url": "https://tech.yahoo.com/ai/claude/articles/forget-terminator-anthropic-ceo-warns-163841495.html",
-     "source": "Yahoo Tech"
+     "title": "Autosport Top 50 of 2026: #8 Denny Hamlin",
+     "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-8-denny-hamlin/10883292/",
+     "source": "Autosport"
     },
     {
-     "title": "Opinion | Anthropic’s End of the Beginning",
-     "url": "https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc",
-     "source": "WSJ"
+     "title": "Denny Hamlin, Chase Briscoe Rehash Indianapolis Controversy",
+     "url": "https://heavy.com/sports/nascar/denny-hamlin-chase-briscoe-rehash-indianapolis-controversy/",
+     "source": "Heavy.com"
     }
    ]
   },
   {
-   "rawId": "end game",
-   "query": "end game",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2026-12-18T06:00:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMveaATV_zrXI1HJkxZz8L5gBiJtDZAOT8hr0arTwCuREgLQdEXx1xfSX3TAY",
+   "rawId": "cilia flores",
+   "query": "cilia flores",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-18T13:10:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTHNoUd_5tU52zgqZ92IY5mBudebaXUz3dU9n64tyMbVcNyfRH4VrTOxb4ZTo",
    "news": [
     {
-     "title": "'Avengers: Doomsday' Directors Reveal the Pitch That Convinced Chris Evans to Return [Exclusive]",
-     "url": "https://movieweb.com/avengers-doomsday-chris-evans-pitch/",
-     "source": "MovieWeb"
+     "title": "Así lucieron Maduro y Flores en su última audiencia ante la corte en Nueva York, a la cual accedió CNN",
+     "url": "https://cnnespanol.cnn.com/2026/12/17/eeuu/maduro-flores-defensa-corte-nueva-york-orix",
+     "source": "CNN en Español"
     },
     {
-     "title": "Russo Brothers Reveal Steve Rogers Was the Key to Coming Back for Avengers: Doomsday",
-     "url": "https://www.denofgeek.com/movies/russo-brothers-steve-rogers-key-coming-back-avengers-doomsday-story/",
-     "source": "Den of Geek"
+     "title": "Nicolás Maduro y Cilia Flores defienden su “inmunidad soberana” en la corte federal de Nueva York",
+     "url": "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html",
+     "source": "EL PAÍS"
     },
     {
-     "title": "Steve Rogers Didn’t Cause The Multiverse To Collapse In Doomsday, Let Me Explain",
-     "url": "https://thedirect.com/article/steve-rogers-multiverse-collapse-doomsday",
-     "source": "The Direct"
+     "title": "Juicio Nicolás Maduro y Cilia Flores: se presenta el rechazo a inmunidad ante jueza en Nueva York",
+     "url": "https://www.univision.com/noticias/juicio-nicolas-maduro-y-cilia-flores-se-presenta-el-rechazo-a-inmunidad-ante-jueza-en-nueva-york-video",
+     "source": "Univision"
+    }
+   ]
+  },
+  {
+   "rawId": "wisconsin measles amish outbreak",
+   "query": "wisconsin measles amish outbreak",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-18T13:00:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt-gDMNKGNOMGn12G9caTKQ-PbIVxmmMw2l9a2kG65C5qYTrkni6SSGr0cR_0",
+   "news": [
+    {
+     "title": "Wisconsin eclipses Pennsylvania with most measles cases in US",
+     "url": "https://www.cidrap.umn.edu/measles/wisconsin-eclipses-pennsylvania-most-measles-cases-us",
+     "source": "CIDRAP"
+    },
+    {
+     "title": "Wisconsin leads the nation in measles cases. Are you immune?",
+     "url": "https://captimes.com/news/health/wisconsin-leads-the-nation-in-measles-cases-are-you-immune/article_51fb9966-5f1d-48bb-b068-b7f10a9550a3.html",
+     "source": "The Capital Times"
+    },
+    {
+     "title": "Gaining access to the heart of Wisconsin’s measles outbreak",
+     "url": "https://www.nbcnews.com/news/us-news/gaining-access-heart-wisconsins-measles-outbreak-rcna615216",
+     "source": "NBC News"
     }
    ]
   }

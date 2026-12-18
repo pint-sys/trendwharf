@@ -1,7 +1,91 @@
 {
- "updated": "2026-12-18T06:50:32Z",
+ "updated": "2026-12-18T14:08:42Z",
  "source": "hackernews",
  "items": [
+  {
+   "rawId": "50950460",
+   "title": "Show HN: Everything Is Shit Now",
+   "url": "https://enshittification.peng.ly/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "enshittification.peng.ly"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T12:24:05Z",
+   "hot": 225.4,
+   "rank": 1,
+   "metrics": {
+    "points": 393,
+    "comments": 191,
+    "discussion": "https://news.ycombinator.com/item?id=50950460"
+   }
+  },
+  {
+   "rawId": "50951237",
+   "title": "Long Live Anna's Archive",
+   "url": "https://murugappan.com/long-live-annas-archive/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "murugappan.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T13:33:32Z",
+   "hot": 25.0,
+   "rank": 2,
+   "metrics": {
+    "points": 25,
+    "comments": 7,
+    "discussion": "https://news.ycombinator.com/item?id=50951237"
+   }
+  },
+  {
+   "rawId": "50950000",
+   "title": "IP address retention by ISPs approved in Germany",
+   "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "bundestag.de"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T11:30:32Z",
+   "hot": 93.3,
+   "rank": 3,
+   "metrics": {
+    "points": 246,
+    "comments": 175,
+    "discussion": "https://news.ycombinator.com/item?id=50950000"
+   }
+  },
+  {
+   "rawId": "50948647",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "hamel.dev"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T08:44:07Z",
+   "hot": 39.0,
+   "rank": 4,
+   "metrics": {
+    "points": 211,
+    "comments": 81,
+    "discussion": "https://news.ycombinator.com/item?id=50948647"
+   }
+  },
   {
    "rawId": "50947153",
    "title": "The Hacker News community in your city",
@@ -15,12 +99,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-18T04:55:30Z",
-   "hot": 72.0,
-   "rank": 1,
+   "hot": 62.4,
+   "rank": 5,
    "metrics": {
-    "points": 138,
-    "comments": 35,
+    "points": 575,
+    "comments": 208,
     "discussion": "https://news.ycombinator.com/item?id=50947153"
+   }
+  },
+  {
+   "rawId": "50947421",
+   "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T05:40:48Z",
+   "hot": 46.7,
+   "rank": 6,
+   "metrics": {
+    "points": 395,
+    "comments": 108,
+    "discussion": "https://news.ycombinator.com/item?id=50947421"
    }
   },
   {
@@ -36,12 +141,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-17T18:33:57Z",
-   "hot": 98.4,
-   "rank": 2,
+   "hot": 76.5,
+   "rank": 7,
    "metrics": {
-    "points": 1208,
-    "comments": 321,
+    "points": 1498,
+    "comments": 360,
     "discussion": "https://news.ycombinator.com/item?id=50940325"
+   }
+  },
+  {
+   "rawId": "50950472",
+   "title": "Ask HN: Should HN have its own /meet page?",
+   "url": "https://news.ycombinator.com/item?id=50950472",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T12:25:18Z",
+   "hot": 37.1,
+   "rank": 8,
+   "metrics": {
+    "points": 64,
+    "comments": 47,
+    "discussion": "https://news.ycombinator.com/item?id=50950472"
    }
   },
   {
@@ -57,11 +183,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-17T14:24:52Z",
-   "hot": 86.7,
-   "rank": 3,
+   "hot": 65.9,
+   "rank": 9,
    "metrics": {
-    "points": 1424,
-    "comments": 395,
+    "points": 1564,
+    "comments": 431,
     "discussion": "https://news.ycombinator.com/item?id=50936183"
    }
   },
@@ -78,12 +204,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-18T05:30:04Z",
-   "hot": 24.6,
-   "rank": 4,
+   "hot": 20.4,
+   "rank": 10,
    "metrics": {
-    "points": 33,
-    "comments": 12,
+    "points": 176,
+    "comments": 89,
     "discussion": "https://news.ycombinator.com/item?id=50947359"
+   }
+  },
+  {
+   "rawId": "50951473",
+   "title": "Using Apple's foundation models in Wolfram Language sessions",
+   "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "community.wolfram.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T13:52:56Z",
+   "hot": 4.0,
+   "rank": 11,
+   "metrics": {
+    "points": 4,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50951473"
    }
   },
   {
@@ -99,11 +246,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-17T06:42:36Z",
-   "hot": 9.1,
-   "rank": 5,
+   "hot": 11.9,
+   "rank": 12,
    "metrics": {
-    "points": 219,
-    "comments": 94,
+    "points": 374,
+    "comments": 155,
     "discussion": "https://news.ycombinator.com/item?id=50931799"
    }
   },
@@ -120,12 +267,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-17T15:01:06Z",
-   "hot": 56.4,
-   "rank": 6,
+   "hot": 42.1,
+   "rank": 13,
    "metrics": {
-    "points": 893,
-    "comments": 517,
+    "points": 973,
+    "comments": 561,
     "discussion": "https://news.ycombinator.com/item?id=50936753"
+   }
+  },
+  {
+   "rawId": "50946561",
+   "title": "My first hardware project in Shenzhen",
+   "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "livingmechanisms.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T03:26:32Z",
+   "hot": 15.0,
+   "rank": 14,
+   "metrics": {
+    "points": 161,
+    "comments": 70,
+    "discussion": "https://news.ycombinator.com/item?id=50946561"
    }
   },
   {
@@ -141,33 +309,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-17T20:44:55Z",
-   "hot": 33.4,
-   "rank": 7,
+   "hot": 23.8,
+   "rank": 15,
    "metrics": {
-    "points": 337,
-    "comments": 100,
+    "points": 414,
+    "comments": 130,
     "discussion": "https://news.ycombinator.com/item?id=50942394"
    }
   },
   {
-   "rawId": "50924121",
-   "title": "Internet Friends",
-   "url": "https://xkcd.com/3338/",
+   "rawId": "50930817",
+   "title": "Unshredding the Epstein Files",
+   "url": "https://thijs.net/posts/epstein-files-unshredded",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "xkcd.com"
+    "thijs.net"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-16T18:53:47Z",
-   "hot": 68.7,
-   "rank": 8,
+   "publishedAt": "2026-12-17T04:44:07Z",
+   "hot": 23.3,
+   "rank": 16,
    "metrics": {
-    "points": 2471,
-    "comments": 510,
-    "discussion": "https://news.ycombinator.com/item?id=50924121"
+    "points": 779,
+    "comments": 283,
+    "discussion": "https://news.ycombinator.com/item?id=50930817"
    }
   },
   {
@@ -183,54 +351,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-18T02:53:49Z",
-   "hot": 13.7,
-   "rank": 9,
+   "hot": 13.2,
+   "rank": 17,
    "metrics": {
-    "points": 54,
-    "comments": 14,
+    "points": 148,
+    "comments": 34,
     "discussion": "https://news.ycombinator.com/item?id=50946331"
-   }
-  },
-  {
-   "rawId": "50945279",
-   "title": "Mathocalypse Tracker",
-   "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "defensesindepth.bio"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T00:33:39Z",
-   "hot": 19.7,
-   "rank": 10,
-   "metrics": {
-    "points": 124,
-    "comments": 90,
-    "discussion": "https://news.ycombinator.com/item?id=50945279"
-   }
-  },
-  {
-   "rawId": "50947421",
-   "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-   "url": "https://github.com/jonathanmuller/NoModem",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T05:40:48Z",
-   "hot": 6.9,
-   "rank": 11,
-   "metrics": {
-    "points": 8,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=50947421"
    }
   },
   {
@@ -246,11 +372,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-17T20:30:57Z",
-   "hot": 24.3,
-   "rank": 12,
+   "hot": 24.1,
+   "rank": 18,
    "metrics": {
-    "points": 251,
-    "comments": 38,
+    "points": 424,
+    "comments": 62,
     "discussion": "https://news.ycombinator.com/item?id=50942178"
    }
   },
@@ -267,159 +393,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-17T17:43:42Z",
-   "hot": 32.3,
-   "rank": 13,
-   "metrics": {
-    "points": 423,
-    "comments": 209,
-    "discussion": "https://news.ycombinator.com/item?id=50939439"
-   }
-  },
-  {
-   "rawId": "50930817",
-   "title": "Unshredding the Epstein Files",
-   "url": "https://thijs.net/posts/epstein-files-unshredded",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "thijs.net"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-17T04:44:07Z",
-   "hot": 22.1,
-   "rank": 14,
-   "metrics": {
-    "points": 576,
-    "comments": 224,
-    "discussion": "https://news.ycombinator.com/item?id=50930817"
-   }
-  },
-  {
-   "rawId": "50938868",
-   "title": "Claude Conjectures",
-   "url": "https://www.anthropic.com/conjectures",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "anthropic.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-17T17:05:34Z",
-   "hot": 40.7,
-   "rank": 15,
-   "metrics": {
-    "points": 560,
-    "comments": 329,
-    "discussion": "https://news.ycombinator.com/item?id=50938868"
-   }
-  },
-  {
-   "rawId": "50945268",
-   "title": "Π1: Expanding the Horizon of Physical Autonomy",
-   "url": "https://www.pi.website/blog/pi1",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "pi.website"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T00:32:18Z",
-   "hot": 14.1,
-   "rank": 16,
-   "metrics": {
-    "points": 89,
-    "comments": 24,
-    "discussion": "https://news.ycombinator.com/item?id=50945268"
-   }
-  },
-  {
-   "rawId": "50946046",
-   "title": "GCC, Clang and Rust string sorting is quadratically slow",
-   "url": "https://github.com/tczajka/slow-sort",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T02:14:33Z",
-   "hot": 7.6,
-   "rank": 17,
-   "metrics": {
-    "points": 35,
-    "comments": 10,
-    "discussion": "https://news.ycombinator.com/item?id=50946046"
-   }
-  },
-  {
-   "rawId": "50946994",
-   "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-   "url": "https://www.gr.inc/releases/relic",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "gr.inc"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T04:32:10Z",
-   "hot": 7.8,
-   "rank": 18,
-   "metrics": {
-    "points": 18,
-    "comments": 7,
-    "discussion": "https://news.ycombinator.com/item?id=50946994"
-   }
-  },
-  {
-   "rawId": "50934614",
-   "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-   "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "bbc.co.uk"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-17T12:12:01Z",
-   "hot": 17.8,
+   "hot": 25.2,
    "rank": 19,
    "metrics": {
-    "points": 332,
-    "comments": 351,
-    "discussion": "https://news.ycombinator.com/item?id=50934614"
-   }
-  },
-  {
-   "rawId": "50935913",
-   "title": "BX3D Engine for NES",
-   "url": "https://www.bxfoundry.com/bx3d/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "bxfoundry.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-17T14:05:39Z",
-   "hot": 10.1,
-   "rank": 20,
-   "metrics": {
-    "points": 169,
-    "comments": 25,
-    "discussion": "https://news.ycombinator.com/item?id=50935913"
+    "points": 515,
+    "comments": 249,
+    "discussion": "https://news.ycombinator.com/item?id=50939439"
    }
   }
  ]
