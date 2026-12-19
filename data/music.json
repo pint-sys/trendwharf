@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:54:14Z",
+ "updated": "2026-12-19T23:13:49Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -260,29 +260,6 @@
    }
   },
   {
-   "rawId": "1844932150",
-   "title": "Choosin' Texas",
-   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
-   "category": "music",
-   "tags": [
-    "Country"
-   ],
-   "summary": "#12 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/400x400bb.jpg",
-   "publishedAt": "2025-10-17T00:00:00Z",
-   "hot": 14,
-   "rank": 12,
-   "metrics": {
-    "artist": "Ella Langley",
-    "rank": 12,
-    "change": 1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
-   }
-  },
-  {
    "rawId": "1444319982",
    "title": "Santa Tell Me",
    "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
@@ -290,15 +267,15 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#13 on Apple Music's most-played songs (US).",
+   "summary": "#12 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/400x400bb.jpg",
    "publishedAt": "2013-12-13T00:00:00Z",
-   "hot": 13,
-   "rank": 13,
+   "hot": 14,
+   "rank": 12,
    "metrics": {
     "artist": "Ariana Grande",
-    "rank": 13,
-    "change": -1
+    "rank": 12,
+    "change": 1
    },
    "embed": {
     "kind": "music",
@@ -306,26 +283,26 @@
    }
   },
   {
-   "rawId": "6842594052",
-   "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-   "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
+   "rawId": "1844932150",
+   "title": "Choosin' Texas",
+   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
    "category": "music",
    "tags": [
-    "Hip-Hop/Rap"
+    "Country"
    ],
-   "summary": "#14 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
-   "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 12,
-   "rank": 14,
+   "summary": "#13 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/400x400bb.jpg",
+   "publishedAt": "2025-10-17T00:00:00Z",
+   "hot": 13,
+   "rank": 13,
    "metrics": {
-    "artist": "Don Toliver",
-    "rank": 14,
-    "change": 0
+    "artist": "Ella Langley",
+    "rank": 13,
+    "change": -1
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
+    "value": "https://embed.music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
    }
   },
   {
@@ -336,15 +313,15 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#15 on Apple Music's most-played songs (US).",
+   "summary": "#14 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/400x400bb.jpg",
    "publishedAt": "2011-10-14T00:00:00Z",
-   "hot": 11,
-   "rank": 15,
+   "hot": 12,
+   "rank": 14,
    "metrics": {
     "artist": "Michael Bublé",
-    "rank": 15,
-    "change": 0
+    "rank": 14,
+    "change": 1
    },
    "embed": {
     "kind": "music",
@@ -359,19 +336,42 @@
    "tags": [
     "Pop"
    ],
-   "summary": "#16 on Apple Music's most-played songs (US).",
+   "summary": "#15 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1973-10-05T00:00:00Z",
-   "hot": 10,
-   "rank": 16,
+   "hot": 11,
+   "rank": 15,
    "metrics": {
     "artist": "Elton John",
-    "rank": 16,
+    "rank": 15,
     "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360"
+   }
+  },
+  {
+   "rawId": "6842594052",
+   "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+   "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#16 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-03T00:00:00Z",
+   "hot": 10,
+   "rank": 16,
+   "metrics": {
+    "artist": "Don Toliver",
+    "rank": 16,
+    "change": -2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
    }
   },
   {
@@ -390,7 +390,7 @@
    "metrics": {
     "artist": "Justin Bieber",
     "rank": 17,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -469,49 +469,50 @@
    }
   },
   {
-   "rawId": "1648587330",
-   "title": "In A Minute",
-   "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
+   "rawId": "1443832242",
+   "title": "Run Rudolph Run",
+   "url": "https://music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242",
    "category": "music",
    "tags": [
-    "Hip-Hop/Rap"
+    "Rock"
    ],
    "summary": "#21 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2022-04-08T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/7a/1b/3a7a1ba9-cbbb-8c92-11c9-a29934045529/06UMGIM18712.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1958-01-01T00:00:00Z",
    "hot": 5,
    "rank": 21,
    "metrics": {
-    "artist": "Lil Baby",
+    "artist": "Chuck Berry",
     "rank": 21,
     "change": 3
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
+    "value": "https://embed.music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242"
    }
   },
   {
-   "rawId": "1440929293",
-   "title": "Freestyle",
-   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
+   "rawId": "282658482",
+   "title": "Last Christmas",
+   "url": "https://music.apple.com/us/album/last-christmas/282658449?i=282658482",
    "category": "music",
    "tags": [
-    "Hip-Hop/Rap"
+    "Pop",
+    "Dance"
    ],
    "summary": "#22 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2017-12-01T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/400x400bb.jpg",
+   "publishedAt": "1984-01-01T00:00:00Z",
    "hot": 4,
    "rank": 22,
    "metrics": {
-    "artist": "Lil Baby",
+    "artist": "Wham!",
     "rank": 22,
-    "change": 1
+    "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/freestyle/1440928174?i=1440929293"
+    "value": "https://embed.music.apple.com/us/album/last-christmas/282658449?i=282658482"
    }
   },
   {
@@ -530,7 +531,7 @@
    "metrics": {
     "artist": "Drake",
     "rank": 23,
-    "change": -2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -538,49 +539,49 @@
    }
   },
   {
-   "rawId": "1443832242",
-   "title": "Run Rudolph Run",
-   "url": "https://music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242",
+   "rawId": "1648587330",
+   "title": "In A Minute",
+   "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
    "category": "music",
    "tags": [
-    "Rock"
+    "Hip-Hop/Rap"
    ],
    "summary": "#24 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/7a/1b/3a7a1ba9-cbbb-8c92-11c9-a29934045529/06UMGIM18712.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1958-01-01T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2022-04-08T00:00:00Z",
    "hot": 2,
    "rank": 24,
    "metrics": {
-    "artist": "Chuck Berry",
+    "artist": "Lil Baby",
     "rank": 24,
-    "change": -2
+    "change": -3
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242"
+    "value": "https://embed.music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
    }
   },
   {
-   "rawId": "6842594061",
-   "title": "MSG (feat. SZA)",
-   "url": "https://music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061",
+   "rawId": "1440929293",
+   "title": "Freestyle",
+   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
    "category": "music",
    "tags": [
     "Hip-Hop/Rap"
    ],
    "summary": "#25 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
-   "publishedAt": "2026-12-03T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2017-12-01T00:00:00Z",
    "hot": 1,
    "rank": 25,
    "metrics": {
-    "artist": "Don Toliver",
+    "artist": "Lil Baby",
     "rank": 25,
-    "change": 0
+    "change": -3
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061"
+    "value": "https://embed.music.apple.com/us/album/freestyle/1440928174?i=1440929293"
    }
   }
  ]
