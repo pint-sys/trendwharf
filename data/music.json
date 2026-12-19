@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:28:27Z",
+ "updated": "2026-12-19T15:31:17Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -213,29 +213,6 @@
    }
   },
   {
-   "rawId": "1485796558",
-   "title": "Like It's Christmas",
-   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#10 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2019-11-08T00:00:00Z",
-   "hot": 16,
-   "rank": 10,
-   "metrics": {
-    "artist": "Jonas Brothers",
-    "rank": 10,
-    "change": 1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558"
-   }
-  },
-  {
    "rawId": "202117984",
    "title": "Last Christmas (Single Version)",
    "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
@@ -244,19 +221,42 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#11 on Apple Music's most-played songs (US).",
+   "summary": "#10 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/400x400bb.jpg",
    "publishedAt": "1984-12-01T00:00:00Z",
+   "hot": 16,
+   "rank": 10,
+   "metrics": {
+    "artist": "Wham!",
+    "rank": 10,
+    "change": 1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
+   }
+  },
+  {
+   "rawId": "1485796558",
+   "title": "Like It's Christmas",
+   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#11 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2019-11-08T00:00:00Z",
    "hot": 15,
    "rank": 11,
    "metrics": {
-    "artist": "Wham!",
+    "artist": "Jonas Brothers",
     "rank": 11,
     "change": -1
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
+    "value": "https://embed.music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558"
    }
   },
   {
@@ -283,29 +283,6 @@
    }
   },
   {
-   "rawId": "1831874211",
-   "title": "It's Beginning to Look a Lot like Christmas",
-   "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#13 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/400x400bb.jpg",
-   "publishedAt": "2011-10-14T00:00:00Z",
-   "hot": 13,
-   "rank": 13,
-   "metrics": {
-    "artist": "Michael Bublé",
-    "rank": 13,
-    "change": 1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
-   }
-  },
-  {
    "rawId": "1844932150",
    "title": "Choosin' Texas",
    "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
@@ -313,15 +290,15 @@
    "tags": [
     "Country"
    ],
-   "summary": "#14 on Apple Music's most-played songs (US).",
+   "summary": "#13 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/400x400bb.jpg",
    "publishedAt": "2025-10-17T00:00:00Z",
-   "hot": 12,
-   "rank": 14,
+   "hot": 13,
+   "rank": 13,
    "metrics": {
     "artist": "Ella Langley",
-    "rank": 14,
-    "change": -1
+    "rank": 13,
+    "change": 1
    },
    "embed": {
     "kind": "music",
@@ -329,26 +306,49 @@
    }
   },
   {
-   "rawId": "1484999360",
-   "title": "Step into Christmas",
-   "url": "https://music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360",
+   "rawId": "6842594052",
+   "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+   "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
    "category": "music",
    "tags": [
-    "Pop"
+    "Hip-Hop/Rap"
    ],
-   "summary": "#15 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1973-10-05T00:00:00Z",
-   "hot": 11,
-   "rank": 15,
+   "summary": "#14 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-03T00:00:00Z",
+   "hot": 12,
+   "rank": 14,
    "metrics": {
-    "artist": "Elton John",
-    "rank": 15,
-    "change": 2
+    "artist": "Don Toliver",
+    "rank": 14,
+    "change": 4
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360"
+    "value": "https://embed.music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
+   }
+  },
+  {
+   "rawId": "1831874211",
+   "title": "It's Beginning to Look a Lot like Christmas",
+   "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#15 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/400x400bb.jpg",
+   "publishedAt": "2011-10-14T00:00:00Z",
+   "hot": 11,
+   "rank": 15,
+   "metrics": {
+    "artist": "Michael Bublé",
+    "rank": 15,
+    "change": -2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
    }
   },
   {
@@ -375,6 +375,29 @@
    }
   },
   {
+   "rawId": "1484999360",
+   "title": "Step into Christmas",
+   "url": "https://music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360",
+   "category": "music",
+   "tags": [
+    "Pop"
+   ],
+   "summary": "#17 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1973-10-05T00:00:00Z",
+   "hot": 9,
+   "rank": 17,
+   "metrics": {
+    "artist": "Elton John",
+    "rank": 17,
+    "change": -2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360"
+   }
+  },
+  {
    "rawId": "336037344",
    "title": "Christmas (Baby Please Come Home)",
    "url": "https://music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344",
@@ -383,42 +406,19 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#17 on Apple Music's most-played songs (US).",
+   "summary": "#18 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
    "publishedAt": "1963-11-22T00:00:00Z",
-   "hot": 9,
-   "rank": 17,
+   "hot": 8,
+   "rank": 18,
    "metrics": {
     "artist": "Darlene Love",
-    "rank": 17,
-    "change": 1
+    "rank": 18,
+    "change": -1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344"
-   }
-  },
-  {
-   "rawId": "6842594052",
-   "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-   "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#18 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
-   "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 8,
-   "rank": 18,
-   "metrics": {
-    "artist": "Don Toliver",
-    "rank": 18,
-    "change": -3
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
    }
   },
   {
@@ -469,6 +469,29 @@
    }
   },
   {
+   "rawId": "6769568596",
+   "title": "Janice STFU",
+   "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#21 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2026-05-15T00:00:00Z",
+   "hot": 5,
+   "rank": 21,
+   "metrics": {
+    "artist": "Drake",
+    "rank": 21,
+    "change": "new"
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/janice-stfu/6769568449?i=6769568596"
+   }
+  },
+  {
    "rawId": "1443832242",
    "title": "Run Rudolph Run",
    "url": "https://music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242",
@@ -476,15 +499,15 @@
    "tags": [
     "Rock"
    ],
-   "summary": "#21 on Apple Music's most-played songs (US).",
+   "summary": "#22 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/7a/1b/3a7a1ba9-cbbb-8c92-11c9-a29934045529/06UMGIM18712.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1958-01-01T00:00:00Z",
-   "hot": 5,
-   "rank": 21,
+   "hot": 4,
+   "rank": 22,
    "metrics": {
     "artist": "Chuck Berry",
-    "rank": 21,
-    "change": 0
+    "rank": 22,
+    "change": -1
    },
    "embed": {
     "kind": "music",
@@ -492,97 +515,72 @@
    }
   },
   {
-   "rawId": "1591113017",
-   "title": "Officially Christmas",
-   "url": "https://music.apple.com/us/album/officially-christmas/1591112849?i=1591113017",
+   "rawId": "1440929293",
+   "title": "Freestyle",
+   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
    "category": "music",
    "tags": [
-    "Holiday"
-   ],
-   "summary": "#22 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/bd/73/3abd7307-f07d-4ac9-0100-d35bf05f061c/054391911902.jpg/400x400bb.jpg",
-   "publishedAt": "2021-07-16T00:00:00Z",
-   "hot": 4,
-   "rank": 22,
-   "metrics": {
-    "artist": "Dan + Shay",
-    "rank": 22,
-    "change": "new"
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/officially-christmas/1591112849?i=1591113017"
-   }
-  },
-  {
-   "rawId": "282658482",
-   "title": "Last Christmas",
-   "url": "https://music.apple.com/us/album/last-christmas/282658449?i=282658482",
-   "category": "music",
-   "tags": [
-    "Pop",
-    "Dance"
+    "Hip-Hop/Rap"
    ],
    "summary": "#23 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/400x400bb.jpg",
-   "publishedAt": "1984-01-01T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2017-12-01T00:00:00Z",
    "hot": 3,
    "rank": 23,
    "metrics": {
-    "artist": "Wham!",
+    "artist": "Lil Baby",
     "rank": 23,
     "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/last-christmas/282658449?i=282658482"
+    "value": "https://embed.music.apple.com/us/album/freestyle/1440928174?i=1440929293"
    }
   },
   {
-   "rawId": "255615879",
-   "title": "Feliz Navidad",
-   "url": "https://music.apple.com/us/album/feliz-navidad/255615877?i=255615879",
+   "rawId": "1648587330",
+   "title": "In A Minute",
+   "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
    "category": "music",
    "tags": [
-    "Holiday",
-    "Latin"
+    "Hip-Hop/Rap"
    ],
    "summary": "#24 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/400x400bb.jpg",
-   "publishedAt": "1970-11-01T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2022-04-08T00:00:00Z",
    "hot": 2,
    "rank": 24,
    "metrics": {
-    "artist": "José Feliciano",
+    "artist": "Lil Baby",
     "rank": 24,
-    "change": 1
+    "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/feliz-navidad/255615877?i=255615879"
+    "value": "https://embed.music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
    }
   },
   {
-   "rawId": "1749926433",
-   "title": "What Christmas Means To Me",
-   "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
+   "rawId": "6842594061",
+   "title": "MSG (feat. SZA)",
+   "url": "https://music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061",
    "category": "music",
    "tags": [
-    "Holiday"
+    "Hip-Hop/Rap"
    ],
    "summary": "#25 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1967-11-27T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
+   "publishedAt": "2026-12-03T00:00:00Z",
    "hot": 1,
    "rank": 25,
    "metrics": {
-    "artist": "Stevie Wonder",
+    "artist": "Don Toliver",
     "rank": 25,
     "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433"
+    "value": "https://embed.music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061"
    }
   }
  ]

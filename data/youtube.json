@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T09:28:27Z",
+ "updated": "2026-12-19T15:31:17Z",
  "region": "US",
  "trending": [
   "Z1jtavBTw7U",
-  "WKxTx5WL7nA",
+  "h3oz5l1aq2I",
   "y8ZDtmZK56M",
   "aqc7Le9biKA",
-  "h3oz5l1aq2I",
+  "WKxTx5WL7nA",
   "-sGBeJfB8MU",
   "WaRaeA7RlGg",
   "Olfqn9XLvdI",
@@ -14,19 +14,19 @@
   "aOy2eaALf9M",
   "Hc4TxNAjoQM",
   "9wOPdhsRvsA",
-  "YtQfjSscRZA",
+  "uVJbAiQjSbs",
   "GBfZabLT1I8",
   "Z3qC5jLnVIw",
-  "uVJbAiQjSbs",
+  "YtQfjSscRZA",
   "v_J1i9PC65k",
   "cft-Z1WzoW0",
-  "NtvF_KPUU-Y",
+  "I4lgL7W_NNA",
   "U5C6_AITC8I",
   "n3e_q-K8FXk",
-  "I4lgL7W_NNA",
+  "NtvF_KPUU-Y",
   "UYVF-4ZTXFw",
   "hO22ksNdfmg",
-  "Gn87IQvlQ6Y"
+  "dNPkIUj1NDE"
  ],
  "videos": {
   "Z1jtavBTw7U": {
@@ -36,50 +36,11 @@
    "categoryId": "10",
    "thumbnail": "https://i.ytimg.com/vi/Z1jtavBTw7U/hqdefault.jpg",
    "durationSec": 157,
-   "views": 311478,
-   "likes": 6735,
-   "comments": 257,
-   "viewsPerHour": 2564.1,
-   "fetchedAt": "2026-12-19T09:28:27Z"
-  },
-  "WKxTx5WL7nA": {
-   "title": "KAGURABACHI｜Official First Trailer - Anime Coming April 3, 2027",
-   "channel": "CyberAgent ANIME Global",
-   "publishedAt": "2026-12-19T03:11:34Z",
-   "categoryId": "1",
-   "thumbnail": "https://i.ytimg.com/vi/WKxTx5WL7nA/hqdefault.jpg",
-   "durationSec": 61,
-   "views": 233841,
-   "likes": 10633,
-   "comments": 91,
-   "viewsPerHour": 37227.6,
-   "fetchedAt": "2026-12-19T09:28:27Z"
-  },
-  "y8ZDtmZK56M": {
-   "title": "100,000 Player Minecraft War: Nether VS Overworld",
-   "channel": "Parrot",
-   "publishedAt": "2026-12-18T20:59:59Z",
-   "categoryId": "20",
-   "thumbnail": "https://i.ytimg.com/vi/y8ZDtmZK56M/hqdefault.jpg",
-   "durationSec": 14399,
-   "views": 3260862,
-   "likes": 135834,
-   "comments": 44508,
-   "viewsPerHour": 293764.6,
-   "fetchedAt": "2026-12-19T09:28:27Z"
-  },
-  "aqc7Le9biKA": {
-   "title": "Y No Es Mentira",
-   "channel": "LOS DOS DE TAMAULIPAS - Topic",
-   "publishedAt": "2026-12-17T10:00:39Z",
-   "categoryId": "10",
-   "thumbnail": "https://i.ytimg.com/vi/aqc7Le9biKA/hqdefault.jpg",
-   "durationSec": 171,
-   "views": 323977,
-   "likes": 9803,
-   "comments": 119,
-   "viewsPerHour": 9117.1,
-   "fetchedAt": "2026-12-19T09:28:27Z"
+   "views": 326418,
+   "likes": 6839,
+   "comments": 260,
+   "viewsPerHour": 2470.6,
+   "fetchedAt": "2026-12-19T15:31:17Z"
   },
   "h3oz5l1aq2I": {
    "title": "Kagurabachi | Official Trailer | Crunchyroll",
@@ -88,11 +49,50 @@
    "categoryId": "1",
    "thumbnail": "https://i.ytimg.com/vi/h3oz5l1aq2I/hqdefault.jpg",
    "durationSec": 71,
-   "views": 194483,
-   "likes": 14857,
-   "comments": 772,
-   "viewsPerHour": 41129.0,
-   "fetchedAt": "2026-12-19T09:28:27Z"
+   "views": 845731,
+   "likes": 36701,
+   "comments": 1439,
+   "viewsPerHour": 107693.7,
+   "fetchedAt": "2026-12-19T15:31:17Z"
+  },
+  "y8ZDtmZK56M": {
+   "title": "100,000 Player Minecraft War: Nether VS Overworld",
+   "channel": "Parrot",
+   "publishedAt": "2026-12-18T20:59:59Z",
+   "categoryId": "20",
+   "thumbnail": "https://i.ytimg.com/vi/y8ZDtmZK56M/hqdefault.jpg",
+   "durationSec": 14399,
+   "views": 4967180,
+   "likes": 167017,
+   "comments": 51695,
+   "viewsPerHour": 282165.6,
+   "fetchedAt": "2026-12-19T15:31:17Z"
+  },
+  "aqc7Le9biKA": {
+   "title": "Y No Es Mentira",
+   "channel": "LOS DOS DE TAMAULIPAS - Topic",
+   "publishedAt": "2026-12-17T10:00:39Z",
+   "categoryId": "10",
+   "thumbnail": "https://i.ytimg.com/vi/aqc7Le9biKA/hqdefault.jpg",
+   "durationSec": 171,
+   "views": 343825,
+   "likes": 10429,
+   "comments": 119,
+   "viewsPerHour": 3282.2,
+   "fetchedAt": "2026-12-19T15:31:17Z"
+  },
+  "WKxTx5WL7nA": {
+   "title": "KAGURABACHI｜Official First Trailer - Anime Coming April 3, 2027",
+   "channel": "CyberAgent ANIME Global",
+   "publishedAt": "2026-12-19T03:11:34Z",
+   "categoryId": "1",
+   "thumbnail": "https://i.ytimg.com/vi/WKxTx5WL7nA/hqdefault.jpg",
+   "durationSec": 61,
+   "views": 298171,
+   "likes": 12184,
+   "comments": 797,
+   "viewsPerHour": 10637.9,
+   "fetchedAt": "2026-12-19T15:31:17Z"
   },
   "-sGBeJfB8MU": {
    "title": "I Secretly Made a Viral Game",
@@ -101,11 +101,11 @@
    "categoryId": "24",
    "thumbnail": "https://i.ytimg.com/vi/-sGBeJfB8MU/hqdefault.jpg",
    "durationSec": 2461,
-   "views": 5578158,
-   "likes": 475918,
-   "comments": 59809,
-   "viewsPerHour": 235773.6,
-   "fetchedAt": "2026-12-19T09:28:27Z"
+   "views": 6469161,
+   "likes": 522905,
+   "comments": 63327,
+   "viewsPerHour": 147340.9,
+   "fetchedAt": "2026-12-19T15:31:17Z"
   },
   "WaRaeA7RlGg": {
    "title": "La Noche Perfecta",
@@ -114,11 +114,11 @@
    "categoryId": "10",
    "thumbnail": "https://i.ytimg.com/vi/WaRaeA7RlGg/hqdefault.jpg",
    "durationSec": 189,
-   "views": 446804,
-   "likes": 5375,
-   "comments": 15,
-   "viewsPerHour": 14362.3,
-   "fetchedAt": "2026-12-19T09:28:27Z"
+   "views": 473987,
+   "likes": 5905,
+   "comments": 16,
+   "viewsPerHour": 4495.1,
+   "fetchedAt": "2026-12-19T15:31:17Z"
   },
   "Olfqn9XLvdI": {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
@@ -127,11 +127,11 @@
    "categoryId": "24",
    "thumbnail": "https://i.ytimg.com/vi/Olfqn9XLvdI/hqdefault.jpg",
    "durationSec": 199,
-   "views": 11332327,
-   "likes": 211290,
-   "comments": 14676,
-   "viewsPerHour": 198166.8,
-   "fetchedAt": "2026-12-19T09:28:27Z"
+   "views": 12207820,
+   "likes": 218058,
+   "comments": 14863,
+   "viewsPerHour": 144776.1,
+   "fetchedAt": "2026-12-19T15:31:17Z"
   },
   "gvCqhnb3nMk": {
    "title": "🔴LIVE | MECCHA CHAMELEON | FRIDAY PARTY GAMES | #BUNGULATE",
@@ -140,11 +140,11 @@
    "categoryId": "20",
    "thumbnail": "https://i.ytimg.com/vi/gvCqhnb3nMk/hqdefault.jpg",
    "durationSec": 36651,
-   "views": 1408087,
-   "likes": 10283,
-   "comments": 20,
-   "viewsPerHour": 786396.7,
-   "fetchedAt": "2026-12-19T09:28:27Z"
+   "views": 1470677,
+   "likes": 10574,
+   "comments": 58,
+   "viewsPerHour": 10350.2,
+   "fetchedAt": "2026-12-19T15:31:17Z"
   },
   "aOy2eaALf9M": {
    "title": "YTB Fatt - Zai On Da OtherLine (Official Music Video)",
@@ -153,11 +153,11 @@
    "categoryId": "10",
    "thumbnail": "https://i.ytimg.com/vi/aOy2eaALf9M/hqdefault.jpg",
    "durationSec": 152,
-   "views": 237634,
-   "likes": 11341,
-   "comments": 379,
-   "viewsPerHour": 9355.6,
-   "fetchedAt": "2026-12-19T09:28:27Z"
+   "views": 257251,
+   "likes": 11956,
+   "comments": 398,
+   "viewsPerHour": 3244.0,
+   "fetchedAt": "2026-12-19T15:31:17Z"
   },
   "Hc4TxNAjoQM": {
    "title": "Avengers Doomsday SPOILER DISCUSSION - Were we wrong?",
@@ -166,11 +166,11 @@
    "categoryId": "1",
    "thumbnail": "https://i.ytimg.com/vi/Hc4TxNAjoQM/hqdefault.jpg",
    "durationSec": 3991,
-   "views": 119194,
-   "likes": 1777,
-   "comments": 645,
-   "viewsPerHour": 3403.1,
-   "fetchedAt": "2026-12-19T09:28:27Z"
+   "views": 129071,
+   "likes": 1930,
+   "comments": 720,
+   "viewsPerHour": 1633.3,
+   "fetchedAt": "2026-12-19T15:31:17Z"
   },
   "9wOPdhsRvsA": {
    "title": "ROBLOX THE HOB!",
@@ -179,50 +179,11 @@
    "categoryId": "20",
    "thumbnail": "https://i.ytimg.com/vi/9wOPdhsRvsA/hqdefault.jpg",
    "durationSec": 1778,
-   "views": 897667,
-   "likes": 13166,
-   "comments": 2075,
-   "viewsPerHour": 73938.1,
-   "fetchedAt": "2026-12-19T09:28:27Z"
-  },
-  "YtQfjSscRZA": {
-   "title": "Natanael Cano x Tito Double P x Victor Mendivil x Ovi - DMX (OLIVIA LA FLAKA 2) [Official Video]",
-   "channel": "Natanael Cano",
-   "publishedAt": "2026-12-18T00:00:07Z",
-   "categoryId": "10",
-   "thumbnail": "https://i.ytimg.com/vi/YtQfjSscRZA/hqdefault.jpg",
-   "durationSec": 294,
-   "views": 3853075,
-   "likes": 160362,
-   "comments": 7891,
-   "viewsPerHour": 100338.2,
-   "fetchedAt": "2026-12-19T09:28:27Z"
-  },
-  "GBfZabLT1I8": {
-   "title": "SPACEBALLS 2: THE NEW ONE Official New Teaser Trailer (2027)",
-   "channel": "KinoCheck.com",
-   "publishedAt": "2026-12-18T16:19:08Z",
-   "categoryId": "24",
-   "thumbnail": "https://i.ytimg.com/vi/GBfZabLT1I8/hqdefault.jpg",
-   "durationSec": 196,
-   "views": 499316,
-   "likes": 4979,
-   "comments": 438,
-   "viewsPerHour": 21335.4,
-   "fetchedAt": "2026-12-19T09:28:27Z"
-  },
-  "Z3qC5jLnVIw": {
-   "title": "Final Life: Episode 8 - THE FINALE!",
-   "channel": "Grian",
-   "publishedAt": "2026-12-18T17:00:08Z",
-   "categoryId": "20",
-   "thumbnail": "https://i.ytimg.com/vi/Z3qC5jLnVIw/hqdefault.jpg",
-   "durationSec": 4145,
-   "views": 991725,
-   "likes": 78103,
-   "comments": 8073,
-   "viewsPerHour": 41103.3,
-   "fetchedAt": "2026-12-19T09:28:27Z"
+   "views": 1339760,
+   "likes": 18510,
+   "comments": 2646,
+   "viewsPerHour": 73106.8,
+   "fetchedAt": "2026-12-19T15:31:17Z"
   },
   "uVJbAiQjSbs": {
    "title": "Fredo Bang - Blame Fredo (Official Video)",
@@ -231,11 +192,50 @@
    "categoryId": "10",
    "thumbnail": "https://i.ytimg.com/vi/uVJbAiQjSbs/hqdefault.jpg",
    "durationSec": 142,
-   "views": 103557,
-   "likes": 6217,
-   "comments": 509,
-   "viewsPerHour": 10384.5,
-   "fetchedAt": "2026-12-19T09:28:27Z"
+   "views": 126750,
+   "likes": 7537,
+   "comments": 608,
+   "viewsPerHour": 3835.3,
+   "fetchedAt": "2026-12-19T15:31:17Z"
+  },
+  "GBfZabLT1I8": {
+   "title": "SPACEBALLS 2: THE NEW ONE Official New Teaser Trailer (2027)",
+   "channel": "KinoCheck.com",
+   "publishedAt": "2026-12-18T16:19:08Z",
+   "categoryId": "24",
+   "thumbnail": "https://i.ytimg.com/vi/GBfZabLT1I8/hqdefault.jpg",
+   "durationSec": 196,
+   "views": 549974,
+   "likes": 5442,
+   "comments": 474,
+   "viewsPerHour": 8377.1,
+   "fetchedAt": "2026-12-19T15:31:17Z"
+  },
+  "Z3qC5jLnVIw": {
+   "title": "Final Life: Episode 8 - THE FINALE!",
+   "channel": "Grian",
+   "publishedAt": "2026-12-18T17:00:08Z",
+   "categoryId": "20",
+   "thumbnail": "https://i.ytimg.com/vi/Z3qC5jLnVIw/hqdefault.jpg",
+   "durationSec": 4145,
+   "views": 1136795,
+   "likes": 84977,
+   "comments": 8551,
+   "viewsPerHour": 23989.5,
+   "fetchedAt": "2026-12-19T15:31:17Z"
+  },
+  "YtQfjSscRZA": {
+   "title": "Natanael Cano x Tito Double P x Victor Mendivil x Ovi - DMX (OLIVIA LA FLAKA 2) [Official Video]",
+   "channel": "Natanael Cano",
+   "publishedAt": "2026-12-18T00:00:07Z",
+   "categoryId": "10",
+   "thumbnail": "https://i.ytimg.com/vi/YtQfjSscRZA/hqdefault.jpg",
+   "durationSec": 294,
+   "views": 3976033,
+   "likes": 163168,
+   "comments": 7943,
+   "viewsPerHour": 20333.0,
+   "fetchedAt": "2026-12-19T15:31:17Z"
   },
   "v_J1i9PC65k": {
    "title": "Raft: The Deep - Expansion Reveal Trailer",
@@ -244,11 +244,11 @@
    "categoryId": "20",
    "thumbnail": "https://i.ytimg.com/vi/v_J1i9PC65k/hqdefault.jpg",
    "durationSec": 33,
-   "views": 388044,
-   "likes": 9130,
-   "comments": 715,
-   "viewsPerHour": 23680.7,
-   "fetchedAt": "2026-12-19T09:28:27Z"
+   "views": 534897,
+   "likes": 12205,
+   "comments": 873,
+   "viewsPerHour": 24284.4,
+   "fetchedAt": "2026-12-19T15:31:17Z"
   },
   "cft-Z1WzoW0": {
    "title": "This Might Be Game Of The Year…",
@@ -257,50 +257,11 @@
    "categoryId": "20",
    "thumbnail": "https://i.ytimg.com/vi/cft-Z1WzoW0/hqdefault.jpg",
    "durationSec": 4289,
-   "views": 444675,
-   "likes": 9734,
-   "comments": 708,
-   "viewsPerHour": 42478.1,
-   "fetchedAt": "2026-12-19T09:28:27Z"
-  },
-  "NtvF_KPUU-Y": {
-   "title": "Kodak Black - Picture Me [Official Music Video]",
-   "channel": "Kodak Black",
-   "publishedAt": "2026-12-17T18:52:53Z",
-   "categoryId": "10",
-   "thumbnail": "https://i.ytimg.com/vi/NtvF_KPUU-Y/hqdefault.jpg",
-   "durationSec": 193,
-   "views": 1437830,
-   "likes": 71151,
-   "comments": 4089,
-   "viewsPerHour": 28183.0,
-   "fetchedAt": "2026-12-19T09:28:27Z"
-  },
-  "U5C6_AITC8I": {
-   "title": "AMP 7 DAYS OF CHRISTMAS | Official Trailer",
-   "channel": "Kai Cenat Live",
-   "publishedAt": "2026-12-17T19:27:40Z",
-   "categoryId": "22",
-   "thumbnail": "https://i.ytimg.com/vi/U5C6_AITC8I/hqdefault.jpg",
-   "durationSec": 78,
-   "views": 415186,
-   "likes": 13308,
-   "comments": 961,
-   "viewsPerHour": 1766.0,
-   "fetchedAt": "2026-12-19T09:28:27Z"
-  },
-  "n3e_q-K8FXk": {
-   "title": "Digging a Hole Until This Server Bans Me",
-   "channel": "Yeah Jaron",
-   "publishedAt": "2026-12-18T15:00:10Z",
-   "categoryId": "20",
-   "thumbnail": "https://i.ytimg.com/vi/n3e_q-K8FXk/hqdefault.jpg",
-   "durationSec": 2200,
-   "views": 1292592,
-   "likes": 29863,
-   "comments": 2358,
-   "viewsPerHour": 66842.1,
-   "fetchedAt": "2026-12-19T09:28:27Z"
+   "views": 587704,
+   "likes": 12346,
+   "comments": 836,
+   "viewsPerHour": 23652.0,
+   "fetchedAt": "2026-12-19T15:31:17Z"
   },
   "I4lgL7W_NNA": {
    "title": "Jeezy - Al Pacino (Official Music Video)",
@@ -309,11 +270,50 @@
    "categoryId": "10",
    "thumbnail": "https://i.ytimg.com/vi/I4lgL7W_NNA/hqdefault.jpg",
    "durationSec": 215,
-   "views": 135335,
-   "likes": 6571,
-   "comments": 521,
-   "viewsPerHour": 12922.9,
-   "fetchedAt": "2026-12-19T09:28:27Z"
+   "views": 168074,
+   "likes": 8367,
+   "comments": 623,
+   "viewsPerHour": 5413.9,
+   "fetchedAt": "2026-12-19T15:31:17Z"
+  },
+  "U5C6_AITC8I": {
+   "title": "AMP 7 DAYS OF CHRISTMAS | Official Trailer",
+   "channel": "Kai Cenat Live",
+   "publishedAt": "2026-12-17T19:27:40Z",
+   "categoryId": "22",
+   "thumbnail": "https://i.ytimg.com/vi/U5C6_AITC8I/hqdefault.jpg",
+   "durationSec": 78,
+   "views": 421157,
+   "likes": 13434,
+   "comments": 963,
+   "viewsPerHour": 987.4,
+   "fetchedAt": "2026-12-19T15:31:17Z"
+  },
+  "n3e_q-K8FXk": {
+   "title": "Digging a Hole Until This Server Bans Me",
+   "channel": "Yeah Jaron",
+   "publishedAt": "2026-12-18T15:00:10Z",
+   "categoryId": "20",
+   "thumbnail": "https://i.ytimg.com/vi/n3e_q-K8FXk/hqdefault.jpg",
+   "durationSec": 2200,
+   "views": 1670094,
+   "likes": 36365,
+   "comments": 2661,
+   "viewsPerHour": 62425.7,
+   "fetchedAt": "2026-12-19T15:31:17Z"
+  },
+  "NtvF_KPUU-Y": {
+   "title": "Kodak Black - Picture Me [Official Music Video]",
+   "channel": "Kodak Black",
+   "publishedAt": "2026-12-17T18:52:53Z",
+   "categoryId": "10",
+   "thumbnail": "https://i.ytimg.com/vi/NtvF_KPUU-Y/hqdefault.jpg",
+   "durationSec": 193,
+   "views": 1540035,
+   "likes": 76005,
+   "comments": 4330,
+   "viewsPerHour": 16901.1,
+   "fetchedAt": "2026-12-19T15:31:17Z"
   },
   "UYVF-4ZTXFw": {
    "title": "PLAY HOUSE - Official Trailer [HD] - Only In Theaters April 2",
@@ -322,11 +322,11 @@
    "categoryId": "1",
    "thumbnail": "https://i.ytimg.com/vi/UYVF-4ZTXFw/hqdefault.jpg",
    "durationSec": 120,
-   "views": 8581075,
-   "likes": 3115,
-   "comments": 255,
-   "viewsPerHour": 249020.1,
-   "fetchedAt": "2026-12-19T09:28:27Z"
+   "views": 9165470,
+   "likes": 3243,
+   "comments": 265,
+   "viewsPerHour": 96638.6,
+   "fetchedAt": "2026-12-19T15:31:17Z"
   },
   "hO22ksNdfmg": {
    "title": "FIRST CHESS UPDATE IN 2000 YEARS",
@@ -335,24 +335,24 @@
    "categoryId": "24",
    "thumbnail": "https://i.ytimg.com/vi/hO22ksNdfmg/hqdefault.jpg",
    "durationSec": 1510,
-   "views": 2145696,
-   "likes": 46115,
-   "comments": 3720,
-   "viewsPerHour": 109912.6,
-   "fetchedAt": "2026-12-19T09:28:27Z"
+   "views": 2720418,
+   "likes": 56450,
+   "comments": 4187,
+   "viewsPerHour": 95039.0,
+   "fetchedAt": "2026-12-19T15:31:17Z"
   },
-  "Gn87IQvlQ6Y": {
-   "title": "Christmas Songs Playlist🎄Top 2 Hours Christmas Songs 🎅 Best Christmas Music 2026",
-   "channel": "Christmas Songs and Carols - Love to Sing",
-   "publishedAt": "2026-12-18T13:45:34Z",
+  "dNPkIUj1NDE": {
+   "title": "Anuel AA - MARC ANTHONY ( Video Oficial ) | R.H.L.M 2",
+   "channel": "Anuel AA",
+   "publishedAt": "2026-12-18T20:00:02Z",
    "categoryId": "10",
-   "thumbnail": "https://i.ytimg.com/vi/Gn87IQvlQ6Y/hqdefault.jpg",
-   "durationSec": 8816,
-   "views": 173024,
-   "likes": 514,
-   "comments": 25,
-   "viewsPerHour": 8776.4,
-   "fetchedAt": "2026-12-19T09:28:27Z"
+   "thumbnail": "https://i.ytimg.com/vi/dNPkIUj1NDE/hqdefault.jpg",
+   "durationSec": 204,
+   "views": 1798405,
+   "likes": 120301,
+   "comments": 4820,
+   "viewsPerHour": 92127.5,
+   "fetchedAt": "2026-12-19T15:31:17Z"
   }
  }
 }
