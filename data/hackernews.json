@@ -1,28 +1,7 @@
 {
- "updated": "2026-12-19T02:23:36Z",
+ "updated": "2026-12-19T09:28:27Z",
  "source": "hackernews",
  "items": [
-  {
-   "rawId": "50958822",
-   "title": "Three bugs in Anthropic's verified Rattle parser",
-   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "modulovalue.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T23:17:24Z",
-   "hot": 86.0,
-   "rank": 1,
-   "metrics": {
-    "points": 267,
-    "comments": 65,
-    "discussion": "https://news.ycombinator.com/item?id=50958822"
-   }
-  },
   {
    "rawId": "50955002",
    "title": "Anna's Archive Torrent Swarm Triage",
@@ -36,11 +15,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-18T18:06:01Z",
-   "hot": 108.6,
-   "rank": 2,
+   "hot": 73.0,
+   "rank": 1,
    "metrics": {
-    "points": 901,
-    "comments": 279,
+    "points": 1122,
+    "comments": 309,
     "discussion": "https://news.ycombinator.com/item?id=50955002"
    }
   },
@@ -57,33 +36,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-18T21:24:54Z",
-   "hot": 64.7,
-   "rank": 3,
+   "hot": 43.5,
+   "rank": 2,
    "metrics": {
-    "points": 322,
-    "comments": 100,
+    "points": 525,
+    "comments": 166,
     "discussion": "https://news.ycombinator.com/item?id=50957517"
-   }
-  },
-  {
-   "rawId": "50960160",
-   "title": "Muse Video 2",
-   "url": "https://dev.meta.ai/models/muse-video",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "dev.meta.ai"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-19T01:23:13Z",
-   "hot": 34.8,
-   "rank": 4,
-   "metrics": {
-    "points": 35,
-    "comments": 18,
-    "discussion": "https://news.ycombinator.com/item?id=50960160"
    }
   },
   {
@@ -99,201 +57,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-19T01:31:44Z",
-   "hot": 33.0,
-   "rank": 5,
-   "metrics": {
-    "points": 33,
-    "comments": 13,
-    "discussion": "https://news.ycombinator.com/item?id=50960211"
-   }
-  },
-  {
-   "rawId": "50957204",
-   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "knoxcall.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T20:56:56Z",
-   "hot": 34.0,
-   "rank": 6,
-   "metrics": {
-    "points": 185,
-    "comments": 73,
-    "discussion": "https://news.ycombinator.com/item?id=50957204"
-   }
-  },
-  {
-   "rawId": "50956530",
-   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-   "url": "https://github.com/V3sr/chonk.cpp",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T19:57:18Z",
-   "hot": 33.2,
-   "rank": 7,
+   "hot": 26.9,
+   "rank": 3,
    "metrics": {
     "points": 214,
-    "comments": 76,
-    "discussion": "https://news.ycombinator.com/item?id=50956530"
-   }
-  },
-  {
-   "rawId": "50957123",
-   "title": "New versions of CockroachDB are going to be closed source",
-   "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "cockroachlabs.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T20:50:26Z",
-   "hot": 41.1,
-   "rank": 8,
-   "metrics": {
-    "points": 228,
-    "comments": 148,
-    "discussion": "https://news.ycombinator.com/item?id=50957123"
-   }
-  },
-  {
-   "rawId": "50954980",
-   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-   "url": "https://github.com/emberian/swarmholler",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T18:04:36Z",
-   "hot": 25.3,
-   "rank": 9,
-   "metrics": {
-    "points": 210,
-    "comments": 15,
-    "discussion": "https://news.ycombinator.com/item?id=50954980"
-   }
-  },
-  {
-   "rawId": "50956647",
-   "title": "Bongo Cat",
-   "url": "https://bongo.cat/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "bongo.cat"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T20:06:49Z",
-   "hot": 25.3,
-   "rank": 10,
-   "metrics": {
-    "points": 159,
-    "comments": 19,
-    "discussion": "https://news.ycombinator.com/item?id=50956647"
-   }
-  },
-  {
-   "rawId": "50960304",
-   "title": "Expanding our safeguards on AI research",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "anthropic.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-19T01:45:19Z",
-   "hot": 20.0,
-   "rank": 11,
-   "metrics": {
-    "points": 20,
-    "comments": 7,
-    "discussion": "https://news.ycombinator.com/item?id=50960304"
-   }
-  },
-  {
-   "rawId": "50953208",
-   "title": "GPT‑Live‑1.2 with full-duplex video",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "openai.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T16:04:39Z",
-   "hot": 39.3,
-   "rank": 12,
-   "metrics": {
-    "points": 405,
-    "comments": 174,
-    "discussion": "https://news.ycombinator.com/item?id=50953208"
-   }
-  },
-  {
-   "rawId": "50957790",
-   "title": "GTA VI Now Playable at 30 FPS on Linux",
-   "url": "https://portwatch-vi.xyz/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "portwatch-vi.xyz"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T21:47:17Z",
-   "hot": 53.2,
-   "rank": 13,
-   "metrics": {
-    "points": 245,
-    "comments": 225,
-    "discussion": "https://news.ycombinator.com/item?id=50957790"
-   }
-  },
-  {
-   "rawId": "50915620",
-   "title": "Ultrasonic Investigations in Shopping Centres (2024)",
-   "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "windytan.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-16T06:12:51Z",
-   "hot": 0.2,
-   "rank": 14,
-   "metrics": {
-    "points": 14,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=50915620"
+    "comments": 123,
+    "discussion": "https://news.ycombinator.com/item?id=50960211"
    }
   },
   {
@@ -309,33 +78,138 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-18T16:33:12Z",
-   "hot": 63.4,
-   "rank": 15,
+   "hot": 40.5,
+   "rank": 4,
    "metrics": {
-    "points": 624,
-    "comments": 496,
+    "points": 686,
+    "comments": 563,
     "discussion": "https://news.ycombinator.com/item?id=50953587"
    }
   },
   {
-   "rawId": "50958326",
-   "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-   "url": "https://arxiv.org/abs/2612.28930",
+   "rawId": "50960937",
+   "title": "Ask HN: How can one help improve open models?",
+   "url": "https://news.ycombinator.com/item?id=50960937",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "arxiv.org"
+    "Ask HN"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-18T22:32:29Z",
-   "hot": 10.1,
-   "rank": 16,
+   "publishedAt": "2026-12-19T03:07:18Z",
+   "hot": 34.6,
+   "rank": 5,
    "metrics": {
-    "points": 39,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=50958326"
+    "points": 220,
+    "comments": 68,
+    "discussion": "https://news.ycombinator.com/item?id=50960937"
+   }
+  },
+  {
+   "rawId": "50957790",
+   "title": "GTA VI Now Playable at 30 FPS on Linux",
+   "url": "https://portwatch-vi.xyz/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "portwatch-vi.xyz"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T21:47:17Z",
+   "hot": 33.6,
+   "rank": 6,
+   "metrics": {
+    "points": 393,
+    "comments": 364,
+    "discussion": "https://news.ycombinator.com/item?id=50957790"
+   }
+  },
+  {
+   "rawId": "50957204",
+   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "knoxcall.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T20:56:56Z",
+   "hot": 21.2,
+   "rank": 7,
+   "metrics": {
+    "points": 265,
+    "comments": 102,
+    "discussion": "https://news.ycombinator.com/item?id=50957204"
+   }
+  },
+  {
+   "rawId": "50957123",
+   "title": "New versions of CockroachDB are going to be closed source",
+   "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "cockroachlabs.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T20:50:26Z",
+   "hot": 27.6,
+   "rank": 8,
+   "metrics": {
+    "points": 349,
+    "comments": 210,
+    "discussion": "https://news.ycombinator.com/item?id=50957123"
+   }
+  },
+  {
+   "rawId": "50956530",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T19:57:18Z",
+   "hot": 21.9,
+   "rank": 9,
+   "metrics": {
+    "points": 296,
+    "comments": 92,
+    "discussion": "https://news.ycombinator.com/item?id=50956530"
+   }
+  },
+  {
+   "rawId": "50961743",
+   "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+   "url": "https://opendingo.com/research/2026-11-popular-websites",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "opendingo.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-19T05:17:10Z",
+   "hot": 59.5,
+   "rank": 10,
+   "metrics": {
+    "points": 249,
+    "comments": 124,
+    "discussion": "https://news.ycombinator.com/item?id=50961743"
    }
   },
   {
@@ -351,75 +225,201 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-18T16:15:01Z",
-   "hot": 57.6,
-   "rank": 17,
+   "hot": 37.9,
+   "rank": 11,
    "metrics": {
-    "points": 584,
-    "comments": 363,
+    "points": 653,
+    "comments": 381,
     "discussion": "https://news.ycombinator.com/item?id=50953345"
    }
   },
   {
-   "rawId": "50952346",
-   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+   "rawId": "50960304",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "developers.googleblog.com"
+    "anthropic.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-18T14:57:47Z",
-   "hot": 15.6,
+   "publishedAt": "2026-12-19T01:45:19Z",
+   "hot": 66.1,
+   "rank": 12,
+   "metrics": {
+    "points": 510,
+    "comments": 529,
+    "discussion": "https://news.ycombinator.com/item?id=50960304"
+   }
+  },
+  {
+   "rawId": "50924597",
+   "title": "Making Firecracker Deterministic",
+   "url": "https://trigger.dev/blog/deterministic-firecracker-vms",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "trigger.dev"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-16T19:22:23Z",
+   "hot": 0.4,
+   "rank": 13,
+   "metrics": {
+    "points": 23,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=50924597"
+   }
+  },
+  {
+   "rawId": "50961089",
+   "title": "Gitlab.com now supports post-quantum SSH keys",
+   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "about.gitlab.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-19T03:32:27Z",
+   "hot": 12.0,
+   "rank": 14,
+   "metrics": {
+    "points": 71,
+    "comments": 7,
+    "discussion": "https://news.ycombinator.com/item?id=50961089"
+   }
+  },
+  {
+   "rawId": "50914222",
+   "title": "1970s Houseplants",
+   "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "goretro.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-16T02:56:19Z",
+   "hot": 0.9,
+   "rank": 15,
+   "metrics": {
+    "points": 71,
+    "comments": 21,
+    "discussion": "https://news.ycombinator.com/item?id=50914222"
+   }
+  },
+  {
+   "rawId": "50958822",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "modulovalue.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T23:17:24Z",
+   "hot": 45.6,
+   "rank": 16,
+   "metrics": {
+    "points": 464,
+    "comments": 113,
+    "discussion": "https://news.ycombinator.com/item?id=50958822"
+   }
+  },
+  {
+   "rawId": "50956647",
+   "title": "Bongo Cat",
+   "url": "https://bongo.cat/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "bongo.cat"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T20:06:49Z",
+   "hot": 20.9,
+   "rank": 17,
+   "metrics": {
+    "points": 279,
+    "comments": 46,
+    "discussion": "https://news.ycombinator.com/item?id=50956647"
+   }
+  },
+  {
+   "rawId": "50962553",
+   "title": "Show HN: ML News – Hacker News for machine learning related content",
+   "url": "https://mlnews.fyi/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "mlnews.fyi"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-19T07:25:36Z",
+   "hot": 2.9,
    "rank": 18,
    "metrics": {
-    "points": 178,
-    "comments": 38,
-    "discussion": "https://news.ycombinator.com/item?id=50952346"
+    "points": 6,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50962553"
    }
   },
   {
-   "rawId": "50919657",
-   "title": "Solution for Noita's eye messages puzzle",
-   "url": "https://github.com/Amon0x/noita-eyes",
+   "rawId": "50919853",
+   "title": "The Missing IBM Slides",
+   "url": "https://mylesmarino.com/posts/ibm",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "github.com"
+    "mylesmarino.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-16T13:52:53Z",
-   "hot": 0.5,
+   "publishedAt": "2026-12-16T14:06:04Z",
+   "hot": 0.1,
    "rank": 19,
    "metrics": {
-    "points": 33,
-    "comments": 6,
-    "discussion": "https://news.ycombinator.com/item?id=50919657"
+    "points": 8,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50919853"
    }
   },
   {
-   "rawId": "50957839",
-   "title": "Immich v4.0",
-   "url": "https://immich.app/blog/v4.0.0-release",
+   "rawId": "50924182",
+   "title": "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
+   "url": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "immich.app"
+    "insideevs.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-18T21:51:46Z",
-   "hot": 38.0,
+   "publishedAt": "2026-12-16T18:57:19Z",
+   "hot": 0.4,
    "rank": 20,
    "metrics": {
-    "points": 172,
-    "comments": 63,
-    "discussion": "https://news.ycombinator.com/item?id=50957839"
+    "points": 28,
+    "comments": 23,
+    "discussion": "https://news.ycombinator.com/item?id=50924182"
    }
   }
  ]

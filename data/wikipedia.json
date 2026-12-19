@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:23:36Z",
+ "updated": "2026-12-19T09:28:27Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
@@ -14,65 +14,11 @@
    "summary": "2026 Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 1370914,
+   "hot": 1372452,
    "rank": 1,
    "metrics": {
-    "views": 1370914,
-    "change": -9
-   }
-  },
-  {
-   "rawId": "avengers: secret wars",
-   "title": "Avengers: Secret Wars",
-   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Upcoming Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Avengers_Secret_Wars_logo.jpg/330px-Avengers_Secret_Wars_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 231356,
-   "rank": 2,
-   "metrics": {
-    "views": 231356,
-    "change": 42
-   }
-  },
-  {
-   "rawId": "anna's archive",
-   "title": "Anna's Archive",
-   "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Shadow library search engine. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Annasarchivehome_1.15.25.png/330px-Annasarchivehome_1.15.25.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 229018,
-   "rank": 3,
-   "metrics": {
-    "views": 229018,
-    "change": 31
-   }
-  },
-  {
-   "rawId": "killing of jonbenét ramsey",
-   "title": "Killing of JonBenét Ramsey",
-   "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "1996 unsolved murder in Boulder, Colorado, US. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/88/Jonbenet-ramsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 199747,
-   "rank": 4,
-   "metrics": {
-    "views": 199747,
-    "change": -5
+    "views": 1372452,
+    "change": 0
    }
   },
   {
@@ -86,47 +32,47 @@
    "summary": "2026 film by Denis Villeneuve. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 199139,
-   "rank": 5,
+   "hot": 294002,
+   "rank": 2,
    "metrics": {
-    "views": 199139,
-    "change": 6
+    "views": 294002,
+    "change": 48
    }
   },
   {
-   "rawId": "ah meng",
-   "title": "Ah Meng",
-   "url": "https://en.wikipedia.org/wiki/Ah_Meng",
+   "rawId": "avengers: secret wars",
+   "title": "Avengers: Secret Wars",
+   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Female Sumatran orangutan (1960–2008). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/AhMeng_%28cropped%29.JPG/330px-AhMeng_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "Upcoming Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Avengers_Secret_Wars_logo.jpg/330px-Avengers_Secret_Wars_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 171958,
-   "rank": 6,
+   "hot": 262411,
+   "rank": 3,
    "metrics": {
-    "views": 171958,
-    "change": -55
+    "views": 262411,
+    "change": 13
    }
   },
   {
-   "rawId": "howard lutnick",
-   "title": "Howard Lutnick",
-   "url": "https://en.wikipedia.org/wiki/Howard_Lutnick",
+   "rawId": "killing of jonbenét ramsey",
+   "title": "Killing of JonBenét Ramsey",
+   "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American businessman and government official (born 1961). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/330px-Howard_Lutnick_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "1996 unsolved murder in Boulder, Colorado, US. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/88/Jonbenet-ramsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 153606,
-   "rank": 7,
+   "hot": 182134,
+   "rank": 4,
    "metrics": {
-    "views": 153606,
-    "change": 1000
+    "views": 182134,
+    "change": -9
    }
   },
   {
@@ -140,29 +86,11 @@
    "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 138255,
-   "rank": 8,
+   "hot": 137205,
+   "rank": 5,
    "metrics": {
-    "views": 138255,
+    "views": 137205,
     "change": -1
-   }
-  },
-  {
-   "rawId": "library genesis",
-   "title": "Library Genesis",
-   "url": "https://en.wikipedia.org/wiki/Library_Genesis",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "File-sharing website for publications. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Library_Genesis_homepage.png/330px-Library_Genesis_homepage.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 116417,
-   "rank": 9,
-   "metrics": {
-    "views": 116417,
-    "change": 617
    }
   },
   {
@@ -176,47 +104,11 @@
    "summary": "Surveillance strategy. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 110187,
-   "rank": 10,
+   "hot": 126206,
+   "rank": 6,
    "metrics": {
-    "views": 110187,
-    "change": 27174
-   }
-  },
-  {
-   "rawId": "list of marvel cinematic universe films",
-   "title": "List of Marvel Cinematic Universe films",
-   "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American superhero media franchise films. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7f/Marvel_Cinematic_Universe_Infinity_Saga_artwork.jpeg/330px-Marvel_Cinematic_Universe_Infinity_Saga_artwork.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 101834,
-   "rank": 11,
-   "metrics": {
-    "views": 101834,
-    "change": 20
-   }
-  },
-  {
-   "rawId": "ramayana (2026 film)",
-   "title": "Ramayana (2026 film)",
-   "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Indian film by Nitesh Tiwari. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 99511,
-   "rank": 12,
-   "metrics": {
-    "views": 99511,
-    "change": 31
+    "views": 126206,
+    "change": 15
    }
   },
   {
@@ -230,47 +122,137 @@
    "summary": "American businessman (born 1964). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg/330px-260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 94883,
+   "hot": 118402,
+   "rank": 7,
+   "metrics": {
+    "views": 118402,
+    "change": 25
+   }
+  },
+  {
+   "rawId": "luigi mangione",
+   "title": "Luigi Mangione",
+   "url": "https://en.wikipedia.org/wiki/Luigi_Mangione",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American killer (born 1998). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Suspect_in_Brian_Thompson_killing_at_hotel_01.png/330px-Suspect_in_Brian_Thompson_killing_at_hotel_01.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 115920,
+   "rank": 8,
+   "metrics": {
+    "views": 115920,
+    "change": 2195
+   }
+  },
+  {
+   "rawId": "list of marvel cinematic universe films",
+   "title": "List of Marvel Cinematic Universe films",
+   "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American superhero media franchise films. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7f/Marvel_Cinematic_Universe_Infinity_Saga_artwork.jpeg/330px-Marvel_Cinematic_Universe_Infinity_Saga_artwork.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 108447,
+   "rank": 9,
+   "metrics": {
+    "views": 108447,
+    "change": 6
+   }
+  },
+  {
+   "rawId": "anna's archive",
+   "title": "Anna's Archive",
+   "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Shadow library search engine. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Annasarchivehome_1.15.25.png/330px-Annasarchivehome_1.15.25.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 106505,
+   "rank": 10,
+   "metrics": {
+    "views": 106505,
+    "change": -53
+   }
+  },
+  {
+   "rawId": "tamilrockers",
+   "title": "TamilRockers",
+   "url": "https://en.wikipedia.org/wiki/TamilRockers",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "BitTorrent website. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
+   "publishedAt": null,
+   "hot": 98131,
+   "rank": 11,
+   "metrics": {
+    "views": 98131,
+    "change": 137
+   }
+  },
+  {
+   "rawId": "ah meng",
+   "title": "Ah Meng",
+   "url": "https://en.wikipedia.org/wiki/Ah_Meng",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Female Sumatran orangutan (1960–2008). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/AhMeng_%28cropped%29.JPG/330px-AhMeng_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 97362,
+   "rank": 12,
+   "metrics": {
+    "views": 97362,
+    "change": -43
+   }
+  },
+  {
+   "rawId": "howard lutnick",
+   "title": "Howard Lutnick",
+   "url": "https://en.wikipedia.org/wiki/Howard_Lutnick",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American businessman and government official (born 1961). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/330px-Howard_Lutnick_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 86841,
    "rank": 13,
    "metrics": {
-    "views": 94883,
-    "change": -2
+    "views": 86841,
+    "change": -43
    }
   },
   {
-   "rawId": "survivor 51",
-   "title": "Survivor 51",
-   "url": "https://en.wikipedia.org/wiki/Survivor_51",
+   "rawId": "ramayana (2026 film)",
+   "title": "Ramayana (2026 film)",
+   "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Season of television series. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e1/Survivor_51_logo.png/330px-Survivor_51_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "Indian film by Nitesh Tiwari. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 92633,
+   "hot": 82770,
    "rank": 14,
    "metrics": {
-    "views": 92633,
-    "change": 960
-   }
-  },
-  {
-   "rawId": "sara duterte",
-   "title": "Sara Duterte",
-   "url": "https://en.wikipedia.org/wiki/Sara_Duterte",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Vice President of the Philippines from 2022 to 2026. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Vice_President_Sara_Z._Duterte_%286x9_cropped%29.jpg/330px-Vice_President_Sara_Z._Duterte_%286x9_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 86664,
-   "rank": 15,
-   "metrics": {
-    "views": 86664,
-    "change": 5382
+    "views": 82770,
+    "change": -17
    }
   },
   {
@@ -284,11 +266,11 @@
    "summary": "Darts tournament. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 72202,
-   "rank": 16,
+   "hot": 82442,
+   "rank": 15,
    "metrics": {
-    "views": 72202,
-    "change": 1
+    "views": 82442,
+    "change": 14
    }
   },
   {
@@ -302,65 +284,83 @@
    "summary": "American photographer and environmentalist (1902–1984). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ansel_Adams_and_camera.jpg/330px-Ansel_Adams_and_camera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 71607,
+   "hot": 79359,
+   "rank": 16,
+   "metrics": {
+    "views": 79359,
+    "change": 11
+   }
+  },
+  {
+   "rawId": "anya taylor-joy",
+   "title": "Anya Taylor-Joy",
+   "url": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Actress (born 1996). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_%28cropped%29.jpg/330px-Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 78060,
    "rank": 17,
    "metrics": {
-    "views": 71607,
-    "change": 3
+    "views": 78060,
+    "change": 44
    }
   },
   {
-   "rawId": ".xyz",
-   "title": ".xyz",
-   "url": "https://en.wikipedia.org/wiki/.xyz",
+   "rawId": "dune (2021 film)",
+   "title": "Dune (2021 film)",
+   "url": "https://en.wikipedia.org/wiki/Dune_(2021_film)",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Internet top-level domain. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/.xyz_logo.svg/330px-.xyz_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "Film by Denis Villeneuve. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/8e/Dune_%282021_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 70721,
+   "hot": 76574,
    "rank": 18,
    "metrics": {
-    "views": 70721,
-    "change": -21
+    "views": 76574,
+    "change": 35
    }
   },
   {
-   "rawId": "bucky irving",
-   "title": "Bucky Irving",
-   "url": "https://en.wikipedia.org/wiki/Bucky_Irving",
+   "rawId": "xxx (kendrick lamar song)",
+   "title": "XXX (Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/wiki/XXX_(Kendrick_Lamar_song)",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American football player (born 2002). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Washington_Commanders_at_Tampa_Bay_Buccaneers_%2853989153328%29_%28cropped%29.jpg/330px-Washington_Commanders_at_Tampa_Bay_Buccaneers_%2853989153328%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "2017 song by Kendrick Lamar featuring U2. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
    "publishedAt": null,
-   "hot": 70462,
+   "hot": 70773,
    "rank": 19,
    "metrics": {
-    "views": 70462,
-    "change": -56
+    "views": 70773,
+    "change": 80
    }
   },
   {
-   "rawId": "robert downey jr.",
-   "title": "Robert Downey Jr.",
-   "url": "https://en.wikipedia.org/wiki/Robert_Downey_Jr.",
+   "rawId": "secret wars",
+   "title": "Secret Wars",
+   "url": "https://en.wikipedia.org/wiki/Secret_Wars",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American actor (born 1965). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg/330px-RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "1984–1985 Marvel Comics limited series. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/08/Secretwars1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 68708,
+   "hot": 70652,
    "rank": 20,
    "metrics": {
-    "views": 68708,
-    "change": -17
+    "views": 70652,
+    "change": 33
    }
   }
  ]
