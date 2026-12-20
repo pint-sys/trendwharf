@@ -1,229 +1,255 @@
 {
- "updated": "2026-12-20T15:21:04Z",
+ "updated": "2026-12-20T19:26:25Z",
  "source": "searches",
  "country": "US",
  "items": [
   {
-   "rawId": "charlton athletic women vs arsenal w.f.c. standings",
-   "query": "charlton athletic women vs arsenal w.f.c. standings",
+   "rawId": "colts",
+   "query": "colts",
+   "traffic": "20000+",
+   "trafficNum": 20000,
+   "publishedAt": "2026-12-20T19:10:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeyWpMrHnvlAz7Izko4VLSZcMTH7ww2NtmpkifheQJ1m5y2qlgFF_fbuk3iCg",
+   "news": [
+    {
+     "title": "Titans force fumble, increase lead to 14-0",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-force-fumble-increase-lead-to-14-0",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "Cam Ward's 17th TD pass of 2026 hits Helm, boosting Titans' lead against Colts",
+     "url": "https://www.nfl.com/videos/cam-ward-s-17th-td-pass-of-2026-hits-helm-boosting-titans-lead-against-colts",
+     "source": "NFL.com"
+    },
+    {
+     "title": "Indianapolis Colts discussion: Week 15 live chat during the Titans game",
+     "url": "https://www.stampedeblue.com/indianapolis-colts-discussion/131119/indianapolis-colts-discussion-week-15-live-chat-during-the-titans-game",
+     "source": "Stampede Blue"
+    }
+   ]
+  },
+  {
+   "rawId": "deportivo - real madrid",
+   "query": "deportivo - real madrid",
+   "traffic": "5000+",
+   "trafficNum": 5000,
+   "publishedAt": "2026-12-20T19:00:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSd4hjUWxbQXp0k2a42kP_n5NQFy8705ycdRvcvW-Z2EqFfcAIolcBMnpfB73o",
+   "news": [
+    {
+     "title": "Deportivo - Real Madrid en directo | Última hora de LALIGA EA Sports en vivo hoy",
+     "url": "https://www.marca.com/futbol/laliga-ea-sports/deportivo-r-madrid/2026/12/20/01_0101_20261220_180_186-directo.html",
+     "source": "MARCA"
+    },
+    {
+     "title": "Convocatoria del Real Madrid frente al Deportivo",
+     "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/convocatorias/convocatoria-del-real-madrid-frente-al-deportivo-19-12-2026",
+     "source": "Real Madrid CF | Web Oficial"
+    },
+    {
+     "title": "🔴Dépor-R. Madrid: Diomandé y Mbappé salen como dupla de ataque",
+     "url": "https://es-us.noticias.yahoo.com/deportes/d%C3%A9por-r-madrid-diomand%C3%A9-mbapp%C3%A9-184500647.html",
+     "source": "Yahoo"
+    }
+   ]
+  },
+  {
+   "rawId": "deportivo vs real madrid",
+   "query": "deportivo vs real madrid",
+   "traffic": "2000+",
+   "trafficNum": 2000,
+   "publishedAt": "2026-12-20T19:00:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCp0WRN6RqnBuLuPh91jl-ZvKI__KZ0Cg96C4vAc6T7zaH4DS4mXCvpKITgI4",
+   "news": [
+    {
+     "title": "How to watch Real Madrid vs. RC Deportivo La Coruna in the U.S.: TV channel and streaming options for December 20",
+     "url": "https://www.nytimes.com/athletic/7876897/2026/12/20/real-madrid-vs-rc-deportivo-la-coruna-stream-how-to-watch-la-liga-dec-20/",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Deportivo La Coruña vs. Real Madrid: How to Livestream La Liga Soccer",
+     "url": "https://www.cnet.com/culture/sports/deportivo-la-coruna-vs-real-madrid-how-to-livestream-la-liga-soccer/",
+     "source": "CNET"
+    },
+    {
+     "title": "Deportivo de A Coruna vs. Real Madrid Predictions: Why History Is on Mourinho’s Side",
+     "url": "https://www.si.com/soccer/deportivo-de-a-coruna-vs-real-madrid-predictions-la-liga-12-20-26",
+     "source": "Sports Illustrated"
+    }
+   ]
+  },
+  {
+   "rawId": "wizards vs nets",
+   "query": "wizards vs nets",
+   "traffic": "2000+",
+   "trafficNum": 2000,
+   "publishedAt": "2026-12-20T19:00:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_pJxNBAM7qNjZFuXpp1SnsCzTtrwo9FQkJiYDRquSGtK6iy7IMwLCzOiSZLI",
+   "news": [
+    {
+     "title": "Preview: Wizards play Nets on Sunday in Brooklyn",
+     "url": "https://www.bulletsforever.com/washington-wizards-preview/74901/washington-wizards-brookyln-nets-nba-game-preview",
+     "source": "Bullets Forever"
+    },
+    {
+     "title": "Washington Wizards vs Brooklyn Nets Prediction, Picks & Odds | NBA Sunday",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/washington-wizards-vs-brooklyn-nets-prediction-odds-6019953/",
+     "source": "Sportsgambler"
+    },
+    {
+     "title": "Preview: Nets look to bounce back against Wizards after heartbreaking loss to Magic",
+     "url": "https://www.netsdaily.com/nets-game-previews/117819/nets-wizards-preview-bounce-back-magic-loss",
+     "source": "NetsDaily"
+    }
+   ]
+  },
+  {
+   "rawId": "stefon diggs",
+   "query": "stefon diggs",
    "traffic": "1000+",
    "trafficNum": 1000,
-   "publishedAt": "2026-12-20T14:50:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvVaNb3qxtkbE8gkmQXHTs9kvTSQK6HxzIlrMe8adYGSkkiqnyCprbvbMLe7w",
+   "publishedAt": "2026-12-20T19:10:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCTg8CrJ2NG11cEZHDRnDWs-ZiXtpM7e9t8_7Kdst76T6V60-j63ltylf7T_A",
    "news": [
     {
-     "title": "Charlton Athletic 0-3 Arsenal: Charlton score two own goals in WSL defeat",
-     "url": "https://www.bbc.com/sport/football/live/cj20qvgxlz34t",
-     "source": "BBC"
+     "title": "Courtland Sutton, Pat Bryant and a changing of the guard in the Broncos’ WR room",
+     "url": "https://www.denverpost.com/2026/12/18/courtland-sutton-pat-bryant-broncos-receivers-unselfish-captain/",
+     "source": "The Denver Post"
     },
     {
-     "title": "Team news: Two changes at The Valley",
-     "url": "https://www.arsenal.com/news/team-news-two-changes-at-the-valley-aHQiG2W3abif",
-     "source": "Arsenal.com"
-    },
-    {
-     "title": "Mariona back in the squad for Arsenal against Charlton, Baum starts",
-     "url": "https://arseblog.news/2026/12/mariona-back-in-the-squad-for-arsenal-against-charlton-baum-starts/",
-     "source": "Arseblog News"
-    }
-   ]
-  },
-  {
-   "rawId": "who is mackenzie scott",
-   "query": "who is mackenzie scott",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-20T14:50:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd5hiQjUArszVOaCKcerPYaz7Gsju32djMm8p-S4fCTWkInb_L4fS2jT9JHTc",
-   "news": [
-    {
-     "title": "Alabama food bank receives largest financial donation in history",
-     "url": "https://www.al.com/news/2026/12/alabama-food-bank-receives-largest-financial-donation-in-history.html",
-     "source": "AL.com"
-    },
-    {
-     "title": "Tarrant Area Food Bank receives $5.75 million donation",
-     "url": "https://www.nbcdfw.com/news/local/tarrant-area-food-bank-receives-5-75-million-donation/4119912/",
-     "source": "NBC 5 Dallas-Fort Worth"
-    },
-    {
-     "title": "El Pasoans Fighting Hunger receives $5.5 million donation",
-     "url": "https://kfoxtv.com/news/local/el-pasoans-fighting-hunger-receives-55-million-donation",
-     "source": "KFOX"
-    }
-   ]
-  },
-  {
-   "rawId": "crystal palace",
-   "query": "crystal palace",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-20T14:40:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9zvg-g5LWGjG4vVKFX5drwm6G1TbuE_B8nBo0Lu2ELXyxMeBx1oCH9U-Miyg",
-   "news": [
-    {
-     "title": "Sunderland vs Crystal Palace LIVE! Premier League match updates, news, score and how to watch and stream",
-     "url": "https://www.skysports.com/football/live-blog/13610658/sunderland-vs-crystal-palace-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
-     "source": "Sky Sports"
-    },
-    {
-     "title": "Sunderland vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cqe85lng2znxt",
-     "source": "BBC"
-    },
-    {
-     "title": "Preview: Sunderland vs Crystal Palace - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/sunderland/preview/sunderland-vs-crystal-palace-prediction-team-news-lineups_611492.html",
-     "source": "Sports Mole"
-    }
-   ]
-  },
-  {
-   "rawId": "darío osorio",
-   "query": "darío osorio",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-20T14:40:00Z",
-   "picture": null,
-   "news": []
-  },
-  {
-   "rawId": "national weather service",
-   "query": "national weather service",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-20T14:40:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRW7jPJIx4c3rwT_VTG8b6ckTzwAD7secTY-jWDObXao-SOvRagpn2VypQgM8",
-   "news": [
-    {
-     "title": "National Weather Service to offer free severe weather seminars in Northwest Indiana",
-     "url": "https://nwitimes.com/news/local/weather/article_f1a3e729-d06e-4205-bb97-e180fbea7f76.html",
-     "source": "nwitimes.com"
-    },
-    {
-     "title": "City of Valparaiso to complete annual leaf collection Dec. 23",
-     "url": "https://wimsradio.com/2026/12/19/city-of-valparaiso-to-complete-annual-leaf-collection-dec-23/",
-     "source": "WIMS AM 1420"
-    },
-    {
-     "title": "Pacific storm brings high surf, high winds and snow throughout Oregon and Washington",
-     "url": "https://www.opb.org/article/2026/12/18/pacific-storm-brings-high-surf-high-winds-and-snow-throughout-oregon-and-washington/",
-     "source": "Oregon Public Broadcasting - OPB"
-    }
-   ]
-  },
-  {
-   "rawId": "noaa",
-   "query": "noaa",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-20T14:40:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUEzyB8f2CPhh9js5FAo6XPEpOcM2j4uv3SJyHzfmcn3b0PUmHBhtqXMk2yKI",
-   "news": [
-    {
-     "title": "Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here's when to look",
-     "url": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look",
-     "source": "Space"
-    },
-    {
-     "title": "Updated Northern Lights Alert: 20 States May See Aurora Sunday Night",
-     "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/18/northern-lights-alert-20-states-may-see-aurora-this-solstice-weekend/",
-     "source": "Forbes"
-    },
-    {
-     "title": "G1 Watch for 20-21 December UTC-Days",
-     "url": "https://www.spaceweather.gov/news/g1-watch-20-21-december-utc-days",
-     "source": "NOAA Space Weather Prediction Center (.gov)"
-    }
-   ]
-  },
-  {
-   "rawId": "colts vs titans",
-   "query": "colts vs titans",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-20T15:00:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdNtNG6_aFASpz4MDvalTe8Nh0w0wFGE8pUVlZhNHjh42L0HxdHAXxu9Xwy0k",
-   "news": [
-    {
-     "title": "What channel is Colts v. Titans Week 15 game on today? Time, schedule",
-     "url": "https://sports.yahoo.com/nfl/articles/channel-colts-v-titans-week-134324133.html",
+     "title": "Is Pat Bryant ready to make an impact in the fantasy playoffs?",
+     "url": "https://sports.yahoo.com/video/is-pat-bryant-ready-to-make-an-impact-in-the-fantasy-playoffs-164558120.html",
      "source": "Yahoo Sports"
     },
     {
-     "title": "What channel is Titans-Colts game live on TV? How to watch NFL game today",
-     "url": "https://www.indystar.com/story/sports/nfl/colts/2026/12/20/titans-colts-game-time-channel-today-live-stream-nfl-games-today-how-watch-sunday-football-tv/93262661007/",
-     "source": "IndyStar"
-    },
-    {
-     "title": "Titans vs Indianapolis Colts score, live updates, stats, highlights from Week 15 NFL game",
-     "url": "https://www.tennessean.com/story/sports/nfl/titans/2026/12/20/titans-game-score-updates-highlights-stats-nfl-week-15-colts--live/93317425007/",
-     "source": "The Tennessean"
+     "title": "Fantasy Football Week 15 Start ‘Em, Sit ‘Em: Pat Bryant vs. Stefon Diggs",
+     "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-15-start-em-sit-em-pat-bryant-vs-stefon-diggs",
+     "source": "Sports Illustrated"
     }
    ]
   },
   {
-   "rawId": "knicks mikal bridges trade rumors",
-   "query": "knicks mikal bridges trade rumors",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-20T14:50:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNMO2qSmO6vN4fHbt-P75_0oG3U5YkZLijfOwDgJDkUPO_aGG0B7zPg7EQ8I4",
+   "rawId": "atalanta vs napoli",
+   "query": "atalanta vs napoli",
+   "traffic": "1000+",
+   "trafficNum": 1000,
+   "publishedAt": "2026-12-20T19:00:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXVR9uhnF8kNk19Cb_y02knJolHPxHoGIv8i2YSJ0_O65HyekZW5EKsjROjo0",
    "news": [
     {
-     "title": "Knicks trade rumors: Everyone (except Brunson, Towns) reportedly 'up for grabs' amid sluggish title defense",
-     "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-mikal-bridges-josh-hart-og-anunoby-championship-defense/",
+     "title": "Serie A Liveblog: Atalanta-Napoli, Fiorentina-Bologna, Torino-Cagliari and more",
+     "url": "https://sports.yahoo.com/soccer/articles/serie-liveblog-atalanta-napoli-fiorentina-112600074.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Atalanta vs Napoli Serie A: How to watch and live stream for FREE and without cable",
+     "url": "https://www.goal.com/en-us/news/watch-live-stream-atalanta-napoli-free/blt865d8dd941249aa2",
+     "source": "Goal.com"
+    },
+    {
+     "title": "Amir Rrahmani Injury: Absent versus Atalanta",
+     "url": "https://www.rotowire.com/soccer/headlines/amir-rrahmani-injury-absent-versus-atalanta-554319",
+     "source": "RotoWire"
+    }
+   ]
+  },
+  {
+   "rawId": "atalanta - napoli",
+   "query": "atalanta - napoli",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-20T19:10:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJqOxzhczAaMrH7rc1JiGcHLW_mRVvKCZAwPnUm-tNpr42jV90E_CRPm8S_Xs",
+   "news": [
+    {
+     "title": "Atalanta-Napoli, le formazioni ufficiali: Sarri si affida a Kessié, Allegri punta su McTominay",
+     "url": "https://www.gazzetta.it/calcio/fantanews/20-12-2026/atalanta-napoli-le-formazioni-ufficiali-tutti-i-titolari.shtml",
+     "source": "La Gazzetta dello Sport"
+    },
+    {
+     "title": "Serie A: Atalanta-Napoli DIRETTA e FOTO",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-atalanta-napoli-diretta-e-foto_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html",
+     "source": "ANSA"
+    },
+    {
+     "title": "Atalanta, Bellanova tiene alta la guardia: \"Ancora tanto da migliorare\"",
+     "url": "https://www.tuttomercatoweb.com/serie-a/atalanta-bellanova-tiene-alta-guardia-ancora-migliorare-2305806",
+     "source": "TUTTOmercatoWEB"
+    }
+   ]
+  },
+  {
+   "rawId": "jalen coker",
+   "query": "jalen coker",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-20T19:10:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsZTxLZtxi85oiYgW52RyukxkU5HxXkLbY7uChp92coiyzrgGizv-9SJWF4aI",
+   "news": [
+    {
+     "title": "Week 15 Fantasy football sleepers: Jalen Coker could provide the spark for a championship run",
+     "url": "https://www.cbssports.com/fantasy/football/news/week-15-fantasy-football-sleepers-jalen-coker-could-provide-a-spark/",
      "source": "CBS Sports"
     },
     {
-     "title": "Knicks’ shocking trade stance revealed as doldrums continue",
-     "url": "https://nypost.com/2026/12/19/sports/knicks-willing-to-trade-anyone-but-jalen-brunson-karl-anthony-towns-as-doldrums-continue/",
-     "source": "New York Post"
+     "title": "Fantasy Start or Sit: Jalen Coker, Bryce Young, and Tommy Tremble",
+     "url": "https://sports.yahoo.com/fantasy/articles/fantasy-start-sit-jalen-coker-130004190.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "Paolo Banchero to New York? 3 Knicks mock trades that could shake up the roster - The Athletic",
-     "url": "https://www.nytimes.com/athletic/7866836/2026/12/17/knicks-trades-rumors-deals/",
-     "source": "The New York Times"
+     "title": "Coker leads Panthers in catches and receiving yards",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/coker-leads-panthers-in-catches-and-receiving-yards",
+     "source": "NBC Sports"
     }
    ]
   },
   {
-   "rawId": "santa barbara half marathon",
-   "query": "santa barbara half marathon",
+   "rawId": "shilo sanders",
+   "query": "shilo sanders",
    "traffic": "200+",
    "trafficNum": 200,
-   "publishedAt": "2026-12-20T14:40:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiKO_qBB53woElp4HI0vKSSrFm5yYATkmiWcy1QJ4K9Ukg1mA-FRBCw3MfqpQ",
+   "publishedAt": "2026-12-20T19:10:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcHFJt1bCjR3sncb7NrpcCKPfzbNaYaFm4Dl0RDaUqQI-l0F0aThezUG0So2M",
    "news": [
     {
-     "title": "Drugs, hallucinations and a half-marathon: What officials didn’t disclose after runners fell ill",
-     "url": "https://www.nbcnews.com/sports/track-field/santa-barbara-half-marathon-illnesses-records-show-drug-screens-rhabdo-rcna615255",
-     "source": "NBC News"
+     "title": "\"It's Over\": Deion Sanders Wastes No Time Shutting Down Son Shilo's Football Claim After Failed NFL Stint",
+     "url": "https://sports.yahoo.com/college-football/articles/over-deion-sanders-wastes-no-005449452.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Deion Sanders Rejects Shilo's Colorado Comeback Pitch",
+     "url": "https://demokratis.co.id/en/deion-sanders-shilo-comeback-rejection",
+     "source": "Demokratis.co.id"
+    },
+    {
+     "title": "Coach Prime delivers crushing blow to Shilo Sanders after NFL failure: “It’s over”",
+     "url": "https://www.marca.com/en/ncaa/2026/12/20/coach-prime-delivers-crushing-blow-to-shilo-sanders-after-nfl-failure-it-s-over.html",
+     "source": "MARCA"
     }
    ]
   },
   {
-   "rawId": "cedric doumbe",
-   "query": "cedric doumbe",
+   "rawId": "jacksonville jaguars vs texans match player stats",
+   "query": "jacksonville jaguars vs texans match player stats",
    "traffic": "200+",
    "trafficNum": 200,
-   "publishedAt": "2026-12-20T14:40:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScWmiArbcEKdarvEIGedzHEnqaRx0vtPg9BApbhvOartqWB8U2GJhhnhRiYJ8",
+   "publishedAt": "2026-12-20T19:00:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7wgQOhJMdZ-4XE6vtLaohaj4f9XwJd_vW7RtBds_0mAgbfTPF5kTQVvOE25A",
    "news": [
     {
-     "title": "Floyd Mayweather bets $1m on Jake Paul to lose next fight",
-     "url": "https://www.espn.com/boxing/story/_/id/50837451/floyd-mayweather-1m-jake-paul-cedric-doumbe",
+     "title": "Jaguars win despite lopsided pass offense",
+     "url": "https://www.espn.com/video/clip/_/id/50789524/jaguars-win-lopsided-pass-offense",
      "source": "ESPN"
     },
     {
-     "title": "Jake Paul reveals he was ‘hooked’ on pills after suffering broken jaw in Anthony Joshua fight",
-     "url": "https://www.mmafighting.com/boxing/527242/jake-paul-reveals-he-was-hooked-on-pills-after-suffering-broken-jaw-in-anthony-joshua-fight",
-     "source": "MMA Fighting"
+     "title": "Jaguars vs. Texans (21 Dec, 2026) Live Score",
+     "url": "https://www.espn.com.au/nfl/game?gameId=401873132",
+     "source": "ESPN"
     },
     {
-     "title": "Floyd Mayweather Bets $1M on Jake Paul Losing to Cedric Doumbe After Injuries from Anthony Joshua KO",
-     "url": "https://bleacherreport.com/articles/25546756-floyd-mayweather-bets-1m-jake-paul-losing-cedric-doumbe-after-injuries-anthony-joshua-ko",
-     "source": "Bleacher Report"
+     "title": "Where to Watch: Jaguars vs. Texans, Week 15 of 2026 NFL Season",
+     "url": "https://www.jaguars.com/news/where-to-watch-jaguars-vs-texans-week-15-of-2026-nfl-season",
+     "source": "Jacksonville Jaguars"
     }
    ]
   }

@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T15:21:04Z",
+ "updated": "2026-12-20T19:26:25Z",
  "source": "hackernews",
  "items": [
   {
-   "rawId": "50976255",
-   "title": "Block Anthropic traffic from your websites",
-   "url": "https://github.com/LEXUGE/robotic",
+   "rawId": "50979897",
+   "title": "3FS: High Performance Distributed Filesystem",
+   "url": "https://github.com/deepseek-ai/3fs",
    "videoUrl": null,
    "category": "news",
    "tags": [
@@ -14,13 +14,76 @@
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-20T12:37:23Z",
-   "hot": 211.5,
+   "publishedAt": "2026-12-20T18:22:56Z",
+   "hot": 82.2,
    "rank": 1,
    "metrics": {
-    "points": 577,
-    "comments": 270,
-    "discussion": "https://news.ycombinator.com/item?id=50976255"
+    "points": 87,
+    "comments": 24,
+    "discussion": "https://news.ycombinator.com/item?id=50979897"
+   }
+  },
+  {
+   "rawId": "50952276",
+   "title": "Mistral 5 Architecture Notes",
+   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "sebastianraschka.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T14:51:24Z",
+   "hot": 2.0,
+   "rank": 2,
+   "metrics": {
+    "points": 105,
+    "comments": 2,
+    "discussion": "https://news.ycombinator.com/item?id=50952276"
+   }
+  },
+  {
+   "rawId": "50979750",
+   "title": "A 17 year old macOS bug",
+   "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "blog.yossarian.net"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-20T18:11:16Z",
+   "hot": 26.3,
+   "rank": 3,
+   "metrics": {
+    "points": 33,
+    "comments": 2,
+    "discussion": "https://news.ycombinator.com/item?id=50979750"
+   }
+  },
+  {
+   "rawId": "50977627",
+   "title": "Ask HN: What are your predictions for 2027?",
+   "url": "https://news.ycombinator.com/item?id=50977627",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-20T15:06:01Z",
+   "hot": 22.8,
+   "rank": 4,
+   "metrics": {
+    "points": 99,
+    "comments": 158,
+    "discussion": "https://news.ycombinator.com/item?id=50977627"
    }
   },
   {
@@ -36,12 +99,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-20T09:50:06Z",
-   "hot": 33.2,
-   "rank": 2,
+   "hot": 35.2,
+   "rank": 5,
    "metrics": {
-    "points": 183,
-    "comments": 94,
+    "points": 338,
+    "comments": 159,
     "discussion": "https://news.ycombinator.com/item?id=50975131"
+   }
+  },
+  {
+   "rawId": "50976255",
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-20T12:37:23Z",
+   "hot": 173.4,
+   "rank": 6,
+   "metrics": {
+    "points": 1182,
+    "comments": 483,
+    "discussion": "https://news.ycombinator.com/item?id=50976255"
    }
   },
   {
@@ -57,12 +141,96 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-20T07:48:49Z",
-   "hot": 43.1,
-   "rank": 3,
+   "hot": 39.0,
+   "rank": 7,
    "metrics": {
-    "points": 325,
-    "comments": 85,
+    "points": 453,
+    "comments": 116,
     "discussion": "https://news.ycombinator.com/item?id=50974454"
+   }
+  },
+  {
+   "rawId": "50977830",
+   "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+   "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "uab.edu"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-20T15:23:44Z",
+   "hot": 13.8,
+   "rank": 8,
+   "metrics": {
+    "points": 56,
+    "comments": 21,
+    "discussion": "https://news.ycombinator.com/item?id=50977830"
+   }
+  },
+  {
+   "rawId": "50979538",
+   "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+   "url": "https://luxir.org/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "luxir.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-20T17:54:24Z",
+   "hot": 11.1,
+   "rank": 9,
+   "metrics": {
+    "points": 17,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50979538"
+   }
+  },
+  {
+   "rawId": "50978800",
+   "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+   "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "kumc.edu"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-20T16:57:50Z",
+   "hot": 33.5,
+   "rank": 10,
+   "metrics": {
+    "points": 83,
+    "comments": 38,
+    "discussion": "https://news.ycombinator.com/item?id=50978800"
+   }
+  },
+  {
+   "rawId": "50960527",
+   "title": "The next version of Bluetooth will stream video",
+   "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "makeuseof.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-19T02:13:35Z",
+   "hot": 0.9,
+   "rank": 11,
+   "metrics": {
+    "points": 39,
+    "comments": 24,
+    "discussion": "https://news.ycombinator.com/item?id=50960527"
    }
   },
   {
@@ -78,11 +246,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-17T15:51:17Z",
-   "hot": 0.8,
-   "rank": 4,
+   "hot": 1.7,
+   "rank": 12,
    "metrics": {
-    "points": 55,
-    "comments": 8,
+    "points": 125,
+    "comments": 41,
     "discussion": "https://news.ycombinator.com/item?id=50937697"
    }
   },
@@ -99,11 +267,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-18T00:31:00Z",
-   "hot": 2.3,
-   "rank": 5,
+   "hot": 3.6,
+   "rank": 13,
    "metrics": {
-    "points": 144,
-    "comments": 57,
+    "points": 239,
+    "comments": 88,
     "discussion": "https://news.ycombinator.com/item?id=50945257"
    }
   },
@@ -120,54 +288,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-19T14:15:53Z",
-   "hot": 1.2,
-   "rank": 6,
+   "hot": 3.1,
+   "rank": 14,
    "metrics": {
-    "points": 29,
-    "comments": 2,
+    "points": 89,
+    "comments": 10,
     "discussion": "https://news.ycombinator.com/item?id=50965179"
    }
   },
   {
-   "rawId": "50975293",
-   "title": "40C3 – Schedule Calendar",
-   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+   "rawId": "50979374",
+   "title": "Lode Runner 2099 (now with online vs/coop play)",
+   "url": "https://loderunner2099.techpique.com",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "fahrplan.events.ccc.de"
+    "loderunner2099.techpique.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-20T10:20:00Z",
-   "hot": 16.7,
-   "rank": 7,
+   "publishedAt": "2026-12-20T17:41:43Z",
+   "hot": 6.3,
+   "rank": 15,
    "metrics": {
-    "points": 84,
-    "comments": 4,
-    "discussion": "https://news.ycombinator.com/item?id=50975293"
-   }
-  },
-  {
-   "rawId": "50977135",
-   "title": "Future of AI",
-   "url": "https://news.ycombinator.com/item?id=50977135",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-20T14:12:38Z",
-   "hot": 23.7,
-   "rank": 8,
-   "metrics": {
-    "points": 27,
-    "comments": 28,
-    "discussion": "https://news.ycombinator.com/item?id=50977135"
+    "points": 11,
+    "comments": 2,
+    "discussion": "https://news.ycombinator.com/item?id=50979374"
    }
   },
   {
@@ -183,117 +330,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-17T17:41:40Z",
-   "hot": 1.2,
-   "rank": 9,
+   "hot": 2.2,
+   "rank": 16,
    "metrics": {
-    "points": 81,
-    "comments": 18,
+    "points": 162,
+    "comments": 49,
     "discussion": "https://news.ycombinator.com/item?id=50939404"
    }
   },
   {
-   "rawId": "50950128",
-   "title": "Great Stalacpipe Organ",
-   "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+   "rawId": "50975293",
+   "title": "40C3 – Schedule Calendar",
+   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "en.wikipedia.org"
+    "fahrplan.events.ccc.de"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-18T11:46:35Z",
-   "hot": 1.0,
-   "rank": 10,
+   "publishedAt": "2026-12-20T10:20:00Z",
+   "hot": 16.9,
+   "rank": 17,
    "metrics": {
-    "points": 49,
-    "comments": 7,
-    "discussion": "https://news.ycombinator.com/item?id=50950128"
-   }
-  },
-  {
-   "rawId": "50977413",
-   "title": "You Can Tell",
-   "url": "https://asciipr0n.com/bonnie/art.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "asciipr0n.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-20T14:44:40Z",
-   "hot": 4.0,
-   "rank": 11,
-   "metrics": {
-    "points": 4,
-    "comments": 2,
-    "discussion": "https://news.ycombinator.com/item?id=50977413"
-   }
-  },
-  {
-   "rawId": "50975635",
-   "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "lemmy.ml"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-20T11:13:15Z",
-   "hot": 64.2,
-   "rank": 12,
-   "metrics": {
-    "points": 265,
-    "comments": 149,
-    "discussion": "https://news.ycombinator.com/item?id=50975635"
-   }
-  },
-  {
-   "rawId": "50976694",
-   "title": "What RLHF and human in the loop mean",
-   "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "skillfrog.io"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-20T13:27:42Z",
-   "hot": 5.8,
-   "rank": 13,
-   "metrics": {
-    "points": 11,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=50976694"
-   }
-  },
-  {
-   "rawId": "50929628",
-   "title": "The reconstructed Simula 1986 standard is now available",
-   "url": "https://news.ycombinator.com/item?id=50929628",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-17T02:15:52Z",
-   "hot": 1.3,
-   "rank": 14,
-   "metrics": {
-    "points": 114,
-    "comments": 12,
-    "discussion": "https://news.ycombinator.com/item?id=50929628"
+    "points": 154,
+    "comments": 24,
+    "discussion": "https://news.ycombinator.com/item?id=50975293"
    }
   },
   {
@@ -309,117 +372,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-19T18:29:30Z",
-   "hot": 79.2,
-   "rank": 15,
+   "hot": 70.3,
+   "rank": 18,
    "metrics": {
-    "points": 1652,
-    "comments": 499,
+    "points": 1754,
+    "comments": 520,
     "discussion": "https://news.ycombinator.com/item?id=50968353"
    }
   },
   {
-   "rawId": "50965336",
-   "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
-   "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+   "rawId": "50945998",
+   "title": "Was It Picasso's Work? Is It Yours?",
+   "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "nytimes.com"
+    "science.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-19T14:32:01Z",
-   "hot": 0.5,
-   "rank": 16,
-   "metrics": {
-    "points": 13,
-    "comments": 3,
-    "discussion": "https://news.ycombinator.com/item?id=50965336"
-   }
-  },
-  {
-   "rawId": "50950997",
-   "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-   "url": "https://github.com/jordanful/supergif",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T13:13:40Z",
-   "hot": 2.1,
-   "rank": 17,
-   "metrics": {
-    "points": 104,
-    "comments": 26,
-    "discussion": "https://news.ycombinator.com/item?id=50950997"
-   }
-  },
-  {
-   "rawId": "50975457",
-   "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-   "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "apnews.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-20T10:44:11Z",
-   "hot": 36.0,
-   "rank": 18,
-   "metrics": {
-    "points": 166,
-    "comments": 86,
-    "discussion": "https://news.ycombinator.com/item?id=50975457"
-   }
-  },
-  {
-   "rawId": "50972208",
-   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "alphaxiv.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-20T00:59:15Z",
-   "hot": 22.5,
+   "publishedAt": "2026-12-18T02:05:30Z",
+   "hot": 0.6,
    "rank": 19,
    "metrics": {
-    "points": 323,
-    "comments": 253,
-    "discussion": "https://news.ycombinator.com/item?id=50972208"
+    "points": 39,
+    "comments": 18,
+    "discussion": "https://news.ycombinator.com/item?id=50945998"
    }
   },
   {
-   "rawId": "50954783",
-   "title": "Announcing: Login with Bridgy",
-   "url": "https://blog.anew.social/announcing-login-with-bridgy/",
+   "rawId": "50929628",
+   "title": "The reconstructed Simula 1986 standard is now available",
+   "url": "https://news.ycombinator.com/item?id=50929628",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "blog.anew.social"
+    "Ask HN"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-18T17:47:47Z",
-   "hot": 0.2,
+   "publishedAt": "2026-12-17T02:15:52Z",
+   "hot": 1.6,
    "rank": 20,
    "metrics": {
-    "points": 7,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=50954783"
+    "points": 142,
+    "comments": 17,
+    "discussion": "https://news.ycombinator.com/item?id=50929628"
    }
   }
  ]
