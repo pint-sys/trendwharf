@@ -1,26 +1,47 @@
 {
- "updated": "2026-12-20T02:01:45Z",
+ "updated": "2026-12-20T08:29:23Z",
  "source": "hackernews",
  "items": [
   {
-   "rawId": "50971112",
-   "title": "Don't pay Claude API rates",
-   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "rawId": "50972876",
+   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "lukasschwab.me"
+    "compute.cheap"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-19T22:47:07Z",
-   "hot": 125.2,
+   "publishedAt": "2026-12-20T02:44:21Z",
+   "hot": 58.1,
    "rank": 1,
    "metrics": {
-    "points": 406,
-    "comments": 203,
-    "discussion": "https://news.ycombinator.com/item?id=50971112"
+    "points": 334,
+    "comments": 135,
+    "discussion": "https://news.ycombinator.com/item?id=50972876"
+   }
+  },
+  {
+   "rawId": "50929628",
+   "title": "The reconstructed Simula 1986 standard is now available",
+   "url": "https://news.ycombinator.com/item?id=50929628",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-17T02:15:52Z",
+   "hot": 0.4,
+   "rank": 2,
+   "metrics": {
+    "points": 35,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50929628"
    }
   },
   {
@@ -36,138 +57,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-19T18:29:30Z",
-   "hot": 144.1,
-   "rank": 2,
-   "metrics": {
-    "points": 1086,
-    "comments": 362,
-    "discussion": "https://news.ycombinator.com/item?id=50968353"
-   }
-  },
-  {
-   "rawId": "50965110",
-   "title": "What code looks like when you're blind",
-   "url": "https://quin.fyi/posts/what-code-looks-like.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "quin.fyi"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-19T14:10:05Z",
-   "hot": 17.7,
+   "hot": 101.2,
    "rank": 3,
    "metrics": {
-    "points": 210,
-    "comments": 34,
-    "discussion": "https://news.ycombinator.com/item?id=50965110"
-   }
-  },
-  {
-   "rawId": "50955613",
-   "title": "City Wikis could make the internet kinda fun again",
-   "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "weirdgloop.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T18:47:10Z",
-   "hot": 5.3,
-   "rank": 4,
-   "metrics": {
-    "points": 167,
-    "comments": 53,
-    "discussion": "https://news.ycombinator.com/item?id=50955613"
-   }
-  },
-  {
-   "rawId": "50961166",
-   "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-   "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "theguardian.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-19T03:48:35Z",
-   "hot": 8.9,
-   "rank": 5,
-   "metrics": {
-    "points": 198,
-    "comments": 107,
-    "discussion": "https://news.ycombinator.com/item?id=50961166"
-   }
-  },
-  {
-   "rawId": "50951469",
-   "title": "Notes from atop the A.I. summit",
-   "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "idlewords.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T13:52:39Z",
-   "hot": 3.8,
-   "rank": 6,
-   "metrics": {
-    "points": 139,
-    "comments": 82,
-    "discussion": "https://news.ycombinator.com/item?id=50951469"
-   }
-  },
-  {
-   "rawId": "50945868",
-   "title": "FLAME: Modified LAME MP3 encoder",
-   "url": "https://github.com/marcoarment/flame",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T01:47:45Z",
-   "hot": 2.5,
-   "rank": 7,
-   "metrics": {
-    "points": 119,
-    "comments": 47,
-    "discussion": "https://news.ycombinator.com/item?id=50945868"
-   }
-  },
-  {
-   "rawId": "50969462",
-   "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-   "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "en.ara.cat"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-19T20:02:01Z",
-   "hot": 11.0,
-   "rank": 8,
-   "metrics": {
-    "points": 66,
-    "comments": 4,
-    "discussion": "https://news.ycombinator.com/item?id=50969462"
+    "points": 1417,
+    "comments": 442,
+    "discussion": "https://news.ycombinator.com/item?id=50968353"
    }
   },
   {
@@ -183,12 +78,201 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-20T00:59:15Z",
-   "hot": 15.4,
+   "hot": 31.9,
+   "rank": 4,
+   "metrics": {
+    "points": 239,
+    "comments": 189,
+    "discussion": "https://news.ycombinator.com/item?id=50972208"
+   }
+  },
+  {
+   "rawId": "50973175",
+   "title": "AMD's Venice SoC: Navigating the Data Canals",
+   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "chipsandcheese.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-20T03:36:13Z",
+   "hot": 11.3,
+   "rank": 5,
+   "metrics": {
+    "points": 55,
+    "comments": 9,
+    "discussion": "https://news.ycombinator.com/item?id=50973175"
+   }
+  },
+  {
+   "rawId": "50971112",
+   "title": "Don't pay Claude API rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "lukasschwab.me"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-19T22:47:07Z",
+   "hot": 74.9,
+   "rank": 6,
+   "metrics": {
+    "points": 727,
+    "comments": 333,
+    "discussion": "https://news.ycombinator.com/item?id=50971112"
+   }
+  },
+  {
+   "rawId": "50965110",
+   "title": "What code looks like when you're blind",
+   "url": "https://quin.fyi/posts/what-code-looks-like.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "quin.fyi"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-19T14:10:05Z",
+   "hot": 18.5,
+   "rank": 7,
+   "metrics": {
+    "points": 339,
+    "comments": 41,
+    "discussion": "https://news.ycombinator.com/item?id=50965110"
+   }
+  },
+  {
+   "rawId": "50961166",
+   "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+   "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "theguardian.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-19T03:48:35Z",
+   "hot": 11.0,
+   "rank": 8,
+   "metrics": {
+    "points": 315,
+    "comments": 154,
+    "discussion": "https://news.ycombinator.com/item?id=50961166"
+   }
+  },
+  {
+   "rawId": "50955613",
+   "title": "City Wikis could make the internet kinda fun again",
+   "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "weirdgloop.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T18:47:10Z",
+   "hot": 6.9,
    "rank": 9,
    "metrics": {
-    "points": 16,
-    "comments": 4,
-    "discussion": "https://news.ycombinator.com/item?id=50972208"
+    "points": 261,
+    "comments": 85,
+    "discussion": "https://news.ycombinator.com/item?id=50955613"
+   }
+  },
+  {
+   "rawId": "50951469",
+   "title": "Notes from atop the A.I. summit",
+   "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "idlewords.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T13:52:39Z",
+   "hot": 6.2,
+   "rank": 10,
+   "metrics": {
+    "points": 266,
+    "comments": 154,
+    "discussion": "https://news.ycombinator.com/item?id=50951469"
+   }
+  },
+  {
+   "rawId": "50955262",
+   "title": "Replicas halved p99 for my vector search; shards didn't",
+   "url": "https://philipychen.com/writing/replicate-vs-shard/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "philipychen.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T18:23:16Z",
+   "hot": 0.1,
+   "rank": 11,
+   "metrics": {
+    "points": 4,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50955262"
+   }
+  },
+  {
+   "rawId": "50972864",
+   "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+   "url": "https://github.com/gianklug/esp-dect",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-20T02:43:03Z",
+   "hot": 10.7,
+   "rank": 12,
+   "metrics": {
+    "points": 62,
+    "comments": 11,
+    "discussion": "https://news.ycombinator.com/item?id=50972864"
+   }
+  },
+  {
+   "rawId": "50918742",
+   "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
+   "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
+   "videoUrl": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
+   "category": "news",
+   "tags": [
+    "tech",
+    "youtube.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-16T12:40:13Z",
+   "hot": 0.3,
+   "rank": 13,
+   "metrics": {
+    "points": 31,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50918742"
    }
   },
   {
@@ -204,33 +288,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-19T14:06:24Z",
-   "hot": 170.5,
-   "rank": 10,
+   "hot": 128.5,
+   "rank": 14,
    "metrics": {
-    "points": 2033,
-    "comments": 711,
+    "points": 2363,
+    "comments": 800,
     "discussion": "https://news.ycombinator.com/item?id=50965083"
    }
   },
   {
-   "rawId": "50967977",
-   "title": "Brilliant computer chip Diné weaving",
-   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+   "rawId": "50945868",
+   "title": "FLAME: Modified LAME MP3 encoder",
+   "url": "https://github.com/marcoarment/flame",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "righto.com"
+    "github.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-19T17:58:06Z",
-   "hot": 16.7,
-   "rank": 11,
+   "publishedAt": "2026-12-18T01:47:45Z",
+   "hot": 3.3,
+   "rank": 15,
    "metrics": {
-    "points": 135,
-    "comments": 19,
-    "discussion": "https://news.ycombinator.com/item?id=50967977"
+    "points": 180,
+    "comments": 73,
+    "discussion": "https://news.ycombinator.com/item?id=50945868"
    }
   },
   {
@@ -246,12 +330,75 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-19T15:15:45Z",
-   "hot": 25.3,
-   "rank": 12,
+   "hot": 20.4,
+   "rank": 16,
    "metrics": {
-    "points": 272,
-    "comments": 253,
+    "points": 351,
+    "comments": 314,
     "discussion": "https://news.ycombinator.com/item?id=50965782"
+   }
+  },
+  {
+   "rawId": "50934922",
+   "title": "5k chariots: the largest chariot battle ever fought",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "en.wikipedia.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-17T12:43:59Z",
+   "hot": 0.4,
+   "rank": 17,
+   "metrics": {
+    "points": 28,
+    "comments": 15,
+    "discussion": "https://news.ycombinator.com/item?id=50934922"
+   }
+  },
+  {
+   "rawId": "50972693",
+   "title": "Claudnt: A chatbot that refuses every request",
+   "url": "https://www.daniellitt.com/research-preview/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "daniellitt.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-20T02:16:33Z",
+   "hot": 43.6,
+   "rank": 18,
+   "metrics": {
+    "points": 271,
+    "comments": 53,
+    "discussion": "https://news.ycombinator.com/item?id=50972693"
+   }
+  },
+  {
+   "rawId": "50967977",
+   "title": "Brilliant computer chip Diné weaving",
+   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "righto.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-19T17:58:06Z",
+   "hot": 11.2,
+   "rank": 19,
+   "metrics": {
+    "points": 163,
+    "comments": 19,
+    "discussion": "https://news.ycombinator.com/item?id=50967977"
    }
   },
   {
@@ -267,159 +414,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-19T16:14:51Z",
-   "hot": 172.3,
-   "rank": 13,
-   "metrics": {
-    "points": 1685,
-    "comments": 410,
-    "discussion": "https://news.ycombinator.com/item?id=50966598"
-   }
-  },
-  {
-   "rawId": "50958100",
-   "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
-   "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "discovermagazine.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T22:15:24Z",
-   "hot": 0.2,
-   "rank": 14,
-   "metrics": {
-    "points": 5,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=50958100"
-   }
-  },
-  {
-   "rawId": "50918178",
-   "title": "ADHD Simulator",
-   "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "straitstimes.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-16T11:46:09Z",
-   "hot": 1.8,
-   "rank": 15,
-   "metrics": {
-    "points": 151,
-    "comments": 94,
-    "discussion": "https://news.ycombinator.com/item?id=50918178"
-   }
-  },
-  {
-   "rawId": "50972351",
-   "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-20T01:22:26Z",
-   "hot": 37.0,
-   "rank": 16,
-   "metrics": {
-    "points": 37,
-    "comments": 10,
-    "discussion": "https://news.ycombinator.com/item?id=50972351"
-   }
-  },
-  {
-   "rawId": "50969998",
-   "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-   "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "resident.ngo"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-19T20:49:45Z",
-   "hot": 7.9,
-   "rank": 17,
-   "metrics": {
-    "points": 41,
-    "comments": 14,
-    "discussion": "https://news.ycombinator.com/item?id=50969998"
-   }
-  },
-  {
-   "rawId": "50958165",
-   "title": "Digital Watercolors Postcards",
-   "url": "https://postcards.olup.me/windward-point",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "postcards.olup.me"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T22:19:41Z",
-   "hot": 2.6,
-   "rank": 18,
-   "metrics": {
-    "points": 73,
-    "comments": 9,
-    "discussion": "https://news.ycombinator.com/item?id=50958165"
-   }
-  },
-  {
-   "rawId": "50932803",
-   "title": "I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
-   "url": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "orazioscicolone.it"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-17T08:42:05Z",
-   "hot": 0.2,
-   "rank": 19,
-   "metrics": {
-    "points": 10,
-    "comments": 3,
-    "discussion": "https://news.ycombinator.com/item?id=50932803"
-   }
-  },
-  {
-   "rawId": "50967415",
-   "title": "Precision Clock XL",
-   "url": "https://mitxela.com/projects/precision_clock_xl",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "mitxela.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-19T17:15:26Z",
-   "hot": 6.5,
+   "hot": 115.3,
    "rank": 20,
    "metrics": {
-    "points": 57,
-    "comments": 4,
-    "discussion": "https://news.ycombinator.com/item?id=50967415"
+    "points": 1873,
+    "comments": 443,
+    "discussion": "https://news.ycombinator.com/item?id=50966598"
    }
   }
  ]
