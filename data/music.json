@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:43:30Z",
+ "updated": "2026-12-21T05:57:23Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -228,35 +228,11 @@
    "metrics": {
     "artist": "Jonas Brothers",
     "rank": 10,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558"
-   }
-  },
-  {
-   "rawId": "202117984",
-   "title": "Last Christmas (Single Version)",
-   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
-   "category": "music",
-   "tags": [
-    "Holiday",
-    "Pop"
-   ],
-   "summary": "#11 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/400x400bb.jpg",
-   "publishedAt": "1984-12-01T00:00:00Z",
-   "hot": 15,
-   "rank": 11,
-   "metrics": {
-    "artist": "Wham!",
-    "rank": 11,
-    "change": -1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
    }
   },
   {
@@ -267,15 +243,15 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#12 on Apple Music's most-played songs (US).",
+   "summary": "#11 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/400x400bb.jpg",
    "publishedAt": "2013-12-13T00:00:00Z",
-   "hot": 14,
-   "rank": 12,
+   "hot": 15,
+   "rank": 11,
    "metrics": {
     "artist": "Ariana Grande",
-    "rank": 12,
-    "change": 0
+    "rank": 11,
+    "change": 1
    },
    "embed": {
     "kind": "music",
@@ -290,19 +266,43 @@
    "tags": [
     "Pop"
    ],
-   "summary": "#13 on Apple Music's most-played songs (US).",
+   "summary": "#12 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1973-10-05T00:00:00Z",
-   "hot": 13,
-   "rank": 13,
+   "hot": 14,
+   "rank": 12,
    "metrics": {
     "artist": "Elton John",
-    "rank": 13,
+    "rank": 12,
     "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360"
+   }
+  },
+  {
+   "rawId": "202117984",
+   "title": "Last Christmas (Single Version)",
+   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
+   "category": "music",
+   "tags": [
+    "Holiday",
+    "Pop"
+   ],
+   "summary": "#13 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/400x400bb.jpg",
+   "publishedAt": "1984-12-01T00:00:00Z",
+   "hot": 13,
+   "rank": 13,
+   "metrics": {
+    "artist": "Wham!",
+    "rank": 13,
+    "change": -2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
    }
   },
   {
@@ -321,7 +321,7 @@
    "metrics": {
     "artist": "Michael Bublé",
     "rank": 14,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -344,7 +344,7 @@
    "metrics": {
     "artist": "Eagles",
     "rank": 15,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -367,7 +367,7 @@
    "metrics": {
     "artist": "Justin Bieber",
     "rank": 16,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -391,7 +391,7 @@
    "metrics": {
     "artist": "Darlene Love",
     "rank": 17,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -415,34 +415,11 @@
    "metrics": {
     "artist": "Burl Ives",
     "rank": 18,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351"
-   }
-  },
-  {
-   "rawId": "1844932150",
-   "title": "Choosin' Texas",
-   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
-   "category": "music",
-   "tags": [
-    "Country"
-   ],
-   "summary": "#19 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/400x400bb.jpg",
-   "publishedAt": "2025-10-17T00:00:00Z",
-   "hot": 7,
-   "rank": 19,
-   "metrics": {
-    "artist": "Ella Langley",
-    "rank": 19,
-    "change": -3
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
    }
   },
   {
@@ -454,19 +431,42 @@
     "Pop",
     "Dance"
    ],
-   "summary": "#20 on Apple Music's most-played songs (US).",
+   "summary": "#19 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/400x400bb.jpg",
    "publishedAt": "1984-01-01T00:00:00Z",
-   "hot": 6,
-   "rank": 20,
+   "hot": 7,
+   "rank": 19,
    "metrics": {
     "artist": "Wham!",
-    "rank": 20,
-    "change": 2
+    "rank": 19,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/last-christmas/282658449?i=282658482"
+   }
+  },
+  {
+   "rawId": "1844932150",
+   "title": "Choosin' Texas",
+   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
+   "category": "music",
+   "tags": [
+    "Country"
+   ],
+   "summary": "#20 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/400x400bb.jpg",
+   "publishedAt": "2025-10-17T00:00:00Z",
+   "hot": 6,
+   "rank": 20,
+   "metrics": {
+    "artist": "Ella Langley",
+    "rank": 20,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
    }
   },
   {
@@ -508,7 +508,7 @@
    "metrics": {
     "artist": "Dan + Shay",
     "rank": 22,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -531,34 +531,11 @@
    "metrics": {
     "artist": "Stevie Wonder",
     "rank": 23,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433"
-   }
-  },
-  {
-   "rawId": "6842594052",
-   "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-   "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#24 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
-   "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 2,
-   "rank": 24,
-   "metrics": {
-    "artist": "Don Toliver",
-    "rank": 24,
-    "change": -4
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
    }
   },
   {
@@ -569,19 +546,43 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#25 on Apple Music's most-played songs (US).",
+   "summary": "#24 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/4c/02/a44c02d8-1b39-2b9e-525b-b9febd4685dc/196872062465.jpg/400x400bb.jpg",
    "publishedAt": "1953-01-01T00:00:00Z",
+   "hot": 2,
+   "rank": 24,
+   "metrics": {
+    "artist": "Eartha Kitt",
+    "rank": 24,
+    "change": 1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/santa-baby/1742830130?i=1742830149"
+   }
+  },
+  {
+   "rawId": "255615879",
+   "title": "Feliz Navidad",
+   "url": "https://music.apple.com/us/album/feliz-navidad/255615877?i=255615879",
+   "category": "music",
+   "tags": [
+    "Holiday",
+    "Latin"
+   ],
+   "summary": "#25 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/400x400bb.jpg",
+   "publishedAt": "1970-11-01T00:00:00Z",
    "hot": 1,
    "rank": 25,
    "metrics": {
-    "artist": "Eartha Kitt",
+    "artist": "José Feliciano",
     "rank": 25,
     "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/santa-baby/1742830130?i=1742830149"
+    "value": "https://embed.music.apple.com/us/album/feliz-navidad/255615877?i=255615879"
    }
   }
  ]
