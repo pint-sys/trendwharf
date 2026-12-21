@@ -1,152 +1,341 @@
 {
- "updated": "2026-12-21T05:57:23Z",
+ "updated": "2026-12-21T15:52:38Z",
  "source": "hackernews",
  "items": [
   {
-   "rawId": "50983207",
-   "title": "Goodbye, Anthropic",
-   "url": "https://verne.sh/goodbye-anthropic/",
+   "rawId": "50991352",
+   "title": "Anthropic Wants to End Humanity's Good Fortunes",
+   "url": "https://simmsreeve.com/blog/lucky/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "verne.sh"
+    "simmsreeve.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-20T23:50:36Z",
-   "hot": 146.2,
+   "publishedAt": "2026-12-21T14:47:45Z",
+   "hot": 193.3,
    "rank": 1,
    "metrics": {
-    "points": 894,
-    "comments": 421,
-    "discussion": "https://news.ycombinator.com/item?id=50983207"
+    "points": 209,
+    "comments": 79,
+    "discussion": "https://news.ycombinator.com/item?id=50991352"
    }
   },
   {
-   "rawId": "50983657",
-   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "rawId": "50990663",
+   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "danclark.org"
+    "openai.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-21T00:41:17Z",
-   "hot": 82.2,
+   "publishedAt": "2026-12-21T13:56:21Z",
+   "hot": 47.5,
    "rank": 2,
    "metrics": {
-    "points": 433,
-    "comments": 143,
-    "discussion": "https://news.ycombinator.com/item?id=50983657"
+    "points": 92,
+    "comments": 26,
+    "discussion": "https://news.ycombinator.com/item?id=50990663"
    }
   },
   {
-   "rawId": "50984235",
-   "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "rawId": "50989948",
+   "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+   "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "ey.com"
+    "cam.ac.uk"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-21T01:58:31Z",
-   "hot": 40.9,
+   "publishedAt": "2026-12-21T12:54:46Z",
+   "hot": 52.3,
    "rank": 3,
    "metrics": {
-    "points": 163,
-    "comments": 77,
-    "discussion": "https://news.ycombinator.com/item?id=50984235"
+    "points": 155,
+    "comments": 52,
+    "discussion": "https://news.ycombinator.com/item?id=50989948"
    }
   },
   {
-   "rawId": "50980867",
-   "title": "I got a live feed of everyone's Gemini chat titles",
-   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "rawId": "50991112",
+   "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+   "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "paul.koeck.dev"
+    "quantamagazine.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-20T19:52:05Z",
-   "hot": 60.2,
+   "publishedAt": "2026-12-21T14:31:34Z",
+   "hot": 47.4,
    "rank": 4,
    "metrics": {
-    "points": 607,
-    "comments": 173,
-    "discussion": "https://news.ycombinator.com/item?id=50980867"
+    "points": 64,
+    "comments": 8,
+    "discussion": "https://news.ycombinator.com/item?id=50991112"
    }
   },
   {
-   "rawId": "50983461",
-   "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-   "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+   "rawId": "50991498",
+   "title": "The Anti-Singularity",
+   "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "tokyobrief.com"
+    "math.columbia.edu"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-21T00:22:16Z",
-   "hot": 21.5,
+   "publishedAt": "2026-12-21T14:56:45Z",
+   "hot": 35.0,
    "rank": 5,
    "metrics": {
-    "points": 120,
-    "comments": 45,
-    "discussion": "https://news.ycombinator.com/item?id=50983461"
+    "points": 35,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=50991498"
    }
   },
   {
-   "rawId": "50984976",
-   "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-   "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+   "rawId": "50991037",
+   "title": "Darktable 5.8.0 Released",
+   "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "tbsnews.net"
+    "darktable.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-21T03:14:44Z",
-   "hot": 21.0,
+   "publishedAt": "2026-12-21T14:25:54Z",
+   "hot": 38.0,
    "rank": 6,
    "metrics": {
-    "points": 57,
-    "comments": 46,
-    "discussion": "https://news.ycombinator.com/item?id=50984976"
+    "points": 55,
+    "comments": 27,
+    "discussion": "https://news.ycombinator.com/item?id=50991037"
    }
   },
   {
-   "rawId": "50984048",
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
-   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "rawId": "50988234",
+   "title": "Working on Servo and improving the web platform for everyone",
+   "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "cnbc.com"
+    "blogs.igalia.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-21T01:30:52Z",
-   "hot": 72.0,
+   "publishedAt": "2026-12-21T09:47:28Z",
+   "hot": 46.3,
    "rank": 7,
    "metrics": {
-    "points": 320,
-    "comments": 59,
-    "discussion": "https://news.ycombinator.com/item?id=50984048"
+    "points": 282,
+    "comments": 96,
+    "discussion": "https://news.ycombinator.com/item?id=50988234"
+   }
+  },
+  {
+   "rawId": "50989370",
+   "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+   "url": "https://actionmeshv2.rsabathier.com/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "actionmeshv2.rsabathier.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-21T12:01:44Z",
+   "hot": 23.4,
+   "rank": 8,
+   "metrics": {
+    "points": 90,
+    "comments": 15,
+    "discussion": "https://news.ycombinator.com/item?id=50989370"
+   }
+  },
+  {
+   "rawId": "50988103",
+   "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+   "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+   "videoUrl": "https://twitter.com/arthurmensch/status/2134902728568774739",
+   "category": "news",
+   "tags": [
+    "tech",
+    "twitter.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-21T09:32:34Z",
+   "hot": 147.9,
+   "rank": 9,
+   "metrics": {
+    "points": 937,
+    "comments": 391,
+    "discussion": "https://news.ycombinator.com/item?id=50988103"
+   }
+  },
+  {
+   "rawId": "50952351",
+   "title": "Formal Methods Theater",
+   "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "buttondown.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-18T14:58:17Z",
+   "hot": 3.7,
+   "rank": 10,
+   "metrics": {
+    "points": 269,
+    "comments": 102,
+    "discussion": "https://news.ycombinator.com/item?id=50952351"
+   }
+  },
+  {
+   "rawId": "50990681",
+   "title": "OpenAI Voyager announced",
+   "url": "https://openai.com/index/voyager/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "openai.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-21T13:58:01Z",
+   "hot": 127.7,
+   "rank": 11,
+   "metrics": {
+    "points": 244,
+    "comments": 196,
+    "discussion": "https://news.ycombinator.com/item?id=50990681"
+   }
+  },
+  {
+   "rawId": "50989599",
+   "title": "Meta Spies on Muse Conversations",
+   "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "schneier.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-21T12:23:01Z",
+   "hot": 64.1,
+   "rank": 12,
+   "metrics": {
+    "points": 224,
+    "comments": 90,
+    "discussion": "https://news.ycombinator.com/item?id=50989599"
+   }
+  },
+  {
+   "rawId": "50991354",
+   "title": "The Psychological Operation of Sentient Artificial Intelligence",
+   "url": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "sk500.online"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-21T14:47:59Z",
+   "hot": 7.4,
+   "rank": 13,
+   "metrics": {
+    "points": 8,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=50991354"
+   }
+  },
+  {
+   "rawId": "50989626",
+   "title": "I am not afraid for the future of mathematics",
+   "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "terrytao.wordpress.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-21T12:25:03Z",
+   "hot": 16.5,
+   "rank": 14,
+   "metrics": {
+    "points": 57,
+    "comments": 49,
+    "discussion": "https://news.ycombinator.com/item?id=50989626"
+   }
+  },
+  {
+   "rawId": "50980673",
+   "title": "Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)",
+   "url": "https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "theguardian.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-20T19:33:52Z",
+   "hot": 1.0,
+   "rank": 15,
+   "metrics": {
+    "points": 21,
+    "comments": 20,
+    "discussion": "https://news.ycombinator.com/item?id=50980673"
+   }
+  },
+  {
+   "rawId": "50959387",
+   "title": "Good Rag: Typography details and meticulous typesetting",
+   "url": "https://goodrag.design/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "goodrag.design"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-19T00:03:29Z",
+   "hot": 1.0,
+   "rank": 16,
+   "metrics": {
+    "points": 61,
+    "comments": 22,
+    "discussion": "https://news.ycombinator.com/item?id=50959387"
    }
   },
   {
@@ -162,264 +351,75 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-20T15:06:01Z",
-   "hot": 30.9,
-   "rank": 8,
+   "hot": 28.3,
+   "rank": 17,
    "metrics": {
-    "points": 459,
-    "comments": 1040,
+    "points": 700,
+    "comments": 1459,
     "discussion": "https://news.ycombinator.com/item?id=50977627"
    }
   },
   {
-   "rawId": "50952276",
-   "title": "Mistral 5 Architecture Notes",
-   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "rawId": "50983461",
+   "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+   "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "sebastianraschka.com"
+    "tokyobrief.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-18T14:51:24Z",
-   "hot": 6.3,
-   "rank": 9,
-   "metrics": {
-    "points": 400,
-    "comments": 49,
-    "discussion": "https://news.ycombinator.com/item?id=50952276"
-   }
-  },
-  {
-   "rawId": "50951571",
-   "title": "The rise and fall of hallucinated citations",
-   "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "paperpile.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T14:00:38Z",
-   "hot": 0.6,
-   "rank": 10,
-   "metrics": {
-    "points": 36,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=50951571"
-   }
-  },
-  {
-   "rawId": "50983734",
-   "title": "Anthropic's developer backlash has officially broken a GitHub record",
-   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-   "videoUrl": "https://twitter.com/hanoverr56/status/2134663585133412667",
-   "category": "news",
-   "tags": [
-    "tech",
-    "twitter.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T00:50:08Z",
-   "hot": 76.4,
-   "rank": 11,
-   "metrics": {
-    "points": 391,
-    "comments": 183,
-    "discussion": "https://news.ycombinator.com/item?id=50983734"
-   }
-  },
-  {
-   "rawId": "50984568",
-   "title": "MIT IAP 2027",
-   "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "eecs.mit.edu"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T02:36:01Z",
-   "hot": 6.9,
-   "rank": 12,
-   "metrics": {
-    "points": 23,
-    "comments": 3,
-    "discussion": "https://news.ycombinator.com/item?id=50984568"
-   }
-  },
-  {
-   "rawId": "50950316",
-   "title": "Rocq4All: A certified kernel for Lean and Rocq",
-   "url": "https://galilei.com/research/who-specs-the-provers/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "galilei.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T12:08:22Z",
-   "hot": 0.1,
-   "rank": 13,
-   "metrics": {
-    "points": 6,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=50950316"
-   }
-  },
-  {
-   "rawId": "50950956",
-   "title": "It took me 13 years to build a successor to Excel VBA",
-   "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "xlwings.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-18T13:09:41Z",
-   "hot": 0.6,
-   "rank": 14,
-   "metrics": {
-    "points": 36,
-    "comments": 10,
-    "discussion": "https://news.ycombinator.com/item?id=50950956"
-   }
-  },
-  {
-   "rawId": "50982646",
-   "title": "Mixture-of-Loops Transformer",
-   "url": "https://arxiv.org/abs/2611.34923",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "arxiv.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-20T22:37:03Z",
-   "hot": 10.5,
-   "rank": 15,
-   "metrics": {
-    "points": 77,
-    "comments": 2,
-    "discussion": "https://news.ycombinator.com/item?id=50982646"
-   }
-  },
-  {
-   "rawId": "50984921",
-   "title": "Anthropic designed Rattle to prevent ML research",
-   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-   "videoUrl": "https://twitter.com/macintogdev/status/2134722652149358923",
-   "category": "news",
-   "tags": [
-    "tech",
-    "twitter.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T03:09:08Z",
-   "hot": 54.6,
-   "rank": 16,
-   "metrics": {
-    "points": 153,
-    "comments": 54,
-    "discussion": "https://news.ycombinator.com/item?id=50984921"
-   }
-  },
-  {
-   "rawId": "50935846",
-   "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
-   "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "core77.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-17T14:00:17Z",
-   "hot": 2.0,
-   "rank": 17,
-   "metrics": {
-    "points": 172,
-    "comments": 65,
-    "discussion": "https://news.ycombinator.com/item?id=50935846"
-   }
-  },
-  {
-   "rawId": "50979750",
-   "title": "A 17 year old macOS bug",
-   "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "blog.yossarian.net"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-20T18:11:16Z",
-   "hot": 16.1,
+   "publishedAt": "2026-12-21T00:22:16Z",
+   "hot": 16.6,
    "rank": 18,
    "metrics": {
-    "points": 190,
-    "comments": 21,
-    "discussion": "https://news.ycombinator.com/item?id=50979750"
+    "points": 258,
+    "comments": 106,
+    "discussion": "https://news.ycombinator.com/item?id=50983461"
    }
   },
   {
-   "rawId": "50983558",
-   "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-   "url": "https://news.ycombinator.com/item?id=50983558",
+   "rawId": "50982847",
+   "title": "Unexpected goal drift during use of an internal model",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "Ask HN"
+    "openai.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-21T00:30:04Z",
-   "hot": 14.1,
+   "publishedAt": "2026-12-20T23:00:07Z",
+   "hot": 28.6,
    "rank": 19,
    "metrics": {
-    "points": 77,
-    "comments": 25,
-    "discussion": "https://news.ycombinator.com/item?id=50983558"
+    "points": 483,
+    "comments": 498,
+    "discussion": "https://news.ycombinator.com/item?id=50982847"
    }
   },
   {
-   "rawId": "50981562",
-   "title": "Iskierka – programming language for synthetic data generation",
-   "url": "https://github.com/wojfil/iskierka",
+   "rawId": "50962482",
+   "title": "Basic Beep Theory",
+   "url": "https://blog.coredump.cx/p/basic-beep-theory",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "github.com"
+    "blog.coredump.cx"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-20T20:53:11Z",
-   "hot": 7.3,
+   "publishedAt": "2026-12-19T07:15:19Z",
+   "hot": 0.1,
    "rank": 20,
    "metrics": {
-    "points": 66,
-    "comments": 4,
-    "discussion": "https://news.ycombinator.com/item?id=50981562"
+    "points": 4,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50962482"
    }
   }
  ]
