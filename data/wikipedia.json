@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:52:38Z",
+ "updated": "2026-12-21T23:08:50Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
@@ -18,7 +18,7 @@
    "rank": 1,
    "metrics": {
     "views": 1010747,
-    "change": -17
+    "change": -12
    }
   },
   {
@@ -36,7 +36,7 @@
    "rank": 2,
    "metrics": {
     "views": 622701,
-    "change": 48
+    "change": 840
    }
   },
   {
@@ -54,7 +54,7 @@
    "rank": 3,
    "metrics": {
     "views": 327588,
-    "change": 12
+    "change": -1
    }
   },
   {
@@ -72,7 +72,7 @@
    "rank": 4,
    "metrics": {
     "views": 174732,
-    "change": -18
+    "change": -19
    }
   },
   {
@@ -102,13 +102,13 @@
     "wikipedia"
    ],
    "summary": "Finnish ice hockey player (1983–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Anti_Niemi_4_2017-10-04.jpg/330px-Anti_Niemi_4_2017-10-04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Antti_Niemi_4_2017-10-04.jpg/330px-Antti_Niemi_4_2017-10-04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
    "hot": 159268,
    "rank": 6,
    "metrics": {
     "views": 159268,
-    "change": 24
+    "change": 442311
    }
   },
   {
@@ -126,7 +126,7 @@
    "rank": 7,
    "metrics": {
     "views": 136584,
-    "change": 354
+    "change": 49
    }
   },
   {
@@ -144,7 +144,7 @@
    "rank": 8,
    "metrics": {
     "views": 133383,
-    "change": 129
+    "change": 519
    }
   },
   {
@@ -162,7 +162,7 @@
    "rank": 9,
    "metrics": {
     "views": 131993,
-    "change": -4
+    "change": 0
    }
   },
   {
@@ -180,7 +180,7 @@
    "rank": 10,
    "metrics": {
     "views": 109456,
-    "change": 146
+    "change": 17
    }
   },
   {
@@ -198,7 +198,7 @@
    "rank": 11,
    "metrics": {
     "views": 106385,
-    "change": 22
+    "change": 387
    }
   },
   {
@@ -216,7 +216,7 @@
    "rank": 12,
    "metrics": {
     "views": 98645,
-    "change": 34
+    "change": -8
    }
   },
   {
@@ -234,7 +234,7 @@
    "rank": 13,
    "metrics": {
     "views": 96574,
-    "change": -8
+    "change": 28
    }
   },
   {
@@ -252,7 +252,7 @@
    "rank": 14,
    "metrics": {
     "views": 96341,
-    "change": 79
+    "change": 5
    }
   },
   {
@@ -270,7 +270,7 @@
    "rank": 15,
    "metrics": {
     "views": 94420,
-    "change": -8
+    "change": -5
    }
   },
   {
@@ -288,7 +288,7 @@
    "rank": 16,
    "metrics": {
     "views": 91047,
-    "change": 16
+    "change": 98
    }
   },
   {
@@ -306,7 +306,7 @@
    "rank": 17,
    "metrics": {
     "views": 89076,
-    "change": -4
+    "change": 1985
    }
   },
   {
@@ -324,7 +324,7 @@
    "rank": 18,
    "metrics": {
     "views": 87627,
-    "change": 14
+    "change": 0
    }
   },
   {
@@ -342,7 +342,7 @@
    "rank": 19,
    "metrics": {
     "views": 82309,
-    "change": 1
+    "change": -1
    }
   },
   {
@@ -360,7 +360,7 @@
    "rank": 20,
    "metrics": {
     "views": 78406,
-    "change": 113
+    "change": 31
    }
   }
  ]
