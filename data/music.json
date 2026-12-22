@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:59:29Z",
+ "updated": "2026-12-22T11:52:17Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -236,29 +236,6 @@
    }
   },
   {
-   "rawId": "1444319982",
-   "title": "Santa Tell Me",
-   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#11 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2013-12-13T00:00:00Z",
-   "hot": 15,
-   "rank": 11,
-   "metrics": {
-    "artist": "Ariana Grande",
-    "rank": 11,
-    "change": 1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982"
-   }
-  },
-  {
    "rawId": "202117984",
    "title": "Last Christmas (Single Version)",
    "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
@@ -267,19 +244,42 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#12 on Apple Music's most-played songs (US).",
+   "summary": "#11 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/400x400bb.jpg",
    "publishedAt": "1984-12-01T00:00:00Z",
+   "hot": 15,
+   "rank": 11,
+   "metrics": {
+    "artist": "Wham!",
+    "rank": 11,
+    "change": 1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
+   }
+  },
+  {
+   "rawId": "1444319982",
+   "title": "Santa Tell Me",
+   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#12 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2013-12-13T00:00:00Z",
    "hot": 14,
    "rank": 12,
    "metrics": {
-    "artist": "Wham!",
+    "artist": "Ariana Grande",
     "rank": 12,
     "change": -1
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
+    "value": "https://embed.music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982"
    }
   },
   {
@@ -344,7 +344,7 @@
    "metrics": {
     "artist": "Justin Bieber",
     "rank": 15,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -367,35 +367,11 @@
    "metrics": {
     "artist": "Eagles",
     "rank": 16,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759"
-   }
-  },
-  {
-   "rawId": "1444213351",
-   "title": "A Holly Jolly Christmas (Single Version)",
-   "url": "https://music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351",
-   "category": "music",
-   "tags": [
-    "Holiday",
-    "Soundtrack"
-   ],
-   "summary": "#17 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1964-11-01T00:00:00Z",
-   "hot": 9,
-   "rank": 17,
-   "metrics": {
-    "artist": "Burl Ives",
-    "rank": 17,
-    "change": 1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351"
    }
   },
   {
@@ -407,19 +383,43 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#18 on Apple Music's most-played songs (US).",
+   "summary": "#17 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
    "publishedAt": "1963-11-22T00:00:00Z",
+   "hot": 9,
+   "rank": 17,
+   "metrics": {
+    "artist": "Darlene Love",
+    "rank": 17,
+    "change": 1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344"
+   }
+  },
+  {
+   "rawId": "1444213351",
+   "title": "A Holly Jolly Christmas (Single Version)",
+   "url": "https://music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351",
+   "category": "music",
+   "tags": [
+    "Holiday",
+    "Soundtrack"
+   ],
+   "summary": "#18 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1964-11-01T00:00:00Z",
    "hot": 8,
    "rank": 18,
    "metrics": {
-    "artist": "Darlene Love",
+    "artist": "Burl Ives",
     "rank": 18,
     "change": -1
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344"
+    "value": "https://embed.music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351"
    }
   },
   {
@@ -446,29 +446,6 @@
    }
   },
   {
-   "rawId": "1591113017",
-   "title": "Officially Christmas",
-   "url": "https://music.apple.com/us/album/officially-christmas/1591112849?i=1591113017",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#20 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/bd/73/3abd7307-f07d-4ac9-0100-d35bf05f061c/054391911902.jpg/400x400bb.jpg",
-   "publishedAt": "2021-07-16T00:00:00Z",
-   "hot": 6,
-   "rank": 20,
-   "metrics": {
-    "artist": "Dan + Shay",
-    "rank": 20,
-    "change": 1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/officially-christmas/1591112849?i=1591113017"
-   }
-  },
-  {
    "rawId": "282658482",
    "title": "Last Christmas",
    "url": "https://music.apple.com/us/album/last-christmas/282658449?i=282658482",
@@ -477,15 +454,15 @@
     "Pop",
     "Dance"
    ],
-   "summary": "#21 on Apple Music's most-played songs (US).",
+   "summary": "#20 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/400x400bb.jpg",
    "publishedAt": "1984-01-01T00:00:00Z",
-   "hot": 5,
-   "rank": 21,
+   "hot": 6,
+   "rank": 20,
    "metrics": {
     "artist": "Wham!",
-    "rank": 21,
-    "change": -1
+    "rank": 20,
+    "change": 1
    },
    "embed": {
     "kind": "music",
@@ -500,15 +477,15 @@
    "tags": [
     "Rock"
    ],
-   "summary": "#22 on Apple Music's most-played songs (US).",
+   "summary": "#21 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/7a/1b/3a7a1ba9-cbbb-8c92-11c9-a29934045529/06UMGIM18712.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1958-01-01T00:00:00Z",
-   "hot": 4,
-   "rank": 22,
+   "hot": 5,
+   "rank": 21,
    "metrics": {
     "artist": "Chuck Berry",
-    "rank": 22,
-    "change": 0
+    "rank": 21,
+    "change": 1
    },
    "embed": {
     "kind": "music",
@@ -516,26 +493,26 @@
    }
   },
   {
-   "rawId": "1749926433",
-   "title": "What Christmas Means To Me",
-   "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
+   "rawId": "1591113017",
+   "title": "Officially Christmas",
+   "url": "https://music.apple.com/us/album/officially-christmas/1591112849?i=1591113017",
    "category": "music",
    "tags": [
     "Holiday"
    ],
-   "summary": "#23 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1967-11-27T00:00:00Z",
-   "hot": 3,
-   "rank": 23,
+   "summary": "#22 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/bd/73/3abd7307-f07d-4ac9-0100-d35bf05f061c/054391911902.jpg/400x400bb.jpg",
+   "publishedAt": "2021-07-16T00:00:00Z",
+   "hot": 4,
+   "rank": 22,
    "metrics": {
-    "artist": "Stevie Wonder",
-    "rank": 23,
-    "change": 0
+    "artist": "Dan + Shay",
+    "rank": 22,
+    "change": -2
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433"
+    "value": "https://embed.music.apple.com/us/album/officially-christmas/1591112849?i=1591113017"
    }
   },
   {
@@ -546,19 +523,42 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#24 on Apple Music's most-played songs (US).",
+   "summary": "#23 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/4c/02/a44c02d8-1b39-2b9e-525b-b9febd4685dc/196872062465.jpg/400x400bb.jpg",
    "publishedAt": "1953-01-01T00:00:00Z",
-   "hot": 2,
-   "rank": 24,
+   "hot": 3,
+   "rank": 23,
    "metrics": {
     "artist": "Eartha Kitt",
-    "rank": 24,
-    "change": 0
+    "rank": 23,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/santa-baby/1742830130?i=1742830149"
+   }
+  },
+  {
+   "rawId": "1749926433",
+   "title": "What Christmas Means To Me",
+   "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#24 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1967-11-27T00:00:00Z",
+   "hot": 2,
+   "rank": 24,
+   "metrics": {
+    "artist": "Stevie Wonder",
+    "rank": 24,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433"
    }
   },
   {

@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-22T03:59:29Z",
+ "updated": "2026-12-22T11:52:17Z",
  "source": "hackernews",
  "items": [
   {
+   "rawId": "51002442",
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "comentr.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T06:05:14Z",
+   "hot": 132.8,
+   "rank": 1,
+   "metrics": {
+    "points": 768,
+    "comments": 198,
+    "discussion": "https://news.ycombinator.com/item?id=51002442"
+   }
+  },
+  {
    "rawId": "50999227",
-   "title": "Opus 5.6 can't write a tokenizer",
+   "title": "\"I can't give you that tokenizer\"",
    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
    "videoUrl": null,
    "category": "news",
@@ -15,33 +36,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-21T23:34:20Z",
-   "hot": 254.8,
-   "rank": 1,
+   "hot": 182.5,
+   "rank": 2,
    "metrics": {
-    "points": 1126,
-    "comments": 351,
+    "points": 2245,
+    "comments": 643,
     "discussion": "https://news.ycombinator.com/item?id=50999227"
    }
   },
   {
-   "rawId": "51000756",
-   "title": "Kimi K3.2 Flash",
-   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "rawId": "51004044",
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "url": "https://news.ycombinator.com/item?id=51004044",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "kimi.ai"
+    "Ask HN"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-22T02:10:43Z",
-   "hot": 117.5,
-   "rank": 2,
+   "publishedAt": "2026-12-22T09:36:14Z",
+   "hot": 135.0,
+   "rank": 3,
    "metrics": {
-    "points": 213,
-    "comments": 64,
-    "discussion": "https://news.ycombinator.com/item?id=51000756"
+    "points": 306,
+    "comments": 129,
+    "discussion": "https://news.ycombinator.com/item?id=51004044"
    }
   },
   {
@@ -57,12 +78,75 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-22T02:18:16Z",
-   "hot": 80.0,
-   "rank": 3,
+   "hot": 79.9,
+   "rank": 4,
    "metrics": {
-    "points": 135,
-    "comments": 67,
+    "points": 764,
+    "comments": 339,
     "discussion": "https://news.ycombinator.com/item?id=51000839"
+   }
+  },
+  {
+   "rawId": "51002896",
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T07:21:28Z",
+   "hot": 100.6,
+   "rank": 5,
+   "metrics": {
+    "points": 454,
+    "comments": 223,
+    "discussion": "https://news.ycombinator.com/item?id=51002896"
+   }
+  },
+  {
+   "rawId": "51000756",
+   "title": "Kimi K3.2 Flash",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "kimi.ai"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T02:10:43Z",
+   "hot": 68.4,
+   "rank": 6,
+   "metrics": {
+    "points": 663,
+    "comments": 129,
+    "discussion": "https://news.ycombinator.com/item?id=51000756"
+   }
+  },
+  {
+   "rawId": "51002983",
+   "title": "I'm canceling my Anthropic Max subscription",
+   "url": "https://news.ycombinator.com/item?id=51002983",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T07:34:38Z",
+   "hot": 110.1,
+   "rank": 7,
+   "metrics": {
+    "points": 473,
+    "comments": 121,
+    "discussion": "https://news.ycombinator.com/item?id=51002983"
    }
   },
   {
@@ -78,33 +162,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-21T19:36:02Z",
-   "hot": 124.9,
-   "rank": 4,
+   "hot": 73.6,
+   "rank": 8,
    "metrics": {
-    "points": 1048,
-    "comments": 1203,
+    "points": 1197,
+    "comments": 1294,
     "discussion": "https://news.ycombinator.com/item?id=50995718"
-   }
-  },
-  {
-   "rawId": "50997088",
-   "title": "Don't cancel your subscriptions, open-source your traces",
-   "url": "https://www.jonat.li/writing/share-your-traces",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "jonat.li"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T20:45:25Z",
-   "hot": 103.4,
-   "rank": 5,
-   "metrics": {
-    "points": 748,
-    "comments": 158,
-    "discussion": "https://news.ycombinator.com/item?id=50997088"
    }
   },
   {
@@ -120,12 +183,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-22T00:09:39Z",
-   "hot": 45.4,
-   "rank": 6,
+   "hot": 43.4,
+   "rank": 9,
    "metrics": {
-    "points": 174,
-    "comments": 36,
+    "points": 508,
+    "comments": 79,
     "discussion": "https://news.ycombinator.com/item?id=50999634"
+   }
+  },
+  {
+   "rawId": "50988579",
+   "title": "Simulated Violin",
+   "url": "https://www.virtu.is/p/simulated-violin",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "virtu.is"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-21T10:33:00Z",
+   "hot": 1.2,
+   "rank": 10,
+   "metrics": {
+    "points": 31,
+    "comments": 6,
+    "discussion": "https://news.ycombinator.com/item?id=50988579"
    }
   },
   {
@@ -141,222 +225,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-21T19:52:37Z",
-   "hot": 65.3,
-   "rank": 7,
-   "metrics": {
-    "points": 530,
-    "comments": 68,
-    "discussion": "https://news.ycombinator.com/item?id=50996047"
-   }
-  },
-  {
-   "rawId": "50999318",
-   "title": "Apple Container (2025)",
-   "url": "https://github.com/apple/container",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T23:42:42Z",
-   "hot": 34.3,
-   "rank": 8,
-   "metrics": {
-    "points": 147,
-    "comments": 24,
-    "discussion": "https://news.ycombinator.com/item?id=50999318"
-   }
-  },
-  {
-   "rawId": "50993391",
-   "title": "Pi Roam",
-   "url": "https://pi.dev/roam",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "pi.dev"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T17:05:56Z",
-   "hot": 67.4,
-   "rank": 9,
-   "metrics": {
-    "points": 734,
-    "comments": 211,
-    "discussion": "https://news.ycombinator.com/item?id=50993391"
-   }
-  },
-  {
-   "rawId": "50987780",
-   "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-   "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "sparcero.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T08:55:01Z",
-   "hot": 1.5,
-   "rank": 10,
-   "metrics": {
-    "points": 29,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=50987780"
-   }
-  },
-  {
-   "rawId": "51000025",
-   "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-   "url": "https://mesmer.tools/free-tools/tts-generator",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "mesmer.tools"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-22T00:48:53Z",
-   "hot": 17.9,
+   "hot": 49.3,
    "rank": 11,
    "metrics": {
-    "points": 57,
-    "comments": 15,
-    "discussion": "https://news.ycombinator.com/item?id=51000025"
-   }
-  },
-  {
-   "rawId": "50994007",
-   "title": "Google Antigravity on Android and iOS",
-   "url": "https://antigravity.google/blog/antigravity-mobile/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "antigravity.google"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T17:48:14Z",
-   "hot": 39.6,
-   "rank": 12,
-   "metrics": {
-    "points": 403,
-    "comments": 143,
-    "discussion": "https://news.ycombinator.com/item?id=50994007"
-   }
-  },
-  {
-   "rawId": "50982424",
-   "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
-   "url": "https://github.com/vjeux/slean",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-20T22:13:35Z",
-   "hot": 0.6,
-   "rank": 13,
-   "metrics": {
-    "points": 17,
-    "comments": 4,
-    "discussion": "https://news.ycombinator.com/item?id=50982424"
-   }
-  },
-  {
-   "rawId": "50960488",
-   "title": "Vending-Bench 3",
-   "url": "https://andonlabs.com/evals/vending-bench-3",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "andonlabs.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-19T02:07:57Z",
-   "hot": 1.4,
-   "rank": 14,
-   "metrics": {
-    "points": 104,
-    "comments": 39,
-    "discussion": "https://news.ycombinator.com/item?id=50960488"
-   }
-  },
-  {
-   "rawId": "50999499",
-   "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-   "url": "https://twitter.com/littmath/status/2135122318204526837",
-   "videoUrl": "https://twitter.com/littmath/status/2135122318204526837",
-   "category": "news",
-   "tags": [
-    "tech",
-    "twitter.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T23:59:00Z",
-   "hot": 55.6,
-   "rank": 15,
-   "metrics": {
-    "points": 223,
-    "comments": 60,
-    "discussion": "https://news.ycombinator.com/item?id=50999499"
-   }
-  },
-  {
-   "rawId": "50997263",
-   "title": "macOS Golden Gate 27.3.1 Released",
-   "url": "https://support.apple.com/en-us/150285",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "support.apple.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T20:56:46Z",
-   "hot": 17.3,
-   "rank": 16,
-   "metrics": {
-    "points": 122,
-    "comments": 75,
-    "discussion": "https://news.ycombinator.com/item?id=50997263"
-   }
-  },
-  {
-   "rawId": "50990681",
-   "title": "OpenAI Voyager",
-   "url": "https://openai.com/index/voyager/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "openai.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T13:58:01Z",
-   "hot": 40.6,
-   "rank": 17,
-   "metrics": {
-    "points": 569,
-    "comments": 400,
-    "discussion": "https://news.ycombinator.com/item?id=50990681"
+    "points": 788,
+    "comments": 252,
+    "discussion": "https://news.ycombinator.com/item?id=50996047"
    }
   },
   {
@@ -372,54 +246,180 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-22T02:25:42Z",
-   "hot": 15.4,
-   "rank": 18,
+   "hot": 56.3,
+   "rank": 12,
    "metrics": {
-    "points": 24,
-    "comments": 3,
+    "points": 532,
+    "comments": 82,
     "discussion": "https://news.ycombinator.com/item?id=51000903"
    }
   },
   {
-   "rawId": "50995231",
-   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+   "rawId": "51002321",
+   "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+   "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "frontiermodelforum.org"
+    "colorado.edu"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-21T19:10:16Z",
-   "hot": 15.4,
-   "rank": 19,
+   "publishedAt": "2026-12-22T05:48:35Z",
+   "hot": 15.5,
+   "rank": 13,
    "metrics": {
-    "points": 136,
-    "comments": 84,
-    "discussion": "https://news.ycombinator.com/item?id=50995231"
+    "points": 94,
+    "comments": 30,
+    "discussion": "https://news.ycombinator.com/item?id=51002321"
    }
   },
   {
-   "rawId": "50992330",
-   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "rawId": "50987780",
+   "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+   "url": "https://sparcero.com/apis/eu-uk-exchanges/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "research.jfrog.com"
+    "sparcero.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-21T15:50:02Z",
-   "hot": 23.4,
+   "publishedAt": "2026-12-21T08:55:01Z",
+   "hot": 7.5,
+   "rank": 14,
+   "metrics": {
+    "points": 202,
+    "comments": 34,
+    "discussion": "https://news.ycombinator.com/item?id=50987780"
+   }
+  },
+  {
+   "rawId": "51002999",
+   "title": "ASML Statement on Match Act",
+   "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "investor.asml.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T07:36:41Z",
+   "hot": 29.3,
+   "rank": 15,
+   "metrics": {
+    "points": 125,
+    "comments": 100,
+    "discussion": "https://news.ycombinator.com/item?id=51002999"
+   }
+  },
+  {
+   "rawId": "50993391",
+   "title": "Pi Roam",
+   "url": "https://pi.dev/roam",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "pi.dev"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-21T17:05:56Z",
+   "hot": 45.3,
+   "rank": 16,
+   "metrics": {
+    "points": 850,
+    "comments": 235,
+    "discussion": "https://news.ycombinator.com/item?id=50993391"
+   }
+  },
+  {
+   "rawId": "50989360",
+   "title": "I'm in Love with the Logo",
+   "url": "https://hitogata.neocities.org/Logo",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "hitogata.neocities.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-21T12:00:13Z",
+   "hot": 1.7,
+   "rank": 17,
+   "metrics": {
+    "points": 41,
+    "comments": 6,
+    "discussion": "https://news.ycombinator.com/item?id=50989360"
+   }
+  },
+  {
+   "rawId": "51004152",
+   "title": "Astra Refuses to Write Code",
+   "url": "https://news.ycombinator.com/item?id=51004152",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T09:46:26Z",
+   "hot": 20.5,
+   "rank": 18,
+   "metrics": {
+    "points": 43,
+    "comments": 9,
+    "discussion": "https://news.ycombinator.com/item?id=51004152"
+   }
+  },
+  {
+   "rawId": "50994007",
+   "title": "Google Antigravity on Android and iOS",
+   "url": "https://antigravity.google/blog/antigravity-mobile/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "antigravity.google"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-21T17:48:14Z",
+   "hot": 27.4,
+   "rank": 19,
+   "metrics": {
+    "points": 495,
+    "comments": 163,
+    "discussion": "https://news.ycombinator.com/item?id=50994007"
+   }
+  },
+  {
+   "rawId": "51000025",
+   "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+   "url": "https://mesmer.tools/free-tools/tts-generator",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "mesmer.tools"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T00:48:53Z",
+   "hot": 16.1,
    "rank": 20,
    "metrics": {
-    "points": 284,
-    "comments": 87,
-    "discussion": "https://news.ycombinator.com/item?id=50992330"
+    "points": 178,
+    "comments": 39,
+    "discussion": "https://news.ycombinator.com/item?id=51000025"
    }
   }
  ]
