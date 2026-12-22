@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:08:50Z",
+ "updated": "2026-12-22T03:59:29Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -236,6 +236,29 @@
    }
   },
   {
+   "rawId": "1444319982",
+   "title": "Santa Tell Me",
+   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#11 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2013-12-13T00:00:00Z",
+   "hot": 15,
+   "rank": 11,
+   "metrics": {
+    "artist": "Ariana Grande",
+    "rank": 11,
+    "change": 1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982"
+   }
+  },
+  {
    "rawId": "202117984",
    "title": "Last Christmas (Single Version)",
    "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
@@ -244,42 +267,19 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#11 on Apple Music's most-played songs (US).",
+   "summary": "#12 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/400x400bb.jpg",
    "publishedAt": "1984-12-01T00:00:00Z",
-   "hot": 15,
-   "rank": 11,
+   "hot": 14,
+   "rank": 12,
    "metrics": {
     "artist": "Wham!",
-    "rank": 11,
-    "change": 0
+    "rank": 12,
+    "change": -1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
-   }
-  },
-  {
-   "rawId": "1444319982",
-   "title": "Santa Tell Me",
-   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#12 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2013-12-13T00:00:00Z",
-   "hot": 14,
-   "rank": 12,
-   "metrics": {
-    "artist": "Ariana Grande",
-    "rank": 12,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982"
    }
   },
   {
@@ -329,29 +329,6 @@
    }
   },
   {
-   "rawId": "635815759",
-   "title": "Please Come Home for Christmas",
-   "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#15 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/400x400bb.jpg",
-   "publishedAt": "1978-11-27T00:00:00Z",
-   "hot": 11,
-   "rank": 15,
-   "metrics": {
-    "artist": "Eagles",
-    "rank": 15,
-    "change": 1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759"
-   }
-  },
-  {
    "rawId": "1440640717",
    "title": "Mistletoe",
    "url": "https://music.apple.com/us/album/mistletoe/1440640693?i=1440640717",
@@ -359,15 +336,15 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#16 on Apple Music's most-played songs (US).",
+   "summary": "#15 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/b9/49/71b9493c-57d3-c2dc-0ef0-d38417d7e937/11UMGIM34123.rgb.jpg/400x400bb.jpg",
    "publishedAt": "2011-10-17T00:00:00Z",
-   "hot": 10,
-   "rank": 16,
+   "hot": 11,
+   "rank": 15,
    "metrics": {
     "artist": "Justin Bieber",
-    "rank": 16,
-    "change": -1
+    "rank": 15,
+    "change": 1
    },
    "embed": {
     "kind": "music",
@@ -375,27 +352,26 @@
    }
   },
   {
-   "rawId": "336037344",
-   "title": "Christmas (Baby Please Come Home)",
-   "url": "https://music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344",
+   "rawId": "635815759",
+   "title": "Please Come Home for Christmas",
+   "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
    "category": "music",
    "tags": [
-    "Holiday",
-    "Pop"
+    "Holiday"
    ],
-   "summary": "#17 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
-   "publishedAt": "1963-11-22T00:00:00Z",
-   "hot": 9,
-   "rank": 17,
+   "summary": "#16 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/400x400bb.jpg",
+   "publishedAt": "1978-11-27T00:00:00Z",
+   "hot": 10,
+   "rank": 16,
    "metrics": {
-    "artist": "Darlene Love",
-    "rank": 17,
-    "change": 0
+    "artist": "Eagles",
+    "rank": 16,
+    "change": -1
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344"
+    "value": "https://embed.music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759"
    }
   },
   {
@@ -407,19 +383,43 @@
     "Holiday",
     "Soundtrack"
    ],
-   "summary": "#18 on Apple Music's most-played songs (US).",
+   "summary": "#17 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1964-11-01T00:00:00Z",
-   "hot": 8,
-   "rank": 18,
+   "hot": 9,
+   "rank": 17,
    "metrics": {
     "artist": "Burl Ives",
-    "rank": 18,
-    "change": 0
+    "rank": 17,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351"
+   }
+  },
+  {
+   "rawId": "336037344",
+   "title": "Christmas (Baby Please Come Home)",
+   "url": "https://music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344",
+   "category": "music",
+   "tags": [
+    "Holiday",
+    "Pop"
+   ],
+   "summary": "#18 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
+   "publishedAt": "1963-11-22T00:00:00Z",
+   "hot": 8,
+   "rank": 18,
+   "metrics": {
+    "artist": "Darlene Love",
+    "rank": 18,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344"
    }
   },
   {
@@ -446,6 +446,29 @@
    }
   },
   {
+   "rawId": "1591113017",
+   "title": "Officially Christmas",
+   "url": "https://music.apple.com/us/album/officially-christmas/1591112849?i=1591113017",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#20 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/bd/73/3abd7307-f07d-4ac9-0100-d35bf05f061c/054391911902.jpg/400x400bb.jpg",
+   "publishedAt": "2021-07-16T00:00:00Z",
+   "hot": 6,
+   "rank": 20,
+   "metrics": {
+    "artist": "Dan + Shay",
+    "rank": 20,
+    "change": 1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/officially-christmas/1591112849?i=1591113017"
+   }
+  },
+  {
    "rawId": "282658482",
    "title": "Last Christmas",
    "url": "https://music.apple.com/us/album/last-christmas/282658449?i=282658482",
@@ -454,42 +477,19 @@
     "Pop",
     "Dance"
    ],
-   "summary": "#20 on Apple Music's most-played songs (US).",
+   "summary": "#21 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/400x400bb.jpg",
    "publishedAt": "1984-01-01T00:00:00Z",
-   "hot": 6,
-   "rank": 20,
+   "hot": 5,
+   "rank": 21,
    "metrics": {
     "artist": "Wham!",
-    "rank": 20,
-    "change": 0
+    "rank": 21,
+    "change": -1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/last-christmas/282658449?i=282658482"
-   }
-  },
-  {
-   "rawId": "1591113017",
-   "title": "Officially Christmas",
-   "url": "https://music.apple.com/us/album/officially-christmas/1591112849?i=1591113017",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#21 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/bd/73/3abd7307-f07d-4ac9-0100-d35bf05f061c/054391911902.jpg/400x400bb.jpg",
-   "publishedAt": "2021-07-16T00:00:00Z",
-   "hot": 5,
-   "rank": 21,
-   "metrics": {
-    "artist": "Dan + Shay",
-    "rank": 21,
-    "change": 1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/officially-christmas/1591112849?i=1591113017"
    }
   },
   {
@@ -508,7 +508,7 @@
    "metrics": {
     "artist": "Chuck Berry",
     "rank": 22,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -531,7 +531,7 @@
    "metrics": {
     "artist": "Stevie Wonder",
     "rank": 23,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -554,7 +554,7 @@
    "metrics": {
     "artist": "Eartha Kitt",
     "rank": 24,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -578,7 +578,7 @@
    "metrics": {
     "artist": "José Feliciano",
     "rank": 25,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",

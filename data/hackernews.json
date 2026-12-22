@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-21T23:08:50Z",
+ "updated": "2026-12-22T03:59:29Z",
  "source": "hackernews",
  "items": [
+  {
+   "rawId": "50999227",
+   "title": "Opus 5.6 can't write a tokenizer",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "claude.ai"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-21T23:34:20Z",
+   "hot": 254.8,
+   "rank": 1,
+   "metrics": {
+    "points": 1126,
+    "comments": 351,
+    "discussion": "https://news.ycombinator.com/item?id=50999227"
+   }
+  },
+  {
+   "rawId": "51000756",
+   "title": "Kimi K3.2 Flash",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "kimi.ai"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T02:10:43Z",
+   "hot": 117.5,
+   "rank": 2,
+   "metrics": {
+    "points": 213,
+    "comments": 64,
+    "discussion": "https://news.ycombinator.com/item?id=51000756"
+   }
+  },
+  {
+   "rawId": "51000839",
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "mutable.cc"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T02:18:16Z",
+   "hot": 80.0,
+   "rank": 3,
+   "metrics": {
+    "points": 135,
+    "comments": 67,
+    "discussion": "https://news.ycombinator.com/item?id=51000839"
+   }
+  },
   {
    "rawId": "50995718",
    "title": "Opus 5.6 and Sonnet 5.6",
@@ -15,11 +78,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-21T19:36:02Z",
-   "hot": 228.4,
-   "rank": 1,
+   "hot": 124.9,
+   "rank": 4,
    "metrics": {
-    "points": 810,
-    "comments": 903,
+    "points": 1048,
+    "comments": 1203,
     "discussion": "https://news.ycombinator.com/item?id=50995718"
    }
   },
@@ -36,12 +99,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-21T20:45:25Z",
-   "hot": 151.4,
-   "rank": 2,
+   "hot": 103.4,
+   "rank": 5,
    "metrics": {
-    "points": 362,
-    "comments": 96,
+    "points": 748,
+    "comments": 158,
     "discussion": "https://news.ycombinator.com/item?id=50997088"
+   }
+  },
+  {
+   "rawId": "50999634",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "simonwillison.net"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T00:09:39Z",
+   "hot": 45.4,
+   "rank": 6,
+   "metrics": {
+    "points": 174,
+    "comments": 36,
+    "discussion": "https://news.ycombinator.com/item?id=50999634"
    }
   },
   {
@@ -57,12 +141,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-21T19:52:37Z",
-   "hot": 60.2,
-   "rank": 3,
+   "hot": 65.3,
+   "rank": 7,
    "metrics": {
-    "points": 197,
-    "comments": 24,
+    "points": 530,
+    "comments": 68,
     "discussion": "https://news.ycombinator.com/item?id=50996047"
+   }
+  },
+  {
+   "rawId": "50999318",
+   "title": "Apple Container (2025)",
+   "url": "https://github.com/apple/container",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-21T23:42:42Z",
+   "hot": 34.3,
+   "rank": 8,
+   "metrics": {
+    "points": 147,
+    "comments": 24,
+    "discussion": "https://news.ycombinator.com/item?id=50999318"
    }
   },
   {
@@ -78,54 +183,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-21T17:05:56Z",
-   "hot": 100.7,
-   "rank": 4,
+   "hot": 67.4,
+   "rank": 9,
    "metrics": {
-    "points": 609,
-    "comments": 181,
+    "points": 734,
+    "comments": 211,
     "discussion": "https://news.ycombinator.com/item?id=50993391"
    }
   },
   {
-   "rawId": "50997451",
-   "title": "Starship Flight 16",
-   "url": "https://www.spacex.com/launches/starship-flight-16",
+   "rawId": "50987780",
+   "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+   "url": "https://sparcero.com/apis/eu-uk-exchanges/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "spacex.com"
+    "sparcero.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-21T21:10:34Z",
-   "hot": 84.2,
-   "rank": 5,
+   "publishedAt": "2026-12-21T08:55:01Z",
+   "hot": 1.5,
+   "rank": 10,
    "metrics": {
-    "points": 166,
-    "comments": 56,
-    "discussion": "https://news.ycombinator.com/item?id=50997451"
+    "points": 29,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=50987780"
    }
   },
   {
-   "rawId": "50997270",
-   "title": "Portugal's largest bank shuts website and app after cyberattack",
-   "url": "https://www.cgd.pt/",
+   "rawId": "51000025",
+   "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+   "url": "https://mesmer.tools/free-tools/tts-generator",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "cgd.pt"
+    "mesmer.tools"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-21T20:57:27Z",
-   "hot": 52.1,
-   "rank": 6,
+   "publishedAt": "2026-12-22T00:48:53Z",
+   "hot": 17.9,
+   "rank": 11,
    "metrics": {
-    "points": 114,
-    "comments": 49,
-    "discussion": "https://news.ycombinator.com/item?id=50997270"
+    "points": 57,
+    "comments": 15,
+    "discussion": "https://news.ycombinator.com/item?id=51000025"
    }
   },
   {
@@ -141,201 +246,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-21T17:48:14Z",
-   "hot": 56.9,
-   "rank": 7,
+   "hot": 39.6,
+   "rank": 12,
    "metrics": {
-    "points": 304,
-    "comments": 108,
+    "points": 403,
+    "comments": 143,
     "discussion": "https://news.ycombinator.com/item?id=50994007"
    }
   },
   {
-   "rawId": "50997945",
-   "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-   "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+   "rawId": "50982424",
+   "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+   "url": "https://github.com/vjeux/slean",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "pluto.security"
+    "github.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-21T21:46:34Z",
-   "hot": 24.8,
-   "rank": 8,
-   "metrics": {
-    "points": 34,
-    "comments": 2,
-    "discussion": "https://news.ycombinator.com/item?id=50997945"
-   }
-  },
-  {
-   "rawId": "50995231",
-   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "frontiermodelforum.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T19:10:16Z",
-   "hot": 21.9,
-   "rank": 9,
-   "metrics": {
-    "points": 87,
-    "comments": 45,
-    "discussion": "https://news.ycombinator.com/item?id=50995231"
-   }
-  },
-  {
-   "rawId": "50969929",
-   "title": "Old Intel Datasheets Are a Mess",
-   "url": "https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "os2museum.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-19T20:42:17Z",
-   "hot": 0.3,
-   "rank": 10,
-   "metrics": {
-    "points": 13,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=50969929"
-   }
-  },
-  {
-   "rawId": "50992330",
-   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "research.jfrog.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T15:50:02Z",
-   "hot": 33.6,
-   "rank": 11,
-   "metrics": {
-    "points": 246,
-    "comments": 75,
-    "discussion": "https://news.ycombinator.com/item?id=50992330"
-   }
-  },
-  {
-   "rawId": "50990681",
-   "title": "OpenAI Voyager",
-   "url": "https://openai.com/index/voyager/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "openai.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T13:58:01Z",
-   "hot": 53.4,
-   "rank": 12,
-   "metrics": {
-    "points": 490,
-    "comments": 362,
-    "discussion": "https://news.ycombinator.com/item?id=50990681"
-   }
-  },
-  {
-   "rawId": "50997263",
-   "title": "macOS Golden Gate 27.3.1 Released",
-   "url": "https://support.apple.com/en-us/150285",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "support.apple.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T20:56:46Z",
-   "hot": 20.4,
+   "publishedAt": "2026-12-20T22:13:35Z",
+   "hot": 0.6,
    "rank": 13,
    "metrics": {
-    "points": 45,
-    "comments": 32,
-    "discussion": "https://news.ycombinator.com/item?id=50997263"
-   }
-  },
-  {
-   "rawId": "50994499",
-   "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
-   "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "theguardian.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T18:23:27Z",
-   "hot": 17.5,
-   "rank": 14,
-   "metrics": {
-    "points": 83,
-    "comments": 28,
-    "discussion": "https://news.ycombinator.com/item?id=50994499"
-   }
-  },
-  {
-   "rawId": "50983680",
-   "title": "Show HN: I built an HTML tool that decodes HN comment history",
-   "url": "https://abixb.github.io/hindsight/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "abixb.github.io"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T00:43:56Z",
-   "hot": 0.8,
-   "rank": 15,
-   "metrics": {
-    "points": 18,
-    "comments": 12,
-    "discussion": "https://news.ycombinator.com/item?id=50983680"
-   }
-  },
-  {
-   "rawId": "50990663",
-   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-   "url": "https://openai.com/index/gpt-ada-physics/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "openai.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-21T13:56:21Z",
-   "hot": 33.7,
-   "rank": 16,
-   "metrics": {
-    "points": 310,
-    "comments": 142,
-    "discussion": "https://news.ycombinator.com/item?id=50990663"
+    "points": 17,
+    "comments": 4,
+    "discussion": "https://news.ycombinator.com/item?id=50982424"
    }
   },
   {
@@ -351,75 +288,138 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-19T02:07:57Z",
-   "hot": 1.0,
-   "rank": 17,
+   "hot": 1.4,
+   "rank": 14,
    "metrics": {
-    "points": 66,
-    "comments": 31,
+    "points": 104,
+    "comments": 39,
     "discussion": "https://news.ycombinator.com/item?id=50960488"
    }
   },
   {
-   "rawId": "50991037",
-   "title": "Darktable 5.8",
-   "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+   "rawId": "50999499",
+   "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+   "url": "https://twitter.com/littmath/status/2135122318204526837",
+   "videoUrl": "https://twitter.com/littmath/status/2135122318204526837",
+   "category": "news",
+   "tags": [
+    "tech",
+    "twitter.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-21T23:59:00Z",
+   "hot": 55.6,
+   "rank": 15,
+   "metrics": {
+    "points": 223,
+    "comments": 60,
+    "discussion": "https://news.ycombinator.com/item?id=50999499"
+   }
+  },
+  {
+   "rawId": "50997263",
+   "title": "macOS Golden Gate 27.3.1 Released",
+   "url": "https://support.apple.com/en-us/150285",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "darktable.org"
+    "support.apple.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-21T14:25:54Z",
-   "hot": 29.0,
+   "publishedAt": "2026-12-21T20:56:46Z",
+   "hot": 17.3,
+   "rank": 16,
+   "metrics": {
+    "points": 122,
+    "comments": 75,
+    "discussion": "https://news.ycombinator.com/item?id=50997263"
+   }
+  },
+  {
+   "rawId": "50990681",
+   "title": "OpenAI Voyager",
+   "url": "https://openai.com/index/voyager/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "openai.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-21T13:58:01Z",
+   "hot": 40.6,
+   "rank": 17,
+   "metrics": {
+    "points": 569,
+    "comments": 400,
+    "discussion": "https://news.ycombinator.com/item?id=50990681"
+   }
+  },
+  {
+   "rawId": "51000903",
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T02:25:42Z",
+   "hot": 15.4,
    "rank": 18,
    "metrics": {
-    "points": 253,
-    "comments": 62,
-    "discussion": "https://news.ycombinator.com/item?id=50991037"
+    "points": 24,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=51000903"
    }
   },
   {
-   "rawId": "50919057",
-   "title": "A cheating scandal at the world stone skimming championship",
-   "url": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
+   "rawId": "50995231",
+   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "espn.com"
+    "frontiermodelforum.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-16T13:05:58Z",
-   "hot": 0.0,
+   "publishedAt": "2026-12-21T19:10:16Z",
+   "hot": 15.4,
    "rank": 19,
    "metrics": {
-    "points": 6,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=50919057"
+    "points": 136,
+    "comments": 84,
+    "discussion": "https://news.ycombinator.com/item?id=50995231"
    }
   },
   {
-   "rawId": "50989948",
-   "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-   "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+   "rawId": "50992330",
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "cam.ac.uk"
+    "research.jfrog.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-21T12:54:46Z",
-   "hot": 29.1,
+   "publishedAt": "2026-12-21T15:50:02Z",
+   "hot": 23.4,
    "rank": 20,
    "metrics": {
-    "points": 298,
-    "comments": 114,
-    "discussion": "https://news.ycombinator.com/item?id=50989948"
+    "points": 284,
+    "comments": 87,
+    "discussion": "https://news.ycombinator.com/item?id=50992330"
    }
   }
  ]

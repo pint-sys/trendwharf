@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:08:50Z",
+ "updated": "2026-12-22T03:59:29Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
@@ -14,29 +14,47 @@
    "summary": "2026 Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 1010747,
+   "hot": 879746,
    "rank": 1,
    "metrics": {
-    "views": 1010747,
-    "change": -12
+    "views": 879746,
+    "change": -13
    }
   },
   {
-   "rawId": "bigg boss (hindi tv series) season 20",
-   "title": "Bigg Boss (Hindi TV series) season 20",
-   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20",
+   "rawId": "frankie valli",
+   "title": "Frankie Valli",
+   "url": "https://en.wikipedia.org/wiki/Frankie_Valli",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Season of television series. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2a/Bigg_Boss_Hindi_Season_20.1_logo.jpg/330px-Bigg_Boss_Hindi_Season_20.1_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "Lead singer of The Four Seasons (1934–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Frankie_Valli_Liverpool_03.jpg/330px-Frankie_Valli_Liverpool_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 622701,
+   "hot": 633832,
    "rank": 2,
    "metrics": {
-    "views": 622701,
-    "change": 840
+    "views": 633832,
+    "change": 24391
+   }
+  },
+  {
+   "rawId": "lance henriksen",
+   "title": "Lance Henriksen",
+   "url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American actor (1940–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Lance_Henriksen_Dragon_Con_%28cropped%29.jpg/330px-Lance_Henriksen_Dragon_Con_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 323468,
+   "rank": 3,
+   "metrics": {
+    "views": 323468,
+    "change": 12
    }
   },
   {
@@ -50,11 +68,29 @@
    "summary": "2026 film by Denis Villeneuve. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 327588,
-   "rank": 3,
+   "hot": 299921,
+   "rank": 4,
    "metrics": {
-    "views": 327588,
-    "change": -1
+    "views": 299921,
+    "change": -8
+   }
+  },
+  {
+   "rawId": "deaths in 2026",
+   "title": "Deaths in 2026",
+   "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
+   "publishedAt": null,
+   "hot": 161807,
+   "rank": 5,
+   "metrics": {
+    "views": 161807,
+    "change": 23
    }
   },
   {
@@ -68,10 +104,10 @@
    "summary": "Upcoming Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Avengers_Secret_Wars_logo.jpg/330px-Avengers_Secret_Wars_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 174732,
-   "rank": 4,
+   "hot": 146937,
+   "rank": 6,
    "metrics": {
-    "views": 174732,
+    "views": 146937,
     "change": -19
    }
   },
@@ -86,83 +122,11 @@
    "summary": "1996 unsolved murder in Boulder, Colorado, US. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/88/Jonbenet-ramsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 164309,
-   "rank": 5,
-   "metrics": {
-    "views": 164309,
-    "change": -5
-   }
-  },
-  {
-   "rawId": "antti niemi (ice hockey)",
-   "title": "Antti Niemi (ice hockey)",
-   "url": "https://en.wikipedia.org/wiki/Antti_Niemi_(ice_hockey)",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Finnish ice hockey player (1983–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Antti_Niemi_4_2017-10-04.jpg/330px-Antti_Niemi_4_2017-10-04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 159268,
-   "rank": 6,
-   "metrics": {
-    "views": 159268,
-    "change": 442311
-   }
-  },
-  {
-   "rawId": "bigg boss (tamil tv series) season 10",
-   "title": "Bigg Boss (Tamil TV series) season 10",
-   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Tamil_TV_series)_season_10",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Season of television series. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e8/BiggBoss10Tamil.jpg/330px-BiggBoss10Tamil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 136584,
+   "hot": 132081,
    "rank": 7,
    "metrics": {
-    "views": 136584,
-    "change": 49
-   }
-  },
-  {
-   "rawId": "worlds end (2026)",
-   "title": "Worlds End (2026)",
-   "url": "https://en.wikipedia.org/wiki/Worlds_End_(2026)",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 All Elite Wrestling pay-per-view event. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f9/AEW_Worlds_End_2026_Poster.jpeg/330px-AEW_Worlds_End_2026_Poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 133383,
-   "rank": 8,
-   "metrics": {
-    "views": 133383,
-    "change": 519
-   }
-  },
-  {
-   "rawId": "deaths in 2026",
-   "title": "Deaths in 2026",
-   "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": null,
-   "publishedAt": null,
-   "hot": 131993,
-   "rank": 9,
-   "metrics": {
-    "views": 131993,
-    "change": 0
+    "views": 132081,
+    "change": -5
    }
   },
   {
@@ -176,47 +140,29 @@
    "summary": "American comedian (born 1980). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Nick_Cannon_and_Courtney_Bee_at_Essence_Fest_2025_%283%29_%28cropped%29.jpg/330px-Nick_Cannon_and_Courtney_Bee_at_Essence_Fest_2025_%283%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 109456,
-   "rank": 10,
+   "hot": 109476,
+   "rank": 8,
    "metrics": {
-    "views": 109456,
+    "views": 109476,
     "change": 17
    }
   },
   {
-   "rawId": "john tuggle",
-   "title": "John Tuggle",
-   "url": "https://en.wikipedia.org/wiki/John_Tuggle",
+   "rawId": "the four seasons (band)",
+   "title": "The Four Seasons (band)",
+   "url": "https://en.wikipedia.org/wiki/The_Four_Seasons_(band)",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American football player (1961–1986). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/5f/John_Tuggle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "summary": "American band. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/The_4_Seasons_%281966%29.png/330px-The_4_Seasons_%281966%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 106385,
-   "rank": 11,
+   "hot": 97393,
+   "rank": 9,
    "metrics": {
-    "views": 106385,
-    "change": 387
-   }
-  },
-  {
-   "rawId": "ansel adams",
-   "title": "Ansel Adams",
-   "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American photographer and environmentalist (1902–1984). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ansel_Adams_and_camera.jpg/330px-Ansel_Adams_and_camera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 98645,
-   "rank": 12,
-   "metrics": {
-    "views": 98645,
-    "change": -8
+    "views": 97393,
+    "change": 12354
    }
   },
   {
@@ -230,29 +176,11 @@
    "summary": "Darts tournament. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 96574,
-   "rank": 13,
+   "hot": 97065,
+   "rank": 10,
    "metrics": {
-    "views": 96574,
+    "views": 97065,
     "change": 28
-   }
-  },
-  {
-   "rawId": "ray gunn",
-   "title": "Ray Gunn",
-   "url": "https://en.wikipedia.org/wiki/Ray_Gunn",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 film by Brad Bird. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/14/Ray_Gunn_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 96341,
-   "rank": 14,
-   "metrics": {
-    "views": 96341,
-    "change": 5
    }
   },
   {
@@ -266,47 +194,101 @@
    "summary": "American superhero films. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7f/Marvel_Cinematic_Universe_Infinity_Saga_artwork.jpeg/330px-Marvel_Cinematic_Universe_Infinity_Saga_artwork.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 94420,
+   "hot": 85995,
+   "rank": 11,
+   "metrics": {
+    "views": 85995,
+    "change": -9
+   }
+  },
+  {
+   "rawId": "bob gaudio",
+   "title": "Bob Gaudio",
+   "url": "https://en.wikipedia.org/wiki/Bob_Gaudio",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American songwriter and musician (born 1942). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Four_Seasons_%28Gaudio%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 84558,
+   "rank": 12,
+   "metrics": {
+    "views": 84558,
+    "change": 19031
+   }
+  },
+  {
+   "rawId": "ray gunn",
+   "title": "Ray Gunn",
+   "url": "https://en.wikipedia.org/wiki/Ray_Gunn",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "2026 film by Brad Bird. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/14/Ray_Gunn_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 82501,
+   "rank": 13,
+   "metrics": {
+    "views": 82501,
+    "change": -14
+   }
+  },
+  {
+   "rawId": "carlos tevez",
+   "title": "Carlos Tevez",
+   "url": "https://en.wikipedia.org/wiki/Carlos_Tevez",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Argentine footballer (born 1984). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg/330px-Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 80721,
+   "rank": 14,
+   "metrics": {
+    "views": 80721,
+    "change": 494
+   }
+  },
+  {
+   "rawId": "carol kirkwood",
+   "title": "Carol Kirkwood",
+   "url": "https://en.wikipedia.org/wiki/Carol_Kirkwood",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Scottish weather presenter (born 1962). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Carol_Kirkwood_2008-08-08.jpg/330px-Carol_Kirkwood_2008-08-08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 80269,
    "rank": 15,
    "metrics": {
-    "views": 94420,
+    "views": 80269,
     "change": -5
    }
   },
   {
-   "rawId": "timothée chalamet",
-   "title": "Timothée Chalamet",
-   "url": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet",
+   "rawId": "ansel adams",
+   "title": "Ansel Adams",
+   "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American and French actor (born 1995). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg/330px-Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "American photographer and environmentalist (1902–1984). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ansel_Adams_and_camera.jpg/330px-Ansel_Adams_and_camera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 91047,
+   "hot": 80250,
    "rank": 16,
    "metrics": {
-    "views": 91047,
-    "change": 98
-   }
-  },
-  {
-   "rawId": "beau greaves",
-   "title": "Beau Greaves",
-   "url": "https://en.wikipedia.org/wiki/Beau_Greaves",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "English darts player (born 2004). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Beau_Greaves_in_2026.jpg/330px-Beau_Greaves_in_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 89076,
-   "rank": 17,
-   "metrics": {
-    "views": 89076,
-    "change": 1985
+    "views": 80250,
+    "change": -19
    }
   },
   {
@@ -320,29 +302,11 @@
    "summary": "Film by Denis Villeneuve. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/8e/Dune_%282021_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 87627,
-   "rank": 18,
+   "hot": 78469,
+   "rank": 17,
    "metrics": {
-    "views": 87627,
+    "views": 78469,
     "change": 0
-   }
-  },
-  {
-   "rawId": "ramayana (2026 film)",
-   "title": "Ramayana (2026 film)",
-   "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Indian film by Nitesh Tiwari. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 82309,
-   "rank": 19,
-   "metrics": {
-    "views": 82309,
-    "change": -1
    }
   },
   {
@@ -356,11 +320,47 @@
    "summary": "American singer-songwriter (born 1969). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/22/Mariah_Carey_Library_of_Congress_2023_1_Cropped_3.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 78406,
+   "hot": 78038,
+   "rank": 18,
+   "metrics": {
+    "views": 78038,
+    "change": 0
+   }
+  },
+  {
+   "rawId": "timothée chalamet",
+   "title": "Timothée Chalamet",
+   "url": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American and French actor (born 1995). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg/330px-Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 76022,
+   "rank": 19,
+   "metrics": {
+    "views": 76022,
+    "change": -17
+   }
+  },
+  {
+   "rawId": "florence pugh",
+   "title": "Florence Pugh",
+   "url": "https://en.wikipedia.org/wiki/Florence_Pugh",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "English actress (born 1996). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Florence_Pugh_2026.jpg/330px-Florence_Pugh_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 69664,
    "rank": 20,
    "metrics": {
-    "views": 78406,
-    "change": 31
+    "views": 69664,
+    "change": 5
    }
   }
  ]
