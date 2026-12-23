@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:35:12Z",
+ "updated": "2026-12-23T07:26:40Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
@@ -14,11 +14,47 @@
    "summary": "2026 Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 879746,
+   "hot": 723906,
    "rank": 1,
    "metrics": {
-    "views": 879746,
-    "change": -13
+    "views": 723906,
+    "change": -18
+   }
+  },
+  {
+   "rawId": "tommy devito (american football)",
+   "title": "Tommy DeVito (American football)",
+   "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American football player (born 1998). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tommy_DeVito_Jun_2024.png/330px-Tommy_DeVito_Jun_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 241253,
+   "rank": 2,
+   "metrics": {
+    "views": 241253,
+    "change": 7395
+   }
+  },
+  {
+   "rawId": "dune: part three",
+   "title": "Dune: Part Three",
+   "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "2026 American epic science fiction film. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 230553,
+   "rank": 3,
+   "metrics": {
+    "views": 230553,
+    "change": -23
    }
   },
   {
@@ -32,47 +68,47 @@
    "summary": "American singer (1934–2026). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Frankie_Valli_Liverpool_03.jpg/330px-Frankie_Valli_Liverpool_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 633832,
-   "rank": 2,
-   "metrics": {
-    "views": 633832,
-    "change": 24391
-   }
-  },
-  {
-   "rawId": "lance henriksen",
-   "title": "Lance Henriksen",
-   "url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American actor (1940–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Lance_Henriksen_Dragon_Con_%28cropped%29.jpg/330px-Lance_Henriksen_Dragon_Con_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 323468,
-   "rank": 3,
-   "metrics": {
-    "views": 323468,
-    "change": 25633
-   }
-  },
-  {
-   "rawId": "dune: part three",
-   "title": "Dune: Part Three",
-   "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 film by Denis Villeneuve. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 299921,
+   "hot": 186284,
    "rank": 4,
    "metrics": {
-    "views": 299921,
-    "change": -8
+    "views": 186284,
+    "change": -71
+   }
+  },
+  {
+   "rawId": "the legend of zelda (film)",
+   "title": "The Legend of Zelda (film)",
+   "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Upcoming film by Wes Ball. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d5/The_Legend_of_Zelda_film_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 183252,
+   "rank": 5,
+   "metrics": {
+    "views": 183252,
+    "change": 2997
+   }
+  },
+  {
+   "rawId": "richard portnow",
+   "title": "Richard Portnow",
+   "url": "https://en.wikipedia.org/wiki/Richard_Portnow",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American actor (1947–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
+   "publishedAt": null,
+   "hot": 158334,
+   "rank": 6,
+   "metrics": {
+    "views": 158334,
+    "change": 624
    }
   },
   {
@@ -86,11 +122,29 @@
    "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 161807,
-   "rank": 5,
+   "hot": 146975,
+   "rank": 7,
    "metrics": {
-    "views": 161807,
-    "change": 23
+    "views": 146975,
+    "change": -9
+   }
+  },
+  {
+   "rawId": "rav wilding",
+   "title": "Rav Wilding",
+   "url": "https://en.wikipedia.org/wiki/Rav_Wilding",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "British television personality and former police officer (born 1977). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Rav_Wilding_TV_Presenter.jpg/330px-Rav_Wilding_TV_Presenter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 121790,
+   "rank": 8,
+   "metrics": {
+    "views": 121790,
+    "change": 28289
    }
   },
   {
@@ -104,11 +158,11 @@
    "summary": "Upcoming Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Avengers_Secret_Wars_logo.jpg/330px-Avengers_Secret_Wars_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 146937,
-   "rank": 6,
+   "hot": 121020,
+   "rank": 9,
    "metrics": {
-    "views": 146937,
-    "change": -16
+    "views": 121020,
+    "change": -18
    }
   },
   {
@@ -122,11 +176,11 @@
    "summary": "1996 unsolved murder in Boulder, Colorado, US. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/88/Jonbenet-ramsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 132081,
-   "rank": 7,
+   "hot": 108367,
+   "rank": 10,
    "metrics": {
-    "views": 132081,
-    "change": -20
+    "views": 108367,
+    "change": -18
    }
   },
   {
@@ -140,29 +194,29 @@
    "summary": "American comedian (born 1980). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Nick_Cannon_and_Courtney_Bee_at_Essence_Fest_2025_%283%29_%28cropped%29.jpg/330px-Nick_Cannon_and_Courtney_Bee_at_Essence_Fest_2025_%283%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 109476,
-   "rank": 8,
+   "hot": 99390,
+   "rank": 11,
    "metrics": {
-    "views": 109476,
-    "change": 0
+    "views": 99390,
+    "change": -9
    }
   },
   {
-   "rawId": "the four seasons (band)",
-   "title": "The Four Seasons (band)",
-   "url": "https://en.wikipedia.org/wiki/The_Four_Seasons_(band)",
+   "rawId": "pmsf",
+   "title": "PMSF",
+   "url": "https://en.wikipedia.org/wiki/PMSF",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American band. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/The_4_Seasons_%281966%29.png/330px-The_4_Seasons_%281966%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "Chemical compound. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/PMSF.svg/330px-PMSF.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 97393,
-   "rank": 9,
+   "hot": 98887,
+   "rank": 12,
    "metrics": {
-    "views": 97393,
-    "change": 12354
+    "views": 98887,
+    "change": 8721
    }
   },
   {
@@ -176,101 +230,47 @@
    "summary": "Darts tournament. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 97065,
-   "rank": 10,
-   "metrics": {
-    "views": 97065,
-    "change": 1
-   }
-  },
-  {
-   "rawId": "list of marvel cinematic universe films",
-   "title": "List of Marvel Cinematic Universe films",
-   "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American superhero films. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7f/Marvel_Cinematic_Universe_Infinity_Saga_artwork.jpeg/330px-Marvel_Cinematic_Universe_Infinity_Saga_artwork.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 85995,
-   "rank": 11,
-   "metrics": {
-    "views": 85995,
-    "change": -9
-   }
-  },
-  {
-   "rawId": "bob gaudio",
-   "title": "Bob Gaudio",
-   "url": "https://en.wikipedia.org/wiki/Bob_Gaudio",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American songwriter and musician (born 1942). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Four_Seasons_%28Gaudio%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 84558,
-   "rank": 12,
-   "metrics": {
-    "views": 84558,
-    "change": 19031
-   }
-  },
-  {
-   "rawId": "ray gunn",
-   "title": "Ray Gunn",
-   "url": "https://en.wikipedia.org/wiki/Ray_Gunn",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 film by Brad Bird. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/14/Ray_Gunn_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 82501,
+   "hot": 96379,
    "rank": 13,
    "metrics": {
-    "views": 82501,
-    "change": -14
+    "views": 96379,
+    "change": -1
    }
   },
   {
-   "rawId": "carlos tevez",
-   "title": "Carlos Tevez",
-   "url": "https://en.wikipedia.org/wiki/Carlos_Tevez",
+   "rawId": "bo bragason",
+   "title": "Bo Bragason",
+   "url": "https://en.wikipedia.org/wiki/Bo_Bragason",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Argentine footballer (born 1984). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg/330px-Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "British actress. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
    "publishedAt": null,
-   "hot": 80721,
+   "hot": 94089,
    "rank": 14,
    "metrics": {
-    "views": 80721,
-    "change": 494
+    "views": 94089,
+    "change": 3482
    }
   },
   {
-   "rawId": "carol kirkwood",
-   "title": "Carol Kirkwood",
-   "url": "https://en.wikipedia.org/wiki/Carol_Kirkwood",
+   "rawId": "sam neill",
+   "title": "Sam Neill",
+   "url": "https://en.wikipedia.org/wiki/Sam_Neill",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Scottish weather presenter (born 1962). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Carol_Kirkwood_2008-08-08.jpg/330px-Carol_Kirkwood_2008-08-08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "New Zealand actor (1947–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sam_Neill_2010.jpg/330px-Sam_Neill_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 80269,
+   "hot": 84979,
    "rank": 15,
    "metrics": {
-    "views": 80269,
-    "change": 43524
+    "views": 84979,
+    "change": 1019
    }
   },
   {
@@ -284,83 +284,83 @@
    "summary": "American photographer and environmentalist (1902–1984). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ansel_Adams_and_camera.jpg/330px-Ansel_Adams_and_camera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 80250,
+   "hot": 83289,
    "rank": 16,
    "metrics": {
-    "views": 80250,
-    "change": -19
+    "views": 83289,
+    "change": 4
    }
   },
   {
-   "rawId": "dune (2021 film)",
-   "title": "Dune (2021 film)",
-   "url": "https://en.wikipedia.org/wiki/Dune_(2021_film)",
+   "rawId": "benjamin evan ainsworth",
+   "title": "Benjamin Evan Ainsworth",
+   "url": "https://en.wikipedia.org/wiki/Benjamin_Evan_Ainsworth",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Film by Denis Villeneuve. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/8e/Dune_%282021_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "summary": "English actor (born 2008). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
    "publishedAt": null,
-   "hot": 78469,
+   "hot": 82425,
    "rank": 17,
    "metrics": {
-    "views": 78469,
-    "change": -10
+    "views": 82425,
+    "change": 3552
    }
   },
   {
-   "rawId": "mariah carey",
-   "title": "Mariah Carey",
-   "url": "https://en.wikipedia.org/wiki/Mariah_Carey",
+   "rawId": "lance henriksen",
+   "title": "Lance Henriksen",
+   "url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American singer-songwriter (born 1969). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/22/Mariah_Carey_Library_of_Congress_2023_1_Cropped_3.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "summary": "American actor (1940–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Lance_Henriksen_Dragon_Con_%28cropped%29.jpg/330px-Lance_Henriksen_Dragon_Con_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 78038,
+   "hot": 81652,
    "rank": 18,
    "metrics": {
-    "views": 78038,
-    "change": 0
+    "views": 81652,
+    "change": -75
    }
   },
   {
-   "rawId": "timothée chalamet",
-   "title": "Timothée Chalamet",
-   "url": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet",
+   "rawId": "lauren boebert",
+   "title": "Lauren Boebert",
+   "url": "https://en.wikipedia.org/wiki/Lauren_Boebert",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American and French actor (born 1995). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg/330px-Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "American politician (born 1986). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Lauren_Boebert_117th_U.S_Congress_%283x4_cropped%29_%282%29.jpg/330px-Lauren_Boebert_117th_U.S_Congress_%283x4_cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 76022,
+   "hot": 81547,
    "rank": 19,
    "metrics": {
-    "views": 76022,
-    "change": -17
+    "views": 81547,
+    "change": 383
    }
   },
   {
-   "rawId": "florence pugh",
-   "title": "Florence Pugh",
-   "url": "https://en.wikipedia.org/wiki/Florence_Pugh",
+   "rawId": "list of marvel cinematic universe films",
+   "title": "List of Marvel Cinematic Universe films",
+   "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "English actress (born 1996). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Florence_Pugh_2026.jpg/330px-Florence_Pugh_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "American superhero films. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7f/Marvel_Cinematic_Universe_Infinity_Saga_artwork.jpeg/330px-Marvel_Cinematic_Universe_Infinity_Saga_artwork.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 69664,
+   "hot": 78080,
    "rank": 20,
    "metrics": {
-    "views": 69664,
-    "change": 5
+    "views": 78080,
+    "change": -9
    }
   }
  ]
