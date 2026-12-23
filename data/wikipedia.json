@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:26:40Z",
+ "updated": "2026-12-23T15:53:32Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
@@ -47,7 +47,7 @@
    "tags": [
     "wikipedia"
    ],
-   "summary": "2026 American epic science fiction film. Among the most-read articles on Wikipedia yesterday.",
+   "summary": "American epic science fiction film. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
    "hot": 230553,
@@ -66,7 +66,7 @@
     "wikipedia"
    ],
    "summary": "American singer (1934–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Frankie_Valli_Liverpool_03.jpg/330px-Frankie_Valli_Liverpool_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Frankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29_%28fxd%29.jpg/330px-Frankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29_%28fxd%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
    "hot": 186284,
    "rank": 4,
@@ -102,7 +102,7 @@
     "wikipedia"
    ],
    "summary": "American actor (1947–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": null,
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d6/Richard_Portnow_in_Suits_%28TV_Series%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
    "hot": 158334,
    "rank": 6,
@@ -245,7 +245,7 @@
    "tags": [
     "wikipedia"
    ],
-   "summary": "British actress. Among the most-read articles on Wikipedia yesterday.",
+   "summary": "British actress (born 2004). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
    "hot": 94089,
