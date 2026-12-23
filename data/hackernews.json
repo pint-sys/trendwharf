@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-22T19:29:30Z",
+ "updated": "2026-12-23T00:35:12Z",
  "source": "hackernews",
  "items": [
+  {
+   "rawId": "51012156",
+   "title": "Starship Caught",
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "space.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T19:46:26Z",
+   "hot": 188.5,
+   "rank": 1,
+   "metrics": {
+    "points": 907,
+    "comments": 505,
+    "discussion": "https://news.ycombinator.com/item?id=51012156"
+   }
+  },
+  {
+   "rawId": "51008888",
+   "title": "Tell HN: Upvote interesting stories on /newest",
+   "url": "https://news.ycombinator.com/item?id=51008888",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T16:16:01Z",
+   "hot": 46.6,
+   "rank": 2,
+   "metrics": {
+    "points": 388,
+    "comments": 46,
+    "discussion": "https://news.ycombinator.com/item?id=51008888"
+   }
+  },
   {
    "rawId": "51008586",
    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -15,201 +57,180 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-22T15:58:09Z",
-   "hot": 226.0,
-   "rank": 1,
+   "hot": 146.2,
+   "rank": 3,
    "metrics": {
-    "points": 796,
-    "comments": 158,
+    "points": 1260,
+    "comments": 256,
     "discussion": "https://news.ycombinator.com/item?id=51008586"
    }
   },
   {
-   "rawId": "51010736",
-   "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
-   "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+   "rawId": "51012951",
+   "title": "OpenRouter Introduces \"Verified ZDR\"",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "japannews.yomiuri.co.jp"
+    "openrouter.ai"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-22T18:13:00Z",
-   "hot": 51.8,
-   "rank": 2,
-   "metrics": {
-    "points": 66,
-    "comments": 16,
-    "discussion": "https://news.ycombinator.com/item?id=51010736"
-   }
-  },
-  {
-   "rawId": "51010756",
-   "title": "Ask HN: Are you going to stop using Claude at work?",
-   "url": "https://news.ycombinator.com/item?id=51010756",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-22T18:13:58Z",
-   "hot": 116.0,
-   "rank": 3,
-   "metrics": {
-    "points": 146,
-    "comments": 88,
-    "discussion": "https://news.ycombinator.com/item?id=51010756"
-   }
-  },
-  {
-   "rawId": "51010508",
-   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "garygitton.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-22T17:56:45Z",
-   "hot": 117.1,
+   "publishedAt": "2026-12-22T20:33:31Z",
+   "hot": 79.4,
    "rank": 4,
    "metrics": {
-    "points": 181,
-    "comments": 65,
-    "discussion": "https://news.ycombinator.com/item?id=51010508"
+    "points": 320,
+    "comments": 136,
+    "discussion": "https://news.ycombinator.com/item?id=51012951"
    }
   },
   {
-   "rawId": "51006911",
-   "title": "Endometriosis: A cancer-like phenomenon",
-   "url": "https://www.intechopen.com/chapters/1241764",
+   "rawId": "51011848",
+   "title": "I do not consent to be governed by AI corporations",
+   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "intechopen.com"
+    "humanparadox.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-22T14:08:25Z",
-   "hot": 74.0,
+   "publishedAt": "2026-12-22T19:28:08Z",
+   "hot": 67.6,
    "rank": 5,
    "metrics": {
-    "points": 396,
-    "comments": 111,
-    "discussion": "https://news.ycombinator.com/item?id=51006911"
+    "points": 346,
+    "comments": 129,
+    "discussion": "https://news.ycombinator.com/item?id=51011848"
    }
   },
   {
-   "rawId": "51002442",
-   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "rawId": "51014479",
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "url": "https://mistral.ai/pricing/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "comentr.com"
+    "mistral.ai"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-22T06:05:14Z",
-   "hot": 116.0,
+   "publishedAt": "2026-12-22T22:02:33Z",
+   "hot": 42.1,
    "rank": 6,
    "metrics": {
-    "points": 1555,
-    "comments": 469,
-    "discussion": "https://news.ycombinator.com/item?id=51002442"
+    "points": 107,
+    "comments": 26,
+    "discussion": "https://news.ycombinator.com/item?id=51014479"
    }
   },
   {
-   "rawId": "51005157",
-   "title": "Bosch launches official heat pump APIs for local and remote access",
-   "url": "https://developer.bosch-homecomfortgroup.com/",
+   "rawId": "50998293",
+   "title": "New York governor vetoes threat to the open web",
+   "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "developer.bosch-homecomfortgroup.com"
+    "eff.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-22T11:36:06Z",
-   "hot": 47.8,
+   "publishedAt": "2026-12-21T22:11:36Z",
+   "hot": 9.8,
    "rank": 7,
    "metrics": {
-    "points": 377,
-    "comments": 203,
-    "discussion": "https://news.ycombinator.com/item?id=51005157"
+    "points": 258,
+    "comments": 55,
+    "discussion": "https://news.ycombinator.com/item?id=50998293"
    }
   },
   {
-   "rawId": "51009951",
-   "title": "Claude Opus 5.6 requires data retention by default",
-   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "rawId": "51016173",
+   "title": "A woman who mapped the moon",
+   "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "claude.com"
+    "themarginalian.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-22T17:21:32Z",
-   "hot": 197.9,
+   "publishedAt": "2026-12-23T00:08:06Z",
+   "hot": 18.0,
    "rank": 8,
    "metrics": {
-    "points": 422,
-    "comments": 207,
-    "discussion": "https://news.ycombinator.com/item?id=51009951"
+    "points": 18,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=51016173"
    }
   },
   {
-   "rawId": "51011081",
-   "title": "Forgejo repo on Codeberg potentially compromised",
-   "url": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
+   "rawId": "51012173",
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "codeberg.org"
+    "blog.google"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-22T18:36:05Z",
-   "hot": 21.0,
+   "publishedAt": "2026-12-22T19:47:35Z",
+   "hot": 43.4,
    "rank": 9,
    "metrics": {
-    "points": 21,
-    "comments": 8,
-    "discussion": "https://news.ycombinator.com/item?id=51011081"
+    "points": 208,
+    "comments": 76,
+    "discussion": "https://news.ycombinator.com/item?id=51012173"
    }
   },
   {
-   "rawId": "51009503",
-   "title": "You probably want to train your own decision model",
-   "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+   "rawId": "51013015",
+   "title": "The Blood programming language",
+   "url": "https://github.com/anomalyco/blood",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "gradiated.com"
+    "github.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-22T16:53:20Z",
-   "hot": 21.5,
+   "publishedAt": "2026-12-22T20:37:35Z",
+   "hot": 70.7,
    "rank": 10,
    "metrics": {
-    "points": 56,
-    "comments": 5,
-    "discussion": "https://news.ycombinator.com/item?id=51009503"
+    "points": 280,
+    "comments": 138,
+    "discussion": "https://news.ycombinator.com/item?id=51013015"
+   }
+  },
+  {
+   "rawId": "51015197",
+   "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+   "url": "https://tellviolet.com/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "tellviolet.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T22:48:24Z",
+   "hot": 30.3,
+   "rank": 11,
+   "metrics": {
+    "points": 54,
+    "comments": 12,
+    "discussion": "https://news.ycombinator.com/item?id=51015197"
    }
   },
   {
@@ -225,144 +246,60 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-22T13:38:26Z",
-   "hot": 95.5,
-   "rank": 11,
+   "hot": 66.1,
+   "rank": 12,
    "metrics": {
-    "points": 559,
-    "comments": 446,
+    "points": 724,
+    "comments": 624,
     "discussion": "https://news.ycombinator.com/item?id=51006486"
    }
   },
   {
-   "rawId": "50975459",
-   "title": "Ruby 4.1 is the most memory efficient version of Ruby",
-   "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+   "rawId": "51015090",
+   "title": "An update on OpenAI's approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "railsatscale.com"
+    "openai.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-20T10:44:30Z",
-   "hot": 2.6,
-   "rank": 12,
-   "metrics": {
-    "points": 147,
-    "comments": 78,
-    "discussion": "https://news.ycombinator.com/item?id=50975459"
-   }
-  },
-  {
-   "rawId": "51010129",
-   "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
-   "url": "https://github.com/mr-karan/paraph",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-22T17:33:23Z",
-   "hot": 15.5,
+   "publishedAt": "2026-12-22T22:40:46Z",
+   "hot": 18.4,
    "rank": 13,
    "metrics": {
-    "points": 30,
-    "comments": 4,
-    "discussion": "https://news.ycombinator.com/item?id=51010129"
+    "points": 35,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=51015090"
    }
   },
   {
-   "rawId": "51009012",
-   "title": "W3C Security incident of 19–20 December 2026",
-   "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+   "rawId": "51016158",
+   "title": "I love you, William Morris",
+   "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "w3.org"
+    "deadlanguagesociety.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-22T16:23:26Z",
-   "hot": 17.7,
+   "publishedAt": "2026-12-23T00:06:52Z",
+   "hot": 10.0,
    "rank": 14,
    "metrics": {
-    "points": 55,
-    "comments": 9,
-    "discussion": "https://news.ycombinator.com/item?id=51009012"
+    "points": 10,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=51016158"
    }
   },
   {
-   "rawId": "51006467",
-   "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-   "url": "https://lwn.net/Articles/1115634/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "lwn.net"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-22T13:37:05Z",
-   "hot": 21.3,
-   "rank": 15,
-   "metrics": {
-    "points": 125,
-    "comments": 61,
-    "discussion": "https://news.ycombinator.com/item?id=51006467"
-   }
-  },
-  {
-   "rawId": "51008514",
-   "title": "Show HN: Native macOS Immich App",
-   "url": "https://semblense.ricobeck.de",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "semblense.ricobeck.de"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-22T15:53:08Z",
-   "hot": 17.5,
-   "rank": 16,
-   "metrics": {
-    "points": 63,
-    "comments": 20,
-    "discussion": "https://news.ycombinator.com/item?id=51008514"
-   }
-  },
-  {
-   "rawId": "51011417",
-   "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
-   "url": "https://github.com/lone-lang/lone",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-22T18:58:47Z",
-   "hot": 7.0,
-   "rank": 17,
-   "metrics": {
-    "points": 7,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51011417"
-   }
-  },
-  {
-   "rawId": "51002896",
-   "title": "Ask HN: Where did you move to from Claude Code",
-   "url": "https://news.ycombinator.com/item?id=51002896",
+   "rawId": "51008021",
+   "title": "Ask HN: Best book you read in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51008021",
    "videoUrl": null,
    "category": "news",
    "tags": [
@@ -371,55 +308,118 @@
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-22T07:21:28Z",
-   "hot": 87.1,
+   "publishedAt": "2026-12-22T15:24:53Z",
+   "hot": 20.7,
+   "rank": 15,
+   "metrics": {
+    "points": 190,
+    "comments": 287,
+    "discussion": "https://news.ycombinator.com/item?id=51008021"
+   }
+  },
+  {
+   "rawId": "51012335",
+   "title": "Anthropic's Crypto-Notes",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T19:56:29Z",
+   "hot": 30.4,
+   "rank": 16,
+   "metrics": {
+    "points": 141,
+    "comments": 59,
+    "discussion": "https://news.ycombinator.com/item?id=51012335"
+   }
+  },
+  {
+   "rawId": "51006911",
+   "title": "Endometriosis: A cancer-like phenomenon",
+   "url": "https://www.intechopen.com/chapters/1241764",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "intechopen.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T14:08:25Z",
+   "hot": 46.2,
+   "rank": 17,
+   "metrics": {
+    "points": 483,
+    "comments": 156,
+    "discussion": "https://news.ycombinator.com/item?id=51006911"
+   }
+  },
+  {
+   "rawId": "51012902",
+   "title": "My challenge to everyone making TLA+ model checkers",
+   "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "buttondown.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T20:30:35Z",
+   "hot": 19.1,
    "rank": 18,
    "metrics": {
-    "points": 1057,
-    "comments": 449,
-    "discussion": "https://news.ycombinator.com/item?id=51002896"
+    "points": 78,
+    "comments": 10,
+    "discussion": "https://news.ycombinator.com/item?id=51012902"
    }
   },
   {
-   "rawId": "50991524",
-   "title": "Quantifier Elimination",
-   "url": "https://www.strandmark.net/noquant.html",
+   "rawId": "50994869",
+   "title": "Curved-space VR rendering using flat-space game engines",
+   "url": "https://jcgt.org/published/0015/02/05/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "strandmark.net"
+    "jcgt.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-21T14:58:50Z",
-   "hot": 2.1,
+   "publishedAt": "2026-12-21T18:48:22Z",
+   "hot": 0.3,
    "rank": 19,
    "metrics": {
-    "points": 61,
-    "comments": 10,
-    "discussion": "https://news.ycombinator.com/item?id=50991524"
+    "points": 9,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=50994869"
    }
   },
   {
-   "rawId": "51010356",
-   "title": "Show HN: Walk through Apple's first office",
-   "url": "https://www.designshippers.com/apple/#walk",
+   "rawId": "51002402",
+   "title": "Melbourne, One Tram Stop at a Time",
+   "url": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "designshippers.com"
+    "teddyaryono.dev"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-22T17:47:17Z",
-   "hot": 7.0,
+   "publishedAt": "2026-12-22T06:00:29Z",
+   "hot": 2.2,
    "rank": 20,
    "metrics": {
-    "points": 12,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51010356"
+    "points": 40,
+    "comments": 4,
+    "discussion": "https://news.ycombinator.com/item?id=51002402"
    }
   }
  ]

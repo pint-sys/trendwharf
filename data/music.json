@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:29:30Z",
+ "updated": "2026-12-23T00:35:12Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -213,6 +213,29 @@
    }
   },
   {
+   "rawId": "1485796558",
+   "title": "Like It's Christmas",
+   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#10 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2019-11-08T00:00:00Z",
+   "hot": 16,
+   "rank": 10,
+   "metrics": {
+    "artist": "Jonas Brothers",
+    "rank": 10,
+    "change": 1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558"
+   }
+  },
+  {
    "rawId": "202117984",
    "title": "Last Christmas (Single Version)",
    "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
@@ -221,42 +244,19 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#10 on Apple Music's most-played songs (US).",
+   "summary": "#11 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/400x400bb.jpg",
    "publishedAt": "1984-12-01T00:00:00Z",
-   "hot": 16,
-   "rank": 10,
-   "metrics": {
-    "artist": "Wham!",
-    "rank": 10,
-    "change": 1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
-   }
-  },
-  {
-   "rawId": "1485796558",
-   "title": "Like It's Christmas",
-   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#11 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2019-11-08T00:00:00Z",
    "hot": 15,
    "rank": 11,
    "metrics": {
-    "artist": "Jonas Brothers",
+    "artist": "Wham!",
     "rank": 11,
     "change": -1
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558"
+    "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
    }
   },
   {
@@ -375,29 +375,6 @@
    }
   },
   {
-   "rawId": "1844932150",
-   "title": "Choosin' Texas",
-   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
-   "category": "music",
-   "tags": [
-    "Country"
-   ],
-   "summary": "#17 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/400x400bb.jpg",
-   "publishedAt": "2025-10-17T00:00:00Z",
-   "hot": 9,
-   "rank": 17,
-   "metrics": {
-    "artist": "Ella Langley",
-    "rank": 17,
-    "change": 2
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
-   }
-  },
-  {
    "rawId": "336037344",
    "title": "Christmas (Baby Please Come Home)",
    "url": "https://music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344",
@@ -406,15 +383,15 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#18 on Apple Music's most-played songs (US).",
+   "summary": "#17 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
    "publishedAt": "1963-11-22T00:00:00Z",
-   "hot": 8,
-   "rank": 18,
+   "hot": 9,
+   "rank": 17,
    "metrics": {
     "artist": "Darlene Love",
-    "rank": 18,
-    "change": -1
+    "rank": 17,
+    "change": 1
    },
    "embed": {
     "kind": "music",
@@ -430,19 +407,42 @@
     "Holiday",
     "Soundtrack"
    ],
-   "summary": "#19 on Apple Music's most-played songs (US).",
+   "summary": "#18 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1964-11-01T00:00:00Z",
-   "hot": 7,
-   "rank": 19,
+   "hot": 8,
+   "rank": 18,
    "metrics": {
     "artist": "Burl Ives",
-    "rank": 19,
-    "change": -1
+    "rank": 18,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351"
+   }
+  },
+  {
+   "rawId": "1844932150",
+   "title": "Choosin' Texas",
+   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
+   "category": "music",
+   "tags": [
+    "Country"
+   ],
+   "summary": "#19 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/400x400bb.jpg",
+   "publishedAt": "2025-10-17T00:00:00Z",
+   "hot": 7,
+   "rank": 19,
+   "metrics": {
+    "artist": "Ella Langley",
+    "rank": 19,
+    "change": -2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
    }
   },
   {
@@ -493,26 +493,49 @@
    }
   },
   {
-   "rawId": "6842594052",
-   "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-   "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
+   "rawId": "1749926433",
+   "title": "What Christmas Means To Me",
+   "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
    "category": "music",
    "tags": [
-    "Hip-Hop/Rap"
+    "Holiday"
    ],
    "summary": "#22 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
-   "publishedAt": "2026-12-03T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1967-11-27T00:00:00Z",
    "hot": 4,
    "rank": 22,
    "metrics": {
-    "artist": "Don Toliver",
+    "artist": "Stevie Wonder",
     "rank": 22,
+    "change": 2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433"
+   }
+  },
+  {
+   "rawId": "186748283",
+   "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
+   "url": "https://music.apple.com/us/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#23 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music/80/fb/0a/mzi.xfsqwzrx.jpg/400x400bb.jpg",
+   "publishedAt": "1949-01-01T00:00:00Z",
+   "hot": 3,
+   "rank": 23,
+   "metrics": {
+    "artist": "Doris Day",
+    "rank": 23,
     "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
+    "value": "https://embed.music.apple.com/us/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283"
    }
   },
   {
@@ -523,14 +546,14 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#23 on Apple Music's most-played songs (US).",
+   "summary": "#24 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/bd/73/3abd7307-f07d-4ac9-0100-d35bf05f061c/054391911902.jpg/400x400bb.jpg",
    "publishedAt": "2021-07-16T00:00:00Z",
-   "hot": 3,
-   "rank": 23,
+   "hot": 2,
+   "rank": 24,
    "metrics": {
     "artist": "Dan + Shay",
-    "rank": 23,
+    "rank": 24,
     "change": -1
    },
    "embed": {
@@ -539,49 +562,27 @@
    }
   },
   {
-   "rawId": "1749926433",
-   "title": "What Christmas Means To Me",
-   "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
+   "rawId": "255615879",
+   "title": "Feliz Navidad",
+   "url": "https://music.apple.com/us/album/feliz-navidad/255615877?i=255615879",
    "category": "music",
    "tags": [
-    "Holiday"
-   ],
-   "summary": "#24 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1967-11-27T00:00:00Z",
-   "hot": 2,
-   "rank": 24,
-   "metrics": {
-    "artist": "Stevie Wonder",
-    "rank": 24,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433"
-   }
-  },
-  {
-   "rawId": "1742830149",
-   "title": "Santa Baby",
-   "url": "https://music.apple.com/us/album/santa-baby/1742830130?i=1742830149",
-   "category": "music",
-   "tags": [
-    "Holiday"
+    "Holiday",
+    "Latin"
    ],
    "summary": "#25 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/4c/02/a44c02d8-1b39-2b9e-525b-b9febd4685dc/196872062465.jpg/400x400bb.jpg",
-   "publishedAt": "1953-01-01T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/400x400bb.jpg",
+   "publishedAt": "1970-11-01T00:00:00Z",
    "hot": 1,
    "rank": 25,
    "metrics": {
-    "artist": "Eartha Kitt",
+    "artist": "José Feliciano",
     "rank": 25,
-    "change": -2
+    "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/santa-baby/1742830130?i=1742830149"
+    "value": "https://embed.music.apple.com/us/album/feliz-navidad/255615877?i=255615879"
    }
   }
  ]
