@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-23T21:24:47Z",
+ "updated": "2026-12-24T02:49:20Z",
  "source": "hackernews",
  "items": [
+  {
+   "rawId": "50999769",
+   "title": "We are entering the software singularity",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "borischerny.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-22T00:22:44Z",
+   "hot": 8.9,
+   "rank": 1,
+   "metrics": {
+    "points": 447,
+    "comments": 654,
+    "discussion": "https://news.ycombinator.com/item?id=50999769"
+   }
+  },
   {
    "rawId": "51025885",
    "title": "Shellvetica",
@@ -15,12 +36,75 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-23T17:13:48Z",
-   "hot": 157.3,
-   "rank": 1,
+   "hot": 99.7,
+   "rank": 2,
    "metrics": {
-    "points": 658,
-    "comments": 107,
+    "points": 956,
+    "comments": 134,
     "discussion": "https://news.ycombinator.com/item?id=51025885"
+   }
+  },
+  {
+   "rawId": "51032133",
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "openai.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T02:13:48Z",
+   "hot": 27.0,
+   "rank": 3,
+   "metrics": {
+    "points": 27,
+    "comments": 9,
+    "discussion": "https://news.ycombinator.com/item?id=51032133"
+   }
+  },
+  {
+   "rawId": "51030873",
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "micjm.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T23:53:32Z",
+   "hot": 85.0,
+   "rank": 4,
+   "metrics": {
+    "points": 249,
+    "comments": 149,
+    "discussion": "https://news.ycombinator.com/item?id=51030873"
+   }
+  },
+  {
+   "rawId": "51030446",
+   "title": "I Stand with ASML",
+   "url": "https://lithowar.com/stand-with-asml/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "lithowar.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T23:10:10Z",
+   "hot": 27.7,
+   "rank": 5,
+   "metrics": {
+    "points": 101,
+    "comments": 60,
+    "discussion": "https://news.ycombinator.com/item?id=51030446"
    }
   },
   {
@@ -36,12 +120,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-23T17:46:50Z",
-   "hot": 61.7,
-   "rank": 2,
+   "hot": 39.6,
+   "rank": 6,
    "metrics": {
-    "points": 224,
-    "comments": 104,
+    "points": 358,
+    "comments": 171,
     "discussion": "https://news.ycombinator.com/item?id=51026332"
+   }
+  },
+  {
+   "rawId": "51030851",
+   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+   "url": "https://devin.ai/blog/neon-vs-opus",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "devin.ai"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T23:51:07Z",
+   "hot": 40.1,
+   "rank": 7,
+   "metrics": {
+    "points": 119,
+    "comments": 41,
+    "discussion": "https://news.ycombinator.com/item?id=51030851"
+   }
+  },
+  {
+   "rawId": "51029028",
+   "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "jamanetwork.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T21:18:15Z",
+   "hot": 22.1,
+   "rank": 8,
+   "metrics": {
+    "points": 122,
+    "comments": 73,
+    "discussion": "https://news.ycombinator.com/item?id=51029028"
    }
   },
   {
@@ -57,54 +183,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-23T20:02:11Z",
-   "hot": 40.0,
-   "rank": 3,
+   "hot": 20.2,
+   "rank": 9,
    "metrics": {
-    "points": 55,
-    "comments": 10,
+    "points": 137,
+    "comments": 35,
     "discussion": "https://news.ycombinator.com/item?id=51028154"
    }
   },
   {
-   "rawId": "51025260",
-   "title": "Beating optimized CUDA with ordinary Rust",
-   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+   "rawId": "51028780",
+   "title": "Paged Out Issue #10 [pdf]",
+   "url": "https://pagedout.institute/download/PagedOut_010.pdf",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "vectorware.com"
+    "pagedout.institute"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T16:29:20Z",
-   "hot": 46.9,
-   "rank": 4,
+   "publishedAt": "2026-12-23T20:57:30Z",
+   "hot": 25.6,
+   "rank": 10,
    "metrics": {
-    "points": 231,
-    "comments": 93,
-    "discussion": "https://news.ycombinator.com/item?id=51025260"
-   }
-  },
-  {
-   "rawId": "51028083",
-   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "e2b.dev"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-23T19:56:25Z",
-   "hot": 29.2,
-   "rank": 5,
-   "metrics": {
-    "points": 43,
-    "comments": 25,
-    "discussion": "https://news.ycombinator.com/item?id=51028083"
+    "points": 150,
+    "comments": 11,
+    "discussion": "https://news.ycombinator.com/item?id=51028780"
    }
   },
   {
@@ -120,54 +225,117 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-23T19:26:21Z",
-   "hot": 38.5,
-   "rank": 6,
+   "hot": 62.4,
+   "rank": 11,
    "metrics": {
-    "points": 76,
-    "comments": 21,
+    "points": 461,
+    "comments": 183,
     "discussion": "https://news.ycombinator.com/item?id=51027707"
    }
   },
   {
-   "rawId": "51022963",
-   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-   "url": "https://github.com/erfanzar/inferrex",
+   "rawId": "51025260",
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "github.com"
+    "vectorware.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T13:43:24Z",
-   "hot": 36.3,
-   "rank": 7,
+   "publishedAt": "2026-12-23T16:29:20Z",
+   "hot": 29.8,
+   "rank": 12,
    "metrics": {
-    "points": 279,
-    "comments": 79,
-    "discussion": "https://news.ycombinator.com/item?id=51022963"
+    "points": 308,
+    "comments": 124,
+    "discussion": "https://news.ycombinator.com/item?id=51025260"
    }
   },
   {
-   "rawId": "51026488",
-   "title": "What happened to SkyMall's IP addresses?",
-   "url": "https://quin.fyi/posts/skymall.html",
+   "rawId": "51031812",
+   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+   "url": "https://news.ycombinator.com/item?id=51031812",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "quin.fyi"
+    "Ask HN"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T17:58:39Z",
-   "hot": 23.0,
-   "rank": 8,
+   "publishedAt": "2026-12-24T01:38:28Z",
+   "hot": 18.6,
+   "rank": 13,
    "metrics": {
-    "points": 79,
-    "comments": 21,
-    "discussion": "https://news.ycombinator.com/item?id=51026488"
+    "points": 22,
+    "comments": 5,
+    "discussion": "https://news.ycombinator.com/item?id=51031812"
+   }
+  },
+  {
+   "rawId": "51028083",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "e2b.dev"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T19:56:25Z",
+   "hot": 17.9,
+   "rank": 14,
+   "metrics": {
+    "points": 123,
+    "comments": 63,
+    "discussion": "https://news.ycombinator.com/item?id=51028083"
+   }
+  },
+  {
+   "rawId": "51028871",
+   "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+   "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "hippocraticpost.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T21:04:41Z",
+   "hot": 12.9,
+   "rank": 15,
+   "metrics": {
+    "points": 74,
+    "comments": 30,
+    "discussion": "https://news.ycombinator.com/item?id=51028871"
+   }
+  },
+  {
+   "rawId": "51031398",
+   "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+   "url": "https://nissestyrelsen.dk/en/index.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "nissestyrelsen.dk"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T00:50:46Z",
+   "hot": 5.1,
+   "rank": 16,
+   "metrics": {
+    "points": 10,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=51031398"
    }
   },
   {
@@ -183,243 +351,75 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-23T20:45:35Z",
-   "hot": 8.0,
-   "rank": 9,
+   "hot": 11.7,
+   "rank": 17,
    "metrics": {
-    "points": 8,
-    "comments": 0,
+    "points": 71,
+    "comments": 11,
     "discussion": "https://news.ycombinator.com/item?id=51028661"
    }
   },
   {
-   "rawId": "51025904",
-   "title": "Inference engineering for decision models",
-   "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+   "rawId": "51030392",
+   "title": "Ono-Sendai Model 7",
+   "url": "https://runbeyondreality.com/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "baseten.co"
+    "runbeyondreality.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T17:15:15Z",
-   "hot": 19.7,
-   "rank": 10,
-   "metrics": {
-    "points": 82,
-    "comments": 8,
-    "discussion": "https://news.ycombinator.com/item?id=51025904"
-   }
-  },
-  {
-   "rawId": "51011192",
-   "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
-   "url": "https://github.com/manurueda/dardo",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-22T18:44:32Z",
-   "hot": 1.6,
-   "rank": 11,
-   "metrics": {
-    "points": 44,
-    "comments": 12,
-    "discussion": "https://news.ycombinator.com/item?id=51011192"
-   }
-  },
-  {
-   "rawId": "51027650",
-   "title": "The Technobenedictine Way",
-   "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "longnow.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-23T19:21:30Z",
-   "hot": 10.2,
-   "rank": 12,
-   "metrics": {
-    "points": 21,
-    "comments": 6,
-    "discussion": "https://news.ycombinator.com/item?id=51027650"
-   }
-  },
-  {
-   "rawId": "51019176",
-   "title": "Moonshot Kimi 3.2 Flash",
-   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "platform.kimi.ai"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-23T06:27:34Z",
-   "hot": 29.5,
-   "rank": 13,
-   "metrics": {
-    "points": 441,
-    "comments": 144,
-    "discussion": "https://news.ycombinator.com/item?id=51019176"
-   }
-  },
-  {
-   "rawId": "51022194",
-   "title": "The UK Web Archive: continuing our work behind the scenes",
-   "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "bl.uk"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-23T12:33:51Z",
-   "hot": 12.3,
-   "rank": 14,
-   "metrics": {
-    "points": 109,
-    "comments": 16,
-    "discussion": "https://news.ycombinator.com/item?id=51022194"
-   }
-  },
-  {
-   "rawId": "51022690",
-   "title": "Undocumented Hacker News Features",
-   "url": "https://github.com/minimaxir/hacker-news-undocumented",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-23T13:18:34Z",
-   "hot": 60.0,
-   "rank": 15,
-   "metrics": {
-    "points": 486,
-    "comments": 149,
-    "discussion": "https://news.ycombinator.com/item?id=51022690"
-   }
-  },
-  {
-   "rawId": "51022222",
-   "title": "Companies Race to Make Their Cochlear Implants Invisible",
-   "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "spectrum.ieee.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-23T12:36:47Z",
-   "hot": 11.9,
-   "rank": 16,
-   "metrics": {
-    "points": 105,
-    "comments": 66,
-    "discussion": "https://news.ycombinator.com/item?id=51022222"
-   }
-  },
-  {
-   "rawId": "51006769",
-   "title": "Why Tonga Is Betting on Underwater Volcano Power",
-   "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "spectrum.ieee.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-22T13:59:05Z",
-   "hot": 2.8,
-   "rank": 17,
-   "metrics": {
-    "points": 87,
-    "comments": 11,
-    "discussion": "https://news.ycombinator.com/item?id=51006769"
-   }
-  },
-  {
-   "rawId": "51003493",
-   "title": "A vet who bought a field near Mantua and turned it into a haven for waterbirds",
-   "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "repubblica.it"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-22T08:37:11Z",
-   "hot": 2.0,
+   "publishedAt": "2026-12-23T23:06:06Z",
+   "hot": 8.3,
    "rank": 18,
    "metrics": {
-    "points": 73,
-    "comments": 8,
-    "discussion": "https://news.ycombinator.com/item?id=51003493"
+    "points": 31,
+    "comments": 13,
+    "discussion": "https://news.ycombinator.com/item?id=51030392"
    }
   },
   {
-   "rawId": "51019482",
-   "title": "Baldur's Gate II",
-   "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+   "rawId": "51029680",
+   "title": "The Tragedy of WebRTC",
+   "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "filfre.net"
+    "pion.ly"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T07:10:24Z",
-   "hot": 21.4,
+   "publishedAt": "2026-12-23T22:12:22Z",
+   "hot": 14.3,
    "rank": 19,
    "metrics": {
-    "points": 305,
-    "comments": 155,
-    "discussion": "https://news.ycombinator.com/item?id=51019482"
+    "points": 66,
+    "comments": 22,
+    "discussion": "https://news.ycombinator.com/item?id=51029680"
    }
   },
   {
-   "rawId": "51023871",
-   "title": "Is technological stagnation behind construction's poor productivity?",
-   "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+   "rawId": "51008110",
+   "title": "Where the joules go in verified code: Rattle's zlib, measured",
+   "url": "https://chakibbelgaid.com/writing/rattle-zlib-energy/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "construction-physics.com"
+    "chakibbelgaid.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T14:52:28Z",
-   "hot": 9.2,
+   "publishedAt": "2026-12-22T15:28:53Z",
+   "hot": 0.2,
    "rank": 20,
    "metrics": {
-    "points": 60,
-    "comments": 101,
-    "discussion": "https://news.ycombinator.com/item?id=51023871"
+    "points": 6,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=51008110"
    }
   }
  ]
