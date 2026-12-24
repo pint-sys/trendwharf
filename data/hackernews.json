@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-24T10:44:24Z",
+ "updated": "2026-12-24T17:50:47Z",
  "source": "hackernews",
  "items": [
+  {
+   "rawId": "51036170",
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "vectorwire.ai"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T11:33:09Z",
+   "hot": 126.2,
+   "rank": 1,
+   "metrics": {
+    "points": 794,
+    "comments": 479,
+    "discussion": "https://news.ycombinator.com/item?id=51036170"
+   }
+  },
+  {
+   "rawId": "51039008",
+   "title": "The Hackintosh Is Back",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "jeffgeerling.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T15:42:51Z",
+   "hot": 85.8,
+   "rank": 2,
+   "metrics": {
+    "points": 183,
+    "comments": 81,
+    "discussion": "https://news.ycombinator.com/item?id=51039008"
+   }
+  },
+  {
+   "rawId": "51036098",
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "reuters.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T11:23:22Z",
+   "hot": 48.9,
+   "rank": 3,
+   "metrics": {
+    "points": 316,
+    "comments": 827,
+    "discussion": "https://news.ycombinator.com/item?id=51036098"
+   }
+  },
   {
    "rawId": "51033885",
    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
@@ -15,12 +78,75 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-24T06:01:58Z",
-   "hot": 74.6,
-   "rank": 1,
+   "hot": 52.6,
+   "rank": 4,
    "metrics": {
-    "points": 351,
-    "comments": 157,
+    "points": 621,
+    "comments": 293,
     "discussion": "https://news.ycombinator.com/item?id=51033885"
+   }
+  },
+  {
+   "rawId": "51037432",
+   "title": "Loyal Puli 1.5",
+   "url": "https://loyal.ai/puli1.5",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "loyal.ai"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T13:33:24Z",
+   "hot": 29.1,
+   "rank": 5,
+   "metrics": {
+    "points": 125,
+    "comments": 34,
+    "discussion": "https://news.ycombinator.com/item?id=51037432"
+   }
+  },
+  {
+   "rawId": "51039205",
+   "title": "Tell HN: Merry Christmas",
+   "url": "https://news.ycombinator.com/item?id=51039205",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T15:58:26Z",
+   "hot": 155.9,
+   "rank": 6,
+   "metrics": {
+    "points": 292,
+    "comments": 68,
+    "discussion": "https://news.ycombinator.com/item?id=51039205"
+   }
+  },
+  {
+   "rawId": "51039208",
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "url": "https://news.ycombinator.com/item?id=51039208",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T15:58:39Z",
+   "hot": 43.3,
+   "rank": 7,
+   "metrics": {
+    "points": 81,
+    "comments": 88,
+    "discussion": "https://news.ycombinator.com/item?id=51039208"
    }
   },
   {
@@ -36,33 +162,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-23T17:13:48Z",
-   "hot": 65.1,
-   "rank": 2,
+   "hot": 51.3,
+   "rank": 8,
    "metrics": {
-    "points": 1140,
-    "comments": 153,
+    "points": 1262,
+    "comments": 162,
     "discussion": "https://news.ycombinator.com/item?id=51025885"
-   }
-  },
-  {
-   "rawId": "50999769",
-   "title": "We are entering the software singularity",
-   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "borischerny.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-22T00:22:44Z",
-   "hot": 12.4,
-   "rank": 3,
-   "metrics": {
-    "points": 726,
-    "comments": 1049,
-    "discussion": "https://news.ycombinator.com/item?id=50999769"
    }
   },
   {
@@ -78,96 +183,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-24T08:12:25Z",
-   "hot": 12.6,
-   "rank": 4,
+   "hot": 24.2,
+   "rank": 9,
    "metrics": {
-    "points": 32,
-    "comments": 11,
+    "points": 233,
+    "comments": 86,
     "discussion": "https://news.ycombinator.com/item?id=51034783"
-   }
-  },
-  {
-   "rawId": "51011477",
-   "title": "New Inkling Interaction Model",
-   "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "thinkingmachines.ai"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-22T19:03:56Z",
-   "hot": 2.2,
-   "rank": 5,
-   "metrics": {
-    "points": 86,
-    "comments": 14,
-    "discussion": "https://news.ycombinator.com/item?id=51011477"
-   }
-  },
-  {
-   "rawId": "51010247",
-   "title": "The PalmPilot was a software wonderland–no app store required",
-   "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "fastcompany.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-22T17:40:08Z",
-   "hot": 3.9,
-   "rank": 6,
-   "metrics": {
-    "points": 160,
-    "comments": 105,
-    "discussion": "https://news.ycombinator.com/item?id=51010247"
-   }
-  },
-  {
-   "rawId": "51030851",
-   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-   "url": "https://devin.ai/blog/neon-vs-opus",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "devin.ai"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-23T23:51:07Z",
-   "hot": 33.0,
-   "rank": 7,
-   "metrics": {
-    "points": 359,
-    "comments": 122,
-    "discussion": "https://news.ycombinator.com/item?id=51030851"
-   }
-  },
-  {
-   "rawId": "51014394",
-   "title": "Ugly (But Fast) Dot Product",
-   "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "fedemagnani.github.io"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-22T21:57:43Z",
-   "hot": 1.3,
-   "rank": 8,
-   "metrics": {
-    "points": 46,
-    "comments": 6,
-    "discussion": "https://news.ycombinator.com/item?id=51014394"
    }
   },
   {
@@ -183,222 +204,222 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-24T10:20:46Z",
-   "hot": 5.0,
-   "rank": 9,
+   "hot": 19.6,
+   "rank": 10,
    "metrics": {
-    "points": 5,
-    "comments": 0,
+    "points": 147,
+    "comments": 70,
     "discussion": "https://news.ycombinator.com/item?id=51035653"
    }
   },
   {
-   "rawId": "51030873",
-   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "rawId": "51035998",
+   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+   "url": "https://mackgrenfell.com/berlin-wall",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "micjm.com"
+    "mackgrenfell.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T23:53:32Z",
-   "hot": 44.6,
-   "rank": 10,
-   "metrics": {
-    "points": 484,
-    "comments": 244,
-    "discussion": "https://news.ycombinator.com/item?id=51030873"
-   }
-  },
-  {
-   "rawId": "51026332",
-   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "adriankrebs.ch"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-23T17:46:50Z",
-   "hot": 26.2,
+   "publishedAt": "2026-12-24T11:07:04Z",
+   "hot": 19.9,
    "rank": 11,
    "metrics": {
-    "points": 445,
-    "comments": 200,
-    "discussion": "https://news.ycombinator.com/item?id=51026332"
+    "points": 134,
+    "comments": 66,
+    "discussion": "https://news.ycombinator.com/item?id=51035998"
    }
   },
   {
-   "rawId": "51016384",
-   "title": "ChromaType: Syntax Highlighting Baked into the Font",
-   "url": "https://paulirish.github.io/chromatype/",
+   "rawId": "51040075",
+   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "paulirish.github.io"
+    "nsarchive.gwu.edu"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T00:25:44Z",
-   "hot": 1.9,
+   "publishedAt": "2026-12-24T17:05:01Z",
+   "hot": 6.0,
    "rank": 12,
    "metrics": {
-    "points": 64,
-    "comments": 7,
-    "discussion": "https://news.ycombinator.com/item?id=51016384"
+    "points": 6,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=51040075"
    }
   },
   {
-   "rawId": "51034426",
-   "title": "Derek Lowe: A Clinical Trial Nightmare",
-   "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+   "rawId": "51022509",
+   "title": "Pontiac Made Just 72 of the Last Great Muscle Car",
+   "url": "https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "science.org"
+    "hotcars.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-24T07:18:00Z",
-   "hot": 9.0,
+   "publishedAt": "2026-12-23T13:03:36Z",
+   "hot": 1.3,
    "rank": 13,
    "metrics": {
-    "points": 31,
-    "comments": 7,
-    "discussion": "https://news.ycombinator.com/item?id=51034426"
+    "points": 38,
+    "comments": 28,
+    "discussion": "https://news.ycombinator.com/item?id=51022509"
    }
   },
   {
-   "rawId": "51009467",
-   "title": "Beyond the camera bump – An interview with MetaOptics",
-   "url": "https://www.metaoptics.sg/news/beyond-the-camera-bump-an-interview-with-metaoptics",
+   "rawId": "51036911",
+   "title": "OpenAI has banned composing music in Codex",
+   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "metaoptics.sg"
+    "reddit.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-22T16:51:30Z",
-   "hot": 0.1,
+   "publishedAt": "2026-12-24T12:47:51Z",
+   "hot": 62.0,
    "rank": 14,
    "metrics": {
-    "points": 5,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51009467"
+    "points": 313,
+    "comments": 175,
+    "discussion": "https://news.ycombinator.com/item?id=51036911"
    }
   },
   {
-   "rawId": "51018338",
-   "title": "Phantom of Heilbronn",
-   "url": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
+   "rawId": "50999769",
+   "title": "We are entering the software singularity",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "en.wikipedia.org"
+    "borischerny.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T04:22:38Z",
-   "hot": 0.7,
+   "publishedAt": "2026-12-22T00:22:44Z",
+   "hot": 12.9,
    "rank": 15,
    "metrics": {
-    "points": 21,
-    "comments": 5,
-    "discussion": "https://news.ycombinator.com/item?id=51018338"
+    "points": 847,
+    "comments": 1222,
+    "discussion": "https://news.ycombinator.com/item?id=50999769"
    }
   },
   {
-   "rawId": "51032133",
-   "title": "A sonnet for another machine",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "rawId": "51010047",
+   "title": "White-tailed deer glow under UV light, generating photoluminescence",
+   "url": "https://news.uga.edu/glowing-deer/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "openai.com"
+    "news.uga.edu"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-24T02:13:48Z",
-   "hot": 45.2,
+   "publishedAt": "2026-12-22T17:27:32Z",
+   "hot": 0.5,
    "rank": 16,
    "metrics": {
-    "points": 385,
-    "comments": 380,
-    "discussion": "https://news.ycombinator.com/item?id=51032133"
+    "points": 22,
+    "comments": 4,
+    "discussion": "https://news.ycombinator.com/item?id=51010047"
    }
   },
   {
-   "rawId": "51025260",
-   "title": "Beating optimized CUDA with ordinary Rust",
-   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+   "rawId": "51037202",
+   "title": "Show HN: BUSE – Block Devices in Userspace",
+   "url": "https://github.com/guilt/buse",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "vectorware.com"
+    "github.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T16:29:20Z",
-   "hot": 20.1,
+   "publishedAt": "2026-12-24T13:12:45Z",
+   "hot": 9.3,
    "rank": 17,
    "metrics": {
-    "points": 366,
-    "comments": 143,
-    "discussion": "https://news.ycombinator.com/item?id=51025260"
+    "points": 43,
+    "comments": 21,
+    "discussion": "https://news.ycombinator.com/item?id=51037202"
    }
   },
   {
-   "rawId": "51029028",
-   "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+   "rawId": "51016958",
+   "title": "Community Sans: an average of crowdsourced handwriting",
+   "url": "https://communitysans.com/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "jamanetwork.com"
+    "communitysans.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T21:18:15Z",
-   "hot": 16.2,
+   "publishedAt": "2026-12-23T01:25:21Z",
+   "hot": 1.7,
    "rank": 18,
    "metrics": {
-    "points": 217,
-    "comments": 117,
-    "discussion": "https://news.ycombinator.com/item?id=51029028"
+    "points": 68,
+    "comments": 11,
+    "discussion": "https://news.ycombinator.com/item?id=51016958"
    }
   },
   {
-   "rawId": "51028780",
-   "title": "Paged Out Issue #10 [pdf]",
-   "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+   "rawId": "51010247",
+   "title": "The PalmPilot was a software wonderland–no app store required",
+   "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "pagedout.institute"
+    "fastcompany.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T20:57:30Z",
-   "hot": 17.6,
+   "publishedAt": "2026-12-22T17:40:08Z",
+   "hot": 5.6,
    "rank": 19,
    "metrics": {
-    "points": 242,
-    "comments": 18,
-    "discussion": "https://news.ycombinator.com/item?id=51028780"
+    "points": 269,
+    "comments": 177,
+    "discussion": "https://news.ycombinator.com/item?id=51010247"
+   }
+  },
+  {
+   "rawId": "51037898",
+   "title": "Rust 1.101.0",
+   "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "blog.rust-lang.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T14:10:34Z",
+   "hot": 36.0,
+   "rank": 20,
+   "metrics": {
+    "points": 132,
+    "comments": 17,
+    "discussion": "https://news.ycombinator.com/item?id=51037898"
    }
   }
  ]
