@@ -1,31 +1,73 @@
 {
- "updated": "2026-12-24T17:50:47Z",
+ "updated": "2026-12-24T23:07:05Z",
  "source": "hackernews",
  "items": [
   {
-   "rawId": "51036170",
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "rawId": "51027595",
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "vectorwire.ai"
+    "semafor.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-24T11:33:09Z",
-   "hot": 126.2,
+   "publishedAt": "2026-12-23T19:17:45Z",
+   "hot": 27.4,
    "rank": 1,
    "metrics": {
-    "points": 794,
-    "comments": 479,
-    "discussion": "https://news.ycombinator.com/item?id=51036170"
+    "points": 762,
+    "comments": 286,
+    "discussion": "https://news.ycombinator.com/item?id=51027595"
+   }
+  },
+  {
+   "rawId": "50991550",
+   "title": "Getting Started with Open Models",
+   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "gist.github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-21T14:59:51Z",
+   "hot": 5.9,
+   "rank": 2,
+   "metrics": {
+    "points": 471,
+    "comments": 57,
+    "discussion": "https://news.ycombinator.com/item?id=50991550"
+   }
+  },
+  {
+   "rawId": "51041924",
+   "title": "Backdoor in upstream anacron since Dec 2025",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "openwall.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T19:48:05Z",
+   "hot": 47.6,
+   "rank": 3,
+   "metrics": {
+    "points": 158,
+    "comments": 20,
+    "discussion": "https://news.ycombinator.com/item?id=51041924"
    }
   },
   {
    "rawId": "51039008",
-   "title": "The Hackintosh Is Back",
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
    "videoUrl": null,
    "category": "news",
@@ -36,201 +78,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-24T15:42:51Z",
-   "hot": 85.8,
-   "rank": 2,
+   "hot": 50.0,
+   "rank": 4,
    "metrics": {
-    "points": 183,
-    "comments": 81,
+    "points": 370,
+    "comments": 173,
     "discussion": "https://news.ycombinator.com/item?id=51039008"
    }
   },
   {
-   "rawId": "51036098",
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "rawId": "51042528",
+   "title": "Roc is sans-io",
+   "url": "https://arjunbajaj.com/roc-is-sans-io/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "reuters.com"
+    "arjunbajaj.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-24T11:23:22Z",
-   "hot": 48.9,
-   "rank": 3,
-   "metrics": {
-    "points": 316,
-    "comments": 827,
-    "discussion": "https://news.ycombinator.com/item?id=51036098"
-   }
-  },
-  {
-   "rawId": "51033885",
-   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-   "url": "https://www.fermionresearch.com/research/neutrino-2/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "fermionresearch.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T06:01:58Z",
-   "hot": 52.6,
-   "rank": 4,
-   "metrics": {
-    "points": 621,
-    "comments": 293,
-    "discussion": "https://news.ycombinator.com/item?id=51033885"
-   }
-  },
-  {
-   "rawId": "51037432",
-   "title": "Loyal Puli 1.5",
-   "url": "https://loyal.ai/puli1.5",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "loyal.ai"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T13:33:24Z",
-   "hot": 29.1,
+   "publishedAt": "2026-12-24T20:40:16Z",
+   "hot": 24.1,
    "rank": 5,
    "metrics": {
-    "points": 125,
-    "comments": 34,
-    "discussion": "https://news.ycombinator.com/item?id=51037432"
+    "points": 59,
+    "comments": 14,
+    "discussion": "https://news.ycombinator.com/item?id=51042528"
    }
   },
   {
-   "rawId": "51039205",
-   "title": "Tell HN: Merry Christmas",
-   "url": "https://news.ycombinator.com/item?id=51039205",
+   "rawId": "51043148",
+   "title": "A full 0-click AirDrop chain from a TLS bug",
+   "url": "https://calif.io/research/airdrop",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "Ask HN"
+    "calif.io"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-24T15:58:26Z",
-   "hot": 155.9,
+   "publishedAt": "2026-12-24T21:42:31Z",
+   "hot": 19.2,
    "rank": 6,
    "metrics": {
-    "points": 292,
-    "comments": 68,
-    "discussion": "https://news.ycombinator.com/item?id=51039205"
-   }
-  },
-  {
-   "rawId": "51039208",
-   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-   "url": "https://news.ycombinator.com/item?id=51039208",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T15:58:39Z",
-   "hot": 43.3,
-   "rank": 7,
-   "metrics": {
-    "points": 81,
-    "comments": 88,
-    "discussion": "https://news.ycombinator.com/item?id=51039208"
-   }
-  },
-  {
-   "rawId": "51025885",
-   "title": "Shellvetica",
-   "url": "https://eieio.games/shellvetica/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "eieio.games"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-23T17:13:48Z",
-   "hot": 51.3,
-   "rank": 8,
-   "metrics": {
-    "points": 1262,
-    "comments": 162,
-    "discussion": "https://news.ycombinator.com/item?id=51025885"
-   }
-  },
-  {
-   "rawId": "51034783",
-   "title": "Samsung moves SmartThings API access behind paywall",
-   "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "community.smartthings.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T08:12:25Z",
-   "hot": 24.2,
-   "rank": 9,
-   "metrics": {
-    "points": 233,
-    "comments": 86,
-    "discussion": "https://news.ycombinator.com/item?id=51034783"
-   }
-  },
-  {
-   "rawId": "51035653",
-   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-   "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "conductorshare.nd.edu"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T10:20:46Z",
-   "hot": 19.6,
-   "rank": 10,
-   "metrics": {
-    "points": 147,
-    "comments": 70,
-    "discussion": "https://news.ycombinator.com/item?id=51035653"
-   }
-  },
-  {
-   "rawId": "51035998",
-   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-   "url": "https://mackgrenfell.com/berlin-wall",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "mackgrenfell.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T11:07:04Z",
-   "hot": 19.9,
-   "rank": 11,
-   "metrics": {
-    "points": 134,
-    "comments": 66,
-    "discussion": "https://news.ycombinator.com/item?id=51035998"
+    "points": 27,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=51043148"
    }
   },
   {
@@ -246,102 +141,228 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-24T17:05:01Z",
-   "hot": 6.0,
-   "rank": 12,
+   "hot": 26.2,
+   "rank": 7,
    "metrics": {
-    "points": 6,
-    "comments": 0,
+    "points": 158,
+    "comments": 66,
     "discussion": "https://news.ycombinator.com/item?id=51040075"
    }
   },
   {
-   "rawId": "51022509",
-   "title": "Pontiac Made Just 72 of the Last Great Muscle Car",
-   "url": "https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/",
+   "rawId": "51036098",
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "hotcars.com"
+    "reuters.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T13:03:36Z",
-   "hot": 1.3,
+   "publishedAt": "2026-12-24T11:23:22Z",
+   "hot": 51.1,
+   "rank": 8,
+   "metrics": {
+    "points": 599,
+    "comments": 972,
+    "discussion": "https://news.ycombinator.com/item?id=51036098"
+   }
+  },
+  {
+   "rawId": "51028540",
+   "title": "Show HN: Say Sans – see how English sounds",
+   "url": "https://adam.am/saysans/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "adam.am"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T20:34:29Z",
+   "hot": 4.9,
+   "rank": 9,
+   "metrics": {
+    "points": 131,
+    "comments": 78,
+    "discussion": "https://news.ycombinator.com/item?id=51028540"
+   }
+  },
+  {
+   "rawId": "51030842",
+   "title": "The hard problem of consciousness doesn't correlate with anything",
+   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "astralcodexten.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T23:50:16Z",
+   "hot": 5.5,
+   "rank": 10,
+   "metrics": {
+    "points": 127,
+    "comments": 196,
+    "discussion": "https://news.ycombinator.com/item?id=51030842"
+   }
+  },
+  {
+   "rawId": "51041097",
+   "title": "An Ode to Header Files",
+   "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "blog.reverberate.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T18:33:57Z",
+   "hot": 18.7,
+   "rank": 11,
+   "metrics": {
+    "points": 85,
+    "comments": 62,
+    "discussion": "https://news.ycombinator.com/item?id=51041097"
+   }
+  },
+  {
+   "rawId": "51028723",
+   "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+   "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "nytimes.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T20:50:59Z",
+   "hot": 3.7,
+   "rank": 12,
+   "metrics": {
+    "points": 96,
+    "comments": 57,
+    "discussion": "https://news.ycombinator.com/item?id=51028723"
+   }
+  },
+  {
+   "rawId": "51021064",
+   "title": "Cutting files is a broken abstraction",
+   "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "whynothugo.nl"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T10:29:11Z",
+   "hot": 1.0,
    "rank": 13,
    "metrics": {
-    "points": 38,
-    "comments": 28,
-    "discussion": "https://news.ycombinator.com/item?id=51022509"
+    "points": 35,
+    "comments": 6,
+    "discussion": "https://news.ycombinator.com/item?id=51021064"
    }
   },
   {
-   "rawId": "51036911",
-   "title": "OpenAI has banned composing music in Codex",
-   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "rawId": "51035762",
+   "title": "I built a live commentator for my kids' table hockey game",
+   "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "reddit.com"
+    "simedw.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-24T12:47:51Z",
-   "hot": 62.0,
+   "publishedAt": "2026-12-24T10:33:33Z",
+   "hot": 6.1,
    "rank": 14,
    "metrics": {
-    "points": 313,
-    "comments": 175,
-    "discussion": "https://news.ycombinator.com/item?id=51036911"
+    "points": 76,
+    "comments": 12,
+    "discussion": "https://news.ycombinator.com/item?id=51035762"
    }
   },
   {
-   "rawId": "50999769",
-   "title": "We are entering the software singularity",
-   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "rawId": "51032936",
+   "title": "The IBM mainframe: How it runs and why it survives (2023)",
+   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "borischerny.com"
+    "arstechnica.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-22T00:22:44Z",
-   "hot": 12.9,
+   "publishedAt": "2026-12-24T03:58:11Z",
+   "hot": 4.9,
    "rank": 15,
    "metrics": {
-    "points": 847,
-    "comments": 1222,
-    "discussion": "https://news.ycombinator.com/item?id=50999769"
+    "points": 94,
+    "comments": 34,
+    "discussion": "https://news.ycombinator.com/item?id=51032936"
    }
   },
   {
-   "rawId": "51010047",
-   "title": "White-tailed deer glow under UV light, generating photoluminescence",
-   "url": "https://news.uga.edu/glowing-deer/",
+   "rawId": "51025885",
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "news.uga.edu"
+    "eieio.games"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-22T17:27:32Z",
-   "hot": 0.5,
+   "publishedAt": "2026-12-23T17:13:48Z",
+   "hot": 44.3,
    "rank": 16,
    "metrics": {
-    "points": 22,
-    "comments": 4,
-    "discussion": "https://news.ycombinator.com/item?id=51010047"
+    "points": 1325,
+    "comments": 163,
+    "discussion": "https://news.ycombinator.com/item?id=51025885"
    }
   },
   {
-   "rawId": "51037202",
-   "title": "Show HN: BUSE – Block Devices in Userspace",
-   "url": "https://github.com/guilt/buse",
+   "rawId": "51024401",
+   "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+   "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "yagiz.co"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T15:29:43Z",
+   "hot": 0.6,
+   "rank": 17,
+   "metrics": {
+    "points": 18,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=51024401"
+   }
+  },
+  {
+   "rawId": "51043687",
+   "title": "Ombrine – a web browser written from scratch in Go",
+   "url": "https://github.com/ombrine/ombrine",
    "videoUrl": null,
    "category": "news",
    "tags": [
@@ -350,76 +371,55 @@
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-24T13:12:45Z",
-   "hot": 9.3,
-   "rank": 17,
-   "metrics": {
-    "points": 43,
-    "comments": 21,
-    "discussion": "https://news.ycombinator.com/item?id=51037202"
-   }
-  },
-  {
-   "rawId": "51016958",
-   "title": "Community Sans: an average of crowdsourced handwriting",
-   "url": "https://communitysans.com/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "communitysans.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-23T01:25:21Z",
-   "hot": 1.7,
+   "publishedAt": "2026-12-24T22:37:23Z",
+   "hot": 3.0,
    "rank": 18,
    "metrics": {
-    "points": 68,
-    "comments": 11,
-    "discussion": "https://news.ycombinator.com/item?id=51016958"
+    "points": 3,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=51043687"
    }
   },
   {
-   "rawId": "51010247",
-   "title": "The PalmPilot was a software wonderland–no app store required",
-   "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+   "rawId": "51041036",
+   "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+   "url": "https://github.com/margelo/nitro-ui",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "fastcompany.com"
+    "github.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-22T17:40:08Z",
-   "hot": 5.6,
+   "publishedAt": "2026-12-24T18:29:22Z",
+   "hot": 8.9,
    "rank": 19,
    "metrics": {
-    "points": 269,
-    "comments": 177,
-    "discussion": "https://news.ycombinator.com/item?id=51010247"
+    "points": 41,
+    "comments": 22,
+    "discussion": "https://news.ycombinator.com/item?id=51041036"
    }
   },
   {
-   "rawId": "51037898",
-   "title": "Rust 1.101.0",
-   "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+   "rawId": "51042083",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "blog.rust-lang.org"
+    "github.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-24T14:10:34Z",
-   "hot": 36.0,
+   "publishedAt": "2026-12-24T20:02:13Z",
+   "hot": 130.8,
    "rank": 20,
    "metrics": {
-    "points": 132,
-    "comments": 17,
-    "discussion": "https://news.ycombinator.com/item?id=51037898"
+    "points": 403,
+    "comments": 167,
+    "discussion": "https://news.ycombinator.com/item?id=51042083"
    }
   }
  ]
