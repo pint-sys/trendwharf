@@ -1,8 +1,44 @@
 {
- "updated": "2026-12-24T02:49:20Z",
+ "updated": "2026-12-24T10:44:24Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
+  {
+   "rawId": "clint eastwood",
+   "title": "Clint Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American actor and filmmaker (1930–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 4144898,
+   "rank": 1,
+   "metrics": {
+    "views": 4144898,
+    "change": 37316
+   }
+  },
+  {
+   "rawId": "clint eastwood filmography",
+   "title": "Clint Eastwood filmography",
+   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Clint_Eastwood_1976_%28cropped%29.jpg/330px-Clint_Eastwood_1976_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 643320,
+   "rank": 2,
+   "metrics": {
+    "views": 643320,
+    "change": 28240
+   }
+  },
   {
    "rawId": "avengers: doomsday",
    "title": "Avengers: Doomsday",
@@ -14,29 +50,119 @@
    "summary": "2026 Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 723906,
-   "rank": 1,
+   "hot": 597796,
+   "rank": 3,
    "metrics": {
-    "views": 723906,
-    "change": -18
+    "views": 597796,
+    "change": -17
    }
   },
   {
-   "rawId": "tommy devito (american football)",
-   "title": "Tommy DeVito (American football)",
-   "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
+   "rawId": "scott eastwood",
+   "title": "Scott Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Scott_Eastwood",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "NFL quarterback (born 1998). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tommy_DeVito_Jun_2024.png/330px-Tommy_DeVito_Jun_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "American actor and producer (born 1986). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scott_Eastwood_2025.jpg/330px-Scott_Eastwood_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 241253,
-   "rank": 2,
+   "hot": 350912,
+   "rank": 4,
    "metrics": {
-    "views": 241253,
-    "change": 7395
+    "views": 350912,
+    "change": 12979
+   }
+  },
+  {
+   "rawId": "sondra locke",
+   "title": "Sondra Locke",
+   "url": "https://en.wikipedia.org/wiki/Sondra_Locke",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American actress (1944–2018). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Sondra_Locke_1969.jpg/330px-Sondra_Locke_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 349810,
+   "rank": 5,
+   "metrics": {
+    "views": 349810,
+    "change": 21818
+   }
+  },
+  {
+   "rawId": "personal life of clint eastwood",
+   "title": "Personal life of Clint Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Personal_life_of_Clint_Eastwood",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Personal life of Clint Eastwood. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
+   "publishedAt": null,
+   "hot": 286401,
+   "rank": 6,
+   "metrics": {
+    "views": 286401,
+    "change": 40068
+   }
+  },
+  {
+   "rawId": "francesca eastwood",
+   "title": "Francesca Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Francesca_Eastwood",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American television personality. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8.jpg/330px-Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 228492,
+   "rank": 7,
+   "metrics": {
+    "views": 228492,
+    "change": 18342
+   }
+  },
+  {
+   "rawId": "frances fisher",
+   "title": "Frances Fisher",
+   "url": "https://en.wikipedia.org/wiki/Frances_Fisher",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American actress (born 1952). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/FrancesFisher-byPhilipRomano.jpg/330px-FrancesFisher-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 225857,
+   "rank": 8,
+   "metrics": {
+    "views": 225857,
+    "change": 11488
+   }
+  },
+  {
+   "rawId": "kyle eastwood",
+   "title": "Kyle Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Kyle_Eastwood",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American jazz bassist and composer (born 1968). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Kyle_Eastwood_%28cropped%29.jpg/330px-Kyle_Eastwood_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 203809,
+   "rank": 9,
+   "metrics": {
+    "views": 203809,
+    "change": 27075
    }
   },
   {
@@ -50,65 +176,11 @@
    "summary": "2026 film by Denis Villeneuve. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 230553,
-   "rank": 3,
+   "hot": 201305,
+   "rank": 10,
    "metrics": {
-    "views": 230553,
-    "change": -23
-   }
-  },
-  {
-   "rawId": "frankie valli",
-   "title": "Frankie Valli",
-   "url": "https://en.wikipedia.org/wiki/Frankie_Valli",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American singer (1934–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Frankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29_%28fxd%29.jpg/330px-Frankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29_%28fxd%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 186284,
-   "rank": 4,
-   "metrics": {
-    "views": 186284,
-    "change": -71
-   }
-  },
-  {
-   "rawId": "the legend of zelda (film)",
-   "title": "The Legend of Zelda (film)",
-   "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Upcoming film by Wes Ball. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d5/The_Legend_of_Zelda_film_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 183252,
-   "rank": 5,
-   "metrics": {
-    "views": 183252,
-    "change": 2997
-   }
-  },
-  {
-   "rawId": "richard portnow",
-   "title": "Richard Portnow",
-   "url": "https://en.wikipedia.org/wiki/Richard_Portnow",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American actor (1947–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d6/Richard_Portnow_in_Suits_%28TV_Series%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 158334,
-   "rank": 6,
-   "metrics": {
-    "views": 158334,
-    "change": 624
+    "views": 201305,
+    "change": -13
    }
   },
   {
@@ -122,245 +194,173 @@
    "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 146975,
-   "rank": 7,
-   "metrics": {
-    "views": 146975,
-    "change": -9
-   }
-  },
-  {
-   "rawId": "rav wilding",
-   "title": "Rav Wilding",
-   "url": "https://en.wikipedia.org/wiki/Rav_Wilding",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "British television personality and former police officer (born 1977). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Rav_Wilding_TV_Presenter.jpg/330px-Rav_Wilding_TV_Presenter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 121790,
-   "rank": 8,
-   "metrics": {
-    "views": 121790,
-    "change": 28289
-   }
-  },
-  {
-   "rawId": "avengers: secret wars",
-   "title": "Avengers: Secret Wars",
-   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Upcoming Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Avengers_Secret_Wars_logo.jpg/330px-Avengers_Secret_Wars_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 121020,
-   "rank": 9,
-   "metrics": {
-    "views": 121020,
-    "change": -18
-   }
-  },
-  {
-   "rawId": "killing of jonbenét ramsey",
-   "title": "Killing of JonBenét Ramsey",
-   "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "1996 unsolved murder in Boulder, Colorado, US. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/88/Jonbenet-ramsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 108367,
-   "rank": 10,
-   "metrics": {
-    "views": 108367,
-    "change": -18
-   }
-  },
-  {
-   "rawId": "nick cannon",
-   "title": "Nick Cannon",
-   "url": "https://en.wikipedia.org/wiki/Nick_Cannon",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American comedian (born 1980). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Nick_Cannon_and_Courtney_Bee_at_Essence_Fest_2025_%283%29_%28cropped%29.jpg/330px-Nick_Cannon_and_Courtney_Bee_at_Essence_Fest_2025_%283%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 99390,
+   "hot": 199252,
    "rank": 11,
    "metrics": {
-    "views": 99390,
-    "change": -9
+    "views": 199252,
+    "change": 36
    }
   },
   {
-   "rawId": "pmsf",
-   "title": "PMSF",
-   "url": "https://en.wikipedia.org/wiki/PMSF",
+   "rawId": "alison eastwood",
+   "title": "Alison Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Alison_Eastwood",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Chemical compound. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/PMSF.svg/330px-PMSF.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "American film director and actress. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Alison_Eastwood_2012.jpg/330px-Alison_Eastwood_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 98887,
+   "hot": 188980,
    "rank": 12,
    "metrics": {
-    "views": 98887,
-    "change": 8721
+    "views": 188980,
+    "change": 23231
    }
   },
   {
-   "rawId": "2027 pdc world darts championship",
-   "title": "2027 PDC World Darts Championship",
-   "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+   "rawId": "dina eastwood",
+   "title": "Dina Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Dina_Eastwood",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Darts tournament. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": null,
+   "summary": "American news anchor. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/c7/DinaEastwood_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 96379,
+   "hot": 284991,
    "rank": 13,
    "metrics": {
-    "views": 96379,
-    "change": -1
+    "views": 284991,
+    "change": 38308
    }
   },
   {
-   "rawId": "bo bragason",
-   "title": "Bo Bragason",
-   "url": "https://en.wikipedia.org/wiki/Bo_Bragason",
+   "rawId": "carmel-by-the-sea, california",
+   "title": "Carmel-by-the-Sea, California",
+   "url": "https://en.wikipedia.org/wiki/Carmel-by-the-Sea%2C_California",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "British actress (born 2004). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": null,
+   "summary": "City in California, United States. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Carmel_Mission_Church.jpg/330px-Carmel_Mission_Church.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 94089,
+   "hot": 152361,
    "rank": 14,
    "metrics": {
-    "views": 94089,
-    "change": 3482
+    "views": 152361,
+    "change": 22573
    }
   },
   {
-   "rawId": "sam neill",
-   "title": "Sam Neill",
-   "url": "https://en.wikipedia.org/wiki/Sam_Neill",
+   "rawId": "http",
+   "title": "HTTP",
+   "url": "https://en.wikipedia.org/wiki/HTTP",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "New Zealand actor (1947–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sam_Neill_2010.jpg/330px-Sam_Neill_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "Application layer protocol. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/HTTP_logo.svg/330px-HTTP_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 84979,
+   "hot": 119830,
    "rank": 15,
    "metrics": {
-    "views": 84979,
-    "change": 1019
+    "views": 119830,
+    "change": 9844
    }
   },
   {
-   "rawId": "ansel adams",
-   "title": "Ansel Adams",
-   "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
+   "rawId": "the further mis-adventures of cliff booth",
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American photographer and environmentalist (1902–1984). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ansel_Adams_and_camera.jpg/330px-Ansel_Adams_and_camera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "2026 film by David Fincher. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/a2/The_Further_Mis-Adventures_of_Cliff_Booth_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 83289,
+   "hot": 117022,
    "rank": 16,
    "metrics": {
-    "views": 83289,
-    "change": 4
+    "views": 117022,
+    "change": 655
    }
   },
   {
-   "rawId": "benjamin evan ainsworth",
-   "title": "Benjamin Evan Ainsworth",
-   "url": "https://en.wikipedia.org/wiki/Benjamin_Evan_Ainsworth",
+   "rawId": "the legend of zelda (film)",
+   "title": "The Legend of Zelda (film)",
+   "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "English actor (born 2008). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": null,
+   "summary": "Upcoming film by Wes Ball. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d5/The_Legend_of_Zelda_film_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 82425,
+   "hot": 115088,
    "rank": 17,
    "metrics": {
-    "views": 82425,
-    "change": 3552
+    "views": 115088,
+    "change": -37
    }
   },
   {
-   "rawId": "lance henriksen",
-   "title": "Lance Henriksen",
-   "url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
+   "rawId": "juror no. 2",
+   "title": "Juror No. 2",
+   "url": "https://en.wikipedia.org/wiki/Juror_No._2",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American actor (1940–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Lance_Henriksen_Dragon_Con_%28cropped%29.jpg/330px-Lance_Henriksen_Dragon_Con_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "2024 film by Clint Eastwood. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/be/Juror_No._2_%282024%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 81652,
+   "hot": 114437,
    "rank": 18,
    "metrics": {
-    "views": 81652,
-    "change": -75
+    "views": 114437,
+    "change": 12993
    }
   },
   {
-   "rawId": "lauren boebert",
-   "title": "Lauren Boebert",
-   "url": "https://en.wikipedia.org/wiki/Lauren_Boebert",
+   "rawId": "unforgiven",
+   "title": "Unforgiven",
+   "url": "https://en.wikipedia.org/wiki/Unforgiven",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American politician (born 1986). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Lauren_Boebert_117th_U.S_Congress_%283x4_cropped%29_%282%29.jpg/330px-Lauren_Boebert_117th_U.S_Congress_%283x4_cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "1992 film by Clint Eastwood. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/4e/Unforgiven_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 81547,
+   "hot": 108838,
    "rank": 19,
    "metrics": {
-    "views": 81547,
-    "change": 383
+    "views": 108838,
+    "change": 8720
    }
   },
   {
-   "rawId": "list of marvel cinematic universe films",
-   "title": "List of Marvel Cinematic Universe films",
-   "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+   "rawId": "werwulf",
+   "title": "Werwulf",
+   "url": "https://en.wikipedia.org/wiki/Werwulf",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American superhero films. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7f/Marvel_Cinematic_Universe_Infinity_Saga_artwork.jpeg/330px-Marvel_Cinematic_Universe_Infinity_Saga_artwork.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "2026 film by Robert Eggers. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 78080,
+   "hot": 108208,
    "rank": 20,
    "metrics": {
-    "views": 78080,
-    "change": -9
+    "views": 108208,
+    "change": 154
    }
   }
  ]

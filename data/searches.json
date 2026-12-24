@@ -1,255 +1,255 @@
 {
- "updated": "2026-12-24T02:49:20Z",
+ "updated": "2026-12-24T10:44:24Z",
  "source": "searches",
  "country": "US",
  "items": [
   {
-   "rawId": "nuggets vs lakers",
-   "query": "nuggets vs lakers",
-   "traffic": "10000+",
-   "trafficNum": 10000,
-   "publishedAt": "2026-12-24T02:00:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1uitDNjlw7aIqKye6RhXbYlQGkloszUhat4ZSLtfX84A2v9f8ZfKkOytCvYw",
+   "rawId": "consumers energy",
+   "query": "consumers energy",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-24T08:20:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0hbOqytkaJRg5Ng9A6g3LVzfzVUoM0LM_0P01z_nzfSzFt0Lw1Xo92PZuuuw",
    "news": [
     {
-     "title": "Today's top games to watch, best bets, odds: Nuggets vs. Lakers, Poinsettia Bowl and more",
-     "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-nuggets-vs-lakers-poinsettia-bowl-and-more/",
-     "source": "CBS Sports"
+     "title": "Heavy lake-effect, strong winds: what to expect",
+     "url": "https://www.woodtv.com/weather/severe-thunderstorms-on-wednesday-followed-by-christmas-eve-snow/",
+     "source": "WOODTV.com"
     },
     {
-     "title": "Brutal injury wave, Denver’s ugly debut & the NBA’s newsy weekend with Andrew Sharp",
-     "url": "https://sports.yahoo.com/nba/article/brutal-injury-wave-denvers-ugly-debut--the-nbas-newsy-weekend-with-andrew-sharp-203553206.html",
-     "source": "Yahoo Sports"
+     "title": "DTE deploys more than 1,300 workers as holiday storm threatens Southeast Michigan",
+     "url": "https://www.clickondetroit.com/weather/2026/12/24/dte-deploys-more-than-1300-workers-as-holiday-storm-threatens-southeast-michigan/",
+     "source": "ClickOnDetroit | WDIV Local 4"
     },
     {
-     "title": "Denver Nuggets vs LA Lakers Prediction, Picks & Odds | NBA Wednesday",
-     "url": "https://www.sportsgambler.com/betting-tips/basketball/denver-nuggets-vs-la-lakers-prediction-odds-6019990/",
+     "title": "FIRST ALERT WEATHER DAYS as snow impacts holiday travel west",
+     "url": "https://www.uppermichiganssource.com/2026/12/23/first-alert-weather-days-snow-impacts-holiday-travel-west/",
+     "source": "Upper Michigan's Source"
+    }
+   ]
+  },
+  {
+   "rawId": "perth wildcats",
+   "query": "perth wildcats",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-24T07:50:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdL5CltRpJtMnW1mBgWhGBDOYJPsZVqIx0pSEXY7nmxg3NJRl1f9y9NZqd0Kk",
+   "news": [
+    {
+     "title": "Adelaide 36ers vs Perth Wildcats Prediction, Betting Tips & Odds | 24 Dec 2026",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/adelaide-36ers-vs-perth-wildcats-prediction-odds-2026-12-24/",
      "source": "Sportsgambler"
+    },
+    {
+     "title": "Adelaide, Perth set for a \"barn burner\"",
+     "url": "https://www.nbl.com.au/news/adelaide-36ers-momentum-perth-wildcats-jla-wortho",
+     "source": "NBL Australia"
+    },
+    {
+     "title": "Match preview: Sixers preparing for Christmas Eve cracker against Wildcats",
+     "url": "https://www.adelaide36ers.com/news/match-preview-sixers-preparing-for-christmas-eve-cracker-against-wildcats",
+     "source": "Adelaide 36ers"
     }
    ]
   },
   {
-   "rawId": "warriors vs clippers",
-   "query": "warriors vs clippers",
-   "traffic": "5000+",
-   "trafficNum": 5000,
-   "publishedAt": "2026-12-24T02:30:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0KISF9q6lZUR6bdgl8gf109xN9GWSlKGMzeP8ScLD0n5m46jC4Sij_POoV9o",
+   "rawId": "pittsburgh weather",
+   "query": "pittsburgh weather",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-24T10:20:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJiCP0Ojl9X5YraTNGzC5n1CVrTDzl6XRZzr3jk0o2OFziigUxYlS3nqZfCN0",
    "news": [
     {
-     "title": "Stephen Curry, Draymond Green injury updates for Clippers game",
-     "url": "https://sports.yahoo.com/nba/articles/stephen-curry-draymond-green-injury-002229733.html",
-     "source": "Yahoo Sports"
+     "title": "Hour by hour: When severe storm threat moves through Cincinnati",
+     "url": "https://www.wlwt.com/article/cincinnati-severe-weather-threat-storms-tornado-wednesday/74781713",
+     "source": "WLWT"
     },
     {
-     "title": "Is Steph Curry playing tonight? Latest NBA injury update for Warriors vs. Clippers",
-     "url": "https://fansided.com/nba/is-steph-curry-playing-tonight-latest-nba-injury-update-for-warriors-vs-clippers-01mahvcm9kjd",
-     "source": "FanSided"
+     "title": "Steady rain overnight, showers and warm Christmas Eve",
+     "url": "https://www.abc27.com/weather/rain-develops-today-as-temperatures-and-winds-increase-worst-part-of-storm-is-tonight/",
+     "source": "ABC27"
     },
     {
-     "title": "Golden State Warriors vs Los Angeles Clippers Prediction, Pick, NBA Odds -- Wednesday, December 23",
-     "url": "https://www.actionnetwork.com/nba/golden-state-warriors-vs-los-angeles-clippers-prediction-pick-nba-odds-for-wednesday-december-23",
-     "source": "Action Network"
+     "title": "WCTV First Alert Weather Day on Wednesday",
+     "url": "https://www.wctv.tv/2026/12/23/wctv-first-alert-weather-day-wednesday/",
+     "source": "WCTV"
     }
    ]
   },
   {
-   "rawId": "mavericks vs kings",
-   "query": "mavericks vs kings",
-   "traffic": "5000+",
-   "trafficNum": 5000,
-   "publishedAt": "2026-12-24T02:10:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBWVTgJpMr9CIr3Y9WcLX6ojQban3kfkijsLWavar--La-NfaZKbcI7ZR-L5M",
+   "rawId": "history",
+   "query": "history",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-24T09:20:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWxKQ0l5PI7syzkyGVCmlOcrDvfFKoumF_sJjvNfWlkx3_CPBUl3mBuqTgWVM",
    "news": [
     {
-     "title": "Mavericks vs. Kings Injury Report: 8 Players Ruled Out",
-     "url": "https://sports.yahoo.com/nba/articles/mavericks-vs-kings-injury-report-205738712.html",
-     "source": "Yahoo Sports"
+     "title": "Today in History: December 24, 2026",
+     "url": "https://www.baltimoresun.com/2026/12/24/today-in-history-december-24-2026/",
+     "source": "Baltimore Sun"
     },
     {
-     "title": "Kings vs. Mavericks Preview: Shootout at the Not-So-OK Corral",
-     "url": "https://kingsherald.com/articles/kings-vs-mavericks-preview-shootout-at-the-not-so-ok-corral/",
-     "source": "The Kings Herald"
+     "title": "Tolerating War, Peace and the Christmas Truce of 1914",
+     "url": "https://www.counterpunch.org/2026/12/23/tolerating-war-peace-and-the-christmas-truce-of-1914/",
+     "source": "CounterPunch.org"
     },
     {
-     "title": "Kings vs. Mavericks Injury Report: Domantas Sabonis Among 4 Starters Listed",
-     "url": "https://www.si.com/nba/kings/onsi/kings-vs-mavericks-injury-report-domantas-sabonis-among-4-starters-listed",
-     "source": "Sports Illustrated"
+     "title": "Today In History",
+     "url": "https://www.fultoncountynews.com/articles/today-in-history-407/",
+     "source": "Fulton County News"
     }
    ]
   },
   {
-   "rawId": "jude law",
-   "query": "jude law",
-   "traffic": "1000+",
-   "trafficNum": 1000,
-   "publishedAt": "2026-12-24T02:10:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQny3vpcCM2WXdoaRdS8ozRFgkHppTNiCh9KOyi5rC2sGgjaomJrm747sibp2k",
+   "rawId": "power outage near me",
+   "query": "power outage near me",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-24T08:40:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhusEHDjJ060f-0iyY5lFQnPKE7xXL-dLrwj2KSEm8I5d2TnwuG-vbPknf4to",
    "news": [
     {
-     "title": "Andrew Garfield Reveals the Unusual Routine That Made Jude Law His ‘Brother Forever’",
-     "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/andrew-garfield-reveals-unusual-routine-160005452.html",
-     "source": "Yahoo"
+     "title": "Mylar balloon hits power lines, ignites pole and causes outage on Spring Mountain Road",
+     "url": "https://www.fox5vegas.com/2026/12/21/mylar-balloon-hits-power-lines-ignites-pole-causes-outage-spring-mountain-road/",
+     "source": "FOX5 Vegas"
     },
     {
-     "title": "Jude Law and Andrew Garfield are as ‘intimate as can be’ after filming Wild Things",
-     "url": "https://www.the-independent.com/arts-entertainment/tv/news/jude-law-andrew-garfield-intimate-siegfried-roy-b3105784.html",
-     "source": "The Independent"
+     "title": "Mylar balloon blamed for outage that left 1,500 customers, Fashion Show Mall without power",
+     "url": "https://www.ktnv.com/news/mylar-balloon-blamed-for-outage-that-left-1-500-customers-fashion-show-mall-without-power",
+     "source": "KTNV Las Vegas"
     },
     {
-     "title": "Andrew Garfield Reveals He and Jude Law “Bonded” While Getting “Naked” Tans Together",
-     "url": "https://www.eonline.com/videos/2524570691759/andrew-garfield-reveals-he-and-jude-law-bonded-while-getting-naked-tans-together",
-     "source": "E! News"
+     "title": "Balloon causes outage near Las Vegas Strip, more than 1,500 affected",
+     "url": "https://www.8newsnow.com/news/local-news/balloon-hits-power-line-causes-outage-near-las-vegas-strip-more-than-1500-affected/",
+     "source": "KLAS 8 News Now"
     }
    ]
   },
   {
-   "rawId": "love actually cast",
-   "query": "love actually cast",
-   "traffic": "1000+",
-   "trafficNum": 1000,
-   "publishedAt": "2026-12-24T02:00:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj9luumVA2IvvmyIXsxOEZ7VyKuWevsOFeKLatJUuFz7QNR5Aac6WAD9Lmgrg",
+   "rawId": "friday",
+   "query": "friday",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-24T07:20:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStllatrqtDfazYjWzVpcfOX79K__JBQqr6Kno5DLOL5yFl-xAXqqhfK5c2ZVs",
    "news": [
     {
-     "title": "Love Actually Cast: Who Plays Who and How They Connect",
-     "url": "https://adigitalboom.com/culture/love-actually-cast/",
+     "title": "6 Tamil, Telugu OTT Releases to Watch This Week: Naga Chaitanya’s Vrushakarma, Vishaka to Aakasamlo Oka Tara",
+     "url": "https://www.pinkvilla.com/entertainment/south/6-tamil-telugu-ott-releases-to-watch-this-week-naga-chaitanyas-vrushakarma-vishaka-to-aakasamlo-oka-tara-1407091",
+     "source": "Pinkvilla"
+    },
+    {
+     "title": "'Aakasamlo Oka Tara' vs 'Mayan - Beyond The Shadows' box office collections day 28 vs day 15: Dulquer Sa",
+     "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/aakasamlo-oka-tara-vs-mayan-beyond-the-shadows-box-office-collections-day-28-vs-day-15-dulquer-salmaans-film-nets-rs-52-56-cr-across-41165-shows-in-india-jayasurya-film-crosses-rs-64-76-cr-globally/articleshow/136836665.cms",
+     "source": "The Times of India"
+    },
+    {
+     "title": "Christmas Streaming Guide: Vrushakarma, Emily In Paris And More",
+     "url": "https://www.zoomtventertainment.com/bollywood/christmas-ott-releases-vrushakarma-emily-in-paris-cliff-booth-article-156712245",
+     "source": "Zoom TV"
+    }
+   ]
+  },
+  {
+   "rawId": "jennifer aniston",
+   "query": "jennifer aniston",
+   "traffic": "100+",
+   "trafficNum": 100,
+   "publishedAt": "2026-12-24T09:10:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt1_KwkJh9QTF-i8vHWrC5FHZChamhm4eMLHivAbLipSlYT1LOtbCr_t1ySiE",
+   "news": [
+    {
+     "title": "Jennifer Aniston, 57, and Bella Hadid, 30, Proved This Is the One Denim Trend That Works with Every Winter Shoe",
+     "url": "https://people.com/jennifer-aniston-bella-hadid-cuffed-jeans-amazon-december-2026-12406051",
+     "source": "People.com"
+    },
+    {
+     "title": "Jim Curtis Meets Friend at Beverly Hills Wine Bar",
+     "url": "https://cwibc.co.id/en/jim-curtis-beverly-hills-meeting",
+     "source": "cwibc.co.id"
+    },
+    {
+     "title": "Jennifer Aniston's boyfriend Jim Curtis steps out with mystery blonde",
+     "url": "https://www.dailymail.com/tvshowbiz/article-16391409/Jennifer-Anistons-hypnotherapist-boyfriend-Jim-Curtis-catches-blonde-pal-Beverly-Hills-wine-bar.html",
+     "source": "Daily Mail"
+    }
+   ]
+  },
+  {
+   "rawId": "twilight",
+   "query": "twilight",
+   "traffic": "100+",
+   "trafficNum": 100,
+   "publishedAt": "2026-12-24T09:00:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTt0FaodqVf7cPy7FEjEZLOS8X9GLZ1k2FyKNil9ZosQeA8cBf3MCEmZfUYonE",
+   "news": [
+    {
+     "title": "Scarlett Johansson’s Sci-Fi Blockbuster Is Officially Leaving Netflix This Weekend",
+     "url": "https://collider.com/scarlett-johansson-jurassic-world-rebirth-leaving-netflix-december-2026/",
+     "source": "Collider"
+    },
+    {
+     "title": "Twilight Movies in Order: All 5 and Where to Watch",
+     "url": "https://adigitalboom.com/culture/twilight-movies-in-order/",
      "source": "Digital Boom"
     },
     {
-     "title": "Where Love Actually cast are now - from gift shop owner to bankruptcy and even supermarket Xmas adverts",
-     "url": "https://www.thesun.co.uk/fabulous/41420762/love-actually-cast-where-are-they-now/",
-     "source": "The Sun"
-    },
-    {
-     "title": "15 Love Actually Cast Members And Where They Are Now",
-     "url": "https://www.thepinknews.com/2026/12/20/love-actually-cast-now/",
-     "source": "PinkNews"
+     "title": "All movies and shows leaving Netflix by 31 December: Stream Jurassic World: Rebirth and a hit vampire saga before they disappear",
+     "url": "https://www.indiatimes.com/trending/all-movies-and-shows-leaving-netflix-by-31-december-stream-jurassic-world-rebirth-and-a-hit-vampire-saga-before-they-disappear/articleshow/136962088.html",
+     "source": "Indiatimes"
     }
    ]
   },
   {
-   "rawId": "vince vaughn",
-   "query": "vince vaughn",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-24T02:20:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRp33lMRDE4UQGonq7eOOEqjRXS9peFfkBsUNNl7kMXFnM7DJv9IHVhVTIVp3M",
+   "rawId": "am",
+   "query": "am",
+   "traffic": "100+",
+   "trafficNum": 100,
+   "publishedAt": "2026-12-24T08:40:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6DRJvGpA_pnipfZGzZPtMV5860_R9dQJbFBTyGmxJLS6jsqyA0K3h_fNvbsQ",
    "news": [
     {
-     "title": "Vince Vaughn Shares Daughter's Plans for Her First Car",
-     "url": "https://www.limapagi.id/en/vince-vaughn-daughter-first-car",
-     "source": "Limapagi"
+     "title": "Weather Planner: Friday, December 18, 2026",
+     "url": "https://flxweather.com/2026/12/17/weather-planner-friday-december-18-2026/",
+     "source": "Finger Lakes Weather"
     },
     {
-     "title": "Vince Vaughn Makes Rare Comment About His 16-Year-Old Daughter Locklyn Ahead of This Major Teen Milestone",
-     "url": "https://www.instyle.com/vince-vaughn-makes-rare-comments-daughter-locklyn-12407701",
-     "source": "InStyle"
+     "title": "Winter storm expected to blast west Michigan",
+     "url": "https://wkzo.com/2026/12/24/1001821/",
+     "source": "WKZO"
     },
     {
-     "title": "Vince Vaughn Shares Daughter's First Car Plans",
-     "url": "https://cwibc.co.id/en/vince-vaughn-daughter-first-car",
-     "source": "cwibc.co.id"
+     "title": "Forecast for Friday Night Dec 18",
+     "url": "https://www.kiro7.com/weather/forecast-friday-night-dec-18/5c843f19-814a-4ac9-a322-2db2cac03795/",
+     "source": "KIRO 7 News Seattle"
     }
    ]
   },
   {
-   "rawId": "anthropic shadow company ai",
-   "query": "anthropic shadow company ai",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-24T01:50:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh4bIcOojsSUHCxm1-SoQa5iiJEgNusnBgaaTuY0NQQCVcjMdEiq5jYzZO6jU",
+   "rawId": "blade",
+   "query": "blade",
+   "traffic": "100+",
+   "trafficNum": 100,
+   "publishedAt": "2026-12-24T08:20:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDA3ls0ARScsnvce26m-YWviZyJrI0rYHjwnhjXapdYxJUdziNqH4byTfXyjo",
    "news": [
     {
-     "title": "How AI is changing AI research",
-     "url": "https://www.anthropic.com/research/ai-changing-ai-research",
-     "source": "Anthropic"
+     "title": "‘Your Mother Your Mother Your Mother’ director reveals how Mahershala Ali channels Clint Eastwood, teases never-made ‘Blade’ movie",
+     "url": "https://www.goldderby.com/film/2026/your-mother-marhershala-ali-blade-clint-eastwood-director-interview/",
+     "source": "Gold Derby"
     },
     {
-     "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-     "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-     "source": "The Decoder"
+     "title": "Blade Partners with Tropic Ocean Airways Launching Commuter Flights Between Miami and Palm Beach",
+     "url": "https://www.jobyaviation.com/news/blade-partners-with-tropic-ocean-airways-launching-commuter-flights-between-miami-and-palm-beach",
+     "source": "Joby Aviation"
     },
     {
-     "title": "Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork — internal rulebooks surged 1,200% in three weeks",
-     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks",
-     "source": "Tom's Hardware"
-    }
-   ]
-  },
-  {
-   "rawId": "hugh grant",
-   "query": "hugh grant",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-24T02:20:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvKoK0YzehGfddLr93OW1Kt8voegDjYx8aXMuiZsPFrzO9pKJo-kI1pBp1IGg",
-   "news": [
-    {
-     "title": "OPINION: 'Love Actually' is actually good",
-     "url": "https://www.ballstatedailynews.com/article/love-actually-is-actually-good-daily-news-ball-state-20261221",
-     "source": "Ball State Daily News"
-    },
-    {
-     "title": "Do you cringe at 'Love Actually'? Roll your eyes at 'The Family Stone'? Why you can't quit these holiday hate-watches.",
-     "url": "https://www.yahoo.com/entertainment/movies/article/do-you-cringe-at-love-actually-roll-your-eyes-at-the-family-stone-why-you-cant-quit-these-holiday-hate-watches-120000952.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "All 9 love stories in ‘Love Actually,’ ranked from worst to best",
-     "url": "https://ew.com/love-actually-stories-ranked-worst-to-best-12379212",
-     "source": "Entertainment Weekly"
-    }
-   ]
-  },
-  {
-   "rawId": "artificial intelligence labor market data",
-   "query": "artificial intelligence labor market data",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-24T02:10:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSINA6HQ2u0xre7PZYCkCGEalbgm7s70Ut740xWgDs9bUHnLuAcFc-0aEMsZrk",
-   "news": [
-    {
-     "title": "Is A.I. Affecting the Job Market? More Evidence Points to Yes.",
-     "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "AI Is Killing Jobs, Just Not in the Way We Expected",
-     "url": "https://www.wsj.com/tech/ai/ai-is-killing-jobs-just-not-in-the-way-we-expected-bb7d685a",
-     "source": "WSJ"
-    },
-    {
-     "title": "How AI's jobs toll is unfolding",
-     "url": "https://www.axios.com/2026/12/22/ai-jobs-layoffs-unemployment-labor",
-     "source": "Axios"
-    }
-   ]
-  },
-  {
-   "rawId": "nvidia 2030 stock valuation forecast",
-   "query": "nvidia 2030 stock valuation forecast",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-24T02:10:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfM04eECrKj-jCPpxLPm-j2pEdDlGRqyGb-BdTJJNtElwfUSvyaPThsREU3as",
-   "news": [
-    {
-     "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2030",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-nvidia-152002904.html",
-     "source": "Yahoo Finance"
-    },
-    {
-     "title": "Here's Where Nvidia Will Be by 2030",
-     "url": "https://www.fool.com/investing/2026/12/23/heres-where-nvidia-will-be-by-2030/",
-     "source": "The Motley Fool"
-    },
-    {
-     "title": "Nvidia turned £100 into more than £5k! What are the stock market lessons?",
-     "url": "https://www.twelfthmagpie.com/2026/12/21/nvidia-turned-100-into-more-than-5k-what-are-the-stock-market-lessons/",
-     "source": "The Twelfth Magpie"
+     "title": "Blade launches by-the-seat Teterboro–Aspen flights with Aero using GIV-SP aircraft",
+     "url": "https://avi-go.com/news/articles/1c559290316346d68b02c4038c6b6030",
+     "source": "Avi-Go"
     }
    ]
   }
