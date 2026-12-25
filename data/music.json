@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:52:59Z",
+ "updated": "2026-12-25T17:51:51Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -112,7 +112,7 @@
    "metrics": {
     "artist": "Andy Williams",
     "rank": 5,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -136,7 +136,7 @@
    "metrics": {
     "artist": "The Ronettes",
     "rank": 6,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -253,7 +253,7 @@
    "metrics": {
     "artist": "Darlene Love",
     "rank": 11,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -276,34 +276,11 @@
    "metrics": {
     "artist": "Ariana Grande",
     "rank": 12,
-    "change": -1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982"
-   }
-  },
-  {
-   "rawId": "1484999360",
-   "title": "Step into Christmas",
-   "url": "https://music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360",
-   "category": "music",
-   "tags": [
-    "Pop"
-   ],
-   "summary": "#13 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1973-10-05T00:00:00Z",
-   "hot": 13,
-   "rank": 13,
-   "metrics": {
-    "artist": "Elton John",
-    "rank": 13,
     "change": 0
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360"
+    "value": "https://embed.music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982"
    }
   },
   {
@@ -315,15 +292,15 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#14 on Apple Music's most-played songs (US).",
+   "summary": "#13 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/400x400bb.jpg",
    "publishedAt": "1984-12-01T00:00:00Z",
-   "hot": 12,
-   "rank": 14,
+   "hot": 13,
+   "rank": 13,
    "metrics": {
     "artist": "Wham!",
-    "rank": 14,
-    "change": 0
+    "rank": 13,
+    "change": 1
    },
    "embed": {
     "kind": "music",
@@ -331,26 +308,26 @@
    }
   },
   {
-   "rawId": "635815759",
-   "title": "Please Come Home for Christmas",
-   "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
+   "rawId": "1484999360",
+   "title": "Step into Christmas",
+   "url": "https://music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360",
    "category": "music",
    "tags": [
-    "Holiday"
+    "Pop"
    ],
-   "summary": "#15 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/400x400bb.jpg",
-   "publishedAt": "1978-11-27T00:00:00Z",
-   "hot": 11,
-   "rank": 15,
+   "summary": "#14 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1973-10-05T00:00:00Z",
+   "hot": 12,
+   "rank": 14,
    "metrics": {
-    "artist": "Eagles",
-    "rank": 15,
-    "change": 0
+    "artist": "Elton John",
+    "rank": 14,
+    "change": -1
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759"
+    "value": "https://embed.music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360"
    }
   },
   {
@@ -361,19 +338,42 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#16 on Apple Music's most-played songs (US).",
+   "summary": "#15 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/400x400bb.jpg",
    "publishedAt": "2011-10-14T00:00:00Z",
-   "hot": 10,
-   "rank": 16,
+   "hot": 11,
+   "rank": 15,
    "metrics": {
     "artist": "Michael Bublé",
-    "rank": 16,
-    "change": "new"
+    "rank": 15,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
+   }
+  },
+  {
+   "rawId": "635815759",
+   "title": "Please Come Home for Christmas",
+   "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#16 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/400x400bb.jpg",
+   "publishedAt": "1978-11-27T00:00:00Z",
+   "hot": 10,
+   "rank": 16,
+   "metrics": {
+    "artist": "Eagles",
+    "rank": 16,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759"
    }
   },
   {
@@ -392,7 +392,7 @@
    "metrics": {
     "artist": "Justin Bieber",
     "rank": 17,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -400,26 +400,27 @@
    }
   },
   {
-   "rawId": "1485796558",
-   "title": "Like It's Christmas",
-   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
+   "rawId": "255615879",
+   "title": "Feliz Navidad",
+   "url": "https://music.apple.com/us/album/feliz-navidad/255615877?i=255615879",
    "category": "music",
    "tags": [
-    "Holiday"
+    "Holiday",
+    "Latin"
    ],
    "summary": "#18 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2019-11-08T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/400x400bb.jpg",
+   "publishedAt": "1970-11-01T00:00:00Z",
    "hot": 8,
    "rank": 18,
    "metrics": {
-    "artist": "Jonas Brothers",
+    "artist": "José Feliciano",
     "rank": 18,
-    "change": -1
+    "change": 2
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558"
+    "value": "https://embed.music.apple.com/us/album/feliz-navidad/255615877?i=255615879"
    }
   },
   {
@@ -447,27 +448,26 @@
    }
   },
   {
-   "rawId": "255615879",
-   "title": "Feliz Navidad",
-   "url": "https://music.apple.com/us/album/feliz-navidad/255615877?i=255615879",
+   "rawId": "1485796558",
+   "title": "Like It's Christmas",
+   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
    "category": "music",
    "tags": [
-    "Holiday",
-    "Latin"
+    "Holiday"
    ],
    "summary": "#20 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/400x400bb.jpg",
-   "publishedAt": "1970-11-01T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2019-11-08T00:00:00Z",
    "hot": 6,
    "rank": 20,
    "metrics": {
-    "artist": "José Feliciano",
+    "artist": "Jonas Brothers",
     "rank": 20,
-    "change": 2
+    "change": -2
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/feliz-navidad/255615877?i=255615879"
+    "value": "https://embed.music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558"
    }
   },
   {
@@ -486,7 +486,7 @@
    "metrics": {
     "artist": "Stevie Wonder",
     "rank": 21,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -509,7 +509,7 @@
    "metrics": {
     "artist": "Chuck Berry",
     "rank": 22,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -532,34 +532,11 @@
    "metrics": {
     "artist": "Donny Hathaway",
     "rank": 23,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/this-christmas/281714087?i=281714391"
-   }
-  },
-  {
-   "rawId": "1452949489",
-   "title": "Santa Claus Is Coming To Town",
-   "url": "https://music.apple.com/us/album/santa-claus-is-coming-to-town/1452949481?i=1452949489",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#24 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/89/c0/56/89c05699-ce9c-05f0-bda9-fcb090e27075/19UMGIM10617.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1970-10-01T00:00:00Z",
-   "hot": 2,
-   "rank": 24,
-   "metrics": {
-    "artist": "Jackson 5",
-    "rank": 24,
-    "change": "new"
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/santa-claus-is-coming-to-town/1452949481?i=1452949489"
    }
   },
   {
@@ -570,19 +547,42 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#25 on Apple Music's most-played songs (US).",
+   "summary": "#24 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9f/05/d3/9f05d3bb-c85c-3d87-af68-a82129e86f1f/06UMGIM06377.rgb.jpg/100x99bb.jpg",
    "publishedAt": "1945-12-01T00:00:00Z",
-   "hot": 1,
-   "rank": 25,
+   "hot": 2,
+   "rank": 24,
    "metrics": {
     "artist": "Bing Crosby",
-    "rank": 25,
-    "change": 0
+    "rank": 24,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/white-christmas/1425234668?i=1425235073"
+   }
+  },
+  {
+   "rawId": "1452949489",
+   "title": "Santa Claus Is Coming To Town",
+   "url": "https://music.apple.com/us/album/santa-claus-is-coming-to-town/1452949481?i=1452949489",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#25 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/89/c0/56/89c05699-ce9c-05f0-bda9-fcb090e27075/19UMGIM10617.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1970-10-01T00:00:00Z",
+   "hot": 1,
+   "rank": 25,
+   "metrics": {
+    "artist": "Jackson 5",
+    "rank": 25,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/santa-claus-is-coming-to-town/1452949481?i=1452949489"
    }
   }
  ]
