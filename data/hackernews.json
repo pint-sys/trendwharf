@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:14:58Z",
+ "updated": "2026-12-25T10:52:59Z",
  "source": "hackernews",
  "items": [
   {
@@ -15,12 +15,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-23T19:17:45Z",
-   "hot": 35.4,
+   "hot": 40.5,
    "rank": 1,
    "metrics": {
-    "points": 1130,
-    "comments": 400,
+    "points": 1603,
+    "comments": 557,
     "discussion": "https://news.ycombinator.com/item?id=51027595"
+   }
+  },
+  {
+   "rawId": "51046440",
+   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "videoUrl": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "category": "news",
+   "tags": [
+    "tech",
+    "twitter.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T05:34:38Z",
+   "hot": 126.8,
+   "rank": 2,
+   "metrics": {
+    "points": 673,
+    "comments": 222,
+    "discussion": "https://news.ycombinator.com/item?id=51046440"
    }
   },
   {
@@ -36,12 +57,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-21T14:59:51Z",
-   "hot": 9.3,
-   "rank": 2,
+   "hot": 12.1,
+   "rank": 3,
    "metrics": {
-    "points": 781,
-    "comments": 105,
+    "points": 1110,
+    "comments": 153,
     "discussion": "https://news.ycombinator.com/item?id=50991550"
+   }
+  },
+  {
+   "rawId": "51045612",
+   "title": "What's New in Ruby 4.1",
+   "url": "https://nithinbekal.com/posts/ruby-4-1/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "nithinbekal.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T02:58:54Z",
+   "hot": 21.9,
+   "rank": 4,
+   "metrics": {
+    "points": 173,
+    "comments": 65,
+    "discussion": "https://news.ycombinator.com/item?id=51045612"
    }
   },
   {
@@ -57,11 +99,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-24T19:48:05Z",
-   "hot": 48.9,
-   "rank": 3,
+   "hot": 37.3,
+   "rank": 5,
    "metrics": {
-    "points": 364,
-    "comments": 91,
+    "points": 563,
+    "comments": 183,
     "discussion": "https://news.ycombinator.com/item?id=51041924"
    }
   },
@@ -78,33 +120,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-24T21:42:31Z",
-   "hot": 30.9,
-   "rank": 4,
+   "hot": 24.6,
+   "rank": 6,
    "metrics": {
-    "points": 171,
-    "comments": 46,
+    "points": 324,
+    "comments": 91,
     "discussion": "https://news.ycombinator.com/item?id=51043148"
    }
   },
   {
-   "rawId": "51039008",
-   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "rawId": "51046821",
+   "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+   "url": "https://regolith-desktop.com/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "jeffgeerling.com"
+    "regolith-desktop.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-24T15:42:51Z",
-   "hot": 38.0,
-   "rank": 5,
+   "publishedAt": "2026-12-25T06:44:12Z",
+   "hot": 10.1,
+   "rank": 7,
    "metrics": {
-    "points": 438,
-    "comments": 209,
-    "discussion": "https://news.ycombinator.com/item?id=51039008"
+    "points": 42,
+    "comments": 11,
+    "discussion": "https://news.ycombinator.com/item?id=51046821"
    }
   },
   {
@@ -120,117 +162,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-24T15:58:26Z",
-   "hot": 84.5,
-   "rank": 6,
-   "metrics": {
-    "points": 953,
-    "comments": 307,
-    "discussion": "https://news.ycombinator.com/item?id=51039205"
-   }
-  },
-  {
-   "rawId": "51036098",
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "reuters.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T11:23:22Z",
-   "hot": 44.2,
-   "rank": 7,
-   "metrics": {
-    "points": 701,
-    "comments": 1033,
-    "discussion": "https://news.ycombinator.com/item?id=51036098"
-   }
-  },
-  {
-   "rawId": "51045612",
-   "title": "What's New in Ruby 4.1",
-   "url": "https://nithinbekal.com/posts/ruby-4-1/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "nithinbekal.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T02:58:54Z",
-   "hot": 3.0,
+   "hot": 72.6,
    "rank": 8,
    "metrics": {
-    "points": 3,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51045612"
-   }
-  },
-  {
-   "rawId": "51042528",
-   "title": "Roc is sans-io",
-   "url": "https://arjunbajaj.com/roc-is-sans-io/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "arjunbajaj.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T20:40:16Z",
-   "hot": 15.8,
-   "rank": 9,
-   "metrics": {
-    "points": 104,
-    "comments": 15,
-    "discussion": "https://news.ycombinator.com/item?id=51042528"
-   }
-  },
-  {
-   "rawId": "51040075",
-   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "nsarchive.gwu.edu"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T17:05:01Z",
-   "hot": 20.1,
-   "rank": 10,
-   "metrics": {
-    "points": 204,
-    "comments": 95,
-    "discussion": "https://news.ycombinator.com/item?id=51040075"
-   }
-  },
-  {
-   "rawId": "51030842",
-   "title": "The hard problem of consciousness doesn't correlate with anything",
-   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "astralcodexten.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-23T23:50:16Z",
-   "hot": 7.1,
-   "rank": 11,
-   "metrics": {
-    "points": 194,
-    "comments": 354,
-    "discussion": "https://news.ycombinator.com/item?id=51030842"
+    "points": 1372,
+    "comments": 408,
+    "discussion": "https://news.ycombinator.com/item?id=51039205"
    }
   },
   {
@@ -246,54 +183,96 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-25T02:49:27Z",
-   "hot": 5.0,
-   "rank": 12,
+   "hot": 15.1,
+   "rank": 9,
    "metrics": {
-    "points": 5,
-    "comments": 2,
+    "points": 122,
+    "comments": 53,
     "discussion": "https://news.ycombinator.com/item?id=51045551"
    }
   },
   {
-   "rawId": "51028723",
-   "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-   "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+   "rawId": "51036098",
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "nytimes.com"
+    "reuters.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T20:50:59Z",
-   "hot": 4.6,
-   "rank": 13,
+   "publishedAt": "2026-12-24T11:23:22Z",
+   "hot": 36.6,
+   "rank": 10,
    "metrics": {
-    "points": 140,
-    "comments": 74,
-    "discussion": "https://news.ycombinator.com/item?id=51028723"
+    "points": 861,
+    "comments": 1090,
+    "discussion": "https://news.ycombinator.com/item?id=51036098"
    }
   },
   {
-   "rawId": "51028540",
-   "title": "Show HN: Say Sans – see how English sounds",
-   "url": "https://adam.am/saysans/",
+   "rawId": "51046539",
+   "title": "Evenlab, a new color space",
+   "url": "https://meetevenlab.vercel.app/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "adam.am"
+    "meetevenlab.vercel.app"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T20:34:29Z",
-   "hot": 5.9,
-   "rank": 14,
+   "publishedAt": "2026-12-25T05:54:30Z",
+   "hot": 10.7,
+   "rank": 11,
    "metrics": {
-    "points": 181,
-    "comments": 95,
-    "discussion": "https://news.ycombinator.com/item?id=51028540"
+    "points": 53,
+    "comments": 14,
+    "discussion": "https://news.ycombinator.com/item?id=51046539"
+   }
+  },
+  {
+   "rawId": "51039008",
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "jeffgeerling.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T15:42:51Z",
+   "hot": 26.2,
+   "rank": 12,
+   "metrics": {
+    "points": 502,
+    "comments": 231,
+    "discussion": "https://news.ycombinator.com/item?id=51039008"
+   }
+  },
+  {
+   "rawId": "51045657",
+   "title": "Anacron was backdoored, what now",
+   "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "codon.org.uk"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T03:05:17Z",
+   "hot": 10.5,
+   "rank": 13,
+   "metrics": {
+    "points": 82,
+    "comments": 51,
+    "discussion": "https://news.ycombinator.com/item?id=51045657"
    }
   },
   {
@@ -309,54 +288,75 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-23T17:13:48Z",
-   "hot": 39.6,
-   "rank": 15,
+   "hot": 33.4,
+   "rank": 14,
    "metrics": {
-    "points": 1348,
-    "comments": 165,
+    "points": 1391,
+    "comments": 166,
     "discussion": "https://news.ycombinator.com/item?id=51025885"
    }
   },
   {
-   "rawId": "51041097",
-   "title": "An Ode to Header Files (2025)",
-   "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+   "rawId": "51030842",
+   "title": "The hard problem of consciousness doesn't correlate with anything",
+   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "blog.reverberate.org"
+    "astralcodexten.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-24T18:33:57Z",
-   "hot": 13.0,
-   "rank": 16,
+   "publishedAt": "2026-12-23T23:50:16Z",
+   "hot": 7.8,
+   "rank": 15,
    "metrics": {
-    "points": 113,
-    "comments": 81,
-    "discussion": "https://news.ycombinator.com/item?id=51041097"
+    "points": 273,
+    "comments": 466,
+    "discussion": "https://news.ycombinator.com/item?id=51030842"
    }
   },
   {
-   "rawId": "51023662",
-   "title": "I spent three months investigating Pangram's false positives",
-   "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+   "rawId": "51040075",
+   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "xda-developers.com"
+    "nsarchive.gwu.edu"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T14:39:11Z",
-   "hot": 2.7,
+   "publishedAt": "2026-12-24T17:05:01Z",
+   "hot": 14.7,
+   "rank": 16,
+   "metrics": {
+    "points": 262,
+    "comments": 125,
+    "discussion": "https://news.ycombinator.com/item?id=51040075"
+   }
+  },
+  {
+   "rawId": "51028723",
+   "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+   "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "nytimes.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T20:50:59Z",
+   "hot": 4.8,
    "rank": 17,
    "metrics": {
-    "points": 99,
-    "comments": 50,
-    "discussion": "https://news.ycombinator.com/item?id=51023662"
+    "points": 182,
+    "comments": 89,
+    "discussion": "https://news.ycombinator.com/item?id=51028723"
    }
   },
   {
@@ -372,54 +372,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-24T03:58:11Z",
-   "hot": 5.6,
+   "hot": 6.0,
    "rank": 18,
    "metrics": {
-    "points": 130,
-    "comments": 55,
+    "points": 185,
+    "comments": 89,
     "discussion": "https://news.ycombinator.com/item?id=51032936"
    }
   },
   {
-   "rawId": "51021064",
-   "title": "Cutting files is a broken abstraction",
-   "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+   "rawId": "51042528",
+   "title": "Roc is sans-io",
+   "url": "https://arjunbajaj.com/roc-is-sans-io/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "whynothugo.nl"
+    "arjunbajaj.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T10:29:11Z",
-   "hot": 1.2,
+   "publishedAt": "2026-12-24T20:40:16Z",
+   "hot": 10.2,
    "rank": 19,
    "metrics": {
-    "points": 49,
-    "comments": 21,
-    "discussion": "https://news.ycombinator.com/item?id=51021064"
-   }
-  },
-  {
-   "rawId": "51035762",
-   "title": "I built a live commentator for my kids' table hockey game",
-   "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "simedw.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T10:33:33Z",
-   "hot": 6.3,
-   "rank": 20,
-   "metrics": {
-    "points": 105,
-    "comments": 18,
-    "discussion": "https://news.ycombinator.com/item?id=51035762"
+    "points": 145,
+    "comments": 31,
+    "discussion": "https://news.ycombinator.com/item?id=51042528"
    }
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:14:58Z",
+ "updated": "2026-12-25T10:52:59Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -97,6 +97,29 @@
    }
   },
   {
+   "rawId": "171434594",
+   "title": "It's the Most Wonderful Time of the Year",
+   "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#5 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/400x400bb.jpg",
+   "publishedAt": "1963-10-14T00:00:00Z",
+   "hot": 21,
+   "rank": 5,
+   "metrics": {
+    "artist": "Andy Williams",
+    "rank": 5,
+    "change": 1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
+   }
+  },
+  {
    "rawId": "336037282",
    "title": "Sleigh Ride",
    "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
@@ -105,42 +128,19 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#5 on Apple Music's most-played songs (US).",
+   "summary": "#6 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
    "publishedAt": "1963-11-22T00:00:00Z",
-   "hot": 21,
-   "rank": 5,
+   "hot": 20,
+   "rank": 6,
    "metrics": {
     "artist": "The Ronettes",
-    "rank": 5,
-    "change": 0
+    "rank": 6,
+    "change": -1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/sleigh-ride/336036941?i=336037282"
-   }
-  },
-  {
-   "rawId": "171434594",
-   "title": "It's the Most Wonderful Time of the Year",
-   "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#6 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/400x400bb.jpg",
-   "publishedAt": "1963-10-14T00:00:00Z",
-   "hot": 20,
-   "rank": 6,
-   "metrics": {
-    "artist": "Andy Williams",
-    "rank": 6,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
    }
   },
   {
@@ -237,29 +237,6 @@
    }
   },
   {
-   "rawId": "1444319982",
-   "title": "Santa Tell Me",
-   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#11 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2013-12-13T00:00:00Z",
-   "hot": 15,
-   "rank": 11,
-   "metrics": {
-    "artist": "Ariana Grande",
-    "rank": 11,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982"
-   }
-  },
-  {
    "rawId": "336037344",
    "title": "Christmas (Baby Please Come Home)",
    "url": "https://music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344",
@@ -268,19 +245,42 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#12 on Apple Music's most-played songs (US).",
+   "summary": "#11 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
    "publishedAt": "1963-11-22T00:00:00Z",
-   "hot": 14,
-   "rank": 12,
+   "hot": 15,
+   "rank": 11,
    "metrics": {
     "artist": "Darlene Love",
-    "rank": 12,
+    "rank": 11,
     "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344"
+   }
+  },
+  {
+   "rawId": "1444319982",
+   "title": "Santa Tell Me",
+   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#12 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2013-12-13T00:00:00Z",
+   "hot": 14,
+   "rank": 12,
+   "metrics": {
+    "artist": "Ariana Grande",
+    "rank": 12,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982"
    }
   },
   {
@@ -299,7 +299,7 @@
    "metrics": {
     "artist": "Elton John",
     "rank": 13,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -323,7 +323,7 @@
    "metrics": {
     "artist": "Wham!",
     "rank": 14,
-    "change": -2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -346,7 +346,7 @@
    "metrics": {
     "artist": "Eagles",
     "rank": 15,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -354,49 +354,26 @@
    }
   },
   {
-   "rawId": "669854831",
-   "title": "It's Beginning To Look a Lot Like Christmas",
-   "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
+   "rawId": "1831874211",
+   "title": "It's Beginning to Look a Lot like Christmas",
+   "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211",
    "category": "music",
    "tags": [
     "Holiday"
    ],
    "summary": "#16 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/400x400bb.jpg",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/400x400bb.jpg",
    "publishedAt": "2011-10-14T00:00:00Z",
    "hot": 10,
    "rank": 16,
    "metrics": {
     "artist": "Michael Bublé",
     "rank": 16,
-    "change": -1
+    "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
-   }
-  },
-  {
-   "rawId": "1485796558",
-   "title": "Like It's Christmas",
-   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#17 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2019-11-08T00:00:00Z",
-   "hot": 9,
-   "rank": 17,
-   "metrics": {
-    "artist": "Jonas Brothers",
-    "rank": 17,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558"
+    "value": "https://embed.music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
    }
   },
   {
@@ -407,19 +384,42 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#18 on Apple Music's most-played songs (US).",
+   "summary": "#17 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/b9/49/71b9493c-57d3-c2dc-0ef0-d38417d7e937/11UMGIM34123.rgb.jpg/400x400bb.jpg",
    "publishedAt": "2011-10-17T00:00:00Z",
-   "hot": 8,
-   "rank": 18,
+   "hot": 9,
+   "rank": 17,
    "metrics": {
     "artist": "Justin Bieber",
-    "rank": 18,
-    "change": 0
+    "rank": 17,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/mistletoe/1440640693?i=1440640717"
+   }
+  },
+  {
+   "rawId": "1485796558",
+   "title": "Like It's Christmas",
+   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#18 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2019-11-08T00:00:00Z",
+   "hot": 8,
+   "rank": 18,
+   "metrics": {
+    "artist": "Jonas Brothers",
+    "rank": 18,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558"
    }
   },
   {
@@ -447,6 +447,30 @@
    }
   },
   {
+   "rawId": "255615879",
+   "title": "Feliz Navidad",
+   "url": "https://music.apple.com/us/album/feliz-navidad/255615877?i=255615879",
+   "category": "music",
+   "tags": [
+    "Holiday",
+    "Latin"
+   ],
+   "summary": "#20 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/400x400bb.jpg",
+   "publishedAt": "1970-11-01T00:00:00Z",
+   "hot": 6,
+   "rank": 20,
+   "metrics": {
+    "artist": "José Feliciano",
+    "rank": 20,
+    "change": 2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/feliz-navidad/255615877?i=255615879"
+   }
+  },
+  {
    "rawId": "1749926433",
    "title": "What Christmas Means To Me",
    "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
@@ -454,15 +478,15 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#20 on Apple Music's most-played songs (US).",
+   "summary": "#21 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1967-11-27T00:00:00Z",
-   "hot": 6,
-   "rank": 20,
+   "hot": 5,
+   "rank": 21,
    "metrics": {
     "artist": "Stevie Wonder",
-    "rank": 20,
-    "change": 0
+    "rank": 21,
+    "change": -1
    },
    "embed": {
     "kind": "music",
@@ -477,66 +501,19 @@
    "tags": [
     "Rock"
    ],
-   "summary": "#21 on Apple Music's most-played songs (US).",
+   "summary": "#22 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/7a/1b/3a7a1ba9-cbbb-8c92-11c9-a29934045529/06UMGIM18712.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1958-01-01T00:00:00Z",
-   "hot": 5,
-   "rank": 21,
+   "hot": 4,
+   "rank": 22,
    "metrics": {
     "artist": "Chuck Berry",
-    "rank": 21,
-    "change": 0
+    "rank": 22,
+    "change": -1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242"
-   }
-  },
-  {
-   "rawId": "255615879",
-   "title": "Feliz Navidad",
-   "url": "https://music.apple.com/us/album/feliz-navidad/255615877?i=255615879",
-   "category": "music",
-   "tags": [
-    "Holiday",
-    "Latin"
-   ],
-   "summary": "#22 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/400x400bb.jpg",
-   "publishedAt": "1970-11-01T00:00:00Z",
-   "hot": 4,
-   "rank": 22,
-   "metrics": {
-    "artist": "José Feliciano",
-    "rank": 22,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/feliz-navidad/255615877?i=255615879"
-   }
-  },
-  {
-   "rawId": "186748283",
-   "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
-   "url": "https://music.apple.com/us/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#23 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music/80/fb/0a/mzi.xfsqwzrx.jpg/400x400bb.jpg",
-   "publishedAt": "1949-01-01T00:00:00Z",
-   "hot": 3,
-   "rank": 23,
-   "metrics": {
-    "artist": "Doris Day",
-    "rank": 23,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283"
    }
   },
   {
@@ -547,19 +524,42 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#24 on Apple Music's most-played songs (US).",
+   "summary": "#23 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/50/f8/64/50f86432-2051-dcb6-c80c-26751db6c88a/mzi.nsvpouqk.jpg/400x400bb.jpg",
    "publishedAt": "1971-04-02T00:00:00Z",
-   "hot": 2,
-   "rank": 24,
+   "hot": 3,
+   "rank": 23,
    "metrics": {
     "artist": "Donny Hathaway",
-    "rank": 24,
-    "change": 0
+    "rank": 23,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/this-christmas/281714087?i=281714391"
+   }
+  },
+  {
+   "rawId": "1452949489",
+   "title": "Santa Claus Is Coming To Town",
+   "url": "https://music.apple.com/us/album/santa-claus-is-coming-to-town/1452949481?i=1452949489",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#24 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/89/c0/56/89c05699-ce9c-05f0-bda9-fcb090e27075/19UMGIM10617.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1970-10-01T00:00:00Z",
+   "hot": 2,
+   "rank": 24,
+   "metrics": {
+    "artist": "Jackson 5",
+    "rank": 24,
+    "change": "new"
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/santa-claus-is-coming-to-town/1452949481?i=1452949489"
    }
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:14:58Z",
+ "updated": "2026-12-25T10:52:59Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
@@ -18,7 +18,7 @@
    "rank": 1,
    "metrics": {
     "views": 892220,
-    "change": 37316
+    "change": -78
    }
   },
   {
@@ -36,7 +36,7 @@
    "rank": 2,
    "metrics": {
     "views": 536651,
-    "change": 36
+    "change": 763
    }
   },
   {
@@ -54,7 +54,7 @@
    "rank": 3,
    "metrics": {
     "views": 501149,
-    "change": -17
+    "change": -16
    }
   },
   {
@@ -72,7 +72,7 @@
    "rank": 4,
    "metrics": {
     "views": 207045,
-    "change": 655
+    "change": 77
    }
   },
   {
@@ -90,7 +90,7 @@
    "rank": 5,
    "metrics": {
     "views": 188140,
-    "change": 28240
+    "change": -71
    }
   },
   {
@@ -108,7 +108,7 @@
    "rank": 6,
    "metrics": {
     "views": 179375,
-    "change": 154
+    "change": 66
    }
   },
   {
@@ -126,7 +126,7 @@
    "rank": 7,
    "metrics": {
     "views": 166360,
-    "change": -13
+    "change": -17
    }
   },
   {
@@ -144,7 +144,7 @@
    "rank": 8,
    "metrics": {
     "views": 149494,
-    "change": 36
+    "change": -25
    }
   },
   {
@@ -162,7 +162,7 @@
    "rank": 9,
    "metrics": {
     "views": 144904,
-    "change": 21818
+    "change": -59
    }
   },
   {
@@ -180,7 +180,7 @@
    "rank": 10,
    "metrics": {
     "views": 129984,
-    "change": 12979
+    "change": -63
    }
   },
   {
@@ -198,7 +198,7 @@
    "rank": 11,
    "metrics": {
     "views": 111704,
-    "change": 132
+    "change": 336
    }
   },
   {
@@ -216,7 +216,7 @@
    "rank": 12,
    "metrics": {
     "views": 100368,
-    "change": 40068
+    "change": -65
    }
   },
   {
@@ -234,7 +234,7 @@
    "rank": 13,
    "metrics": {
     "views": 98230,
-    "change": 731
+    "change": 119
    }
   },
   {
@@ -270,7 +270,7 @@
    "rank": 15,
    "metrics": {
     "views": 95526,
-    "change": 36
+    "change": 97
    }
   },
   {
@@ -306,7 +306,7 @@
    "rank": 17,
    "metrics": {
     "views": 89600,
-    "change": 11488
+    "change": -60
    }
   },
   {
@@ -324,7 +324,7 @@
    "rank": 18,
    "metrics": {
     "views": 84891,
-    "change": 478
+    "change": 11279
    }
   },
   {
@@ -342,7 +342,7 @@
    "rank": 19,
    "metrics": {
     "views": 83683,
-    "change": -14
+    "change": -20
    }
   },
   {
@@ -360,7 +360,7 @@
    "rank": 20,
    "metrics": {
     "views": 80032,
-    "change": 18342
+    "change": -65
    }
   }
  ]
