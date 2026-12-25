@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:07:05Z",
+ "updated": "2026-12-25T03:14:58Z",
  "source": "hackernews",
  "items": [
   {
@@ -15,11 +15,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-23T19:17:45Z",
-   "hot": 27.4,
+   "hot": 35.4,
    "rank": 1,
    "metrics": {
-    "points": 762,
-    "comments": 286,
+    "points": 1130,
+    "comments": 400,
     "discussion": "https://news.ycombinator.com/item?id=51027595"
    }
   },
@@ -36,11 +36,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-21T14:59:51Z",
-   "hot": 5.9,
+   "hot": 9.3,
    "rank": 2,
    "metrics": {
-    "points": 471,
-    "comments": 57,
+    "points": 781,
+    "comments": 105,
     "discussion": "https://news.ycombinator.com/item?id=50991550"
    }
   },
@@ -57,54 +57,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-24T19:48:05Z",
-   "hot": 47.6,
+   "hot": 48.9,
    "rank": 3,
    "metrics": {
-    "points": 158,
-    "comments": 20,
+    "points": 364,
+    "comments": 91,
     "discussion": "https://news.ycombinator.com/item?id=51041924"
-   }
-  },
-  {
-   "rawId": "51039008",
-   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "jeffgeerling.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T15:42:51Z",
-   "hot": 50.0,
-   "rank": 4,
-   "metrics": {
-    "points": 370,
-    "comments": 173,
-    "discussion": "https://news.ycombinator.com/item?id=51039008"
-   }
-  },
-  {
-   "rawId": "51042528",
-   "title": "Roc is sans-io",
-   "url": "https://arjunbajaj.com/roc-is-sans-io/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "arjunbajaj.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T20:40:16Z",
-   "hot": 24.1,
-   "rank": 5,
-   "metrics": {
-    "points": 59,
-    "comments": 14,
-    "discussion": "https://news.ycombinator.com/item?id=51042528"
    }
   },
   {
@@ -120,33 +78,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-24T21:42:31Z",
-   "hot": 19.2,
-   "rank": 6,
+   "hot": 30.9,
+   "rank": 4,
    "metrics": {
-    "points": 27,
-    "comments": 0,
+    "points": 171,
+    "comments": 46,
     "discussion": "https://news.ycombinator.com/item?id=51043148"
    }
   },
   {
-   "rawId": "51040075",
-   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+   "rawId": "51039008",
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "nsarchive.gwu.edu"
+    "jeffgeerling.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-24T17:05:01Z",
-   "hot": 26.2,
-   "rank": 7,
+   "publishedAt": "2026-12-24T15:42:51Z",
+   "hot": 38.0,
+   "rank": 5,
    "metrics": {
-    "points": 158,
-    "comments": 66,
-    "discussion": "https://news.ycombinator.com/item?id=51040075"
+    "points": 438,
+    "comments": 209,
+    "discussion": "https://news.ycombinator.com/item?id=51039008"
+   }
+  },
+  {
+   "rawId": "51039205",
+   "title": "Tell HN: Merry Christmas",
+   "url": "https://news.ycombinator.com/item?id=51039205",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T15:58:26Z",
+   "hot": 84.5,
+   "rank": 6,
+   "metrics": {
+    "points": 953,
+    "comments": 307,
+    "discussion": "https://news.ycombinator.com/item?id=51039205"
    }
   },
   {
@@ -162,33 +141,75 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-24T11:23:22Z",
-   "hot": 51.1,
-   "rank": 8,
+   "hot": 44.2,
+   "rank": 7,
    "metrics": {
-    "points": 599,
-    "comments": 972,
+    "points": 701,
+    "comments": 1033,
     "discussion": "https://news.ycombinator.com/item?id=51036098"
    }
   },
   {
-   "rawId": "51028540",
-   "title": "Show HN: Say Sans – see how English sounds",
-   "url": "https://adam.am/saysans/",
+   "rawId": "51045612",
+   "title": "What's New in Ruby 4.1",
+   "url": "https://nithinbekal.com/posts/ruby-4-1/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "adam.am"
+    "nithinbekal.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-23T20:34:29Z",
-   "hot": 4.9,
+   "publishedAt": "2026-12-25T02:58:54Z",
+   "hot": 3.0,
+   "rank": 8,
+   "metrics": {
+    "points": 3,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=51045612"
+   }
+  },
+  {
+   "rawId": "51042528",
+   "title": "Roc is sans-io",
+   "url": "https://arjunbajaj.com/roc-is-sans-io/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "arjunbajaj.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T20:40:16Z",
+   "hot": 15.8,
    "rank": 9,
    "metrics": {
-    "points": 131,
-    "comments": 78,
-    "discussion": "https://news.ycombinator.com/item?id=51028540"
+    "points": 104,
+    "comments": 15,
+    "discussion": "https://news.ycombinator.com/item?id=51042528"
+   }
+  },
+  {
+   "rawId": "51040075",
+   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "nsarchive.gwu.edu"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T17:05:01Z",
+   "hot": 20.1,
+   "rank": 10,
+   "metrics": {
+    "points": 204,
+    "comments": 95,
+    "discussion": "https://news.ycombinator.com/item?id=51040075"
    }
   },
   {
@@ -204,33 +225,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-23T23:50:16Z",
-   "hot": 5.5,
-   "rank": 10,
+   "hot": 7.1,
+   "rank": 11,
    "metrics": {
-    "points": 127,
-    "comments": 196,
+    "points": 194,
+    "comments": 354,
     "discussion": "https://news.ycombinator.com/item?id=51030842"
    }
   },
   {
-   "rawId": "51041097",
-   "title": "An Ode to Header Files",
-   "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+   "rawId": "51045551",
+   "title": "Zerotier Data Security Incident",
+   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "blog.reverberate.org"
+    "status.zerotier.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-24T18:33:57Z",
-   "hot": 18.7,
-   "rank": 11,
+   "publishedAt": "2026-12-25T02:49:27Z",
+   "hot": 5.0,
+   "rank": 12,
    "metrics": {
-    "points": 85,
-    "comments": 62,
-    "discussion": "https://news.ycombinator.com/item?id=51041097"
+    "points": 5,
+    "comments": 2,
+    "discussion": "https://news.ycombinator.com/item?id=51045551"
    }
   },
   {
@@ -246,12 +267,117 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-23T20:50:59Z",
-   "hot": 3.7,
-   "rank": 12,
+   "hot": 4.6,
+   "rank": 13,
    "metrics": {
-    "points": 96,
-    "comments": 57,
+    "points": 140,
+    "comments": 74,
     "discussion": "https://news.ycombinator.com/item?id=51028723"
+   }
+  },
+  {
+   "rawId": "51028540",
+   "title": "Show HN: Say Sans – see how English sounds",
+   "url": "https://adam.am/saysans/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "adam.am"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T20:34:29Z",
+   "hot": 5.9,
+   "rank": 14,
+   "metrics": {
+    "points": 181,
+    "comments": 95,
+    "discussion": "https://news.ycombinator.com/item?id=51028540"
+   }
+  },
+  {
+   "rawId": "51025885",
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "eieio.games"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T17:13:48Z",
+   "hot": 39.6,
+   "rank": 15,
+   "metrics": {
+    "points": 1348,
+    "comments": 165,
+    "discussion": "https://news.ycombinator.com/item?id=51025885"
+   }
+  },
+  {
+   "rawId": "51041097",
+   "title": "An Ode to Header Files (2025)",
+   "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "blog.reverberate.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T18:33:57Z",
+   "hot": 13.0,
+   "rank": 16,
+   "metrics": {
+    "points": 113,
+    "comments": 81,
+    "discussion": "https://news.ycombinator.com/item?id=51041097"
+   }
+  },
+  {
+   "rawId": "51023662",
+   "title": "I spent three months investigating Pangram's false positives",
+   "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "xda-developers.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T14:39:11Z",
+   "hot": 2.7,
+   "rank": 17,
+   "metrics": {
+    "points": 99,
+    "comments": 50,
+    "discussion": "https://news.ycombinator.com/item?id=51023662"
+   }
+  },
+  {
+   "rawId": "51032936",
+   "title": "The IBM mainframe: How it runs and why it survives (2023)",
+   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "arstechnica.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T03:58:11Z",
+   "hot": 5.6,
+   "rank": 18,
+   "metrics": {
+    "points": 130,
+    "comments": 55,
+    "discussion": "https://news.ycombinator.com/item?id=51032936"
    }
   },
   {
@@ -267,11 +393,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-23T10:29:11Z",
-   "hot": 1.0,
-   "rank": 13,
+   "hot": 1.2,
+   "rank": 19,
    "metrics": {
-    "points": 35,
-    "comments": 6,
+    "points": 49,
+    "comments": 21,
     "discussion": "https://news.ycombinator.com/item?id=51021064"
    }
   },
@@ -288,138 +414,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-24T10:33:33Z",
-   "hot": 6.1,
-   "rank": 14,
-   "metrics": {
-    "points": 76,
-    "comments": 12,
-    "discussion": "https://news.ycombinator.com/item?id=51035762"
-   }
-  },
-  {
-   "rawId": "51032936",
-   "title": "The IBM mainframe: How it runs and why it survives (2023)",
-   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "arstechnica.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T03:58:11Z",
-   "hot": 4.9,
-   "rank": 15,
-   "metrics": {
-    "points": 94,
-    "comments": 34,
-    "discussion": "https://news.ycombinator.com/item?id=51032936"
-   }
-  },
-  {
-   "rawId": "51025885",
-   "title": "Shellvetica",
-   "url": "https://eieio.games/shellvetica/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "eieio.games"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-23T17:13:48Z",
-   "hot": 44.3,
-   "rank": 16,
-   "metrics": {
-    "points": 1325,
-    "comments": 163,
-    "discussion": "https://news.ycombinator.com/item?id=51025885"
-   }
-  },
-  {
-   "rawId": "51024401",
-   "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
-   "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "yagiz.co"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-23T15:29:43Z",
-   "hot": 0.6,
-   "rank": 17,
-   "metrics": {
-    "points": 18,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=51024401"
-   }
-  },
-  {
-   "rawId": "51043687",
-   "title": "Ombrine – a web browser written from scratch in Go",
-   "url": "https://github.com/ombrine/ombrine",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T22:37:23Z",
-   "hot": 3.0,
-   "rank": 18,
-   "metrics": {
-    "points": 3,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51043687"
-   }
-  },
-  {
-   "rawId": "51041036",
-   "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-   "url": "https://github.com/margelo/nitro-ui",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T18:29:22Z",
-   "hot": 8.9,
-   "rank": 19,
-   "metrics": {
-    "points": 41,
-    "comments": 22,
-    "discussion": "https://news.ycombinator.com/item?id=51041036"
-   }
-  },
-  {
-   "rawId": "51042083",
-   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-   "url": "https://github.com/openai/codex/issues/70477",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T20:02:13Z",
-   "hot": 130.8,
+   "hot": 6.3,
    "rank": 20,
    "metrics": {
-    "points": 403,
-    "comments": 167,
-    "discussion": "https://news.ycombinator.com/item?id=51042083"
+    "points": 105,
+    "comments": 18,
+    "discussion": "https://news.ycombinator.com/item?id=51035762"
    }
   }
  ]

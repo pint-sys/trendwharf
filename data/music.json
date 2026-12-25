@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:07:05Z",
+ "updated": "2026-12-25T03:14:58Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -89,7 +89,7 @@
    "metrics": {
     "artist": "Brenda Lee",
     "rank": 4,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -113,7 +113,7 @@
    "metrics": {
     "artist": "The Ronettes",
     "rank": 5,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -136,7 +136,7 @@
    "metrics": {
     "artist": "Andy Williams",
     "rank": 6,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -182,7 +182,7 @@
    "metrics": {
     "artist": "Dean Martin",
     "rank": 8,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -205,7 +205,7 @@
    "metrics": {
     "artist": "Gene Autry",
     "rank": 9,
-    "change": -3
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -229,7 +229,7 @@
    "metrics": {
     "artist": "Burl Ives",
     "rank": 10,
-    "change": 5
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -260,30 +260,6 @@
    }
   },
   {
-   "rawId": "202117984",
-   "title": "Last Christmas (Single Version)",
-   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
-   "category": "music",
-   "tags": [
-    "Holiday",
-    "Pop"
-   ],
-   "summary": "#12 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/400x400bb.jpg",
-   "publishedAt": "1984-12-01T00:00:00Z",
-   "hot": 14,
-   "rank": 12,
-   "metrics": {
-    "artist": "Wham!",
-    "rank": 12,
-    "change": -2
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
-   }
-  },
-  {
    "rawId": "336037344",
    "title": "Christmas (Baby Please Come Home)",
    "url": "https://music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344",
@@ -292,14 +268,14 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#13 on Apple Music's most-played songs (US).",
+   "summary": "#12 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
    "publishedAt": "1963-11-22T00:00:00Z",
-   "hot": 13,
-   "rank": 13,
+   "hot": 14,
+   "rank": 12,
    "metrics": {
     "artist": "Darlene Love",
-    "rank": 13,
+    "rank": 12,
     "change": 1
    },
    "embed": {
@@ -315,15 +291,15 @@
    "tags": [
     "Pop"
    ],
-   "summary": "#14 on Apple Music's most-played songs (US).",
+   "summary": "#13 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1973-10-05T00:00:00Z",
-   "hot": 12,
-   "rank": 14,
+   "hot": 13,
+   "rank": 13,
    "metrics": {
     "artist": "Elton John",
-    "rank": 14,
-    "change": -1
+    "rank": 13,
+    "change": 1
    },
    "embed": {
     "kind": "music",
@@ -331,26 +307,27 @@
    }
   },
   {
-   "rawId": "669854831",
-   "title": "It's Beginning To Look a Lot Like Christmas",
-   "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
+   "rawId": "202117984",
+   "title": "Last Christmas (Single Version)",
+   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
    "category": "music",
    "tags": [
-    "Holiday"
+    "Holiday",
+    "Pop"
    ],
-   "summary": "#15 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/400x400bb.jpg",
-   "publishedAt": "2011-10-14T00:00:00Z",
-   "hot": 11,
-   "rank": 15,
+   "summary": "#14 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/400x400bb.jpg",
+   "publishedAt": "1984-12-01T00:00:00Z",
+   "hot": 12,
+   "rank": 14,
    "metrics": {
-    "artist": "Michael Bublé",
-    "rank": 15,
-    "change": -3
+    "artist": "Wham!",
+    "rank": 14,
+    "change": -2
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
+    "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
    }
   },
   {
@@ -361,19 +338,42 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#16 on Apple Music's most-played songs (US).",
+   "summary": "#15 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/400x400bb.jpg",
    "publishedAt": "1978-11-27T00:00:00Z",
-   "hot": 10,
-   "rank": 16,
+   "hot": 11,
+   "rank": 15,
    "metrics": {
     "artist": "Eagles",
-    "rank": 16,
-    "change": 2
+    "rank": 15,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759"
+   }
+  },
+  {
+   "rawId": "669854831",
+   "title": "It's Beginning To Look a Lot Like Christmas",
+   "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#16 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/400x400bb.jpg",
+   "publishedAt": "2011-10-14T00:00:00Z",
+   "hot": 10,
+   "rank": 16,
+   "metrics": {
+    "artist": "Michael Bublé",
+    "rank": 16,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
    }
   },
   {
@@ -392,7 +392,7 @@
    "metrics": {
     "artist": "Jonas Brothers",
     "rank": 17,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -415,7 +415,7 @@
    "metrics": {
     "artist": "Justin Bieber",
     "rank": 18,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -509,7 +509,7 @@
    "metrics": {
     "artist": "José Feliciano",
     "rank": 22,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -532,7 +532,7 @@
    "metrics": {
     "artist": "Doris Day",
     "rank": 23,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -555,7 +555,7 @@
    "metrics": {
     "artist": "Donny Hathaway",
     "rank": 24,
-    "change": "new"
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -578,7 +578,7 @@
    "metrics": {
     "artist": "Bing Crosby",
     "rank": 25,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
