@@ -1,26 +1,215 @@
 {
- "updated": "2026-12-25T17:51:51Z",
+ "updated": "2026-12-25T23:05:12Z",
  "source": "hackernews",
  "items": [
   {
-   "rawId": "51050196",
-   "title": "Found a backdoor on my NixOS laptop",
-   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "rawId": "51052051",
+   "title": "Freenet 1.0",
+   "url": "https://freenet.org/about/news/freenet-1-0/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "discourse.nixos.org"
+    "freenet.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-25T14:59:10Z",
-   "hot": 102.2,
+   "publishedAt": "2026-12-25T18:01:56Z",
+   "hot": 107.0,
    "rank": 1,
    "metrics": {
-    "points": 294,
-    "comments": 166,
-    "discussion": "https://news.ycombinator.com/item?id=51050196"
+    "points": 541,
+    "comments": 170,
+    "discussion": "https://news.ycombinator.com/item?id=51052051"
+   }
+  },
+  {
+   "rawId": "51053272",
+   "title": "I Built a Ruby Compiler",
+   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "mpov.timmorgan.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T20:05:39Z",
+   "hot": 22.4,
+   "rank": 2,
+   "metrics": {
+    "points": 67,
+    "comments": 45,
+    "discussion": "https://news.ycombinator.com/item?id=51053272"
+   }
+  },
+  {
+   "rawId": "51050669",
+   "title": "Inference Cooperative",
+   "url": "https://docs.inference.coop/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "docs.inference.coop"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T15:49:54Z",
+   "hot": 34.5,
+   "rank": 3,
+   "metrics": {
+    "points": 250,
+    "comments": 94,
+    "discussion": "https://news.ycombinator.com/item?id=51050669"
+   }
+  },
+  {
+   "rawId": "51052363",
+   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "washingtonpost.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T18:32:19Z",
+   "hot": 16.3,
+   "rank": 4,
+   "metrics": {
+    "points": 74,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=51052363"
+   }
+  },
+  {
+   "rawId": "51053511",
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "url": "https://github.com/daedlock/hyperbox",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T20:26:59Z",
+   "hot": 26.9,
+   "rank": 5,
+   "metrics": {
+    "points": 71,
+    "comments": 16,
+    "discussion": "https://news.ycombinator.com/item?id=51053511"
+   }
+  },
+  {
+   "rawId": "51053147",
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51053147",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T19:53:20Z",
+   "hot": 15.9,
+   "rank": 6,
+   "metrics": {
+    "points": 51,
+    "comments": 99,
+    "discussion": "https://news.ycombinator.com/item?id=51053147"
+   }
+  },
+  {
+   "rawId": "51051998",
+   "title": "World's largest telescope dome perform its first half-turn",
+   "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "nautil.us"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T17:57:49Z",
+   "hot": 7.8,
+   "rank": 7,
+   "metrics": {
+    "points": 40,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=51051998"
+   }
+  },
+  {
+   "rawId": "51049767",
+   "title": "Post-Millennium Problem 1",
+   "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "johncarlosbaez.wordpress.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T14:11:51Z",
+   "hot": 7.6,
+   "rank": 8,
+   "metrics": {
+    "points": 68,
+    "comments": 21,
+    "discussion": "https://news.ycombinator.com/item?id=51049767"
+   }
+  },
+  {
+   "rawId": "51052301",
+   "title": "Challenging projects every programmer should try (2019)",
+   "url": "https://austinhenley.com/blog/challengingprojects.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "austinhenley.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T18:26:27Z",
+   "hot": 20.9,
+   "rank": 9,
+   "metrics": {
+    "points": 97,
+    "comments": 47,
+    "discussion": "https://news.ycombinator.com/item?id=51052301"
+   }
+  },
+  {
+   "rawId": "51048642",
+   "title": "The Teletext Museum",
+   "url": "https://teletext.mb21.co.uk/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "teletext.mb21.co.uk"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T12:03:11Z",
+   "hot": 3.2,
+   "rank": 10,
+   "metrics": {
+    "points": 35,
+    "comments": 11,
+    "discussion": "https://news.ycombinator.com/item?id=51048642"
    }
   },
   {
@@ -36,33 +225,138 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-25T13:35:44Z",
-   "hot": 92.1,
-   "rank": 2,
+   "hot": 57.3,
+   "rank": 11,
    "metrics": {
-    "points": 393,
-    "comments": 133,
+    "points": 544,
+    "comments": 180,
     "discussion": "https://news.ycombinator.com/item?id=51049398"
    }
   },
   {
-   "rawId": "51050669",
-   "title": "Inference Cooperative is AI under users' control",
-   "url": "https://docs.inference.coop/",
+   "rawId": "51050196",
+   "title": "Found a backdoor on my NixOS laptop",
+   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "docs.inference.coop"
+    "discourse.nixos.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-25T15:49:54Z",
-   "hot": 38.4,
-   "rank": 3,
+   "publishedAt": "2026-12-25T14:59:10Z",
+   "hot": 59.3,
+   "rank": 12,
    "metrics": {
-    "points": 78,
-    "comments": 16,
-    "discussion": "https://news.ycombinator.com/item?id=51050669"
+    "points": 480,
+    "comments": 368,
+    "discussion": "https://news.ycombinator.com/item?id=51050196"
+   }
+  },
+  {
+   "rawId": "51051890",
+   "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+   "url": "https://github.com/italianconcerto/roguelm",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T17:48:18Z",
+   "hot": 10.2,
+   "rank": 13,
+   "metrics": {
+    "points": 54,
+    "comments": 6,
+    "discussion": "https://news.ycombinator.com/item?id=51051890"
+   }
+  },
+  {
+   "rawId": "51054657",
+   "title": "IEEE Commemorates 150 Years of the Telephone",
+   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "spectrum.ieee.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T22:34:07Z",
+   "hot": 4.0,
+   "rank": 14,
+   "metrics": {
+    "points": 4,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=51054657"
+   }
+  },
+  {
+   "rawId": "51053701",
+   "title": "Recreation of the EIM-1 wedding alignment incident",
+   "url": "https://heartofthelake.art/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "heartofthelake.art"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T20:44:57Z",
+   "hot": 9.0,
+   "rank": 15,
+   "metrics": {
+    "points": 21,
+    "comments": 17,
+    "discussion": "https://news.ycombinator.com/item?id=51053701"
+   }
+  },
+  {
+   "rawId": "51053113",
+   "title": "Hy4.1 Flash",
+   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T19:50:33Z",
+   "hot": 26.2,
+   "rank": 16,
+   "metrics": {
+    "points": 85,
+    "comments": 9,
+    "discussion": "https://news.ycombinator.com/item?id=51053113"
+   }
+  },
+  {
+   "rawId": "51052555",
+   "title": "Why does England have green belts?",
+   "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "worksinprogress.co"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T18:49:05Z",
+   "hot": 6.3,
+   "rank": 17,
+   "metrics": {
+    "points": 27,
+    "comments": 17,
+    "discussion": "https://news.ycombinator.com/item?id=51052555"
    }
   },
   {
@@ -78,348 +372,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-25T15:34:21Z",
-   "hot": 44.5,
-   "rank": 4,
+   "hot": 30.3,
+   "rank": 18,
    "metrics": {
-    "points": 102,
-    "comments": 70,
+    "points": 228,
+    "comments": 159,
     "discussion": "https://news.ycombinator.com/item?id=51050528"
    }
   },
   {
-   "rawId": "51048325",
-   "title": "KFC Japan breach exposes up to 17.45M app accounts",
-   "url": "https://japan.kfc.co.jp/news_release/8208",
+   "rawId": "51046184",
+   "title": "A proposal for a new KDE design system",
+   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "japan.kfc.co.jp"
+    "thelibre.news"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-25T11:12:12Z",
-   "hot": 25.8,
-   "rank": 5,
-   "metrics": {
-    "points": 172,
-    "comments": 100,
-    "discussion": "https://news.ycombinator.com/item?id=51048325"
-   }
-  },
-  {
-   "rawId": "51048999",
-   "title": "France suspends online fine payments after ANSSI confirms compromise",
-   "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "hol.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T12:52:34Z",
-   "hot": 17.0,
-   "rank": 6,
-   "metrics": {
-    "points": 85,
-    "comments": 21,
-    "discussion": "https://news.ycombinator.com/item?id=51048999"
-   }
-  },
-  {
-   "rawId": "51051509",
-   "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-   "url": "https://github.com/ErikHellman/kiri/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T17:15:56Z",
-   "hot": 9.0,
-   "rank": 7,
-   "metrics": {
-    "points": 9,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=51051509"
-   }
-  },
-  {
-   "rawId": "51050983",
-   "title": "Christmas HN Edition?",
-   "url": "https://news.ycombinator.com/item?id=51050983",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T16:21:43Z",
-   "hot": 34.6,
-   "rank": 8,
-   "metrics": {
-    "points": 52,
-    "comments": 21,
-    "discussion": "https://news.ycombinator.com/item?id=51050983"
-   }
-  },
-  {
-   "rawId": "51048937",
-   "title": "Opus disagreed with my decisions changed my project and lied about it",
-   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-   "videoUrl": "https://twitter.com/ky__zo/status/2136193907243286847",
-   "category": "news",
-   "tags": [
-    "tech",
-    "twitter.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T12:45:18Z",
-   "hot": 117.0,
-   "rank": 9,
-   "metrics": {
-    "points": 598,
-    "comments": 239,
-    "discussion": "https://news.ycombinator.com/item?id=51048937"
-   }
-  },
-  {
-   "rawId": "51049653",
-   "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
-   "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "codewithrails.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T14:00:12Z",
-   "hot": 10.6,
-   "rank": 10,
-   "metrics": {
-    "points": 41,
-    "comments": 4,
-    "discussion": "https://news.ycombinator.com/item?id=51049653"
-   }
-  },
-  {
-   "rawId": "51049880",
-   "title": "Coinbase Hack – $80M+ Stolen",
-   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "crypto.news"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T14:24:43Z",
-   "hot": 48.4,
-   "rank": 11,
-   "metrics": {
-    "points": 167,
-    "comments": 24,
-    "discussion": "https://news.ycombinator.com/item?id=51049880"
-   }
-  },
-  {
-   "rawId": "51049698",
-   "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-   "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T14:05:26Z",
-   "hot": 10.3,
-   "rank": 12,
-   "metrics": {
-    "points": 39,
-    "comments": 5,
-    "discussion": "https://news.ycombinator.com/item?id=51049698"
-   }
-  },
-  {
-   "rawId": "51051388",
-   "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-   "url": "https://microsprite.com/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "microsprite.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T17:03:56Z",
-   "hot": 9.0,
-   "rank": 13,
-   "metrics": {
-    "points": 9,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51051388"
-   }
-  },
-  {
-   "rawId": "51050386",
-   "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-   "url": "https://news.ycombinator.com/item?id=51050386",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T15:19:36Z",
-   "hot": 12.6,
-   "rank": 14,
-   "metrics": {
-    "points": 32,
-    "comments": 26,
-    "discussion": "https://news.ycombinator.com/item?id=51050386"
-   }
-  },
-  {
-   "rawId": "51051252",
-   "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-   "url": "https://rejigged.app/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "rejigged.app"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T16:49:28Z",
-   "hot": 8.7,
-   "rank": 15,
-   "metrics": {
-    "points": 9,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51051252"
-   }
-  },
-  {
-   "rawId": "51046440",
-   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-   "videoUrl": "https://twitter.com/wufang40615703/status/2136311263143874671",
-   "category": "news",
-   "tags": [
-    "tech",
-    "twitter.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T05:34:38Z",
-   "hot": 103.2,
-   "rank": 16,
-   "metrics": {
-    "points": 1268,
-    "comments": 383,
-    "discussion": "https://news.ycombinator.com/item?id=51046440"
-   }
-  },
-  {
-   "rawId": "51048950",
-   "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
-   "url": "https://news.ycombinator.com/item?id=51048950",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T12:47:03Z",
-   "hot": 20.7,
-   "rank": 17,
-   "metrics": {
-    "points": 105,
-    "comments": 36,
-    "discussion": "https://news.ycombinator.com/item?id=51048950"
-   }
-  },
-  {
-   "rawId": "51051239",
-   "title": "I think I suffer from what I'd call AGI nihilism",
-   "url": "https://twitter.com/nicbstme/status/2135928039590805633",
-   "videoUrl": "https://twitter.com/nicbstme/status/2135928039590805633",
-   "category": "news",
-   "tags": [
-    "tech",
-    "twitter.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T16:47:52Z",
-   "hot": 40.3,
-   "rank": 18,
-   "metrics": {
-    "points": 43,
-    "comments": 39,
-    "discussion": "https://news.ycombinator.com/item?id=51051239"
-   }
-  },
-  {
-   "rawId": "51041924",
-   "title": "Backdoor in upstream anacron since Dec 2025",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "openwall.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T19:48:05Z",
-   "hot": 30.7,
+   "publishedAt": "2026-12-25T04:38:21Z",
+   "hot": 3.6,
    "rank": 19,
    "metrics": {
-    "points": 678,
-    "comments": 260,
-    "discussion": "https://news.ycombinator.com/item?id=51041924"
+    "points": 66,
+    "comments": 33,
+    "discussion": "https://news.ycombinator.com/item?id=51046184"
    }
   },
   {
-   "rawId": "51050198",
-   "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "rawId": "51054158",
+   "title": "End of an Era",
+   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "blog.remote-mcp.com"
+    "highcaffeinecontent.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-25T14:59:14Z",
-   "hot": 18.8,
+   "publishedAt": "2026-12-25T21:29:57Z",
+   "hot": 7.6,
    "rank": 20,
    "metrics": {
-    "points": 54,
-    "comments": 11,
-    "discussion": "https://news.ycombinator.com/item?id=51050198"
+    "points": 12,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=51054158"
    }
   }
  ]
