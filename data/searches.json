@@ -1,255 +1,255 @@
 {
- "updated": "2026-12-26T03:10:57Z",
+ "updated": "2026-12-26T10:24:00Z",
  "source": "searches",
  "country": "US",
  "items": [
   {
-   "rawId": "cuba",
-   "query": "cuba",
-   "traffic": "5000+",
-   "trafficNum": 5000,
-   "publishedAt": "2026-12-26T02:50:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRl8Lz2FT0DCoOyA4VN7c0vbsVmikXxfC4AQnHXvHMa9CTQdXUnB-9LN7_0c0c",
+   "rawId": "nor easter bomb cyclone",
+   "query": "nor easter bomb cyclone",
+   "traffic": "2000+",
+   "trafficNum": 2000,
+   "publishedAt": "2026-12-26T09:40:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5bbWHMYmHlHOY5xlEJ_nTw81pRx3TTFjxxc0liZS_jYn9-FV_cnTq1r4-vQQ",
    "news": [
     {
-     "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
-     "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
-     "source": "Fox News"
+     "title": "‘Nasty Nor’easter’ may become a bomb cyclone, delivering a second jolt to Northeast after Christmas storm",
+     "url": "https://www.accuweather.com/en/winter-weather/nasty-noreaster-may-become-a-bomb-cyclone-delivering-a-second-jolt-to-northeast-after-christmas-storm/1980356",
+     "source": "AccuWeather"
     },
     {
-     "title": "Trinidad and Tobago recalls its diplomats from Cuba",
-     "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/",
+     "title": "Next storm system looks to bring more rain, winds to New England on Monday",
+     "url": "https://www.bostonglobe.com/2026/12/25/metro/new-england-forecast-monday-weather/",
+     "source": "The Boston Globe"
+    },
+    {
+     "title": "Video: Rain and wind Monday after a dry weekend",
+     "url": "https://www.wcvb.com/article/video-rain-and-wind-monday-after-a-dry-weekend/74795258",
+     "source": "WCVB"
+    }
+   ]
+  },
+  {
+   "rawId": "sa vs eng",
+   "query": "sa vs eng",
+   "traffic": "2000+",
+   "trafficNum": 2000,
+   "publishedAt": "2026-12-26T07:40:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjIjUFnBUUGZOZ00FX8L7j86QcaNz_4tvxvt6moEIb-kIi0NMuFDehGbJMlJw",
+   "news": [
+    {
+     "title": "South Africa vs England LIVE: Second Test, day one, Centurion - cricket score & updates",
+     "url": "https://www.bbc.com/sport/cricket/live/c992817ynjlt",
+     "source": "BBC"
+    },
+    {
+     "title": "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test",
+     "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/ball-by-ball-commentary",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "South Africa wins the toss and elects to bat against England in the second cricket test",
+     "url": "https://www.wral.com/news/ap/5176f-south-africa-wins-the-toss-and-elects-to-bat-against-england-in-the-second-cricket-test/",
+     "source": "WRAL"
+    }
+   ]
+  },
+  {
+   "rawId": "j.t. realmuto phillies angels deal",
+   "query": "j.t. realmuto phillies angels deal",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-26T07:00:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFSkDTP1HcG1IkZO_xXg8-KrmnZ6HTb_PIqjZo5Disr02rZTHWSbmrQLtgfiE",
+   "news": [
+    {
+     "title": "Phillies and Angels Agreed to a Trade After J.T. Realmuto's All-Star Season",
+     "url": "https://athlonsports.com/mlb/philadelphia-phillies/jt-realmuto-phillies-logan-ohoppe-brandon-marsh-trade-angels-2022",
+     "source": "Athlon Sports"
+    },
+    {
+     "title": "Phillies Retain Realmuto Through 2028 After Trading OHoppe",
+     "url": "https://cwibc.co.id/en/phillies-realmuto-ohoppe-trade",
+     "source": "cwibc.co.id"
+    },
+    {
+     "title": "Phillies Owe Realmuto $5 Million Despite 2027 Lockout",
+     "url": "https://peradaban.id/en/phillies-realmuto-deferred-payment-2027",
+     "source": "Peradaban.id"
+    }
+   ]
+  },
+  {
+   "rawId": "nfl games yesterday",
+   "query": "nfl games yesterday",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-26T10:10:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSyrBabJ29DLRWKynANUEzG8VcmHuw6fkqEwcbhuoF6fIm1VrUQKjUcjoX9bU",
+   "news": [
+    {
+     "title": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
+     "url": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
+     "source": "ESPN"
+    },
+    {
+     "title": "No targets, no club record for Zach Ertz. Nick Sirianni takes 'full responsibility' for all-time Eagle's snub.",
+     "url": "https://www.nfl.com/news/no-targets-no-club-record-for-zach-ertz-nick-sirianni-takes-full-responsibility-for-all-time-eagle-s-snub",
+     "source": "NFL.com"
+    },
+    {
+     "title": "Tony Gonzalez Rips Sirianni's Eagles Over Ertz's 0 Targets With Chance to Set Record in Home Finale",
+     "url": "https://bleacherreport.com/articles/25548849-tony-gonzalez-rips-siriannis-eagles-over-ertzs-0-targets-chance-set-record-home-finale",
+     "source": "Bleacher Report"
+    }
+   ]
+  },
+  {
+   "rawId": "clavicular",
+   "query": "clavicular",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-26T08:30:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIAKzthb4FcwsXYm8lcjdqOSeVnO8CS6jdcJR-8Q1st2hT6Pq6I9UiauxVZjk",
+   "news": [
+    {
+     "title": "‘Looksmaxxing’ Influencer Clavicular Pleads Not Guilty to a New Rape Charge",
+     "url": "https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Clavicular, influencer known for \"Looksmaxxing,\" back in court on 2 rape charges",
+     "url": "https://www.cbsnews.com/boston/video/clavicular-influencer-known-for-looksmaxxing-back-in-court-on-2-rape-charges/",
      "source": "CBS News"
     },
     {
-     "title": "Trinidad and Tobago, a Trump Ally, Downgrades Ties With Cuba",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-25/trinidad-and-tobago-a-trump-ally-downgrades-ties-with-cuba",
-     "source": "Bloomberg.com"
+     "title": "Clavicular Pleads Not Guilty to Rape and Providing Alcohol to a Minor",
+     "url": "https://www.complex.com/pop-culture/a/backwoodsaltar/clavicular-not-guilty-rape-charges-superior-court",
+     "source": "Complex"
     }
    ]
   },
   {
-   "rawId": "ty okada",
-   "query": "ty okada",
-   "traffic": "2000+",
-   "trafficNum": 2000,
-   "publishedAt": "2026-12-26T02:10:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLvny4zGawprYQZetb_B-l8XQh-5c25t7e3cgatMMSsQGdfZnquNILr-6kzRU",
-   "news": [
-    {
-     "title": "WATCH: Ty Okada picks off reigning MVP Matthew Stafford on Christmas",
-     "url": "https://seahawkswire.usatoday.com/story/sports/nfl/seahawks/2026/12/25/seahawks-vs-rams-ty-okada-interception-of-matthew-stafford/93380266007/",
-     "source": "Seahawks Wire"
-    },
-    {
-     "title": "Ty Okada Intercepts Stafford as NFL Christmas Games Deliver Drama",
-     "url": "https://www.limapagi.id/en/okada-stafford-christmas-interception",
-     "source": "Limapagi"
-    },
-    {
-     "title": "WATCH: Ty Okada picks off reigning MVP Matthew Stafford on Christmas",
-     "url": "https://tdn.com/sports/professional/nfl/article_2befd923-4f2a-5b1e-94e0-c4a82be39917.html",
-     "source": "Longview Daily News"
-    }
-   ]
-  },
-  {
-   "rawId": "peso mexicano",
-   "query": "peso mexicano",
-   "traffic": "2000+",
-   "trafficNum": 2000,
-   "publishedAt": "2026-12-26T02:00:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOoUObQ51rxlEwCBZWfxT4c96oYSoTycCkgsJy5JdvUBCXWmc41u4EwCwadFY",
-   "news": [
-    {
-     "title": "Así está el dólar en México hoy: tipo de cambio y cotizaciones en bancos",
-     "url": "https://www.dallasnews.com/espanol/al-dia/mexico/article/precio-dolar-mexico-hoy-viernes-25-diciembre-2026-22597332.php",
-     "source": "Dallas News"
-    },
-    {
-     "title": "Precio del dólar HOY viernes 25 de diciembre de 2026: Así cotiza el tipo de cambio en México",
-     "url": "https://www.milenio.com/negocios/precio-del-dolar-hoy-25-diciembre-2026-a-cuanto-cotiza-en-vivo-atm",
-     "source": "Milenio"
-    },
-    {
-     "title": "Precio del dólar hoy en México: cotización de apertura del 25 de diciembre",
-     "url": "https://www.infobae.com/mexico/2026/12/25/precio-del-dolar-hoy-en-mexico-cotizacion-de-apertura-del-25-de-diciembre/",
-     "source": "Infobae"
-    }
-   ]
-  },
-  {
-   "rawId": "robotaxi",
-   "query": "robotaxi",
-   "traffic": "2000+",
-   "trafficNum": 2000,
-   "publishedAt": "2026-12-26T02:00:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdM53OJVol6syCcxODpaGisSt-ZyB9Fik5i_pntc1N3j_kr7wnNx67J7wkJIw",
-   "news": [
-    {
-     "title": "Get-a-Waymo 2: S.F. burglary suspects used a robotaxi to flee — again",
-     "url": "https://www.sfchronicle.com/crime/article/waymo-getaway-car-sf-burglary-suspects-22586439.php",
-     "source": "San Francisco Chronicle"
-    },
-    {
-     "title": "SF Mailroom Burglary: Suspects Fled in Waymo Robotaxi",
-     "url": "https://hoodline.com/2026/12/mason-street-mailroom-raid-marks-second-sf-robotaxi-getaway-this-year/",
-     "source": "Hoodline"
-    },
-    {
-     "title": "San Francisco Burglary Suspects Escape in Waymo Robotaxi",
-     "url": "https://cwibc.co.id/en/san-francisco-waymo-burglary",
-     "source": "cwibc.co.id"
-    }
-   ]
-  },
-  {
-   "rawId": "brandon mcmanus",
-   "query": "brandon mcmanus",
-   "traffic": "1000+",
-   "trafficNum": 1000,
-   "publishedAt": "2026-12-26T02:30:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvHYSQE6mDHRlD_lNdixeBZGaGlFPzIvpyAIEKZvSj3a9esRerF5WosvC5-RM",
-   "news": [
-    {
-     "title": "Konata Mumpfield displays his tackle-breaking abilities on 24-yard run vs. Seahawks",
-     "url": "https://www.nfl.com/videos/konata-mumpfield-displays-his-tackle-breaking-abilities-on-24-yard-run-vs-seahawks",
-     "source": "NFL.com"
-    },
-    {
-     "title": "HIGHLIGHTS: Rams K Brandon McManus' 31-yard field goal ties the game at halftime vs. the Seahawks",
-     "url": "https://www.therams.com/video/highlights-rams-k-brandon-mcmanus-31-yard-field-goal-ties-game-halftime-vs-seahawks-week-16",
-     "source": "Rams"
-    },
-    {
-     "title": "AJ Barner's plunging goal line TD puts Seahawks on top 9-7 on Christmas Day",
-     "url": "https://www.nfl.com/videos/aj-barner-s-plunging-goal-line-td-puts-seahawks-on-top-9-7-on-christmas-day",
-     "source": "NFL.com"
-    }
-   ]
-  },
-  {
-   "rawId": "andrew tate",
-   "query": "andrew tate",
-   "traffic": "1000+",
-   "trafficNum": 1000,
-   "publishedAt": "2026-12-26T02:30:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4L3AyAwFbRuOQBnRnYh0J5Toa7RpePx10zhzZ_FtYwZi24nIJGkqSDcrA-Ms",
-   "news": [
-    {
-     "title": "How Andrew Tate’s Empire of Abuse Finally Crumbled",
-     "url": "https://www.newyorker.com/news/annals-of-justice/how-andrew-tates-empire-of-abuse-finally-crumbled",
-     "source": "The New Yorker"
-    },
-    {
-     "title": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars",
-     "url": "https://www.reuters.com/world/us/andrew-tristan-tate-moved-special-miami-jail-unit-remain-behind-bars-2026-12-21/",
-     "source": "Reuters"
-    },
-    {
-     "title": "Andrew Tate, Tristan Tate’s Lawyer Reveals Shocking Details of 155 Days in 5-by-7 Cell (Exclusive)",
-     "url": "https://www.yahoo.com/entertainment/celebrity/articles/andrew-tate-tristan-tate-lawyer-173544670.html",
-     "source": "Yahoo"
-    }
-   ]
-  },
-  {
-   "rawId": "cam skattebo",
-   "query": "cam skattebo",
-   "traffic": "1000+",
-   "trafficNum": 1000,
-   "publishedAt": "2026-12-26T02:10:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsgiuKdOZdsx5hm5Pn03j6bOa9rJI4uJf3VUJv0ofCD0KvEbIriB196Cwzdno",
-   "news": [
-    {
-     "title": "Lions must stop 'bowling ball' Cam Skattebo to beat New York Giants",
-     "url": "https://www.charlotteobserver.com/sports/article318715182.html",
-     "source": "Charlotte Observer"
-    },
-    {
-     "title": "Giants Insider Reveals Cam Skattebo Plans Before Browns Game",
-     "url": "https://www.newsbreak.com/news/5081629597041-giants-insider-reveals-cam-skattebo-plans-before-browns-game",
-     "source": "NewsBreak: Local News & Alerts"
-    },
-    {
-     "title": "Cam Skattebo practices in full Thursday",
-     "url": "https://sports.yahoo.com/nfl/articles/cam-skattebo-practices-full-thursday-222113832.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "rawId": "adam driver",
-   "query": "adam driver",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-26T02:50:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEdrvmNmI9d7VFAbCvDLarlBmrkl8yXLok4acoYaW418j4wdpn2a0MTak6bMA",
-   "news": [
-    {
-     "title": "X-Men: Adam Driver Reveals The Combination That Got Him To Sign On",
-     "url": "https://bleedingcool.com/movies/x-men-adam-driver-reveals-the-combination-that-got-him-to-sign-on/",
-     "source": "Bleeding Cool News"
-    },
-    {
-     "title": "Adam Driver Joins Marvels X-Men as Mister Sinister",
-     "url": "https://cwibc.co.id/en/adam-driver-marvel-xmen-mister-sinister",
-     "source": "cwibc.co.id"
-    },
-    {
-     "title": "Adam Driver Reveals Why He Joined Marvels X-Men",
-     "url": "https://beritajejaring.co.id/en/adam-driver-joins-marvel-x-men",
-     "source": "BeritaJejaring.co.id"
-    }
-   ]
-  },
-  {
-   "rawId": "scott caan",
-   "query": "scott caan",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-26T02:20:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROTIQp7wqaKLf3mj-DBHeDvCQYbFgo7WA2jzHSMxXS7MEpkVCQtKVccfN6FSk",
-   "news": [
-    {
-     "title": "Scott Caan couldn’t believe that Quentin Tarantino was watching Hawaii Five-0 as he wrote Cliff Booth : ‘Is that real?’",
-     "url": "https://ew.com/scott-caan-the-further-mis-adventures-of-cliff-booth-12328070",
-     "source": "Entertainment Weekly"
-    },
-    {
-     "title": "Pitt, Tarantino, Fincher: The Hollywood Dream Team Behind ‘Cliff Booth’",
-     "url": "https://www.wsj.com/arts-culture/film/tarantino-fincher-interview-cliff-booth-netflix-ba57a3a2",
-     "source": "WSJ"
-    },
-    {
-     "title": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
-     "url": "https://www.theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film",
-     "source": "The Guardian"
-    }
-   ]
-  },
-  {
-   "rawId": "jason myers",
-   "query": "jason myers",
+   "rawId": "x-men",
+   "query": "x-men",
    "traffic": "200+",
    "trafficNum": 200,
-   "publishedAt": "2026-12-26T02:20:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGAvAAKGW5rLsxr21IxuOzwGNRZxefyHjZ9OV66FCncsbaq1ZxejAQ8yEIqXM",
+   "publishedAt": "2026-12-26T08:00:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTykidHeAlKU6lUu7ovAHlsD2nKoYtE7fTtvy0WLbm5eZwygD3GbITPMPzkdF8",
    "news": [
     {
-     "title": "Jason Myers tops 1,000 Seahawks points with 57-yarder vs. Rams",
-     "url": "https://sports.yahoo.com/nfl/articles/jason-myers-tops-1-000-021402274.html",
-     "source": "Yahoo Sports"
+     "title": "The Russos Explain Why Halle Berry And Famke Janssen Are Not In Avengers: Doomsday",
+     "url": "https://cosmicbook.news/berry-janssen-doomsday",
+     "source": "Cosmic Book News"
     },
     {
-     "title": "Jason Myers Goes Over 1,000 Points On 57-Yard FG",
-     "url": "https://www.seahawks.com/video/2026-week-16-highlight-jason-myers-goes-over-1-000-points-on-57-yard-fg",
-     "source": "Seattle Seahawks"
+     "title": "Why Halle Berry & Famke Janssen Weren't Involved in 'Avengers: Doomsday' As Storm & Jean Grey",
+     "url": "https://www.justjared.com/2026/12/24/why-halle-berry-famke-janssen-werent-involved-in-avengers-doomsday-as-storm-jean-grey/",
+     "source": "Just Jared"
     },
     {
-     "title": "Jason Myers Reaches 1000 Seahawks Career Points",
-     "url": "https://peradaban.id/en/myers-1000-seahawks-career-points",
+     "title": "Lack of Female X-Men in Avengers: Doomsday Gets Official Response From Directors",
+     "url": "https://comicbook.com/movies/news/lack-of-female-x-men-in-avengers-doomsday-gets-official-response-from-directors/",
+     "source": "ComicBook.com"
+    }
+   ]
+  },
+  {
+   "rawId": "noah jupe",
+   "query": "noah jupe",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-26T07:30:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJclqZ9nrOgkaGICG_Y_kZbdK9wcaO9Z8xOxdK5lMcaUM-_0zTp8CpgaSYAAo",
+   "news": [
+    {
+     "title": "Avengers: Secret Wars leak confirms A Quiet Place star Noah Jupe's role",
+     "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-leak-confirms-role-of-a-quiet-places-noah-jupe-in-upcoming-sequel/",
+     "source": "GamesRadar+"
+    },
+    {
+     "title": "Noah Jupe's Mystery Role in Avengers: Secret Wars Just Leaked",
+     "url": "https://www.imdb.com/news/ni66167542/?ref_=nmnw_art_perm",
+     "source": "IMDb"
+    },
+    {
+     "title": "Could Franklin Richards be in Secret Wars? Inside Noah Jupe's latest casting rumors",
+     "url": "https://www.soapcentral.com/entertainment/will-franklin-richards-secret-wars-inside-noah-jupe-s-latest-casting-rumors",
+     "source": "Soap Central"
+    }
+   ]
+  },
+  {
+   "rawId": "the rookie",
+   "query": "the rookie",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-26T07:30:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqXsgK90tqV3oWyg18hdEj3pqthJIqE331B0jojYTwqE0-WuGJT8zq7dTd_ik",
+   "news": [
+    {
+     "title": "‘The Rookie’ Season 9 Officially Removes a Fan-Favorite Character From His Role",
+     "url": "https://www.imdb.com/news/ni66166807/",
+     "source": "IMDb"
+    },
+    {
+     "title": "Nathan Fillion’s ‘The Rookie’ Season 9 Officially Finds Its Tim Bradford Replacement",
+     "url": "https://collider.com/the-rookie-season-9-dule-hill-tim-bradford-replacement/",
+     "source": "Collider"
+    },
+    {
+     "title": "Is Eric Winter Leaving The Rookie ? Cast Switch-Up Revealed for Season 9",
+     "url": "https://www.eonline.com/news/1439035/the-rookies-eric-winters-character-tim-to-survive-kidnapping-for-wedding",
+     "source": "E! News"
+    }
+   ]
+  },
+  {
+   "rawId": "seattle mariners",
+   "query": "seattle mariners",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-26T07:20:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpye_aBGyxB1XCRkcc34tldp8P9hgTcSTcvEnbVHAs9KVFq1hdtuAHJarwTDM",
+   "news": [
+    {
+     "title": "Mariners and Nationals Agreed to a Trade After Cal Raleigh's All-Star Season",
+     "url": "https://athlonsports.com/mlb/seattle-mariners/cal-raleigh-mariners-harry-ford-trade-nationals-2025",
+     "source": "Athlon Sports"
+    },
+    {
+     "title": "Mariners Traded Harry Ford After Raleigh's 2025 Breakout",
+     "url": "https://peradaban.id/en/mariners-traded-harry-ford-raleigh",
      "source": "Peradaban.id"
+    },
+    {
+     "title": "Mariners Trade Harry Ford After Raleigh Breakout Season",
+     "url": "https://www.limapagi.id/en/mariners-trade-harry-ford-raleigh",
+     "source": "Limapagi"
+    }
+   ]
+  },
+  {
+   "rawId": "kate beckinsale",
+   "query": "kate beckinsale",
+   "traffic": "100+",
+   "trafficNum": 100,
+   "publishedAt": "2026-12-26T09:30:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSP5zCVoM_o9FUMYQKZRrVeicu_5qQhj9zEkIMhwTywLPk0M25YOtfoYXpjtGA",
+   "news": [
+    {
+     "title": "Kate Beckinsale Wears Sky-High Boots to the Airport",
+     "url": "https://www.imdb.com/news/ni66166476/?ref_=nwc_art_perm",
+     "source": "IMDb"
+    },
+    {
+     "title": "Kate Beckinsale Wears Sky-High Boots to the Airport",
+     "url": "https://www.justjared.com/2026/12/24/kate-beckinsale-wears-sky-high-boots-to-the-airport/",
+     "source": "Just Jared"
+    },
+    {
+     "title": "Kate Beckinsale brings her signature style to her airport look in a white mini dress and oversized bow | Fashion Trends",
+     "url": "https://www.hindustantimes.com/lifestyle/fashion/kate-beckinsale-brings-her-signature-style-to-her-airport-look-in-a-white-mini-dress-and-oversized-bow-101798097843512.html",
+     "source": "Hindustan Times"
     }
    ]
   }
