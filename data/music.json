@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:05:12Z",
+ "updated": "2026-12-26T03:10:57Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -276,7 +276,7 @@
    "metrics": {
     "artist": "Elton John",
     "rank": 12,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -299,7 +299,7 @@
    "metrics": {
     "artist": "Ariana Grande",
     "rank": 13,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -322,7 +322,7 @@
    "metrics": {
     "artist": "Eagles",
     "rank": 14,
-    "change": 2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -346,7 +346,7 @@
    "metrics": {
     "artist": "Wham!",
     "rank": 15,
-    "change": -2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -369,7 +369,7 @@
    "metrics": {
     "artist": "Michael Bublé",
     "rank": 16,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -392,7 +392,7 @@
    "metrics": {
     "artist": "Stevie Wonder",
     "rank": 17,
-    "change": 4
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -400,27 +400,26 @@
    }
   },
   {
-   "rawId": "282658482",
-   "title": "Last Christmas",
-   "url": "https://music.apple.com/us/album/last-christmas/282658449?i=282658482",
+   "rawId": "1440640717",
+   "title": "Mistletoe",
+   "url": "https://music.apple.com/us/album/mistletoe/1440640693?i=1440640717",
    "category": "music",
    "tags": [
-    "Pop",
-    "Dance"
+    "Holiday"
    ],
    "summary": "#18 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/400x400bb.jpg",
-   "publishedAt": "1984-01-01T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/b9/49/71b9493c-57d3-c2dc-0ef0-d38417d7e937/11UMGIM34123.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2011-10-17T00:00:00Z",
    "hot": 8,
    "rank": 18,
    "metrics": {
-    "artist": "Wham!",
+    "artist": "Justin Bieber",
     "rank": 18,
-    "change": 1
+    "change": 2
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/last-christmas/282658449?i=282658482"
+    "value": "https://embed.music.apple.com/us/album/mistletoe/1440640693?i=1440640717"
    }
   },
   {
@@ -439,7 +438,7 @@
    "metrics": {
     "artist": "Jonas Brothers",
     "rank": 19,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -447,26 +446,27 @@
    }
   },
   {
-   "rawId": "1440640717",
-   "title": "Mistletoe",
-   "url": "https://music.apple.com/us/album/mistletoe/1440640693?i=1440640717",
+   "rawId": "282658482",
+   "title": "Last Christmas",
+   "url": "https://music.apple.com/us/album/last-christmas/282658449?i=282658482",
    "category": "music",
    "tags": [
-    "Holiday"
+    "Pop",
+    "Dance"
    ],
    "summary": "#20 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/b9/49/71b9493c-57d3-c2dc-0ef0-d38417d7e937/11UMGIM34123.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2011-10-17T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/400x400bb.jpg",
+   "publishedAt": "1984-01-01T00:00:00Z",
    "hot": 6,
    "rank": 20,
    "metrics": {
-    "artist": "Justin Bieber",
+    "artist": "Wham!",
     "rank": 20,
-    "change": -3
+    "change": -2
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/mistletoe/1440640693?i=1440640717"
+    "value": "https://embed.music.apple.com/us/album/last-christmas/282658449?i=282658482"
    }
   },
   {
@@ -486,7 +486,7 @@
    "metrics": {
     "artist": "José Feliciano",
     "rank": 21,
-    "change": -3
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -555,7 +555,7 @@
    "metrics": {
     "artist": "Jackson 5",
     "rank": 24,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -578,7 +578,7 @@
    "metrics": {
     "artist": "Bing Crosby",
     "rank": 25,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",

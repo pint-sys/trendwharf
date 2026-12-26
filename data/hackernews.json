@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:05:12Z",
+ "updated": "2026-12-26T03:10:57Z",
  "source": "hackernews",
  "items": [
   {
@@ -15,96 +15,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-25T18:01:56Z",
-   "hot": 107.0,
+   "hot": 87.1,
    "rank": 1,
    "metrics": {
-    "points": 541,
-    "comments": 170,
+    "points": 797,
+    "comments": 273,
     "discussion": "https://news.ycombinator.com/item?id=51052051"
    }
   },
   {
-   "rawId": "51053272",
-   "title": "I Built a Ruby Compiler",
-   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+   "rawId": "51055724",
+   "title": "Dolphin Progress Release 2612",
+   "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "mpov.timmorgan.org"
+    "dolphin-emu.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-25T20:05:39Z",
-   "hot": 22.4,
+   "publishedAt": "2026-12-26T00:37:41Z",
+   "hot": 20.7,
    "rank": 2,
    "metrics": {
-    "points": 67,
-    "comments": 45,
-    "discussion": "https://news.ycombinator.com/item?id=51053272"
+    "points": 53,
+    "comments": 13,
+    "discussion": "https://news.ycombinator.com/item?id=51055724"
    }
   },
   {
-   "rawId": "51050669",
-   "title": "Inference Cooperative",
-   "url": "https://docs.inference.coop/",
+   "rawId": "51056347",
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "docs.inference.coop"
+    "artificialanalysis.ai"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-25T15:49:54Z",
-   "hot": 34.5,
+   "publishedAt": "2026-12-26T01:55:21Z",
+   "hot": 38.1,
    "rank": 3,
    "metrics": {
-    "points": 250,
-    "comments": 94,
-    "discussion": "https://news.ycombinator.com/item?id=51050669"
-   }
-  },
-  {
-   "rawId": "51052363",
-   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "washingtonpost.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T18:32:19Z",
-   "hot": 16.3,
-   "rank": 4,
-   "metrics": {
-    "points": 74,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51052363"
-   }
-  },
-  {
-   "rawId": "51053511",
-   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-   "url": "https://github.com/daedlock/hyperbox",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T20:26:59Z",
-   "hot": 26.9,
-   "rank": 5,
-   "metrics": {
-    "points": 71,
-    "comments": 16,
-    "discussion": "https://news.ycombinator.com/item?id=51053511"
+    "points": 48,
+    "comments": 44,
+    "discussion": "https://news.ycombinator.com/item?id=51056347"
    }
   },
   {
@@ -120,12 +78,159 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-25T19:53:20Z",
-   "hot": 15.9,
+   "hot": 27.6,
+   "rank": 4,
+   "metrics": {
+    "points": 201,
+    "comments": 380,
+    "discussion": "https://news.ycombinator.com/item?id=51053147"
+   }
+  },
+  {
+   "rawId": "51054983",
+   "title": "Evil Attractor States in LLMs",
+   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "lesswrong.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T23:17:07Z",
+   "hot": 24.9,
+   "rank": 5,
+   "metrics": {
+    "points": 97,
+    "comments": 54,
+    "discussion": "https://news.ycombinator.com/item?id=51054983"
+   }
+  },
+  {
+   "rawId": "51050669",
+   "title": "Inference Cooperative",
+   "url": "https://docs.inference.coop/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "docs.inference.coop"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T15:49:54Z",
+   "hot": 26.5,
    "rank": 6,
    "metrics": {
-    "points": 51,
-    "comments": 99,
-    "discussion": "https://news.ycombinator.com/item?id=51053147"
+    "points": 301,
+    "comments": 111,
+    "discussion": "https://news.ycombinator.com/item?id=51050669"
+   }
+  },
+  {
+   "rawId": "51054657",
+   "title": "150 Years of the Telephone",
+   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "spectrum.ieee.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T22:34:07Z",
+   "hot": 13.0,
+   "rank": 7,
+   "metrics": {
+    "points": 60,
+    "comments": 18,
+    "discussion": "https://news.ycombinator.com/item?id=51054657"
+   }
+  },
+  {
+   "rawId": "51052363",
+   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "washingtonpost.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T18:32:19Z",
+   "hot": 14.9,
+   "rank": 8,
+   "metrics": {
+    "points": 129,
+    "comments": 7,
+    "discussion": "https://news.ycombinator.com/item?id=51052363"
+   }
+  },
+  {
+   "rawId": "51053272",
+   "title": "I Built a Ruby Compiler",
+   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "mpov.timmorgan.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T20:05:39Z",
+   "hot": 15.2,
+   "rank": 9,
+   "metrics": {
+    "points": 108,
+    "comments": 61,
+    "discussion": "https://news.ycombinator.com/item?id=51053272"
+   }
+  },
+  {
+   "rawId": "51053511",
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "url": "https://github.com/daedlock/hyperbox",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T20:26:59Z",
+   "hot": 19.5,
+   "rank": 10,
+   "metrics": {
+    "points": 131,
+    "comments": 68,
+    "discussion": "https://news.ycombinator.com/item?id=51053511"
+   }
+  },
+  {
+   "rawId": "51055742",
+   "title": "Thin NbP wires outperform copper in computer chips – ASM International",
+   "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "asminternational.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T00:39:14Z",
+   "hot": 4.4,
+   "rank": 11,
+   "metrics": {
+    "points": 11,
+    "comments": 4,
+    "discussion": "https://news.ycombinator.com/item?id=51055742"
    }
   },
   {
@@ -141,33 +246,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-25T17:57:49Z",
-   "hot": 7.8,
-   "rank": 7,
+   "hot": 9.8,
+   "rank": 12,
    "metrics": {
-    "points": 40,
-    "comments": 3,
+    "points": 90,
+    "comments": 31,
     "discussion": "https://news.ycombinator.com/item?id=51051998"
    }
   },
   {
-   "rawId": "51049767",
-   "title": "Post-Millennium Problem 1",
-   "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+   "rawId": "51049398",
+   "title": "The Grug Brained Developer (2022)",
+   "url": "https://grugbrain.dev/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "johncarlosbaez.wordpress.com"
+    "grugbrain.dev"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-25T14:11:51Z",
-   "hot": 7.6,
-   "rank": 8,
+   "publishedAt": "2026-12-25T13:35:44Z",
+   "hot": 43.4,
+   "rank": 13,
    "metrics": {
-    "points": 68,
-    "comments": 21,
-    "discussion": "https://news.ycombinator.com/item?id=51049767"
+    "points": 589,
+    "comments": 192,
+    "discussion": "https://news.ycombinator.com/item?id=51049398"
+   }
+  },
+  {
+   "rawId": "51046184",
+   "title": "A proposal for a new KDE design system",
+   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "thelibre.news"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T04:38:21Z",
+   "hot": 5.3,
+   "rank": 14,
+   "metrics": {
+    "points": 119,
+    "comments": 71,
+    "discussion": "https://news.ycombinator.com/item?id=51046184"
    }
   },
   {
@@ -183,11 +309,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-25T18:26:27Z",
-   "hot": 20.9,
-   "rank": 9,
+   "hot": 15.9,
+   "rank": 15,
    "metrics": {
-    "points": 97,
-    "comments": 47,
+    "points": 139,
+    "comments": 74,
     "discussion": "https://news.ycombinator.com/item?id=51052301"
    }
   },
@@ -204,33 +330,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-25T12:03:11Z",
-   "hot": 3.2,
-   "rank": 10,
+   "hot": 3.7,
+   "rank": 16,
    "metrics": {
-    "points": 35,
-    "comments": 11,
+    "points": 56,
+    "comments": 14,
     "discussion": "https://news.ycombinator.com/item?id=51048642"
    }
   },
   {
-   "rawId": "51049398",
-   "title": "The Grug Brained Developer (2022)",
-   "url": "https://grugbrain.dev/",
+   "rawId": "51055600",
+   "title": "Bash is the only tool a coding agent needs",
+   "url": "https://ytimesy.com/blog/bash-only",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "grugbrain.dev"
+    "ytimesy.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-25T13:35:44Z",
-   "hot": 57.3,
-   "rank": 11,
+   "publishedAt": "2026-12-26T00:25:10Z",
+   "hot": 27.1,
+   "rank": 17,
    "metrics": {
-    "points": 544,
-    "comments": 180,
-    "discussion": "https://news.ycombinator.com/item?id=51049398"
+    "points": 75,
+    "comments": 64,
+    "discussion": "https://news.ycombinator.com/item?id=51055600"
+   }
+  },
+  {
+   "rawId": "51049767",
+   "title": "Post-Millennium Problem 1",
+   "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "johncarlosbaez.wordpress.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T14:11:51Z",
+   "hot": 8.5,
+   "rank": 18,
+   "metrics": {
+    "points": 111,
+    "comments": 44,
+    "discussion": "https://news.ycombinator.com/item?id=51049767"
    }
   },
   {
@@ -246,18 +393,18 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-25T14:59:10Z",
-   "hot": 59.3,
-   "rank": 12,
+   "hot": 43.9,
+   "rank": 19,
    "metrics": {
-    "points": 480,
-    "comments": 368,
+    "points": 535,
+    "comments": 420,
     "discussion": "https://news.ycombinator.com/item?id=51050196"
    }
   },
   {
-   "rawId": "51051890",
-   "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-   "url": "https://github.com/italianconcerto/roguelm",
+   "rawId": "51047663",
+   "title": "C-Portify: USB-B to USB-C conversion kit",
+   "url": "https://github.com/1c3d1v3r/C-Portify",
    "videoUrl": null,
    "category": "news",
    "tags": [
@@ -266,160 +413,13 @@
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-25T17:48:18Z",
-   "hot": 10.2,
-   "rank": 13,
-   "metrics": {
-    "points": 54,
-    "comments": 6,
-    "discussion": "https://news.ycombinator.com/item?id=51051890"
-   }
-  },
-  {
-   "rawId": "51054657",
-   "title": "IEEE Commemorates 150 Years of the Telephone",
-   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "spectrum.ieee.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T22:34:07Z",
-   "hot": 4.0,
-   "rank": 14,
-   "metrics": {
-    "points": 4,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51054657"
-   }
-  },
-  {
-   "rawId": "51053701",
-   "title": "Recreation of the EIM-1 wedding alignment incident",
-   "url": "https://heartofthelake.art/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "heartofthelake.art"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T20:44:57Z",
-   "hot": 9.0,
-   "rank": 15,
-   "metrics": {
-    "points": 21,
-    "comments": 17,
-    "discussion": "https://news.ycombinator.com/item?id=51053701"
-   }
-  },
-  {
-   "rawId": "51053113",
-   "title": "Hy4.1 Flash",
-   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T19:50:33Z",
-   "hot": 26.2,
-   "rank": 16,
-   "metrics": {
-    "points": 85,
-    "comments": 9,
-    "discussion": "https://news.ycombinator.com/item?id=51053113"
-   }
-  },
-  {
-   "rawId": "51052555",
-   "title": "Why does England have green belts?",
-   "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "worksinprogress.co"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T18:49:05Z",
-   "hot": 6.3,
-   "rank": 17,
-   "metrics": {
-    "points": 27,
-    "comments": 17,
-    "discussion": "https://news.ycombinator.com/item?id=51052555"
-   }
-  },
-  {
-   "rawId": "51050528",
-   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-   "url": "https://news.ycombinator.com/item?id=51050528",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T15:34:21Z",
-   "hot": 30.3,
-   "rank": 18,
-   "metrics": {
-    "points": 228,
-    "comments": 159,
-    "discussion": "https://news.ycombinator.com/item?id=51050528"
-   }
-  },
-  {
-   "rawId": "51046184",
-   "title": "A proposal for a new KDE design system",
-   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "thelibre.news"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T04:38:21Z",
-   "hot": 3.6,
-   "rank": 19,
-   "metrics": {
-    "points": 66,
-    "comments": 33,
-    "discussion": "https://news.ycombinator.com/item?id=51046184"
-   }
-  },
-  {
-   "rawId": "51054158",
-   "title": "End of an Era",
-   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "highcaffeinecontent.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T21:29:57Z",
-   "hot": 7.6,
+   "publishedAt": "2026-12-25T09:12:35Z",
+   "hot": 8.4,
    "rank": 20,
    "metrics": {
-    "points": 12,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=51054158"
+    "points": 151,
+    "comments": 31,
+    "discussion": "https://news.ycombinator.com/item?id=51047663"
    }
   }
  ]
