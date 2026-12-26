@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:54:46Z",
+ "updated": "2026-12-26T20:59:37Z",
  "source": "hackernews",
  "items": [
   {
@@ -15,17 +15,59 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-26T16:19:19Z",
-   "hot": 69.0,
+   "hot": 111.5,
    "rank": 1,
    "metrics": {
-    "points": 69,
-    "comments": 22,
+    "points": 521,
+    "comments": 209,
     "discussion": "https://news.ycombinator.com/item?id=51062875"
    }
   },
   {
+   "rawId": "51055663",
+   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "michiganmedicine.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T00:31:37Z",
+   "hot": 7.7,
+   "rank": 2,
+   "metrics": {
+    "points": 157,
+    "comments": 25,
+    "discussion": "https://news.ycombinator.com/item?id=51055663"
+   }
+  },
+  {
+   "rawId": "51066416",
+   "title": "UK Pirate Radio – the archive of British pirate radio stations",
+   "url": "https://ukpirateradio.co.uk/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "ukpirateradio.co.uk"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T20:44:20Z",
+   "hot": 10.0,
+   "rank": 3,
+   "metrics": {
+    "points": 10,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=51066416"
+   }
+  },
+  {
    "rawId": "51061881",
-   "title": "Everyone is building something and no one is using anything",
+   "title": "Tell HN: Everyone is building something and no one is using anything",
    "url": "https://news.ycombinator.com/item?id=51061881",
    "videoUrl": null,
    "category": "news",
@@ -36,33 +78,117 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-26T15:10:46Z",
-   "hot": 130.4,
-   "rank": 2,
+   "hot": 156.7,
+   "rank": 4,
    "metrics": {
-    "points": 226,
-    "comments": 161,
+    "points": 911,
+    "comments": 671,
     "discussion": "https://news.ycombinator.com/item?id=51061881"
    }
   },
   {
-   "rawId": "51062716",
-   "title": "Global Blackboard service outage due to security incident",
-   "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+   "rawId": "51063954",
+   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "status.blackboard.com"
+    "stepsecurity.io"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-26T16:09:16Z",
-   "hot": 14.0,
-   "rank": 3,
+   "publishedAt": "2026-12-26T17:35:31Z",
+   "hot": 27.6,
+   "rank": 5,
    "metrics": {
-    "points": 14,
-    "comments": 4,
-    "discussion": "https://news.ycombinator.com/item?id=51062716"
+    "points": 94,
+    "comments": 25,
+    "discussion": "https://news.ycombinator.com/item?id=51063954"
+   }
+  },
+  {
+   "rawId": "51057952",
+   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+   "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "archaeologymag.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T06:07:48Z",
+   "hot": 7.0,
+   "rank": 6,
+   "metrics": {
+    "points": 104,
+    "comments": 15,
+    "discussion": "https://news.ycombinator.com/item?id=51057952"
+   }
+  },
+  {
+   "rawId": "51032454",
+   "title": "We Built the Saturn V",
+   "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "smithsonianmag.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T02:53:05Z",
+   "hot": 0.7,
+   "rank": 7,
+   "metrics": {
+    "points": 45,
+    "comments": 15,
+    "discussion": "https://news.ycombinator.com/item?id=51032454"
+   }
+  },
+  {
+   "rawId": "51061657",
+   "title": "The bitter lesson of biology: Compute doesn’t always win",
+   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "aaronfeller.substack.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T14:51:39Z",
+   "hot": 23.8,
+   "rank": 8,
+   "metrics": {
+    "points": 146,
+    "comments": 177,
+    "discussion": "https://news.ycombinator.com/item?id=51061657"
+   }
+  },
+  {
+   "rawId": "51053815",
+   "title": "Roughly Here: Finds where you are from network delay alone",
+   "url": "https://roughlyhere.com/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "roughlyhere.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T20:55:43Z",
+   "hot": 4.9,
+   "rank": 9,
+   "metrics": {
+    "points": 117,
+    "comments": 54,
+    "discussion": "https://news.ycombinator.com/item?id=51053815"
    }
   },
   {
@@ -78,12 +204,117 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-26T13:08:10Z",
-   "hot": 49.5,
-   "rank": 4,
+   "hot": 35.3,
+   "rank": 10,
    "metrics": {
-    "points": 187,
-    "comments": 97,
+    "points": 277,
+    "comments": 139,
     "discussion": "https://news.ycombinator.com/item?id=51060641"
+   }
+  },
+  {
+   "rawId": "51052680",
+   "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+   "url": "https://github.com/bazelbuild/bazel/issues/32824",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T19:02:26Z",
+   "hot": 2.4,
+   "rank": 11,
+   "metrics": {
+    "points": 63,
+    "comments": 11,
+    "discussion": "https://news.ycombinator.com/item?id=51052680"
+   }
+  },
+  {
+   "rawId": "51054650",
+   "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
+   "url": "https://arxiv.org/abs/1507.05724",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "arxiv.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T22:33:15Z",
+   "hot": 1.9,
+   "rank": 12,
+   "metrics": {
+    "points": 43,
+    "comments": 5,
+    "discussion": "https://news.ycombinator.com/item?id=51054650"
+   }
+  },
+  {
+   "rawId": "51059688",
+   "title": "Logic Theorist",
+   "url": "https://en.wikipedia.org/wiki/Logic_Theorist",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "en.wikipedia.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T10:52:03Z",
+   "hot": 5.1,
+   "rank": 13,
+   "metrics": {
+    "points": 52,
+    "comments": 2,
+    "discussion": "https://news.ycombinator.com/item?id=51059688"
+   }
+  },
+  {
+   "rawId": "51058779",
+   "title": "Moonotype: A font that runs Lua",
+   "url": "https://moonotype.jross.dev/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "moonotype.jross.dev"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T08:22:22Z",
+   "hot": 3.9,
+   "rank": 14,
+   "metrics": {
+    "points": 49,
+    "comments": 8,
+    "discussion": "https://news.ycombinator.com/item?id=51058779"
+   }
+  },
+  {
+   "rawId": "51063812",
+   "title": "Ask HN: How are you hoping to build a business in the AI era?",
+   "url": "https://news.ycombinator.com/item?id=51063812",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T17:23:59Z",
+   "hot": 28.9,
+   "rank": 15,
+   "metrics": {
+    "points": 104,
+    "comments": 105,
+    "discussion": "https://news.ycombinator.com/item?id=51063812"
    }
   },
   {
@@ -99,75 +330,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-26T14:28:07Z",
-   "hot": 20.0,
-   "rank": 5,
+   "hot": 14.6,
+   "rank": 16,
    "metrics": {
-    "points": 49,
-    "comments": 33,
+    "points": 95,
+    "comments": 61,
     "discussion": "https://news.ycombinator.com/item?id=51061402"
    }
   },
   {
-   "rawId": "51062162",
-   "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "rawId": "51052870",
+   "title": "CosyAI: Cooperative Self-Hosting",
+   "url": "https://cosyai.org/cooperative-self-hosting/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "reddit.com"
+    "cosyai.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-26T15:33:02Z",
-   "hot": 97.6,
-   "rank": 6,
+   "publishedAt": "2026-12-25T19:23:56Z",
+   "hot": 2.3,
+   "rank": 17,
    "metrics": {
-    "points": 133,
-    "comments": 35,
-    "discussion": "https://news.ycombinator.com/item?id=51062162"
-   }
-  },
-  {
-   "rawId": "51059526",
-   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T10:26:18Z",
-   "hot": 26.9,
-   "rank": 7,
-   "metrics": {
-    "points": 174,
-    "comments": 49,
-    "discussion": "https://news.ycombinator.com/item?id=51059526"
-   }
-  },
-  {
-   "rawId": "51062125",
-   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-   "url": "https://github.com/CyberTofue/Superintelligence-1",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T15:29:30Z",
-   "hot": 77.4,
-   "rank": 8,
-   "metrics": {
-    "points": 110,
-    "comments": 70,
-    "discussion": "https://news.ycombinator.com/item?id=51062125"
+    "points": 59,
+    "comments": 18,
+    "discussion": "https://news.ycombinator.com/item?id=51052870"
    }
   },
   {
@@ -183,222 +372,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-25T18:01:56Z",
-   "hot": 57.6,
-   "rank": 9,
+   "hot": 50.5,
+   "rank": 18,
    "metrics": {
-    "points": 1317,
-    "comments": 474,
+    "points": 1362,
+    "comments": 522,
     "discussion": "https://news.ycombinator.com/item?id=51052051"
    }
   },
   {
-   "rawId": "51061126",
-   "title": "Ask HN: Why are phone networks not compromised yet?",
-   "url": "https://news.ycombinator.com/item?id=51061126",
+   "rawId": "51028505",
+   "title": "Lost in the Labyrinth: A Collector's Guide to Ergodic Literature",
+   "url": "https://beautifulbooks.info/ergodic-literature-guide/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "Ask HN"
+    "beautifulbooks.info"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-26T14:04:54Z",
-   "hot": 24.4,
-   "rank": 10,
-   "metrics": {
-    "points": 69,
-    "comments": 69,
-    "discussion": "https://news.ycombinator.com/item?id=51061126"
-   }
-  },
-  {
-   "rawId": "51061295",
-   "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-   "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "tomshardware.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T14:19:02Z",
-   "hot": 30.8,
-   "rank": 11,
-   "metrics": {
-    "points": 80,
-    "comments": 33,
-    "discussion": "https://news.ycombinator.com/item?id=51061295"
-   }
-  },
-  {
-   "rawId": "51054158",
-   "title": "End of an Era",
-   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "highcaffeinecontent.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T21:29:57Z",
-   "hot": 40.7,
-   "rank": 12,
-   "metrics": {
-    "points": 791,
-    "comments": 678,
-    "discussion": "https://news.ycombinator.com/item?id=51054158"
-   }
-  },
-  {
-   "rawId": "51053147",
-   "title": "Ask HN: What fiction books have you been reading in 2026?",
-   "url": "https://news.ycombinator.com/item?id=51053147",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T19:53:20Z",
-   "hot": 26.0,
-   "rank": 13,
-   "metrics": {
-    "points": 546,
-    "comments": 800,
-    "discussion": "https://news.ycombinator.com/item?id=51053147"
-   }
-  },
-  {
-   "rawId": "51058181",
-   "title": "Happy Eyeballs v3 in Firefox",
-   "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "datatracker.ietf.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T06:49:32Z",
-   "hot": 14.1,
-   "rank": 14,
-   "metrics": {
-    "points": 142,
-    "comments": 83,
-    "discussion": "https://news.ycombinator.com/item?id=51058181"
-   }
-  },
-  {
-   "rawId": "51060623",
-   "title": "Lost our home in Georgia to eminent domain for a data center",
-   "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
-   "videoUrl": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
-   "category": "news",
-   "tags": [
-    "tech",
-    "twitter.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T13:05:59Z",
-   "hot": 64.0,
-   "rank": 15,
-   "metrics": {
-    "points": 244,
-    "comments": 225,
-    "discussion": "https://news.ycombinator.com/item?id=51060623"
-   }
-  },
-  {
-   "rawId": "51058956",
-   "title": "Glibc cbrt is not monotonic",
-   "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "nick-black.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T08:55:13Z",
-   "hot": 7.5,
-   "rank": 16,
-   "metrics": {
-    "points": 60,
-    "comments": 17,
-    "discussion": "https://news.ycombinator.com/item?id=51058956"
-   }
-  },
-  {
-   "rawId": "51060935",
-   "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
-   "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "us.forums.blizzard.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T13:43:39Z",
-   "hot": 21.7,
-   "rank": 17,
-   "metrics": {
-    "points": 69,
-    "comments": 45,
-    "discussion": "https://news.ycombinator.com/item?id=51060935"
-   }
-  },
-  {
-   "rawId": "51061657",
-   "title": "The Bitter Lesson of Biology",
-   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "aaronfeller.substack.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T14:51:39Z",
-   "hot": 18.0,
-   "rank": 18,
-   "metrics": {
-    "points": 37,
-    "comments": 38,
-    "discussion": "https://news.ycombinator.com/item?id=51061657"
-   }
-  },
-  {
-   "rawId": "51061284",
-   "title": "Show HN: Last Page",
-   "url": "https://last-page-game.vercel.app",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "last-page-game.vercel.app"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T14:18:15Z",
-   "hot": 2.7,
+   "publishedAt": "2026-12-23T20:31:40Z",
+   "hot": 0.1,
    "rank": 19,
    "metrics": {
-    "points": 7,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=51061284"
+    "points": 10,
+    "comments": 2,
+    "discussion": "https://news.ycombinator.com/item?id=51028505"
+   }
+  },
+  {
+   "rawId": "51058031",
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "science.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T06:21:09Z",
+   "hot": 10.0,
+   "rank": 20,
+   "metrics": {
+    "points": 146,
+    "comments": 170,
+    "discussion": "https://news.ycombinator.com/item?id=51058031"
    }
   }
  ]
