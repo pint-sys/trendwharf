@@ -1,7 +1,175 @@
 {
- "updated": "2026-12-26T10:24:00Z",
+ "updated": "2026-12-26T16:54:46Z",
  "source": "hackernews",
  "items": [
+  {
+   "rawId": "51062875",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "epoch.ai"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T16:19:19Z",
+   "hot": 69.0,
+   "rank": 1,
+   "metrics": {
+    "points": 69,
+    "comments": 22,
+    "discussion": "https://news.ycombinator.com/item?id=51062875"
+   }
+  },
+  {
+   "rawId": "51061881",
+   "title": "Everyone is building something and no one is using anything",
+   "url": "https://news.ycombinator.com/item?id=51061881",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T15:10:46Z",
+   "hot": 130.4,
+   "rank": 2,
+   "metrics": {
+    "points": 226,
+    "comments": 161,
+    "discussion": "https://news.ycombinator.com/item?id=51061881"
+   }
+  },
+  {
+   "rawId": "51062716",
+   "title": "Global Blackboard service outage due to security incident",
+   "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "status.blackboard.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T16:09:16Z",
+   "hot": 14.0,
+   "rank": 3,
+   "metrics": {
+    "points": 14,
+    "comments": 4,
+    "discussion": "https://news.ycombinator.com/item?id=51062716"
+   }
+  },
+  {
+   "rawId": "51060641",
+   "title": "Simpler, Faster, Alternative to Nix",
+   "url": "https://namios.dev/#",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "namios.dev"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T13:08:10Z",
+   "hot": 49.5,
+   "rank": 4,
+   "metrics": {
+    "points": 187,
+    "comments": 97,
+    "discussion": "https://news.ycombinator.com/item?id=51060641"
+   }
+  },
+  {
+   "rawId": "51061402",
+   "title": "We are investigating a security incident affecting the Gem platform",
+   "url": "https://status.gem.com",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "status.gem.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T14:28:07Z",
+   "hot": 20.0,
+   "rank": 5,
+   "metrics": {
+    "points": 49,
+    "comments": 33,
+    "discussion": "https://news.ycombinator.com/item?id=51061402"
+   }
+  },
+  {
+   "rawId": "51062162",
+   "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "reddit.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T15:33:02Z",
+   "hot": 97.6,
+   "rank": 6,
+   "metrics": {
+    "points": 133,
+    "comments": 35,
+    "discussion": "https://news.ycombinator.com/item?id=51062162"
+   }
+  },
+  {
+   "rawId": "51059526",
+   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T10:26:18Z",
+   "hot": 26.9,
+   "rank": 7,
+   "metrics": {
+    "points": 174,
+    "comments": 49,
+    "discussion": "https://news.ycombinator.com/item?id=51059526"
+   }
+  },
+  {
+   "rawId": "51062125",
+   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+   "url": "https://github.com/CyberTofue/Superintelligence-1",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T15:29:30Z",
+   "hot": 77.4,
+   "rank": 8,
+   "metrics": {
+    "points": 110,
+    "comments": 70,
+    "discussion": "https://news.ycombinator.com/item?id=51062125"
+   }
+  },
   {
    "rawId": "51052051",
    "title": "Freenet 1.0",
@@ -15,60 +183,18 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-25T18:01:56Z",
-   "hot": 69.2,
-   "rank": 1,
+   "hot": 57.6,
+   "rank": 9,
    "metrics": {
-    "points": 1133,
-    "comments": 384,
+    "points": 1317,
+    "comments": 474,
     "discussion": "https://news.ycombinator.com/item?id=51052051"
    }
   },
   {
-   "rawId": "51058181",
-   "title": "Happy Eyeballs v3 in Firefox",
-   "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "datatracker.ietf.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T06:49:32Z",
-   "hot": 11.8,
-   "rank": 2,
-   "metrics": {
-    "points": 42,
-    "comments": 20,
-    "discussion": "https://news.ycombinator.com/item?id=51058181"
-   }
-  },
-  {
-   "rawId": "51058031",
-   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "science.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T06:21:09Z",
-   "hot": 12.1,
-   "rank": 3,
-   "metrics": {
-    "points": 49,
-    "comments": 35,
-    "discussion": "https://news.ycombinator.com/item?id=51058031"
-   }
-  },
-  {
-   "rawId": "51053147",
-   "title": "Ask HN: What fiction books have you been reading in 2026?",
-   "url": "https://news.ycombinator.com/item?id=51053147",
+   "rawId": "51061126",
+   "title": "Ask HN: Why are phone networks not compromised yet?",
+   "url": "https://news.ycombinator.com/item?id=51061126",
    "videoUrl": null,
    "category": "news",
    "tags": [
@@ -77,13 +203,34 @@
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-25T19:53:20Z",
-   "hot": 29.2,
-   "rank": 4,
+   "publishedAt": "2026-12-26T14:04:54Z",
+   "hot": 24.4,
+   "rank": 10,
    "metrics": {
-    "points": 423,
-    "comments": 648,
-    "discussion": "https://news.ycombinator.com/item?id=51053147"
+    "points": 69,
+    "comments": 69,
+    "discussion": "https://news.ycombinator.com/item?id=51061126"
+   }
+  },
+  {
+   "rawId": "51061295",
+   "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+   "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "tomshardware.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T14:19:02Z",
+   "hot": 30.8,
+   "rank": 11,
+   "metrics": {
+    "points": 80,
+    "comments": 33,
+    "discussion": "https://news.ycombinator.com/item?id=51061295"
    }
   },
   {
@@ -99,327 +246,159 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-25T21:29:57Z",
-   "hot": 34.0,
-   "rank": 5,
+   "hot": 40.7,
+   "rank": 12,
    "metrics": {
-    "points": 438,
-    "comments": 379,
+    "points": 791,
+    "comments": 678,
     "discussion": "https://news.ycombinator.com/item?id=51054158"
    }
   },
   {
-   "rawId": "51055742",
-   "title": "Thin NbP wires outperform copper in computer chips",
-   "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+   "rawId": "51053147",
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51053147",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "asminternational.org"
+    "Ask HN"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-26T00:39:14Z",
-   "hot": 8.8,
-   "rank": 6,
-   "metrics": {
-    "points": 86,
-    "comments": 52,
-    "discussion": "https://news.ycombinator.com/item?id=51055742"
-   }
-  },
-  {
-   "rawId": "51050669",
-   "title": "Inference Cooperative",
-   "url": "https://docs.inference.coop/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "docs.inference.coop"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T15:49:54Z",
-   "hot": 20.2,
-   "rank": 7,
-   "metrics": {
-    "points": 375,
-    "comments": 126,
-    "discussion": "https://news.ycombinator.com/item?id=51050669"
-   }
-  },
-  {
-   "rawId": "51052363",
-   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "washingtonpost.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T18:32:19Z",
-   "hot": 11.4,
-   "rank": 8,
-   "metrics": {
-    "points": 181,
-    "comments": 21,
-    "discussion": "https://news.ycombinator.com/item?id=51052363"
-   }
-  },
-  {
-   "rawId": "51046184",
-   "title": "A proposal for a new KDE design system",
-   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "thelibre.news"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T04:38:21Z",
-   "hot": 7.3,
-   "rank": 9,
-   "metrics": {
-    "points": 217,
-    "comments": 108,
-    "discussion": "https://news.ycombinator.com/item?id=51046184"
-   }
-  },
-  {
-   "rawId": "51049398",
-   "title": "The Grug Brained Developer (2022)",
-   "url": "https://grugbrain.dev/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "grugbrain.dev"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T13:35:44Z",
-   "hot": 32.0,
-   "rank": 10,
-   "metrics": {
-    "points": 665,
-    "comments": 206,
-    "discussion": "https://news.ycombinator.com/item?id=51049398"
-   }
-  },
-  {
-   "rawId": "51053511",
-   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-   "url": "https://github.com/daedlock/hyperbox",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T20:26:59Z",
-   "hot": 13.0,
-   "rank": 11,
-   "metrics": {
-    "points": 181,
-    "comments": 100,
-    "discussion": "https://news.ycombinator.com/item?id=51053511"
-   }
-  },
-  {
-   "rawId": "51054657",
-   "title": "150 Years of the Telephone",
-   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "spectrum.ieee.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T22:34:07Z",
-   "hot": 8.6,
-   "rank": 12,
-   "metrics": {
-    "points": 102,
-    "comments": 30,
-    "discussion": "https://news.ycombinator.com/item?id=51054657"
-   }
-  },
-  {
-   "rawId": "51053272",
-   "title": "I Built a Ruby Compiler",
-   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "mpov.timmorgan.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T20:05:39Z",
-   "hot": 10.6,
+   "publishedAt": "2026-12-25T19:53:20Z",
+   "hot": 26.0,
    "rank": 13,
    "metrics": {
-    "points": 152,
-    "comments": 90,
-    "discussion": "https://news.ycombinator.com/item?id=51053272"
+    "points": 546,
+    "comments": 800,
+    "discussion": "https://news.ycombinator.com/item?id=51053147"
    }
   },
   {
-   "rawId": "51056331",
-   "title": "In-browser STM32 bare metal Arduino-like IDE",
-   "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+   "rawId": "51058181",
+   "title": "Happy Eyeballs v3 in Firefox",
+   "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "eevblog.com"
+    "datatracker.ietf.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-26T01:53:14Z",
-   "hot": 6.2,
+   "publishedAt": "2026-12-26T06:49:32Z",
+   "hot": 14.1,
    "rank": 14,
    "metrics": {
-    "points": 53,
-    "comments": 6,
-    "discussion": "https://news.ycombinator.com/item?id=51056331"
+    "points": 142,
+    "comments": 83,
+    "discussion": "https://news.ycombinator.com/item?id=51058181"
    }
   },
   {
-   "rawId": "51051998",
-   "title": "World's largest telescope dome perform its first half-turn",
-   "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-   "videoUrl": null,
+   "rawId": "51060623",
+   "title": "Lost our home in Georgia to eminent domain for a data center",
+   "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+   "videoUrl": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
    "category": "news",
    "tags": [
     "tech",
-    "nautil.us"
+    "twitter.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-25T17:57:49Z",
-   "hot": 7.9,
+   "publishedAt": "2026-12-26T13:05:59Z",
+   "hot": 64.0,
    "rank": 15,
    "metrics": {
-    "points": 130,
-    "comments": 60,
-    "discussion": "https://news.ycombinator.com/item?id=51051998"
+    "points": 244,
+    "comments": 225,
+    "discussion": "https://news.ycombinator.com/item?id=51060623"
    }
   },
   {
-   "rawId": "51047663",
-   "title": "C-Portify: USB-B to USB-C conversion kit",
-   "url": "https://github.com/1c3d1v3r/C-Portify",
+   "rawId": "51058956",
+   "title": "Glibc cbrt is not monotonic",
+   "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "github.com"
+    "nick-black.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-25T09:12:35Z",
-   "hot": 8.5,
+   "publishedAt": "2026-12-26T08:55:13Z",
+   "hot": 7.5,
    "rank": 16,
    "metrics": {
-    "points": 215,
-    "comments": 59,
-    "discussion": "https://news.ycombinator.com/item?id=51047663"
+    "points": 60,
+    "comments": 17,
+    "discussion": "https://news.ycombinator.com/item?id=51058956"
    }
   },
   {
-   "rawId": "51049767",
-   "title": "Post-Millennium Problem 1",
-   "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+   "rawId": "51060935",
+   "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+   "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "johncarlosbaez.wordpress.com"
+    "us.forums.blizzard.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-25T14:11:51Z",
-   "hot": 7.4,
+   "publishedAt": "2026-12-26T13:43:39Z",
+   "hot": 21.7,
    "rank": 17,
    "metrics": {
-    "points": 150,
-    "comments": 58,
-    "discussion": "https://news.ycombinator.com/item?id=51049767"
+    "points": 69,
+    "comments": 45,
+    "discussion": "https://news.ycombinator.com/item?id=51060935"
    }
   },
   {
-   "rawId": "51051835",
-   "title": "Leonard Bernstein – What is a Melody? [video]",
-   "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-   "videoUrl": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+   "rawId": "51061657",
+   "title": "The Bitter Lesson of Biology",
+   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+   "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "youtube.com"
+    "aaronfeller.substack.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-25T17:44:51Z",
-   "hot": 7.3,
+   "publishedAt": "2026-12-26T14:51:39Z",
+   "hot": 18.0,
    "rank": 18,
    "metrics": {
-    "points": 122,
-    "comments": 16,
-    "discussion": "https://news.ycombinator.com/item?id=51051835"
+    "points": 37,
+    "comments": 38,
+    "discussion": "https://news.ycombinator.com/item?id=51061657"
    }
   },
   {
-   "rawId": "51052301",
-   "title": "Challenging projects every programmer should try (2019)",
-   "url": "https://austinhenley.com/blog/challengingprojects.html",
+   "rawId": "51061284",
+   "title": "Show HN: Last Page",
+   "url": "https://last-page-game.vercel.app",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "austinhenley.com"
+    "last-page-game.vercel.app"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-25T18:26:27Z",
-   "hot": 12.3,
+   "publishedAt": "2026-12-26T14:18:15Z",
+   "hot": 2.7,
    "rank": 19,
    "metrics": {
-    "points": 196,
-    "comments": 93,
-    "discussion": "https://news.ycombinator.com/item?id=51052301"
-   }
-  },
-  {
-   "rawId": "51058093",
-   "title": "Bookworm is a 3D PDF reader",
-   "url": "https://github.com/resarytrew/bookworm",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T06:32:15Z",
-   "hot": 6.5,
-   "rank": 20,
-   "metrics": {
-    "points": 25,
-    "comments": 3,
-    "discussion": "https://news.ycombinator.com/item?id=51058093"
+    "points": 7,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=51061284"
    }
   }
  ]
