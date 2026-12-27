@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:57:23Z",
+ "updated": "2026-12-27T07:26:43Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
@@ -14,11 +14,11 @@
    "summary": "Indian film by Siddharth Anand. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 617898,
+   "hot": 539928,
    "rank": 1,
    "metrics": {
-    "views": 617898,
-    "change": 15
+    "views": 539928,
+    "change": -13
    }
   },
   {
@@ -32,11 +32,11 @@
    "summary": "HBO fantasy television series. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 446017,
+   "hot": 534810,
    "rank": 2,
    "metrics": {
-    "views": 446017,
-    "change": 779
+    "views": 534810,
+    "change": 20
    }
   },
   {
@@ -50,47 +50,11 @@
    "summary": "2026 Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 432678,
+   "hot": 438750,
    "rank": 3,
    "metrics": {
-    "views": 432678,
-    "change": -14
-   }
-  },
-  {
-   "rawId": "clint eastwood",
-   "title": "Clint Eastwood",
-   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American actor and filmmaker (1930–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 386300,
-   "rank": 4,
-   "metrics": {
-    "views": 386300,
-    "change": -57
-   }
-  },
-  {
-   "rawId": "saturday night special",
-   "title": "Saturday night special",
-   "url": "https://en.wikipedia.org/wiki/Saturday_night_special",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Inexpensive, compact, small-caliber handgun. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/R%C3%B6hm_RG-14_at_Regan_Presidential_Library.jpg/330px-R%C3%B6hm_RG-14_at_Regan_Presidential_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 345976,
-   "rank": 5,
-   "metrics": {
-    "views": 345976,
-    "change": 1771
+    "views": 438750,
+    "change": 1
    }
   },
   {
@@ -104,29 +68,29 @@
    "summary": "2026 film by Robert Eggers. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 333235,
-   "rank": 6,
+   "hot": 423713,
+   "rank": 4,
    "metrics": {
-    "views": 333235,
-    "change": 86
+    "views": 423713,
+    "change": 27
    }
   },
   {
-   "rawId": "cédric doumbé",
-   "title": "Cédric Doumbé",
-   "url": "https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9",
+   "rawId": "clint eastwood",
+   "title": "Clint Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "French mixed martial artist and kickboxer (born 1992). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Cedric-Doumbe-2017.jpg/330px-Cedric-Doumbe-2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "American actor and filmmaker (1930–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 308034,
-   "rank": 7,
+   "hot": 258215,
+   "rank": 5,
    "metrics": {
-    "views": 308034,
-    "change": 176
+    "views": 258215,
+    "change": -33
    }
   },
   {
@@ -140,155 +104,11 @@
    "summary": "2026 film by David Fincher. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/a2/The_Further_Mis-Adventures_of_Cliff_Booth_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 177509,
-   "rank": 8,
+   "hot": 186628,
+   "rank": 6,
    "metrics": {
-    "views": 177509,
-    "change": -14
-   }
-  },
-  {
-   "rawId": "george michael",
-   "title": "George Michael",
-   "url": "https://en.wikipedia.org/wiki/George_Michael",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "English singer-songwriter (1963–2016). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/George_Michael.jpeg/330px-George_Michael.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 160512,
-   "rank": 9,
-   "metrics": {
-    "views": 160512,
-    "change": 214
-   }
-  },
-  {
-   "rawId": "jake paul",
-   "title": "Jake Paul",
-   "url": "https://en.wikipedia.org/wiki/Jake_Paul",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American influencer and professional boxer (born 1997). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Jake_Paul_March_2026_%283x4_cropped%29.jpg/330px-Jake_Paul_March_2026_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 152434,
-   "rank": 10,
-   "metrics": {
-    "views": 152434,
-    "change": 219
-   }
-  },
-  {
-   "rawId": "deaths in 2026",
-   "title": "Deaths in 2026",
-   "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": null,
-   "publishedAt": null,
-   "hot": 147522,
-   "rank": 11,
-   "metrics": {
-    "views": 147522,
-    "change": -1
-   }
-  },
-  {
-   "rawId": "it's a wonderful life",
-   "title": "It's a Wonderful Life",
-   "url": "https://en.wikipedia.org/wiki/It's_a_Wonderful_Life",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "1946 American film directed by Frank Capra. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/It%27s_a_Wonderful_Life_%281946_poster%29.jpeg/330px-It%27s_a_Wonderful_Life_%281946_poster%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 146777,
-   "rank": 12,
-   "metrics": {
-    "views": 146777,
-    "change": 147
-   }
-  },
-  {
-   "rawId": "macaulay culkin",
-   "title": "Macaulay Culkin",
-   "url": "https://en.wikipedia.org/wiki/Macaulay_Culkin",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American actor and musician (born 1980). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Macaulay_Culkin_-_Home_Alone_35th.jpg/330px-Macaulay_Culkin_-_Home_Alone_35th.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 145412,
-   "rank": 13,
-   "metrics": {
-    "views": 145412,
-    "change": 52
-   }
-  },
-  {
-   "rawId": "dune: part three",
-   "title": "Dune: Part Three",
-   "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 film by Denis Villeneuve. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 143608,
-   "rank": 14,
-   "metrics": {
-    "views": 143608,
-    "change": -14
-   }
-  },
-  {
-   "rawId": "that's not me (the beach boys song)",
-   "title": "That's Not Me (The Beach Boys song)",
-   "url": "https://en.wikipedia.org/wiki/That's_Not_Me_(The_Beach_Boys_song)",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "1966 song by the Beach Boys. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": null,
-   "publishedAt": null,
-   "hot": 124102,
-   "rank": 15,
-   "metrics": {
-    "views": 124102,
-    "change": 354477
-   }
-  },
-  {
-   "rawId": "national payments corporation of india",
-   "title": "National Payments Corporation of India",
-   "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Indian public sector company. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": null,
-   "publishedAt": null,
-   "hot": 117177,
-   "rank": 16,
-   "metrics": {
-    "views": 117177,
-    "change": 159
+    "views": 186628,
+    "change": 5
    }
   },
   {
@@ -302,47 +122,137 @@
    "summary": "British actress (born 1992). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Bel_Powley_at_Golden_Globes_Red_Carpet_2020.png/330px-Bel_Powley_at_Golden_Globes_Red_Carpet_2020.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 109227,
-   "rank": 17,
+   "hot": 164862,
+   "rank": 7,
    "metrics": {
-    "views": 109227,
-    "change": 3538
+    "views": 164862,
+    "change": 51
    }
   },
   {
-   "rawId": "a christmas story",
-   "title": "A Christmas Story",
-   "url": "https://en.wikipedia.org/wiki/A_Christmas_Story",
+   "rawId": "dune: part three",
+   "title": "Dune: Part Three",
+   "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "1983 film by Bob Clark. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/65/A_Christmas_Story_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "summary": "2026 film by Denis Villeneuve. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 108175,
-   "rank": 18,
+   "hot": 160919,
+   "rank": 8,
    "metrics": {
-    "views": 108175,
-    "change": 293
+    "views": 160919,
+    "change": 12
    }
   },
   {
-   "rawId": "christmas",
-   "title": "Christmas",
-   "url": "https://en.wikipedia.org/wiki/Christmas",
+   "rawId": "boxing day",
+   "title": "Boxing Day",
+   "url": "https://en.wikipedia.org/wiki/Boxing_Day",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Christian holiday usually on December 25. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/NativityChristmasLights2.jpg/330px-NativityChristmasLights2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "British-origin holiday on 26 December. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Eaton_Centre_Boxing_Day%2C_2019.jpg/330px-Eaton_Centre_Boxing_Day%2C_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 107493,
-   "rank": 19,
+   "hot": 159207,
+   "rank": 9,
    "metrics": {
-    "views": 107493,
-    "change": 154
+    "views": 159207,
+    "change": 321
+   }
+  },
+  {
+   "rawId": "deaths in 2026",
+   "title": "Deaths in 2026",
+   "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
+   "publishedAt": null,
+   "hot": 140747,
+   "rank": 10,
+   "metrics": {
+    "views": 140747,
+    "change": -5
+   }
+  },
+  {
+   "rawId": "aakasamlo oka tara",
+   "title": "Aakasamlo Oka Tara",
+   "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "2026 Indian film by Pavan Sadineni. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d2/Aakasamlo_Oka_Tara.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 139537,
+   "rank": 11,
+   "metrics": {
+    "views": 139537,
+    "change": 62
+   }
+  },
+  {
+   "rawId": "arabella stanton",
+   "title": "Arabella Stanton",
+   "url": "https://en.wikipedia.org/wiki/Arabella_Stanton",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "British actress (born 2014). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
+   "publishedAt": null,
+   "hot": 137024,
+   "rank": 12,
+   "metrics": {
+    "views": 137024,
+    "change": 63
+   }
+  },
+  {
+   "rawId": "john lithgow",
+   "title": "John Lithgow",
+   "url": "https://en.wikipedia.org/wiki/John_Lithgow",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American actor (born 1945). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/John_Lithgow_at_Met_Opera_Opening_in_2008.jpg/330px-John_Lithgow_at_Met_Opera_Opening_in_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 124475,
+   "rank": 13,
+   "metrics": {
+    "views": 124475,
+    "change": 44
+   }
+  },
+  {
+   "rawId": "zakk wylde",
+   "title": "Zakk Wylde",
+   "url": "https://en.wikipedia.org/wiki/Zakk_Wylde",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American rock musician (born 1967). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Zakk_Sabbath_%28Zakk_Wylde%29_-_Markthalle_Hamburg_2025_01_%28cropped%29.jpg/330px-Zakk_Sabbath_%28Zakk_Wylde%29_-_Markthalle_Hamburg_2025_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 123245,
+   "rank": 14,
+   "metrics": {
+    "views": 123245,
+    "change": 3478
    }
   },
   {
@@ -356,11 +266,101 @@
    "summary": "Sumatran orangutan in Singapore (1960–2008). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/AhMeng_%28cropped%29.JPG/330px-AhMeng_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 106780,
+   "hot": 121993,
+   "rank": 15,
+   "metrics": {
+    "views": 121993,
+    "change": 14
+   }
+  },
+  {
+   "rawId": "dominic mclaughlin",
+   "title": "Dominic McLaughlin",
+   "url": "https://en.wikipedia.org/wiki/Dominic_McLaughlin",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "British actor. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
+   "publishedAt": null,
+   "hot": 118825,
+   "rank": 16,
+   "metrics": {
+    "views": 118825,
+    "change": 802
+   }
+  },
+  {
+   "rawId": "national payments corporation of india",
+   "title": "National Payments Corporation of India",
+   "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Indian public sector company. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
+   "publishedAt": null,
+   "hot": 117303,
+   "rank": 17,
+   "metrics": {
+    "views": 117303,
+    "change": 0
+   }
+  },
+  {
+   "rawId": "irandu vaanam",
+   "title": "Irandu Vaanam",
+   "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "2026 film directed by Ram Kumar. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 116525,
+   "rank": 18,
+   "metrics": {
+    "views": 116525,
+    "change": 102
+   }
+  },
+  {
+   "rawId": "janet mcteer",
+   "title": "Janet McTeer",
+   "url": "https://en.wikipedia.org/wiki/Janet_McTeer",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "English actress (born 1961). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Janet_McTeer_Berlin_2015.jpg/330px-Janet_McTeer_Berlin_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 114112,
+   "rank": 19,
+   "metrics": {
+    "views": 114112,
+    "change": 40
+   }
+  },
+  {
+   "rawId": "nick frost",
+   "title": "Nick Frost",
+   "url": "https://en.wikipedia.org/wiki/Nick_Frost",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "English actor, comedian and screenwriter (born 1972). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Nick_Frost_by_Gage_Skidmore_3.jpg/330px-Nick_Frost_by_Gage_Skidmore_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 112525,
    "rank": 20,
    "metrics": {
-    "views": 106780,
-    "change": 958
+    "views": 112525,
+    "change": 51
    }
   }
  ]

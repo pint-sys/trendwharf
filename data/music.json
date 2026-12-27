@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:57:23Z",
+ "updated": "2026-12-27T07:26:43Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -88,7 +88,7 @@
    "metrics": {
     "artist": "Andy Williams",
     "rank": 4,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -112,7 +112,7 @@
    "metrics": {
     "artist": "Brenda Lee",
     "rank": 5,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -190,26 +190,26 @@
    }
   },
   {
-   "rawId": "1440830243",
-   "title": "Let It Snow! Let It Snow! Let It Snow!",
-   "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
+   "rawId": "1444319982",
+   "title": "Santa Tell Me",
+   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
    "category": "music",
    "tags": [
     "Holiday"
    ],
    "summary": "#9 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1959-11-16T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2013-12-13T00:00:00Z",
    "hot": 17,
    "rank": 9,
    "metrics": {
-    "artist": "Dean Martin",
+    "artist": "Ariana Grande",
     "rank": 9,
-    "change": 0
+    "change": 2
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243"
+    "value": "https://embed.music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982"
    }
   },
   {
@@ -237,26 +237,26 @@
    }
   },
   {
-   "rawId": "1444319982",
-   "title": "Santa Tell Me",
-   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
+   "rawId": "1440830243",
+   "title": "Let It Snow! Let It Snow! Let It Snow!",
+   "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
    "category": "music",
    "tags": [
     "Holiday"
    ],
    "summary": "#11 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2013-12-13T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1959-11-16T00:00:00Z",
    "hot": 15,
    "rank": 11,
    "metrics": {
-    "artist": "Ariana Grande",
+    "artist": "Dean Martin",
     "rank": 11,
-    "change": 0
+    "change": -2
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982"
+    "value": "https://embed.music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243"
    }
   },
   {
@@ -284,29 +284,6 @@
    }
   },
   {
-   "rawId": "1484999360",
-   "title": "Step into Christmas",
-   "url": "https://music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360",
-   "category": "music",
-   "tags": [
-    "Pop"
-   ],
-   "summary": "#13 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1973-10-05T00:00:00Z",
-   "hot": 13,
-   "rank": 13,
-   "metrics": {
-    "artist": "Elton John",
-    "rank": 13,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360"
-   }
-  },
-  {
    "rawId": "202117984",
    "title": "Last Christmas (Single Version)",
    "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
@@ -315,19 +292,42 @@
     "Holiday",
     "Pop"
    ],
-   "summary": "#14 on Apple Music's most-played songs (US).",
+   "summary": "#13 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/400x400bb.jpg",
    "publishedAt": "1984-12-01T00:00:00Z",
-   "hot": 12,
-   "rank": 14,
+   "hot": 13,
+   "rank": 13,
    "metrics": {
     "artist": "Wham!",
-    "rank": 14,
-    "change": 0
+    "rank": 13,
+    "change": 1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
+   }
+  },
+  {
+   "rawId": "1484999360",
+   "title": "Step into Christmas",
+   "url": "https://music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360",
+   "category": "music",
+   "tags": [
+    "Pop"
+   ],
+   "summary": "#14 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1973-10-05T00:00:00Z",
+   "hot": 12,
+   "rank": 14,
+   "metrics": {
+    "artist": "Elton John",
+    "rank": 14,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360"
    }
   },
   {
@@ -369,7 +369,7 @@
    "metrics": {
     "artist": "Michael Bublé",
     "rank": 16,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -392,57 +392,11 @@
    "metrics": {
     "artist": "Eagles",
     "rank": 17,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759"
-   }
-  },
-  {
-   "rawId": "1749926433",
-   "title": "What Christmas Means To Me",
-   "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#18 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1967-11-27T00:00:00Z",
-   "hot": 8,
-   "rank": 18,
-   "metrics": {
-    "artist": "Stevie Wonder",
-    "rank": 18,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433"
-   }
-  },
-  {
-   "rawId": "1485796558",
-   "title": "Like It's Christmas",
-   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#19 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2019-11-08T00:00:00Z",
-   "hot": 7,
-   "rank": 19,
-   "metrics": {
-    "artist": "Jonas Brothers",
-    "rank": 19,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558"
    }
   },
   {
@@ -453,19 +407,88 @@
    "tags": [
     "Rock"
    ],
-   "summary": "#20 on Apple Music's most-played songs (US).",
+   "summary": "#18 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/7a/1b/3a7a1ba9-cbbb-8c92-11c9-a29934045529/06UMGIM18712.rgb.jpg/400x400bb.jpg",
    "publishedAt": "1958-01-01T00:00:00Z",
-   "hot": 6,
-   "rank": 20,
+   "hot": 8,
+   "rank": 18,
    "metrics": {
     "artist": "Chuck Berry",
-    "rank": 20,
-    "change": 1
+    "rank": 18,
+    "change": 2
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242"
+   }
+  },
+  {
+   "rawId": "1844932150",
+   "title": "Choosin' Texas",
+   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
+   "category": "music",
+   "tags": [
+    "Country"
+   ],
+   "summary": "#19 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/400x400bb.jpg",
+   "publishedAt": "2025-10-17T00:00:00Z",
+   "hot": 7,
+   "rank": 19,
+   "metrics": {
+    "artist": "Ella Langley",
+    "rank": 19,
+    "change": "new"
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
+   }
+  },
+  {
+   "rawId": "1485796558",
+   "title": "Like It's Christmas",
+   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#20 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2019-11-08T00:00:00Z",
+   "hot": 6,
+   "rank": 20,
+   "metrics": {
+    "artist": "Jonas Brothers",
+    "rank": 20,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558"
+   }
+  },
+  {
+   "rawId": "1749926433",
+   "title": "What Christmas Means To Me",
+   "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
+   "category": "music",
+   "tags": [
+    "Holiday"
+   ],
+   "summary": "#21 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "1967-11-27T00:00:00Z",
+   "hot": 5,
+   "rank": 21,
+   "metrics": {
+    "artist": "Stevie Wonder",
+    "rank": 21,
+    "change": -3
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433"
    }
   },
   {
@@ -477,14 +500,14 @@
     "Holiday",
     "Latin"
    ],
-   "summary": "#21 on Apple Music's most-played songs (US).",
+   "summary": "#22 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/400x400bb.jpg",
    "publishedAt": "1970-11-01T00:00:00Z",
-   "hot": 5,
-   "rank": 21,
+   "hot": 4,
+   "rank": 22,
    "metrics": {
     "artist": "José Feliciano",
-    "rank": 21,
+    "rank": 22,
     "change": -1
    },
    "embed": {
@@ -501,15 +524,15 @@
     "Pop",
     "Dance"
    ],
-   "summary": "#22 on Apple Music's most-played songs (US).",
+   "summary": "#23 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/400x400bb.jpg",
    "publishedAt": "1984-01-01T00:00:00Z",
-   "hot": 4,
-   "rank": 22,
+   "hot": 3,
+   "rank": 23,
    "metrics": {
     "artist": "Wham!",
-    "rank": 22,
-    "change": 0
+    "rank": 23,
+    "change": -1
    },
    "embed": {
     "kind": "music",
@@ -524,15 +547,15 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#23 on Apple Music's most-played songs (US).",
+   "summary": "#24 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/50/f8/64/50f86432-2051-dcb6-c80c-26751db6c88a/mzi.nsvpouqk.jpg/400x400bb.jpg",
    "publishedAt": "1971-04-02T00:00:00Z",
-   "hot": 3,
-   "rank": 23,
+   "hot": 2,
+   "rank": 24,
    "metrics": {
     "artist": "Donny Hathaway",
-    "rank": 23,
-    "change": 0
+    "rank": 24,
+    "change": -1
    },
    "embed": {
     "kind": "music",
@@ -547,42 +570,19 @@
    "tags": [
     "Holiday"
    ],
-   "summary": "#24 on Apple Music's most-played songs (US).",
+   "summary": "#25 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9f/05/d3/9f05d3bb-c85c-3d87-af68-a82129e86f1f/06UMGIM06377.rgb.jpg/100x99bb.jpg",
    "publishedAt": "1945-12-01T00:00:00Z",
-   "hot": 2,
-   "rank": 24,
+   "hot": 1,
+   "rank": 25,
    "metrics": {
     "artist": "Bing Crosby",
-    "rank": 24,
-    "change": 0
+    "rank": 25,
+    "change": -1
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/white-christmas/1425234668?i=1425235073"
-   }
-  },
-  {
-   "rawId": "1452949489",
-   "title": "Santa Claus Is Coming To Town",
-   "url": "https://music.apple.com/us/album/santa-claus-is-coming-to-town/1452949481?i=1452949489",
-   "category": "music",
-   "tags": [
-    "Holiday"
-   ],
-   "summary": "#25 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/89/c0/56/89c05699-ce9c-05f0-bda9-fcb090e27075/19UMGIM10617.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "1970-10-01T00:00:00Z",
-   "hot": 1,
-   "rank": 25,
-   "metrics": {
-    "artist": "Jackson 5",
-    "rank": 25,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/santa-claus-is-coming-to-town/1452949481?i=1452949489"
    }
   }
  ]
