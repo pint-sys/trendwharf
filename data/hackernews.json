@@ -1,32 +1,74 @@
 {
- "updated": "2026-12-27T07:26:43Z",
+ "updated": "2026-12-27T15:29:21Z",
  "source": "hackernews",
  "items": [
   {
-   "rawId": "51070257",
-   "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-   "url": "https://osaidefense.org/",
+   "rawId": "51072633",
+   "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+   "url": "https://eprint.iacr.org/2026/3595",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "osaidefense.org"
+    "eprint.iacr.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-27T04:16:32Z",
-   "hot": 27.1,
+   "publishedAt": "2026-12-27T11:10:56Z",
+   "hot": 59.4,
    "rank": 1,
    "metrics": {
-    "points": 86,
-    "comments": 14,
-    "discussion": "https://news.ycombinator.com/item?id=51070257"
+    "points": 256,
+    "comments": 79,
+    "discussion": "https://news.ycombinator.com/item?id=51072633"
    }
   },
   {
-   "rawId": "51062875",
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "rawId": "51074534",
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "deepmind.google"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T15:01:07Z",
+   "hot": 24.0,
+   "rank": 2,
+   "metrics": {
+    "points": 24,
+    "comments": 12,
+    "discussion": "https://news.ycombinator.com/item?id=51074534"
+   }
+  },
+  {
+   "rawId": "51073734",
+   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "url": "https://tinyapps.org/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "tinyapps.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T13:45:12Z",
+   "hot": 23.6,
+   "rank": 3,
+   "metrics": {
+    "points": 41,
+    "comments": 5,
+    "discussion": "https://news.ycombinator.com/item?id=51073734"
+   }
+  },
+  {
+   "rawId": "51073598",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
    "videoUrl": null,
    "category": "news",
    "tags": [
@@ -35,76 +77,76 @@
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-26T16:19:19Z",
-   "hot": 63.5,
-   "rank": 2,
-   "metrics": {
-    "points": 961,
-    "comments": 387,
-    "discussion": "https://news.ycombinator.com/item?id=51062875"
-   }
-  },
-  {
-   "rawId": "51065904",
-   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "media.mit.edu"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T20:01:22Z",
-   "hot": 18.0,
-   "rank": 3,
-   "metrics": {
-    "points": 206,
-    "comments": 11,
-    "discussion": "https://news.ycombinator.com/item?id=51065904"
-   }
-  },
-  {
-   "rawId": "51070087",
-   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "bsos.umd.edu"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-27T03:47:52Z",
-   "hot": 13.2,
+   "publishedAt": "2026-12-27T13:29:24Z",
+   "hot": 14.0,
    "rank": 4,
    "metrics": {
-    "points": 48,
-    "comments": 56,
-    "discussion": "https://news.ycombinator.com/item?id=51070087"
+    "points": 28,
+    "comments": 5,
+    "discussion": "https://news.ycombinator.com/item?id=51073598"
    }
   },
   {
-   "rawId": "51033495",
-   "title": "Revisiting Windows NT circa April 1991",
-   "url": "https://www.pcjs.org/blog/2026/12/21/",
+   "rawId": "51072336",
+   "title": "Asahi Linux Progress Linux 7.4",
+   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "pcjs.org"
+    "asahilinux.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-24T05:09:37Z",
-   "hot": 0.5,
+   "publishedAt": "2026-12-27T10:13:54Z",
+   "hot": 40.1,
    "rank": 5,
    "metrics": {
-    "points": 35,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=51033495"
+    "points": 211,
+    "comments": 98,
+    "discussion": "https://news.ycombinator.com/item?id=51072336"
+   }
+  },
+  {
+   "rawId": "51036693",
+   "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T12:27:54Z",
+   "hot": 0.3,
+   "rank": 6,
+   "metrics": {
+    "points": 26,
+    "comments": 6,
+    "discussion": "https://news.ycombinator.com/item?id=51036693"
+   }
+  },
+  {
+   "rawId": "51035710",
+   "title": "I spent 4 days trying to fake a human mouse",
+   "url": "https://sylvestre.dev/blog/human-mouse-movement",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "sylvestre.dev"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T10:27:21Z",
+   "hot": 2.0,
+   "rank": 7,
+   "metrics": {
+    "points": 153,
+    "comments": 51,
+    "discussion": "https://news.ycombinator.com/item?id=51035710"
    }
   },
   {
@@ -120,81 +162,18 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-27T06:48:48Z",
-   "hot": 6.0,
-   "rank": 6,
+   "hot": 23.2,
+   "rank": 8,
    "metrics": {
-    "points": 6,
-    "comments": 0,
+    "points": 201,
+    "comments": 39,
     "discussion": "https://news.ycombinator.com/item?id=51071146"
    }
   },
   {
-   "rawId": "51071138",
-   "title": "Stryker – What is mutation testing?",
-   "url": "https://stryker-mutator.io/docs/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "stryker-mutator.io"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-27T06:47:44Z",
-   "hot": 7.0,
-   "rank": 7,
-   "metrics": {
-    "points": 7,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51071138"
-   }
-  },
-  {
-   "rawId": "51070392",
-   "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-   "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "tianxingwu.github.io"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-27T04:36:46Z",
-   "hot": 12.0,
-   "rank": 8,
-   "metrics": {
-    "points": 34,
-    "comments": 2,
-    "discussion": "https://news.ycombinator.com/item?id=51070392"
-   }
-  },
-  {
-   "rawId": "51070142",
-   "title": "Dither is a programming language for creative coding",
-   "url": "https://dither-lang.netlify.app/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "dither-lang.netlify.app"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-27T03:57:34Z",
-   "hot": 15.5,
-   "rank": 9,
-   "metrics": {
-    "points": 54,
-    "comments": 7,
-    "discussion": "https://news.ycombinator.com/item?id=51070142"
-   }
-  },
-  {
-   "rawId": "51061881",
-   "title": "Tell HN: Everyone is building something and no one is using anything",
-   "url": "https://news.ycombinator.com/item?id=51061881",
+   "rawId": "51073273",
+   "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+   "url": "https://news.ycombinator.com/item?id=51073273",
    "videoUrl": null,
    "category": "news",
    "tags": [
@@ -203,13 +182,139 @@
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-26T15:10:46Z",
-   "hot": 98.6,
+   "publishedAt": "2026-12-27T12:48:39Z",
+   "hot": 29.9,
+   "rank": 9,
+   "metrics": {
+    "points": 80,
+    "comments": 86,
+    "discussion": "https://news.ycombinator.com/item?id=51073273"
+   }
+  },
+  {
+   "rawId": "51072509",
+   "title": "He was one of the World's most wanted men. So he bought a west African country",
+   "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "unwall.app"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T10:48:46Z",
+   "hot": 19.2,
    "rank": 10,
    "metrics": {
-    "points": 1604,
-    "comments": 1131,
-    "discussion": "https://news.ycombinator.com/item?id=51061881"
+    "points": 90,
+    "comments": 31,
+    "discussion": "https://news.ycombinator.com/item?id=51072509"
+   }
+  },
+  {
+   "rawId": "51065904",
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "media.mit.edu"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-26T20:01:22Z",
+   "hot": 23.2,
+   "rank": 11,
+   "metrics": {
+    "points": 452,
+    "comments": 33,
+    "discussion": "https://news.ycombinator.com/item?id=51065904"
+   }
+  },
+  {
+   "rawId": "51073954",
+   "title": "Ask HN: What software is made by humans?",
+   "url": "https://news.ycombinator.com/item?id=51073954",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T14:08:15Z",
+   "hot": 25.2,
+   "rank": 12,
+   "metrics": {
+    "points": 34,
+    "comments": 36,
+    "discussion": "https://news.ycombinator.com/item?id=51073954"
+   }
+  },
+  {
+   "rawId": "51036405",
+   "title": "How Does the P-85 EPiano2 Bark?",
+   "url": "https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "jefftk.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T12:00:17Z",
+   "hot": 0.1,
+   "rank": 13,
+   "metrics": {
+    "points": 5,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=51036405"
+   }
+  },
+  {
+   "rawId": "51072023",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "nippon.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T09:16:39Z",
+   "hot": 45.9,
+   "rank": 14,
+   "metrics": {
+    "points": 285,
+    "comments": 175,
+    "discussion": "https://news.ycombinator.com/item?id=51072023"
+   }
+  },
+  {
+   "rawId": "51070087",
+   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "bsos.umd.edu"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T03:47:52Z",
+   "hot": 12.8,
+   "rank": 15,
+   "metrics": {
+    "points": 150,
+    "comments": 228,
+    "discussion": "https://news.ycombinator.com/item?id=51070087"
    }
   },
   {
@@ -225,201 +330,96 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-24T09:07:27Z",
-   "hot": 0.1,
-   "rank": 11,
+   "hot": 1.5,
+   "rank": 16,
    "metrics": {
-    "points": 7,
-    "comments": 1,
+    "points": 115,
+    "comments": 40,
     "discussion": "https://news.ycombinator.com/item?id=51035138"
    }
   },
   {
-   "rawId": "51070233",
-   "title": "Parrot – Find tests that pass without testing anything",
-   "url": "https://github.com/ghassan-gaidi/parrot",
+   "rawId": "51034370",
+   "title": "Unraveling the Iridescence of Bird Feathers",
+   "url": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "github.com"
+    "fau.eu"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-27T04:11:48Z",
-   "hot": 7.4,
-   "rank": 12,
-   "metrics": {
-    "points": 24,
-    "comments": 9,
-    "discussion": "https://news.ycombinator.com/item?id=51070233"
-   }
-  },
-  {
-   "rawId": "51069573",
-   "title": "Show HN: An ESP32 Car Gauge",
-   "url": "https://github.com/zhengnanli/round-gauge",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-27T02:35:48Z",
-   "hot": 11.1,
-   "rank": 13,
-   "metrics": {
-    "points": 54,
-    "comments": 19,
-    "discussion": "https://news.ycombinator.com/item?id=51069573"
-   }
-  },
-  {
-   "rawId": "51055663",
-   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "michiganmedicine.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T00:31:37Z",
-   "hot": 10.0,
-   "rank": 14,
-   "metrics": {
-    "points": 308,
-    "comments": 73,
-    "discussion": "https://news.ycombinator.com/item?id=51055663"
-   }
-  },
-  {
-   "rawId": "51066416",
-   "title": "UK Pirate Radio – Archive of British pirate radio stations",
-   "url": "https://ukpirateradio.co.uk/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "ukpirateradio.co.uk"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T20:44:20Z",
-   "hot": 16.3,
-   "rank": 15,
-   "metrics": {
-    "points": 174,
-    "comments": 50,
-    "discussion": "https://news.ycombinator.com/item?id=51066416"
-   }
-  },
-  {
-   "rawId": "51069516",
-   "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-   "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-27T02:28:47Z",
-   "hot": 10.5,
-   "rank": 16,
-   "metrics": {
-    "points": 52,
-    "comments": 10,
-    "discussion": "https://news.ycombinator.com/item?id=51069516"
-   }
-  },
-  {
-   "rawId": "51066798",
-   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-   "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "lesswrong.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T21:18:28Z",
-   "hot": 15.1,
+   "publishedAt": "2026-12-24T07:08:17Z",
+   "hot": 0.2,
    "rank": 17,
    "metrics": {
-    "points": 153,
-    "comments": 37,
-    "discussion": "https://news.ycombinator.com/item?id=51066798"
+    "points": 18,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=51034370"
    }
   },
   {
-   "rawId": "51034145",
-   "title": "Varifocal liquid lens slims and speeds photography optics",
-   "url": "https://newatlas.com/photography/flat-liquid-lens-nanoparticles/",
+   "rawId": "51047217",
+   "title": "Verified optimization for Doppio, a Lean proof checker",
+   "url": "https://leanprover.github.io/doppio/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "newatlas.com"
+    "leanprover.github.io"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-24T06:35:52Z",
+   "publishedAt": "2026-12-25T07:53:13Z",
    "hot": 0.2,
    "rank": 18,
    "metrics": {
-    "points": 11,
-    "comments": 2,
-    "discussion": "https://news.ycombinator.com/item?id=51034145"
-   }
-  },
-  {
-   "rawId": "51070459",
-   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "intel.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-27T04:46:00Z",
-   "hot": 4.9,
-   "rank": 19,
-   "metrics": {
     "points": 13,
     "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51070459"
+    "discussion": "https://news.ycombinator.com/item?id=51047217"
    }
   },
   {
-   "rawId": "51062572",
-   "title": "How BART (Balanced Routing Tables) works",
-   "url": "https://gaissmai.github.io/bart/",
+   "rawId": "51072320",
+   "title": "Full Birch and Swinnerton-Dyer Conjecture",
+   "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "gaissmai.github.io"
+    "github.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-26T16:00:24Z",
-   "hot": 2.7,
+   "publishedAt": "2026-12-27T10:10:21Z",
+   "hot": 8.3,
+   "rank": 19,
+   "metrics": {
+    "points": 44,
+    "comments": 10,
+    "discussion": "https://news.ycombinator.com/item?id=51072320"
+   }
+  },
+  {
+   "rawId": "51074176",
+   "title": "Rust's LLM policy doesn't work",
+   "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "txt.ltdk.xyz"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T14:29:52Z",
+   "hot": 4.0,
    "rank": 20,
    "metrics": {
-    "points": 41,
-    "comments": 24,
-    "discussion": "https://news.ycombinator.com/item?id=51062572"
+    "points": 4,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=51074176"
    }
   }
  ]
