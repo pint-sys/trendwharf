@@ -1,68 +1,47 @@
 {
- "updated": "2026-12-27T15:29:21Z",
+ "updated": "2026-12-27T20:49:29Z",
  "source": "hackernews",
  "items": [
   {
-   "rawId": "51072633",
-   "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-   "url": "https://eprint.iacr.org/2026/3595",
+   "rawId": "51075712",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "eprint.iacr.org"
+    "chunkofcoal.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-27T11:10:56Z",
-   "hot": 59.4,
+   "publishedAt": "2026-12-27T16:51:00Z",
+   "hot": 75.7,
    "rank": 1,
    "metrics": {
-    "points": 256,
-    "comments": 79,
-    "discussion": "https://news.ycombinator.com/item?id=51072633"
+    "points": 301,
+    "comments": 59,
+    "discussion": "https://news.ycombinator.com/item?id=51075712"
    }
   },
   {
-   "rawId": "51074534",
-   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "rawId": "51074546",
+   "title": "Pulling Up the Ladder, Locking Down the Future",
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "deepmind.google"
+    "joshstrange.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-27T15:01:07Z",
-   "hot": 24.0,
+   "publishedAt": "2026-12-27T15:02:38Z",
+   "hot": 75.4,
    "rank": 2,
    "metrics": {
-    "points": 24,
-    "comments": 12,
-    "discussion": "https://news.ycombinator.com/item?id=51074534"
-   }
-  },
-  {
-   "rawId": "51073734",
-   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-   "url": "https://tinyapps.org/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "tinyapps.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-27T13:45:12Z",
-   "hot": 23.6,
-   "rank": 3,
-   "metrics": {
-    "points": 41,
-    "comments": 5,
-    "discussion": "https://news.ycombinator.com/item?id=51073734"
+    "points": 436,
+    "comments": 189,
+    "discussion": "https://news.ycombinator.com/item?id=51074546"
    }
   },
   {
@@ -78,12 +57,96 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-27T13:29:24Z",
-   "hot": 14.0,
+   "hot": 38.7,
+   "rank": 3,
+   "metrics": {
+    "points": 284,
+    "comments": 196,
+    "discussion": "https://news.ycombinator.com/item?id=51073598"
+   }
+  },
+  {
+   "rawId": "51072633",
+   "title": "New Collision Attacks on SHA-512",
+   "url": "https://eprint.iacr.org/2026/3595",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "eprint.iacr.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T11:10:56Z",
+   "hot": 47.8,
    "rank": 4,
    "metrics": {
-    "points": 28,
-    "comments": 5,
-    "discussion": "https://news.ycombinator.com/item?id=51073598"
+    "points": 461,
+    "comments": 151,
+    "discussion": "https://news.ycombinator.com/item?id=51072633"
+   }
+  },
+  {
+   "rawId": "51073734",
+   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "url": "https://tinyapps.org/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "tinyapps.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T13:45:12Z",
+   "hot": 35.4,
+   "rank": 5,
+   "metrics": {
+    "points": 250,
+    "comments": 39,
+    "discussion": "https://news.ycombinator.com/item?id=51073734"
+   }
+  },
+  {
+   "rawId": "51074580",
+   "title": "Model_Citizens: 40th Chaos Communication Congress",
+   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "events.ccc.de"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T15:05:27Z",
+   "hot": 26.9,
+   "rank": 6,
+   "metrics": {
+    "points": 154,
+    "comments": 77,
+    "discussion": "https://news.ycombinator.com/item?id=51074580"
+   }
+  },
+  {
+   "rawId": "51076855",
+   "title": "New stool test detects 90% of colorectal cancer cases",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "sciencedaily.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T18:46:34Z",
+   "hot": 49.3,
+   "rank": 7,
+   "metrics": {
+    "points": 101,
+    "comments": 31,
+    "discussion": "https://news.ycombinator.com/item?id=51076855"
    }
   },
   {
@@ -99,33 +162,117 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-27T10:13:54Z",
-   "hot": 40.1,
-   "rank": 5,
+   "hot": 36.2,
+   "rank": 8,
    "metrics": {
-    "points": 211,
-    "comments": 98,
+    "points": 383,
+    "comments": 157,
     "discussion": "https://news.ycombinator.com/item?id=51072336"
    }
   },
   {
-   "rawId": "51036693",
-   "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-   "url": "https://github.com/LewisOrton/tailremote",
+   "rawId": "51077249",
+   "title": "AI debt insurance cost surges to record level",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "github.com"
+    "ft.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-24T12:27:54Z",
-   "hot": 0.3,
-   "rank": 6,
+   "publishedAt": "2026-12-27T19:28:49Z",
+   "hot": 35.0,
+   "rank": 9,
    "metrics": {
-    "points": 26,
-    "comments": 6,
-    "discussion": "https://news.ycombinator.com/item?id=51036693"
+    "points": 47,
+    "comments": 8,
+    "discussion": "https://news.ycombinator.com/item?id=51077249"
+   }
+  },
+  {
+   "rawId": "51045308",
+   "title": "Everything I know about arithmetic tensor geometry",
+   "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "blog.sigfpe.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-25T02:05:02Z",
+   "hot": 0.2,
+   "rank": 10,
+   "metrics": {
+    "points": 12,
+    "comments": 2,
+    "discussion": "https://news.ycombinator.com/item?id=51045308"
+   }
+  },
+  {
+   "rawId": "51075346",
+   "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+   "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "media.ccc.de"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T16:16:26Z",
+   "hot": 9.0,
+   "rank": 11,
+   "metrics": {
+    "points": 41,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=51075346"
+   }
+  },
+  {
+   "rawId": "51077529",
+   "title": "You Had No Taste Before AI",
+   "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "matthewsanabria.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T19:57:12Z",
+   "hot": 10.0,
+   "rank": 12,
+   "metrics": {
+    "points": 10,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=51077529"
+   }
+  },
+  {
+   "rawId": "51024725",
+   "title": "Predictive store forwarding on Zen 3",
+   "url": "https://hexrat.cc/pages/blog/2026_12_23",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "hexrat.cc"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T15:53:17Z",
+   "hot": 0.3,
+   "rank": 13,
+   "metrics": {
+    "points": 32,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=51024725"
    }
   },
   {
@@ -141,12 +288,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-24T10:27:21Z",
-   "hot": 2.0,
-   "rank": 7,
+   "hot": 3.4,
+   "rank": 14,
    "metrics": {
-    "points": 153,
-    "comments": 51,
+    "points": 284,
+    "comments": 78,
     "discussion": "https://news.ycombinator.com/item?id=51035710"
+   }
+  },
+  {
+   "rawId": "51036693",
+   "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-24T12:27:54Z",
+   "hot": 1.1,
+   "rank": 15,
+   "metrics": {
+    "points": 90,
+    "comments": 32,
+    "discussion": "https://news.ycombinator.com/item?id=51036693"
+   }
+  },
+  {
+   "rawId": "51072509",
+   "title": "He was one of the world’s most wanted men, so he bought a west African country",
+   "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "pulitzercenter.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T10:48:46Z",
+   "hot": 23.8,
+   "rank": 16,
+   "metrics": {
+    "points": 238,
+    "comments": 110,
+    "discussion": "https://news.ycombinator.com/item?id=51072509"
    }
   },
   {
@@ -162,54 +351,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-27T06:48:48Z",
-   "hot": 23.2,
-   "rank": 8,
+   "hot": 17.3,
+   "rank": 17,
    "metrics": {
-    "points": 201,
-    "comments": 39,
+    "points": 242,
+    "comments": 48,
     "discussion": "https://news.ycombinator.com/item?id=51071146"
-   }
-  },
-  {
-   "rawId": "51073273",
-   "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-   "url": "https://news.ycombinator.com/item?id=51073273",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-27T12:48:39Z",
-   "hot": 29.9,
-   "rank": 9,
-   "metrics": {
-    "points": 80,
-    "comments": 86,
-    "discussion": "https://news.ycombinator.com/item?id=51073273"
-   }
-  },
-  {
-   "rawId": "51072509",
-   "title": "He was one of the World's most wanted men. So he bought a west African country",
-   "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "unwall.app"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-27T10:48:46Z",
-   "hot": 19.2,
-   "rank": 10,
-   "metrics": {
-    "points": 90,
-    "comments": 31,
-    "discussion": "https://news.ycombinator.com/item?id=51072509"
    }
   },
   {
@@ -225,18 +372,18 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-26T20:01:22Z",
-   "hot": 23.2,
-   "rank": 11,
+   "hot": 21.7,
+   "rank": 18,
    "metrics": {
-    "points": 452,
-    "comments": 33,
+    "points": 539,
+    "comments": 44,
     "discussion": "https://news.ycombinator.com/item?id=51065904"
    }
   },
   {
-   "rawId": "51073954",
-   "title": "Ask HN: What software is made by humans?",
-   "url": "https://news.ycombinator.com/item?id=51073954",
+   "rawId": "51073273",
+   "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+   "url": "https://news.ycombinator.com/item?id=51073273",
    "videoUrl": null,
    "category": "news",
    "tags": [
@@ -245,181 +392,34 @@
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-27T14:08:15Z",
-   "hot": 25.2,
-   "rank": 12,
-   "metrics": {
-    "points": 34,
-    "comments": 36,
-    "discussion": "https://news.ycombinator.com/item?id=51073954"
-   }
-  },
-  {
-   "rawId": "51036405",
-   "title": "How Does the P-85 EPiano2 Bark?",
-   "url": "https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "jefftk.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T12:00:17Z",
-   "hot": 0.1,
-   "rank": 13,
-   "metrics": {
-    "points": 5,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51036405"
-   }
-  },
-  {
-   "rawId": "51072023",
-   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-   "url": "https://www.nippon.com/en/articles/-/58275",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "nippon.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-27T09:16:39Z",
-   "hot": 45.9,
-   "rank": 14,
-   "metrics": {
-    "points": 285,
-    "comments": 175,
-    "discussion": "https://news.ycombinator.com/item?id=51072023"
-   }
-  },
-  {
-   "rawId": "51070087",
-   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "bsos.umd.edu"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-27T03:47:52Z",
-   "hot": 12.8,
-   "rank": 15,
-   "metrics": {
-    "points": 150,
-    "comments": 228,
-    "discussion": "https://news.ycombinator.com/item?id=51070087"
-   }
-  },
-  {
-   "rawId": "51035138",
-   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-   "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "saasmag.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T09:07:27Z",
-   "hot": 1.5,
-   "rank": 16,
-   "metrics": {
-    "points": 115,
-    "comments": 40,
-    "discussion": "https://news.ycombinator.com/item?id=51035138"
-   }
-  },
-  {
-   "rawId": "51034370",
-   "title": "Unraveling the Iridescence of Bird Feathers",
-   "url": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "fau.eu"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T07:08:17Z",
-   "hot": 0.2,
-   "rank": 17,
-   "metrics": {
-    "points": 18,
-    "comments": 1,
-    "discussion": "https://news.ycombinator.com/item?id=51034370"
-   }
-  },
-  {
-   "rawId": "51047217",
-   "title": "Verified optimization for Doppio, a Lean proof checker",
-   "url": "https://leanprover.github.io/doppio/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "leanprover.github.io"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T07:53:13Z",
-   "hot": 0.2,
-   "rank": 18,
-   "metrics": {
-    "points": 13,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51047217"
-   }
-  },
-  {
-   "rawId": "51072320",
-   "title": "Full Birch and Swinnerton-Dyer Conjecture",
-   "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-27T10:10:21Z",
-   "hot": 8.3,
+   "publishedAt": "2026-12-27T12:48:39Z",
+   "hot": 35.1,
    "rank": 19,
    "metrics": {
-    "points": 44,
-    "comments": 10,
-    "discussion": "https://news.ycombinator.com/item?id=51072320"
+    "points": 281,
+    "comments": 305,
+    "discussion": "https://news.ycombinator.com/item?id=51073273"
    }
   },
   {
-   "rawId": "51074176",
-   "title": "Rust's LLM policy doesn't work",
-   "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+   "rawId": "51018813",
+   "title": "The Vindication of Ernst Mach?",
+   "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "txt.ltdk.xyz"
+    "aeon.co"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-27T14:29:52Z",
-   "hot": 4.0,
+   "publishedAt": "2026-12-23T05:39:38Z",
+   "hot": 0.1,
    "rank": 20,
    "metrics": {
-    "points": 4,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51074176"
+    "points": 7,
+    "comments": 2,
+    "discussion": "https://news.ycombinator.com/item?id=51018813"
    }
   }
  ]
