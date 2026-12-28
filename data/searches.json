@@ -1,245 +1,239 @@
 {
- "updated": "2026-12-28T10:00:01Z",
+ "updated": "2026-12-28T20:56:23Z",
  "source": "searches",
  "country": "US",
  "items": [
   {
-   "rawId": "ataque a cuba",
-   "query": "ataque a cuba",
+   "rawId": "is amon ra st brown playing tonight",
+   "query": "is amon ra st brown playing tonight",
+   "traffic": "5000+",
+   "trafficNum": 5000,
+   "publishedAt": "2026-12-28T20:20:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR91W4HY1F7wxC-p1Uv5eCf1AodMZDpplwQ1jmcxilt5o1BCNhbySMgunil0y8",
+   "news": [
+    {
+     "title": "Schefty: St. Brown (ribs) ‘planning to play’",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/schefty-st-brown-ribs-planning-to-play",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "Amon-Ra St. Brown Doing All He Can To Play Monday Night vs. The Giants, Per Jay Glazer",
+     "url": "https://www.foxsports.com/stories/nfl/amon-ra-st-brown-will-out-monday-night-against-giants-per-jay-glazer",
+     "source": "FOX Sports"
+    },
+    {
+     "title": "Is Amon-Ra St. Brown playing today? Latest updates on Lions WR",
+     "url": "https://www.usatoday.com/story/sports/nfl/lions/2026/12/28/amon-ra-st-brown-injury-update-week-16/93394949007/",
+     "source": "USA Today"
+    }
+   ]
+  },
+  {
+   "rawId": "kate middleton surprise beauty christmas",
+   "query": "kate middleton surprise beauty christmas",
+   "traffic": "2000+",
+   "trafficNum": 2000,
+   "publishedAt": "2026-12-28T20:10:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwnlZmyxjlh64OFw_HJuRxGuAjb84ARAfFavNeBIbE8DvZanLKbpYtuyLkwoE",
+   "news": [
+    {
+     "title": "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas?",
+     "url": "https://people.com/did-kate-middleton-break-royal-protocol-surprise-beauty-move-christmas-12424070",
+     "source": "People.com"
+    },
+    {
+     "title": "Princess Kate Goes Viral After Breach of Protol and Remarks During Christmas Day Appearance",
+     "url": "https://www.cheatsheet.com/news/princess-kate-goes-viral-after-breach-of-protol-and-remarks-during-christmas-day-appearance.html/",
+     "source": "Showbiz Cheat Sheet"
+    },
+    {
+     "title": "Princess Kate flouts age-old royal rule in rare rebellious moment",
+     "url": "https://www.hellomagazine.com/healthandbeauty/943164/kate-middleton-breaks-royal-protocol-christmas-day/",
+     "source": "HELLO!"
+    }
+   ]
+  },
+  {
+   "rawId": "gta patch",
+   "query": "gta patch",
+   "traffic": "2000+",
+   "trafficNum": 2000,
+   "publishedAt": "2026-12-28T20:00:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDoP8klKiJoKQDct7--6owjAyCBY8l7Nq-Isl7uHp6iy4pPue_tH8j5LtAb0c",
+   "news": [
+    {
+     "title": "‘GTA 6’ Is About To Patch A Widespread Player Complaint",
+     "url": "https://www.forbes.com/sites/paultassi/2026/12/28/gta-6-is-about-to-patch-a-widespread-player-complaint/",
+     "source": "Forbes"
+    },
+    {
+     "title": "Rockstar Quietly Adds GTA 6 Vignette Filter Option But There’s a Catch",
+     "url": "https://www.vice.com/en/article/rockstar-quietly-adds-gta-6-vignette-option-but-theres-a-catch/",
+     "source": "VICE"
+    },
+    {
+     "title": "GTA VI may finally let players reduce its heavy vignette effect",
+     "url": "https://www.kitguru.net/gaming/matthew-wilson/gta-vi-may-finally-let-players-reduce-its-heavy-vignette-effect/",
+     "source": "KitGuru"
+    }
+   ]
+  },
+  {
+   "rawId": "porto vs nacional",
+   "query": "porto vs nacional",
+   "traffic": "2000+",
+   "trafficNum": 2000,
+   "publishedAt": "2026-12-28T19:50:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAVT1Rbla7ieG4gR8_DphlWHJzRbGDArTTkrmbzWHBWmAkHzLTiwsXDNZH9Pg",
+   "news": [
+    {
+     "title": "Preview: Porto vs Nacional - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/porto/preview/porto-vs-nacional-prediction-team-news-lineups_611836.html",
+     "source": "Sports Mole"
+    },
+    {
+     "title": "Porto-Nacional on Monday: Porto have won 4 of the last 5 meetings",
+     "url": "https://www.tufutbolero.com/en/news/porto-nacional-on-monday-porto-have-won-4-of-the-last-5-c925c0",
+     "source": "Tu Futbolero"
+    },
+    {
+     "title": "Zaidu's Porto Seek Eighth Straight Home League Win Against Nacional",
+     "url": "https://m.dongqiudi.com/en/news/50006337",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "rawId": "rieger lorenz",
+   "query": "rieger lorenz",
    "traffic": "1000+",
    "trafficNum": 1000,
-   "publishedAt": "2026-12-28T08:10:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWEw032HOk5PX-aZGS7bC7B3JeYPS0idCXj5Dy2FkIqBeNbrHARUUGL-nh_1I",
+   "publishedAt": "2026-12-28T20:10:00Z",
+   "picture": null,
+   "news": []
+  },
+  {
+   "rawId": "giga chikadze",
+   "query": "giga chikadze",
+   "traffic": "1000+",
+   "trafficNum": 1000,
+   "publishedAt": "2026-12-28T19:50:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxyV66EMxRgFTtH5L5ZPbUzGKNzB1NGeWCNDI_8hcUJp6Ypq1JWO4-60a2kuM",
    "news": [
     {
-     "title": "Análisis de la BBC: \"El ataque de EE.UU. contra Cuba no tiene precedentes desde el momento más álgido de la Guerra Fría\"",
-     "url": "https://www.bbc.com/mundo/articles/cqvggez55kj3o",
-     "source": "BBC"
+     "title": "Hype Armenia fight card, start time, date and location | Tsarukyan vs. Chikadze",
+     "url": "https://www.mmamania.com/bjj-news/494318/hype-armenia-fight-card-start-time-date-and-location-tsarukyan-vs-chikadze",
+     "source": "MMA Mania"
     },
     {
-     "title": "Habitantes de La Habana reaccionan ante sonidos de explosiones mientras EE.UU. anuncia “ataque de precisión”",
-     "url": "https://cnnespanol.cnn.com/2026/12/28/latinoamerica/video/habitantes-habana-explosiones-eeuu-cuba",
-     "source": "CNN en Español"
+     "title": "Video: Shara Magomedov clocks Giga Chikadze in massive brawl at press conference",
+     "url": "https://mmajunkie.usatoday.com/story/sports/mma/2026/12/28/shara-magomedov-punches-giga-chikadze-massive-hype-fc-brawl-ufc-fighters-mma/93398442007/",
+     "source": "MMA Junkie"
     },
     {
-     "title": "En vivo: Trump anuncia que EE. UU. lanzó un ataque militar contra Cuba",
-     "url": "https://www.nytimes.com/live/2026/12/28/espanol/cuba-ataque-estados-unidos",
+     "title": "Year-End MMA & Grappling Odds: Tsarukyan vs. Chikadze & Conor McGregor",
+     "url": "https://ngscsports.com/tsarukyan-chikadze-mcgregor-ufc-odds/",
+     "source": "NGSC Sports -"
+    }
+   ]
+  },
+  {
+   "rawId": "kent state vs kentucky",
+   "query": "kent state vs kentucky",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-28T20:20:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLCuJjQYJwX3THYUSmSptdx-g-8Wq8qj1aXFcI4MDMPkKbETZbHf9V_CDx9VA",
+   "news": [
+    {
+     "title": "No. 6 LSU Defeats Alcorn State, 125-37, In Final Non-Conference Contest",
+     "url": "https://lsusports.net/news/2026/12/27/no-6-womens-basketball-defeats-alcorn-state-in-last-nonconference-matchup-of-the-season",
+     "source": "LSUsports.net"
+    },
+    {
+     "title": "No. 6 LSU women's basketball beats Alcorn State 125-37",
+     "url": "https://www.wbrz.com/news/no-6-lsu-women-s-basketball-beats-alcorn-state-125-37/",
+     "source": "WBRZ"
+    },
+    {
+     "title": "LSU 125-37 Alcorn State (Dec 27, 2026) Game Recap",
+     "url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401912976",
+     "source": "ESPN"
+    }
+   ]
+  },
+  {
+   "rawId": "vancouver international airport",
+   "query": "vancouver international airport",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2026-12-28T19:50:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-wt15qDCZXLviSAjAdUcXG11wp_bOO0oyrafHyEiUiUJPHRIAvvqIGR_zlsM",
+   "news": [
+    {
+     "title": "YVR ranked best among Canada's major airports for flight disruption complaints",
+     "url": "https://dailyhive.com/vancouver/vancouver-international-airport-yvr-flight-disruption-complaints",
+     "source": "Daily Hive"
+    },
+    {
+     "title": "These Canadian airports are notorious for travel disruption complaints, study finds",
+     "url": "https://nationalpost.com/news/canada/canadian-airports-notorious-travel-disruption-complaints-study/",
+     "source": "National Post"
+    },
+    {
+     "title": "No One Likes a Disruption: Airports and Airlines with the Most Complaints in Canada",
+     "url": "https://www.travelpulse.ca/news/airlines-airports/no-one-likes-a-disruption-airports-and-airlines-with-the-most-complaints-in-canada",
+     "source": "TravelPulse Canada"
+    }
+   ]
+  },
+  {
+   "rawId": "karl-anthony towns victor wembanyama defense",
+   "query": "karl-anthony towns victor wembanyama defense",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-28T20:40:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcEVc0-zM9Mh5pE0H-BtNAHDEAQW_SI9IHh1VnZ3ZHIN00n6vSjSxPEShfkbc",
+   "news": [
+    {
+     "title": "Ex-Spurs star calls out Knicks' Karl-Anthony Towns for 'incredibly reckless' closeouts on Victor Wembanyama",
+     "url": "https://www.foxnews.com/outkick-sports/ex-spurs-star-calls-out-knicks-karl-anthony-towns-incredibly-reckless-closeouts-victor-wembanyama",
+     "source": "Fox News"
+    },
+    {
+     "title": "Spurs’ Sean Elliott doesn’t hold back in rant on Karl-Anthony Towns’ Wemby closeouts",
+     "url": "https://sports.yahoo.com/nba/articles/spurs-sean-elliott-doesn-t-175625872.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "‘That’s a dirty play’: Charles Barkley calls out Knicks’ KAT for dangerous play on Wemby",
+     "url": "https://www.nj.com/knicks/2026/12/thats-a-dirty-play-charles-barkley-calls-out-knicks-kat.html",
+     "source": "NJ.com"
+    }
+   ]
+  },
+  {
+   "rawId": "homelessness",
+   "query": "homelessness",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2026-12-28T20:40:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMZkM_9wf3KRFNHSvv7izCAyFtvkuyS3XhMXogMFs-VuE85PrarB37ZgPlc4w",
+   "news": [
+    {
+     "title": "Trump Asks Supreme Court to Allow Changes to Homelessness Program",
+     "url": "https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html",
      "source": "The New York Times"
-    }
-   ]
-  },
-  {
-   "rawId": "brad pitt movies cliff booth",
-   "query": "brad pitt movies cliff booth",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-28T09:00:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6PQ-mCAI7bAYeAkEwIuITgeWm4zTRyUA6j70db8bf1lk6WqPRiZ0ufsOr_sg",
-   "news": [
-    {
-     "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
-     "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
-     "source": "Variety"
     },
     {
-     "title": "‘Quentin Tarantino has a deep, deep, lifelong obsession with Hollywood’",
-     "url": "https://www.belfasttelegraph.co.uk/entertainment/film-tv/quentin-tarantino-has-a-deep-deep-lifelong-obsession-with-hollywood/a/166567460.html",
-     "source": "Belfast Telegraph"
-    },
-    {
-     "title": "Elizabeth Debicki Expands Her Career Across Film and Theater",
-     "url": "https://cwibc.co.id/en/elizabeth-debicki-film-theater-career",
-     "source": "cwibc.co.id"
-    }
-   ]
-  },
-  {
-   "rawId": "the guardian",
-   "query": "the guardian",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-28T08:20:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJiIfLcZCzcsxQ5ix2RJI6PUC679MT2cWC6LL5Nji_y5jdoLQI4MTTbVeq5IU",
-   "news": [
-    {
-     "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-     "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-     "source": "The Guardian"
-    },
-    {
-     "title": "It's Not AI We Need to Align. It's Us.",
-     "url": "https://www.psychologytoday.com/ca/blog/how-do-you-think-about-that/202612/its-not-ai-we-need-to-align-its-us",
-     "source": "Psychology Today"
-    },
-    {
-     "title": "Expert: AI is a piece of software, not a living organism",
-     "url": "https://www.foxbusiness.com/video/6410009079112",
-     "source": "Fox Business"
-    }
-   ]
-  },
-  {
-   "rawId": "sydney fc",
-   "query": "sydney fc",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2026-12-28T09:00:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQowe5HIVM2aIg_TL4dj6CUSlVne9NvOcRvFVudvyeSdzXRVigrZ4MJ_fh2yj0",
-   "news": [
-    {
-     "title": "Sydney FC vs Macarthur FC prediction and betting tips 28 December 2026",
-     "url": "https://dailysports.net/predictions/organized-defense-against-a-potent-attack-sydney-vs-macarthur-prediction/",
-     "source": "Dailysports"
-    },
-    {
-     "title": "Ins and Outs MW 10: Teams are in for Monday night clash at Allianz",
-     "url": "https://aleagues.com.au/news/ins-and-outs-mw-10-teams-are-in-for-monday-night-clash-at-allianz/",
-     "source": "A-Leagues"
-    },
-    {
-     "title": "Toure relishing Fraser battle ahead of Macarthur clash",
-     "url": "https://sydneyfc.com/news/al-hassan-toure-sydney-fc-a-league-macarthur-ryan-fraser/",
-     "source": "Sydney FC"
-    }
-   ]
-  },
-  {
-   "rawId": "iran war",
-   "query": "iran war",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2026-12-28T08:50:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOzCvquXAqKb5mYSBs10lcSO6gGKajgebrsp8VqkbgmhWKUkHT9inF36YdYdI",
-   "news": [
-    {
-     "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
-     "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
+     "title": "Trump administration asks Supreme Court to lift block on homelessness program overhaul",
+     "url": "https://thehill.com/regulation/court-battles/6304400-trump-supreme-court-homelessness-program-overhaul/",
      "source": "The Hill"
     },
     {
-     "title": "US ‘needs 10 years to arm for war with China’",
-     "url": "https://www.telegraph.co.uk/us/news/2026/12/27/us-needs-10-years-to-arm-for-war-with-china/",
-     "source": "The Telegraph"
-    },
-    {
-     "title": "US Air Force entered Iran war short-staffed, burned through munitions, probe said to find",
-     "url": "https://www.timesofisrael.com/us-air-force-entered-iran-war-short-staffed-burned-through-munitions-probe-said-to-find/",
-     "source": "The Times of Israel"
-    }
-   ]
-  },
-  {
-   "rawId": "venezuela",
-   "query": "venezuela",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2026-12-28T08:50:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMtXP1abvGRlUEi7wj9NgXQc57_OjCsngHJSfOPIFYm15ZJ4qg6i5bSKxxMK8",
-   "news": [
-    {
-     "title": "El Tribunal Supremo que necesita Venezuela",
-     "url": "https://www.elnacional.com/columnas/2026/12/el-tribunal-supremo-que-necesita-venezuela/",
-     "source": "El Nacional"
-    },
-    {
-     "title": "Arturo Molina: El año que cerró con las luces apagadas",
-     "url": "https://www.costadelsolfm.org/2026/12/arturo-molina-el-ano-que-cerro-con-las-luces-apagadas/",
-     "source": "Emisora Costa del Sol 93.1 FM"
-    },
-    {
-     "title": "Reformas legales, excarcelaciones y relevos marcaron el cierre del sistema de justicia en Venezuela",
-     "url": "https://noticialdia.com/al-dia/reformas-legales-excarcelaciones-y-relevos-marcaron-el-cierre-del-sistema-de-justicia-en-venezuela/",
-     "source": "Noticia al Dia"
-    }
-   ]
-  },
-  {
-   "rawId": "lol",
-   "query": "lol",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2026-12-28T08:40:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHWg91BprdUgscoj-3CgdfPYqTldkvO5HxmN6ljQUZMq49XEh1aFUVIuKjpmE",
-   "news": [
-    {
-     "title": "Tencent to shut down League of Legends Esports Manager",
-     "url": "https://www.pocketgamer.biz/tencent-to-shut-down-league-of-legends-esports-manager/",
-     "source": "Pocket Gamer.biz"
-    },
-    {
-     "title": "LoL Esports Manager Shuts Jan. 26, 61 Days After Notice",
-     "url": "https://shattered.io/lol-esports-manager-shutdown-jan-26-tencent-61-days-after-notice-dec-28/",
-     "source": "shattered.io"
-    },
-    {
-     "title": "League Of Legends Mobile Game Officially Shutting Down On January 26",
-     "url": "https://tech.yahoo.com/gaming/articles/league-legends-mobile-game-officially-111904544.html",
-     "source": "Yahoo Tech"
-    }
-   ]
-  },
-  {
-   "rawId": "politico",
-   "query": "politico",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2026-12-28T08:20:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8Yba67eBPnA0Qj_SQGRwlhGXclMXTAukeWnqJ77PvUnJZx1HWMYYoSLdaRWE",
-   "news": [
-    {
-     "title": "Why Russia’s war against Ukraine won’t end in 2027",
-     "url": "https://www.politico.eu/article/russia-war-against-ukraine-will-continue-in-2027/",
-     "source": "POLITICO.eu"
-    },
-    {
-     "title": "Ukraine’s endgame? The hard choices at the heart of a peace deal",
-     "url": "https://www.irishtimes.com/world/europe/2026/12/28/ukraines-endgame-the-hard-choices-at-the-heart-of-a-peace-deal/",
-     "source": "The Irish Times"
-    },
-    {
-     "title": "Can Ukraine and EU endure another year of Russia's war?",
-     "url": "https://www.dw.com/en/can-ukraine-and-eu-endure-another-year-of-russias-war/video-80298265",
-     "source": "DW.com"
-    }
-   ]
-  },
-  {
-   "rawId": "微博",
-   "query": "微博",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2026-12-28T08:20:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtiJllucJvhwei2Y9h4mRwQhmk_X7vsZZa-0ovkc3rshhAMwpwVBd7fEZ-n10",
-   "news": [
-    {
-     "title": "知名自媒体“兽爷”微博被禁言",
-     "url": "https://news.ifeng.com/c/8zDxU7Ys3lz",
-     "source": "凤凰网"
-    }
-   ]
-  },
-  {
-   "rawId": "ozempic",
-   "query": "ozempic",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2026-12-28T08:20:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsi21qHq_zttg5Lb2NmKSpwehcdTRmAhjWAnN2MrAKVLTiBfP_vDKVLOTKATg",
-   "news": [
-    {
-     "title": "The curious collision of cannabis and weight-loss drugs",
-     "url": "https://www.washingtonpost.com/health/2026/12/21/what-we-know-about-how-glp-1s-cannabis-interact/",
-     "source": "The Washington Post"
-    },
-    {
-     "title": "What happens when you smoke weed on weight-loss drugs",
-     "url": "https://www.cleveland.com/news/2026/12/what-happens-when-you-smoke-weed-on-weight-loss-drugs.html",
-     "source": "Cleveland.com"
-    },
-    {
-     "title": "GLP-1 weight-loss drugs plus cannabis may spike digestion issues, experts warn",
-     "url": "https://www.foxnews.com/health/glp-1-weight-loss-drugs-plus-cannabis-may-spike-digestion-issues-experts-warn",
-     "source": "Fox News"
+     "title": "Trump administration asks high court to allow homelessness program revamp",
+     "url": "https://www.reuters.com/legal/government/trump-administration-asks-high-court-allow-homelessness-program-revamp-2026-12-28/",
+     "source": "Reuters"
     }
    ]
   }
