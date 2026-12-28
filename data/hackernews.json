@@ -1,26 +1,68 @@
 {
- "updated": "2026-12-28T01:24:39Z",
+ "updated": "2026-12-28T10:00:01Z",
  "source": "hackernews",
  "items": [
   {
-   "rawId": "51074546",
-   "title": "Pulling up the ladder, locking down the future",
-   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "rawId": "51083345",
+   "title": "I'm Exhausted",
+   "url": "https://news.ycombinator.com/item?id=51083345",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "joshstrange.com"
+    "Ask HN"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-27T15:02:38Z",
-   "hot": 97.9,
+   "publishedAt": "2026-12-28T07:38:47Z",
+   "hot": 138.5,
    "rank": 1,
    "metrics": {
-    "points": 1015,
-    "comments": 464,
-    "discussion": "https://news.ycombinator.com/item?id=51074546"
+    "points": 326,
+    "comments": 136,
+    "discussion": "https://news.ycombinator.com/item?id=51083345"
+   }
+  },
+  {
+   "rawId": "51081074",
+   "title": "Writing Leads to Thinking",
+   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "historians.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-28T02:59:06Z",
+   "hot": 56.3,
+   "rank": 2,
+   "metrics": {
+    "points": 395,
+    "comments": 97,
+    "discussion": "https://news.ycombinator.com/item?id=51081074"
+   }
+  },
+  {
+   "rawId": "51084032",
+   "title": "Joining Thinking Machines",
+   "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "andyrdt.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-28T08:42:48Z",
+   "hot": 22.5,
+   "rank": 3,
+   "metrics": {
+    "points": 29,
+    "comments": 6,
+    "discussion": "https://news.ycombinator.com/item?id=51084032"
    }
   },
   {
@@ -36,243 +78,117 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-28T00:56:44Z",
-   "hot": 12.0,
-   "rank": 2,
+   "hot": 55.6,
+   "rank": 4,
    "metrics": {
-    "points": 12,
-    "comments": 0,
+    "points": 503,
+    "comments": 262,
     "discussion": "https://news.ycombinator.com/item?id=51080048"
    }
   },
   {
-   "rawId": "51075712",
-   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "rawId": "51074546",
+   "title": "Pulling up the ladder, locking down the future",
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "chunkofcoal.com"
+    "joshstrange.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-27T16:51:00Z",
-   "hot": 53.1,
-   "rank": 3,
-   "metrics": {
-    "points": 455,
-    "comments": 86,
-    "discussion": "https://news.ycombinator.com/item?id=51075712"
-   }
-  },
-  {
-   "rawId": "51045308",
-   "title": "Everything I know about arithmetic tensor geometry",
-   "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "blog.sigfpe.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-25T02:05:02Z",
-   "hot": 1.7,
-   "rank": 4,
-   "metrics": {
-    "points": 121,
-    "comments": 34,
-    "discussion": "https://news.ycombinator.com/item?id=51045308"
-   }
-  },
-  {
-   "rawId": "51072633",
-   "title": "New Collision Attacks on SHA-512",
-   "url": "https://eprint.iacr.org/2026/3595",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "eprint.iacr.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-27T11:10:56Z",
-   "hot": 38.5,
+   "publishedAt": "2026-12-27T15:02:38Z",
+   "hot": 77.4,
    "rank": 5,
    "metrics": {
-    "points": 548,
-    "comments": 169,
-    "discussion": "https://news.ycombinator.com/item?id=51072633"
+    "points": 1467,
+    "comments": 622,
+    "discussion": "https://news.ycombinator.com/item?id=51074546"
    }
   },
   {
-   "rawId": "51073598",
-   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "rawId": "51081476",
+   "title": "University of Arizona Systems Down After Cybersecurity Incident",
+   "url": "https://it.arizona.edu/incident",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "epoch.ai"
+    "it.arizona.edu"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-27T13:29:24Z",
-   "hot": 29.4,
+   "publishedAt": "2026-12-28T03:45:35Z",
+   "hot": 15.9,
    "rank": 6,
    "metrics": {
-    "points": 351,
-    "comments": 280,
-    "discussion": "https://news.ycombinator.com/item?id=51073598"
+    "points": 99,
+    "comments": 8,
+    "discussion": "https://news.ycombinator.com/item?id=51081476"
    }
   },
   {
-   "rawId": "51073734",
-   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-   "url": "https://tinyapps.org/",
-   "videoUrl": null,
+   "rawId": "51080837",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "videoUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
    "category": "news",
    "tags": [
     "tech",
-    "tinyapps.org"
+    "twitter.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-27T13:45:12Z",
-   "hot": 27.9,
+   "publishedAt": "2026-12-28T02:32:15Z",
+   "hot": 191.9,
    "rank": 7,
    "metrics": {
-    "points": 325,
-    "comments": 66,
-    "discussion": "https://news.ycombinator.com/item?id=51073734"
+    "points": 1432,
+    "comments": 404,
+    "discussion": "https://news.ycombinator.com/item?id=51080837"
    }
   },
   {
-   "rawId": "51074580",
-   "title": "Model_Citizens: 40th Chaos Communication Congress",
-   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+   "rawId": "51083908",
+   "title": "Playing Chess with Astra and Fable",
+   "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "events.ccc.de"
+    "alexandershov.github.io"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-27T15:05:27Z",
-   "hot": 21.5,
+   "publishedAt": "2026-12-28T08:31:20Z",
+   "hot": 23.7,
    "rank": 8,
    "metrics": {
-    "points": 222,
-    "comments": 100,
-    "discussion": "https://news.ycombinator.com/item?id=51074580"
+    "points": 35,
+    "comments": 11,
+    "discussion": "https://news.ycombinator.com/item?id=51083908"
    }
   },
   {
-   "rawId": "51080089",
-   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "rawId": "51038736",
+   "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
+   "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "kotaku.com"
+    "fabian-kuebler.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-28T01:04:18Z",
-   "hot": 39.0,
+   "publishedAt": "2026-12-24T15:21:47Z",
+   "hot": 0.2,
    "rank": 9,
    "metrics": {
-    "points": 39,
-    "comments": 24,
-    "discussion": "https://news.ycombinator.com/item?id=51080089"
-   }
-  },
-  {
-   "rawId": "51078422",
-   "title": "Everything Wrong With Anubis's default configuration",
-   "url": "https://hackerdude.tech/vault/Anubis/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "hackerdude.tech"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-27T21:31:43Z",
-   "hot": 14.9,
-   "rank": 10,
-   "metrics": {
-    "points": 58,
-    "comments": 29,
-    "discussion": "https://news.ycombinator.com/item?id=51078422"
-   }
-  },
-  {
-   "rawId": "51079836",
-   "title": "Open Source Is Broken",
-   "url": "https://kerrick.blog/articles/2026/open-source-is-broken/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "kerrick.blog"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-28T00:25:12Z",
-   "hot": 9.0,
-   "rank": 11,
-   "metrics": {
-    "points": 9,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51079836"
-   }
-  },
-  {
-   "rawId": "51072336",
-   "title": "Asahi Linux Progress Linux 7.4",
-   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "asahilinux.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-27T10:13:54Z",
-   "hot": 29.7,
-   "rank": 12,
-   "metrics": {
-    "points": 451,
-    "comments": 181,
-    "discussion": "https://news.ycombinator.com/item?id=51072336"
-   }
-  },
-  {
-   "rawId": "51079804",
-   "title": "AI in 2050: Three obsessions and a utopia",
-   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "royalsociety.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-28T00:19:36Z",
-   "hot": 4.6,
-   "rank": 13,
-   "metrics": {
-    "points": 5,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51079804"
+    "points": 19,
+    "comments": 5,
+    "discussion": "https://news.ycombinator.com/item?id=51038736"
    }
   },
   {
@@ -288,138 +204,222 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-28T00:46:43Z",
-   "hot": 4.0,
-   "rank": 14,
+   "hot": 16.6,
+   "rank": 10,
    "metrics": {
-    "points": 4,
-    "comments": 0,
+    "points": 153,
+    "comments": 61,
     "discussion": "https://news.ycombinator.com/item?id=51079983"
    }
   },
   {
-   "rawId": "51079966",
-   "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-   "url": "https://int08h.com/post/p-256-obituary/",
+   "rawId": "51080177",
+   "title": "Ask HN: What are you building in your Christmas holidays?",
+   "url": "https://news.ycombinator.com/item?id=51080177",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "int08h.com"
+    "Ask HN"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-28T00:43:51Z",
-   "hot": 5.0,
+   "publishedAt": "2026-12-28T01:14:56Z",
+   "hot": 14.2,
+   "rank": 11,
+   "metrics": {
+    "points": 124,
+    "comments": 328,
+    "discussion": "https://news.ycombinator.com/item?id=51080177"
+   }
+  },
+  {
+   "rawId": "51027024",
+   "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+   "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "theguardian.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-23T18:38:31Z",
+   "hot": 0.3,
+   "rank": 12,
+   "metrics": {
+    "points": 34,
+    "comments": 2,
+    "discussion": "https://news.ycombinator.com/item?id=51027024"
+   }
+  },
+  {
+   "rawId": "51075712",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "chunkofcoal.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T16:51:00Z",
+   "hot": 33.4,
+   "rank": 13,
+   "metrics": {
+    "points": 572,
+    "comments": 103,
+    "discussion": "https://news.ycombinator.com/item?id=51075712"
+   }
+  },
+  {
+   "rawId": "51079804",
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "royalsociety.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-28T00:19:36Z",
+   "hot": 13.9,
+   "rank": 14,
+   "metrics": {
+    "points": 134,
+    "comments": 80,
+    "discussion": "https://news.ycombinator.com/item?id=51079804"
+   }
+  },
+  {
+   "rawId": "51081936",
+   "title": "FM Radio Cartridge for Game Boy",
+   "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "epbarger.github.io"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-28T04:39:26Z",
+   "hot": 16.8,
    "rank": 15,
    "metrics": {
-    "points": 5,
-    "comments": 2,
-    "discussion": "https://news.ycombinator.com/item?id=51079966"
+    "points": 90,
+    "comments": 4,
+    "discussion": "https://news.ycombinator.com/item?id=51081936"
    }
   },
   {
-   "rawId": "51079959",
-   "title": "Rust Version 1.101.0 Released",
-   "url": "https://lwn.net/Articles/1116414/",
+   "rawId": "51024641",
+   "title": "Show HN: Bureau – Write your C++ game UI with React",
+   "url": "https://bureau.tubatuba.net/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "lwn.net"
+    "bureau.tubatuba.net"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-28T00:43:04Z",
-   "hot": 7.0,
+   "publishedAt": "2026-12-23T15:47:01Z",
+   "hot": 0.0,
    "rank": 16,
    "metrics": {
-    "points": 7,
+    "points": 4,
     "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51079959"
+    "discussion": "https://news.ycombinator.com/item?id=51024641"
    }
   },
   {
-   "rawId": "51076855",
-   "title": "New stool test detects 90% of colorectal cancer cases",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "rawId": "51072633",
+   "title": "New Collision Attacks on SHA-512",
+   "url": "https://eprint.iacr.org/2026/3595",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "sciencedaily.com"
+    "eprint.iacr.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-27T18:46:34Z",
-   "hot": 41.1,
+   "publishedAt": "2026-12-27T11:10:56Z",
+   "hot": 27.0,
    "rank": 17,
    "metrics": {
-    "points": 273,
-    "comments": 96,
-    "discussion": "https://news.ycombinator.com/item?id=51076855"
+    "points": 617,
+    "comments": 182,
+    "discussion": "https://news.ycombinator.com/item?id=51072633"
    }
   },
   {
-   "rawId": "51042938",
-   "title": "Frequency Modulation Synthesis",
-   "url": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
+   "rawId": "51080911",
+   "title": "My Little Software Factory",
+   "url": "https://obryant.dev/p/little-software-factory/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "blog.spencersalazar.com"
+    "obryant.dev"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-24T21:23:17Z",
-   "hot": 0.5,
+   "publishedAt": "2026-12-28T02:42:00Z",
+   "hot": 11.4,
    "rank": 18,
    "metrics": {
-    "points": 39,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51042938"
+    "points": 83,
+    "comments": 31,
+    "discussion": "https://news.ycombinator.com/item?id=51080911"
    }
   },
   {
-   "rawId": "51079811",
-   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-   "url": "https://echo.ls/smb1-ace/",
+   "rawId": "51084326",
+   "title": "US Has Attacked Cuba",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "echo.ls"
+    "nytimes.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-28T00:21:13Z",
-   "hot": 2.8,
+   "publishedAt": "2026-12-28T09:09:05Z",
+   "hot": 18.0,
    "rank": 19,
    "metrics": {
-    "points": 3,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51079811"
+    "points": 18,
+    "comments": 2,
+    "discussion": "https://news.ycombinator.com/item?id=51084326"
    }
   },
   {
-   "rawId": "51076992",
-   "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-   "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+   "rawId": "51080492",
+   "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+   "url": "https://arxiv.org/abs/2612.32252",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "jbkempf.com"
+    "arxiv.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-27T19:02:55Z",
-   "hot": 8.0,
+   "publishedAt": "2026-12-28T01:49:16Z",
+   "hot": 13.9,
    "rank": 20,
    "metrics": {
-    "points": 51,
-    "comments": 8,
-    "discussion": "https://news.ycombinator.com/item?id=51076992"
+    "points": 114,
+    "comments": 48,
+    "discussion": "https://news.ycombinator.com/item?id=51080492"
    }
   }
  ]
