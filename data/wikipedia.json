@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:48:11Z",
+ "updated": "2026-12-29T12:52:53Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
@@ -18,7 +18,7 @@
    "rank": 1,
    "metrics": {
     "views": 378763,
-    "change": 0
+    "change": -14
    }
   },
   {
@@ -36,7 +36,7 @@
    "rank": 2,
    "metrics": {
     "views": 372736,
-    "change": -14
+    "change": -19
    }
   },
   {
@@ -54,7 +54,7 @@
    "rank": 3,
    "metrics": {
     "views": 288592,
-    "change": 59
+    "change": 552
    }
   },
   {
@@ -72,7 +72,7 @@
    "rank": 4,
    "metrics": {
     "views": 280379,
-    "change": -28
+    "change": -27
    }
   },
   {
@@ -90,7 +90,7 @@
    "rank": 5,
    "metrics": {
     "views": 241953,
-    "change": -24
+    "change": -25
    }
   },
   {
@@ -126,7 +126,7 @@
    "rank": 7,
    "metrics": {
     "views": 162465,
-    "change": 10
+    "change": -9
    }
   },
   {
@@ -138,13 +138,13 @@
     "wikipedia"
    ],
    "summary": "American actor and filmmaker (1930–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Clint_Eastwood_-_Dirty_Harry_NBC_press_photo_%28cropped%29.webp/330px-Clint_Eastwood_-_Dirty_Harry_NBC_press_photo_%28cropped%29.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
    "hot": 158181,
    "rank": 8,
    "metrics": {
     "views": 158181,
-    "change": -22
+    "change": -21
    }
   },
   {
@@ -162,7 +162,7 @@
    "rank": 9,
    "metrics": {
     "views": 150658,
-    "change": -1
+    "change": -19
    }
   },
   {
@@ -180,7 +180,7 @@
    "rank": 10,
    "metrics": {
     "views": 150517,
-    "change": 21
+    "change": 7
    }
   },
   {
@@ -198,7 +198,7 @@
    "rank": 11,
    "metrics": {
     "views": 147146,
-    "change": 0
+    "change": 5
    }
   },
   {
@@ -216,7 +216,7 @@
    "rank": 12,
    "metrics": {
     "views": 146666,
-    "change": -48
+    "change": 1333227
    }
   },
   {
@@ -234,7 +234,7 @@
    "rank": 13,
    "metrics": {
     "views": 138456,
-    "change": 15
+    "change": -14
    }
   },
   {
@@ -252,7 +252,7 @@
    "rank": 14,
    "metrics": {
     "views": 136104,
-    "change": 62
+    "change": 487
    }
   },
   {
@@ -270,7 +270,7 @@
    "rank": 15,
    "metrics": {
     "views": 124201,
-    "change": 304
+    "change": 22
    }
   },
   {
@@ -281,14 +281,14 @@
    "tags": [
     "wikipedia"
    ],
-   "summary": "Leader of Cuba from 1959 to 2008. Among the most-read articles on Wikipedia yesterday.",
+   "summary": "Leader of Cuba from 1959 to 2011. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Fidel_Castro_Montreal_1959_1.jpg/330px-Fidel_Castro_Montreal_1959_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
    "hot": 121038,
    "rank": 16,
    "metrics": {
     "views": 121038,
-    "change": 53
+    "change": 480
    }
   },
   {
@@ -306,7 +306,7 @@
    "rank": 17,
    "metrics": {
     "views": 116300,
-    "change": 46
+    "change": 664
    }
   },
   {
@@ -324,7 +324,7 @@
    "rank": 18,
    "metrics": {
     "views": 101907,
-    "change": 23
+    "change": 2934
    }
   },
   {
@@ -342,7 +342,7 @@
    "rank": 19,
    "metrics": {
     "views": 99237,
-    "change": 9
+    "change": -23
    }
   },
   {
@@ -360,7 +360,7 @@
    "rank": 20,
    "metrics": {
     "views": 96979,
-    "change": 58
+    "change": 446
    }
   }
  ]
