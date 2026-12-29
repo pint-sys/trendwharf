@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-28T20:56:23Z",
+ "updated": "2026-12-29T03:48:11Z",
  "source": "hackernews",
  "items": [
   {
-   "rawId": "51093501",
-   "title": "Linux man-pages are no longer maintained due to lack of funding",
-   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+   "rawId": "51090336",
+   "title": "Claymation with Three.js",
+   "url": "https://github.com/fournarin/claymation",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "lwn.net"
+    "github.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-28T20:16:25Z",
-   "hot": 115.0,
+   "publishedAt": "2026-12-28T16:52:49Z",
+   "hot": 63.1,
    "rank": 1,
    "metrics": {
-    "points": 115,
-    "comments": 49,
-    "discussion": "https://news.ycombinator.com/item?id=51093501"
+    "points": 689,
+    "comments": 113,
+    "discussion": "https://news.ycombinator.com/item?id=51090336"
    }
   },
   {
@@ -36,54 +36,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-28T19:39:32Z",
-   "hot": 81.2,
+   "hot": 41.4,
    "rank": 2,
    "metrics": {
-    "points": 104,
-    "comments": 16,
+    "points": 337,
+    "comments": 107,
     "discussion": "https://news.ycombinator.com/item?id=51092981"
-   }
-  },
-  {
-   "rawId": "51090336",
-   "title": "Claymation with Three.js",
-   "url": "https://github.com/fournarin/claymation",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-28T16:52:49Z",
-   "hot": 106.4,
-   "rank": 3,
-   "metrics": {
-    "points": 432,
-    "comments": 81,
-    "discussion": "https://news.ycombinator.com/item?id=51090336"
-   }
-  },
-  {
-   "rawId": "51093837",
-   "title": "Time to DeClaude",
-   "url": "https://de-claude.net/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "de-claude.net"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-28T20:36:07Z",
-   "hot": 39.0,
-   "rank": 4,
-   "metrics": {
-    "points": 39,
-    "comments": 2,
-    "discussion": "https://news.ycombinator.com/item?id=51093837"
    }
   },
   {
@@ -99,17 +57,80 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-28T17:00:54Z",
-   "hot": 75.2,
-   "rank": 5,
+   "hot": 44.2,
+   "rank": 3,
    "metrics": {
-    "points": 295,
-    "comments": 68,
+    "points": 477,
+    "comments": 114,
     "discussion": "https://news.ycombinator.com/item?id=51090466"
    }
   },
   {
+   "rawId": "51093837",
+   "title": "Time to DeClaude",
+   "url": "https://de-claude.net/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "de-claude.net"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-28T20:36:07Z",
+   "hot": 190.2,
+   "rank": 4,
+   "metrics": {
+    "points": 1370,
+    "comments": 300,
+    "discussion": "https://news.ycombinator.com/item?id=51093837"
+   }
+  },
+  {
+   "rawId": "51095312",
+   "title": "The recovery of the Morris Worm's original source code, after 38 years",
+   "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "stratosphereips.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-28T22:13:22Z",
+   "hot": 24.2,
+   "rank": 5,
+   "metrics": {
+    "points": 135,
+    "comments": 24,
+    "discussion": "https://news.ycombinator.com/item?id=51095312"
+   }
+  },
+  {
+   "rawId": "51097400",
+   "title": "Humane",
+   "url": "https://www.yanirnulman.com/humane",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "yanirnulman.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-29T01:13:50Z",
+   "hot": 19.8,
+   "rank": 6,
+   "metrics": {
+    "points": 51,
+    "comments": 19,
+    "discussion": "https://news.ycombinator.com/item?id=51097400"
+   }
+  },
+  {
    "rawId": "51093851",
-   "title": "Check if Claude's trojan ran on your device",
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
    "url": "https://github.com/LayoutXML/Umber-Finch-check",
    "videoUrl": null,
    "category": "news",
@@ -120,33 +141,117 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-28T20:36:56Z",
-   "hot": 31.0,
-   "rank": 6,
+   "hot": 106.6,
+   "rank": 7,
    "metrics": {
-    "points": 31,
-    "comments": 2,
+    "points": 766,
+    "comments": 270,
     "discussion": "https://news.ycombinator.com/item?id=51093851"
    }
   },
   {
-   "rawId": "51092939",
-   "title": "Mosquito biting preferences at a large music festival",
-   "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+   "rawId": "51093131",
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "journals.plos.org"
+    "fredgao.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-28T19:36:56Z",
-   "hot": 22.7,
-   "rank": 7,
+   "publishedAt": "2026-12-28T19:51:59Z",
+   "hot": 43.0,
+   "rank": 8,
    "metrics": {
-    "points": 30,
-    "comments": 20,
-    "discussion": "https://news.ycombinator.com/item?id=51092939"
+    "points": 341,
+    "comments": 194,
+    "discussion": "https://news.ycombinator.com/item?id=51093131"
+   }
+  },
+  {
+   "rawId": "51093501",
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "lwn.net"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-28T20:16:25Z",
+   "hot": 89.4,
+   "rank": 9,
+   "metrics": {
+    "points": 673,
+    "comments": 328,
+    "discussion": "https://news.ycombinator.com/item?id=51093501"
+   }
+  },
+  {
+   "rawId": "51097527",
+   "title": "OpenRouter for Uncensored Models",
+   "url": "https://openuncensored.com",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "openuncensored.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-29T01:30:04Z",
+   "hot": 10.4,
+   "rank": 10,
+   "metrics": {
+    "points": 24,
+    "comments": 10,
+    "discussion": "https://news.ycombinator.com/item?id=51097527"
+   }
+  },
+  {
+   "rawId": "51078317",
+   "title": "DOS64SMP – x86-64 DOS Extender",
+   "url": "https://github.com/TheWhiteAmbit/dos64smp",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T21:19:58Z",
+   "hot": 1.0,
+   "rank": 11,
+   "metrics": {
+    "points": 31,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=51078317"
+   }
+  },
+  {
+   "rawId": "51069475",
+   "title": "Lockfree Programming: A Mental Model",
+   "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "xorvoid.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T02:22:32Z",
+   "hot": 1.7,
+   "rank": 12,
+   "metrics": {
+    "points": 82,
+    "comments": 13,
+    "discussion": "https://news.ycombinator.com/item?id=51069475"
    }
   },
   {
@@ -162,33 +267,117 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-28T13:41:43Z",
-   "hot": 61.2,
-   "rank": 8,
+   "hot": 37.7,
+   "rank": 13,
    "metrics": {
-    "points": 443,
-    "comments": 114,
+    "points": 532,
+    "comments": 144,
     "discussion": "https://news.ycombinator.com/item?id=51087429"
    }
   },
   {
-   "rawId": "51093891",
-   "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-   "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+   "rawId": "51096845",
+   "title": "Inference Cooperative",
+   "url": "https://inference.coop/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "lamaterial.com"
+    "inference.coop"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-28T20:39:24Z",
-   "hot": 10.0,
-   "rank": 9,
+   "publishedAt": "2026-12-29T00:18:46Z",
+   "hot": 12.3,
+   "rank": 14,
    "metrics": {
-    "points": 10,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51093891"
+    "points": 43,
+    "comments": 9,
+    "discussion": "https://news.ycombinator.com/item?id=51096845"
+   }
+  },
+  {
+   "rawId": "51092939",
+   "title": "Mosquito biting preferences at a large music festival",
+   "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "journals.plos.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-28T19:36:56Z",
+   "hot": 16.5,
+   "rank": 15,
+   "metrics": {
+    "points": 135,
+    "comments": 81,
+    "discussion": "https://news.ycombinator.com/item?id=51092939"
+   }
+  },
+  {
+   "rawId": "51097345",
+   "title": "Springer Nature websites offline for days after cyberattack",
+   "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "science.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-29T01:05:50Z",
+   "hot": 17.0,
+   "rank": 16,
+   "metrics": {
+    "points": 46,
+    "comments": 27,
+    "discussion": "https://news.ycombinator.com/item?id=51097345"
+   }
+  },
+  {
+   "rawId": "51096046",
+   "title": "Progress in the slow removal of high memory",
+   "url": "https://lwn.net/Articles/1111617/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "lwn.net"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-28T23:09:32Z",
+   "hot": 8.2,
+   "rank": 17,
+   "metrics": {
+    "points": 38,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=51096046"
+   }
+  },
+  {
+   "rawId": "51094636",
+   "title": "Show HN: Stem Fission, a new music source separation model",
+   "url": "https://github.com/facebookresearch/stem-fission",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-28T21:28:47Z",
+   "hot": 12.3,
+   "rank": 18,
+   "metrics": {
+    "points": 78,
+    "comments": 24,
+    "discussion": "https://news.ycombinator.com/item?id=51094636"
    }
   },
   {
@@ -204,222 +393,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-28T19:48:43Z",
-   "hot": 20.4,
-   "rank": 10,
+   "hot": 12.8,
+   "rank": 19,
    "metrics": {
-    "points": 23,
-    "comments": 9,
+    "points": 102,
+    "comments": 31,
     "discussion": "https://news.ycombinator.com/item?id=51093092"
    }
   },
   {
-   "rawId": "51089265",
-   "title": "QBasically",
-   "url": "https://www.qbasically.com/",
+   "rawId": "51097384",
+   "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+   "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "qbasically.com"
+    "media.ccc.de"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-28T15:40:59Z",
-   "hot": 30.6,
-   "rank": 11,
-   "metrics": {
-    "points": 161,
-    "comments": 69,
-    "discussion": "https://news.ycombinator.com/item?id=51089265"
-   }
-  },
-  {
-   "rawId": "51036649",
-   "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
-   "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "nytimes.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-24T12:23:51Z",
-   "hot": 1.7,
-   "rank": 12,
-   "metrics": {
-    "points": 181,
-    "comments": 67,
-    "discussion": "https://news.ycombinator.com/item?id=51036649"
-   }
-  },
-  {
-   "rawId": "51086990",
-   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "events.ccc.de"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-28T13:07:00Z",
-   "hot": 29.8,
-   "rank": 13,
-   "metrics": {
-    "points": 233,
-    "comments": 42,
-    "discussion": "https://news.ycombinator.com/item?id=51086990"
-   }
-  },
-  {
-   "rawId": "51086611",
-   "title": "Anthropic is stealing researchers' work and banning their accounts?",
-   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-   "videoUrl": "https://twitter.com/centendwiz/status/2137249654743941211",
-   "category": "news",
-   "tags": [
-    "tech",
-    "twitter.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-28T12:36:17Z",
-   "hot": 181.6,
-   "rank": 14,
-   "metrics": {
-    "points": 1514,
-    "comments": 465,
-    "discussion": "https://news.ycombinator.com/item?id=51086611"
-   }
-  },
-  {
-   "rawId": "51093845",
-   "title": "Beyond the Git bottleneck: scaling Git on any server",
-   "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "source.dev"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-28T20:36:38Z",
-   "hot": 7.0,
-   "rank": 15,
-   "metrics": {
-    "points": 7,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51093845"
-   }
-  },
-  {
-   "rawId": "51090522",
-   "title": "File descriptors with strings attached",
-   "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "lwn.net"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-28T17:03:47Z",
-   "hot": 10.6,
-   "rank": 16,
-   "metrics": {
-    "points": 41,
-    "comments": 7,
-    "discussion": "https://news.ycombinator.com/item?id=51090522"
-   }
-  },
-  {
-   "rawId": "51080837",
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "videoUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "category": "news",
-   "tags": [
-    "tech",
-    "twitter.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-28T02:32:15Z",
-   "hot": 141.0,
-   "rank": 17,
-   "metrics": {
-    "points": 2594,
-    "comments": 703,
-    "discussion": "https://news.ycombinator.com/item?id=51080837"
-   }
-  },
-  {
-   "rawId": "51093184",
-   "title": "Tell HN: Read more \"noob\" stories and comments",
-   "url": "https://news.ycombinator.com/item?id=51093184",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-28T19:55:10Z",
-   "hot": 17.6,
-   "rank": 18,
-   "metrics": {
-    "points": 18,
-    "comments": 8,
-    "discussion": "https://news.ycombinator.com/item?id=51093184"
-   }
-  },
-  {
-   "rawId": "51061716",
-   "title": "Our Father as Lorem Ipsum? Lord's Prayer Translations in the Nineteenth Century [pdf]",
-   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A824CAC54BD2904B43F9510D456E7D05/S0165115326101089a.pdf/div-class-title-our-father-as-lorem-ipsum-lord-s-prayer-translations-in-the-nineteenth-century-between-linguistics-missiology-typography-and-pastime-div.pdf",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "cambridge.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-26T14:57:17Z",
-   "hot": 0.1,
-   "rank": 19,
-   "metrics": {
-    "points": 5,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51061716"
-   }
-  },
-  {
-   "rawId": "51093827",
-   "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
-   "url": "https://yacht-simulator.up.railway.app",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "yacht-simulator.up.railway.app"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-28T20:35:37Z",
-   "hot": 4.0,
+   "publishedAt": "2026-12-29T01:12:08Z",
+   "hot": 15.8,
    "rank": 20,
    "metrics": {
-    "points": 4,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51093827"
+    "points": 41,
+    "comments": 27,
+    "discussion": "https://news.ycombinator.com/item?id=51097384"
    }
   }
  ]
