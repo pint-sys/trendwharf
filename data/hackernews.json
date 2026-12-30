@@ -1,7 +1,112 @@
 {
- "updated": "2026-12-30T09:38:06Z",
+ "updated": "2026-12-30T22:42:06Z",
  "source": "hackernews",
  "items": [
+  {
+   "rawId": "51120999",
+   "title": "Ladybird is now available for Windows",
+   "url": "https://ladybird.org/posts/windows-alpha/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "ladybird.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T16:50:14Z",
+   "hot": 132.2,
+   "rank": 1,
+   "metrics": {
+    "points": 775,
+    "comments": 383,
+    "discussion": "https://news.ycombinator.com/item?id=51120999"
+   }
+  },
+  {
+   "rawId": "51120884",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "jonathanlhuang.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T16:38:29Z",
+   "hot": 95.7,
+   "rank": 2,
+   "metrics": {
+    "points": 580,
+    "comments": 117,
+    "discussion": "https://news.ycombinator.com/item?id=51120884"
+   }
+  },
+  {
+   "rawId": "51125003",
+   "title": "Cryptography's Main-Character-Syndrome Problem",
+   "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "metzdowd.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T21:55:29Z",
+   "hot": 45.0,
+   "rank": 3,
+   "metrics": {
+    "points": 45,
+    "comments": 6,
+    "discussion": "https://news.ycombinator.com/item?id=51125003"
+   }
+  },
+  {
+   "rawId": "51123718",
+   "title": "RSS is the best social media network/platform/protocol, here's why",
+   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "chrs.wales"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T20:12:23Z",
+   "hot": 90.2,
+   "rank": 4,
+   "metrics": {
+    "points": 225,
+    "comments": 79,
+    "discussion": "https://news.ycombinator.com/item?id=51123718"
+   }
+  },
+  {
+   "rawId": "51121362",
+   "title": "Down the USB-C rabbit hole",
+   "url": "https://chuck.is/usb-c/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "chuck.is"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T17:21:28Z",
+   "hot": 47.7,
+   "rank": 5,
+   "metrics": {
+    "points": 255,
+    "comments": 155,
+    "discussion": "https://news.ycombinator.com/item?id=51121362"
+   }
+  },
   {
    "rawId": "51090202",
    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
@@ -15,12 +120,285 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-28T16:44:20Z",
-   "hot": 4.5,
-   "rank": 1,
+   "hot": 19.7,
+   "rank": 6,
    "metrics": {
-    "points": 183,
-    "comments": 124,
+    "points": 1061,
+    "comments": 711,
     "discussion": "https://news.ycombinator.com/item?id=51090202"
+   }
+  },
+  {
+   "rawId": "51120843",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T16:34:35Z",
+   "hot": 51.3,
+   "rank": 7,
+   "metrics": {
+    "points": 314,
+    "comments": 110,
+    "discussion": "https://news.ycombinator.com/item?id=51120843"
+   }
+  },
+  {
+   "rawId": "51123175",
+   "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+   "url": "https://massr.net/maths/two-synthetic-rh/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "massr.net"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T19:38:51Z",
+   "hot": 20.0,
+   "rank": 8,
+   "metrics": {
+    "points": 61,
+    "comments": 41,
+    "discussion": "https://news.ycombinator.com/item?id=51123175"
+   }
+  },
+  {
+   "rawId": "51125212",
+   "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+   "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "nickdrozd.github.io"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T22:09:49Z",
+   "hot": 9.0,
+   "rank": 9,
+   "metrics": {
+    "points": 9,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=51125212"
+   }
+  },
+  {
+   "rawId": "51122861",
+   "title": "My Dinner with Rasputin (1924)",
+   "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "longreads.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T19:16:23Z",
+   "hot": 12.0,
+   "rank": 10,
+   "metrics": {
+    "points": 41,
+    "comments": 11,
+    "discussion": "https://news.ycombinator.com/item?id=51122861"
+   }
+  },
+  {
+   "rawId": "51123381",
+   "title": "Terminal Graphics Kit",
+   "url": "https://www.tgk.dev/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "tgk.dev"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T19:51:05Z",
+   "hot": 16.5,
+   "rank": 11,
+   "metrics": {
+    "points": 47,
+    "comments": 26,
+    "discussion": "https://news.ycombinator.com/item?id=51123381"
+   }
+  },
+  {
+   "rawId": "51122943",
+   "title": "Past Imperfect: The art of telling the full story",
+   "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "yalereview.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T19:22:42Z",
+   "hot": 8.1,
+   "rank": 12,
+   "metrics": {
+    "points": 27,
+    "comments": 5,
+    "discussion": "https://news.ycombinator.com/item?id=51122943"
+   }
+  },
+  {
+   "rawId": "51117176",
+   "title": "A list of websites that are closed for the holidays",
+   "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "adriankrebs.ch"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T10:37:45Z",
+   "hot": 29.5,
+   "rank": 13,
+   "metrics": {
+    "points": 356,
+    "comments": 211,
+    "discussion": "https://news.ycombinator.com/item?id=51117176"
+   }
+  },
+  {
+   "rawId": "51102497",
+   "title": "Why Copenhagen is the coolest place to knit",
+   "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "ft.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-29T12:12:20Z",
+   "hot": 0.6,
+   "rank": 14,
+   "metrics": {
+    "points": 19,
+    "comments": 12,
+    "discussion": "https://news.ycombinator.com/item?id=51102497"
+   }
+  },
+  {
+   "rawId": "51076195",
+   "title": "ARMing Java: digging into an obscure hardware JVM",
+   "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "fractalfir.github.io"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-27T17:39:29Z",
+   "hot": 2.0,
+   "rank": 15,
+   "metrics": {
+    "points": 151,
+    "comments": 52,
+    "discussion": "https://news.ycombinator.com/item?id=51076195"
+   }
+  },
+  {
+   "rawId": "51122864",
+   "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+   "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "strict.ai"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T19:16:35Z",
+   "hot": 12.3,
+   "rank": 16,
+   "metrics": {
+    "points": 42,
+    "comments": 19,
+    "discussion": "https://news.ycombinator.com/item?id=51122864"
+   }
+  },
+  {
+   "rawId": "51119282",
+   "title": "Debunking the cats vs. snakes response time myth",
+   "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "reptilis.net"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T14:28:52Z",
+   "hot": 11.2,
+   "rank": 17,
+   "metrics": {
+    "points": 92,
+    "comments": 72,
+    "discussion": "https://news.ycombinator.com/item?id=51119282"
+   }
+  },
+  {
+   "rawId": "51093009",
+   "title": "The Linux router that ran out of memory without leaking buffers",
+   "url": "https://blog.radix63.dk/posts/router-out-of-memory/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "blog.radix63.dk"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-28T19:42:48Z",
+   "hot": 0.1,
+   "rank": 18,
+   "metrics": {
+    "points": 6,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=51093009"
+   }
+  },
+  {
+   "rawId": "51125217",
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "nsa.gov"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T22:10:02Z",
+   "hot": 25.0,
+   "rank": 19,
+   "metrics": {
+    "points": 25,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=51125217"
    }
   },
   {
@@ -36,390 +414,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-30T07:44:12Z",
-   "hot": 26.3,
-   "rank": 2,
-   "metrics": {
-    "points": 50,
-    "comments": 39,
-    "discussion": "https://news.ycombinator.com/item?id=51115743"
-   }
-  },
-  {
-   "rawId": "51109070",
-   "title": "A 26-year-old glibc bug that gives you root without a password",
-   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "wakefield.co"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T20:01:30Z",
-   "hot": 81.8,
-   "rank": 3,
-   "metrics": {
-    "points": 1113,
-    "comments": 470,
-    "discussion": "https://news.ycombinator.com/item?id=51109070"
-   }
-  },
-  {
-   "rawId": "51115843",
-   "title": "A fast, formally verified, and trustworthy Wasm compiler",
-   "url": "https://arxiv.org/abs/2612.42643",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "arxiv.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-30T07:55:12Z",
-   "hot": 19.2,
-   "rank": 4,
-   "metrics": {
-    "points": 33,
-    "comments": 6,
-    "discussion": "https://news.ycombinator.com/item?id=51115843"
-   }
-  },
-  {
-   "rawId": "51115249",
-   "title": "Beating Neural Nets with Code",
-   "url": "https://trinkle23897.github.io/beating-neural-nets/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "trinkle23897.github.io"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-30T06:35:19Z",
-   "hot": 30.9,
-   "rank": 5,
-   "metrics": {
-    "points": 94,
-    "comments": 27,
-    "discussion": "https://news.ycombinator.com/item?id=51115249"
-   }
-  },
-  {
-   "rawId": "51109767",
-   "title": "Ask HN: Best short but information dense books?",
-   "url": "https://news.ycombinator.com/item?id=51109767",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T20:50:58Z",
-   "hot": 44.0,
-   "rank": 6,
-   "metrics": {
-    "points": 562,
-    "comments": 378,
-    "discussion": "https://news.ycombinator.com/item?id=51109767"
-   }
-  },
-  {
-   "rawId": "51114459",
-   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-   "videoUrl": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-   "category": "news",
-   "tags": [
-    "tech",
-    "twitter.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-30T04:39:27Z",
-   "hot": 88.0,
-   "rank": 7,
-   "metrics": {
-    "points": 438,
-    "comments": 187,
-    "discussion": "https://news.ycombinator.com/item?id=51114459"
-   }
-  },
-  {
-   "rawId": "51111927",
-   "title": "Happy 17th Birthday to Krebsonsecurity.com",
-   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "krebsonsecurity.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T23:33:38Z",
-   "hot": 26.7,
-   "rank": 8,
-   "metrics": {
-    "points": 269,
-    "comments": 24,
-    "discussion": "https://news.ycombinator.com/item?id=51111927"
-   }
-  },
-  {
-   "rawId": "51106419",
-   "title": "Europe's Electricity, Live",
-   "url": "https://380kv.eu/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "380kv.eu"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T16:56:17Z",
-   "hot": 43.5,
-   "rank": 9,
-   "metrics": {
-    "points": 727,
-    "comments": 318,
-    "discussion": "https://news.ycombinator.com/item?id=51106419"
-   }
-  },
-  {
-   "rawId": "51106581",
-   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "mainichi.jp"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T17:06:32Z",
-   "hot": 18.3,
-   "rank": 10,
-   "metrics": {
-    "points": 303,
-    "comments": 44,
-    "discussion": "https://news.ycombinator.com/item?id=51106581"
-   }
-  },
-  {
-   "rawId": "51105149",
-   "title": "The next wave of software innovation will come from removing layers",
-   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "serce.me"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T15:33:56Z",
-   "hot": 15.1,
-   "rank": 11,
-   "metrics": {
-    "points": 273,
-    "comments": 153,
-    "discussion": "https://news.ycombinator.com/item?id=51105149"
-   }
-  },
-  {
-   "rawId": "51094394",
-   "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-   "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "reddit.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-28T21:12:02Z",
-   "hot": 4.3,
-   "rank": 12,
-   "metrics": {
-    "points": 155,
-    "comments": 160,
-    "discussion": "https://news.ycombinator.com/item?id=51094394"
-   }
-  },
-  {
-   "rawId": "51092945",
-   "title": "Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf]",
-   "url": "https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "skyworksinc.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-28T19:37:21Z",
-   "hot": 0.3,
-   "rank": 13,
-   "metrics": {
-    "points": 12,
-    "comments": 2,
-    "discussion": "https://news.ycombinator.com/item?id=51092945"
-   }
-  },
-  {
-   "rawId": "51109304",
-   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "openwall.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T20:17:47Z",
-   "hot": 18.4,
-   "rank": 14,
-   "metrics": {
-    "points": 245,
-    "comments": 39,
-    "discussion": "https://news.ycombinator.com/item?id=51109304"
-   }
-  },
-  {
-   "rawId": "51104011",
-   "title": "Unauthorized exfiltration from a testing environment",
-   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "blog.google"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T14:16:35Z",
-   "hot": 85.7,
-   "rank": 15,
-   "metrics": {
-    "points": 1659,
-    "comments": 840,
-    "discussion": "https://news.ycombinator.com/item?id=51104011"
-   }
-  },
-  {
-   "rawId": "51098506",
-   "title": "A £6 radar motion sensor that detects people through a closed door",
-   "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "shkspr.mobi"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T03:36:59Z",
-   "hot": 5.2,
-   "rank": 16,
-   "metrics": {
-    "points": 155,
-    "comments": 27,
-    "discussion": "https://news.ycombinator.com/item?id=51098506"
-   }
-  },
-  {
-   "rawId": "51105330",
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "url": "https://github.com/simeronAI/marlin",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "github.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T15:45:09Z",
-   "hot": 29.5,
-   "rank": 17,
-   "metrics": {
-    "points": 527,
-    "comments": 133,
-    "discussion": "https://news.ycombinator.com/item?id=51105330"
-   }
-  },
-  {
-   "rawId": "51108394",
-   "title": "We have forgotten that privacy is a means, not a goal [video]",
-   "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "media.ccc.de"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T19:14:09Z",
-   "hot": 15.1,
-   "rank": 18,
-   "metrics": {
-    "points": 218,
-    "comments": 112,
-    "discussion": "https://news.ycombinator.com/item?id=51108394"
-   }
-  },
-  {
-   "rawId": "51104864",
-   "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-   "url": "https://john-leitch.github.io/win31.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "john-leitch.github.io"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T15:16:26Z",
-   "hot": 10.1,
-   "rank": 19,
-   "metrics": {
-    "points": 185,
-    "comments": 87,
-    "discussion": "https://news.ycombinator.com/item?id=51104864"
-   }
-  },
-  {
-   "rawId": "51110905",
-   "title": "Why is everyone making the same game?",
-   "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "hkattelu.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T22:09:08Z",
-   "hot": 48.4,
+   "hot": 6.3,
    "rank": 20,
    "metrics": {
-    "points": 556,
-    "comments": 378,
-    "discussion": "https://news.ycombinator.com/item?id=51110905"
+    "points": 94,
+    "comments": 139,
+    "discussion": "https://news.ycombinator.com/item?id=51115743"
    }
   }
  ]
