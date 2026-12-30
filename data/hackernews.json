@@ -1,28 +1,7 @@
 {
- "updated": "2026-12-29T20:53:10Z",
+ "updated": "2026-12-30T01:59:14Z",
  "source": "hackernews",
  "items": [
-  {
-   "rawId": "51104011",
-   "title": "Unauthorized exfiltration from a testing environment",
-   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "blog.google"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T14:16:35Z",
-   "hot": 193.4,
-   "rank": 1,
-   "metrics": {
-    "points": 1278,
-    "comments": 667,
-    "discussion": "https://news.ycombinator.com/item?id=51104011"
-   }
-  },
   {
    "rawId": "51109070",
    "title": "A 26-year-old glibc bug that gives you root without a password",
@@ -36,12 +15,96 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-29T20:01:30Z",
-   "hot": 87.0,
+   "hot": 124.6,
+   "rank": 1,
+   "metrics": {
+    "points": 743,
+    "comments": 288,
+    "discussion": "https://news.ycombinator.com/item?id=51109070"
+   }
+  },
+  {
+   "rawId": "51111927",
+   "title": "Happy 17th Birthday to Krebsonsecurity.com",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "krebsonsecurity.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-29T23:33:38Z",
+   "hot": 46.2,
    "rank": 2,
    "metrics": {
-    "points": 87,
-    "comments": 11,
-    "discussion": "https://news.ycombinator.com/item?id=51109070"
+    "points": 112,
+    "comments": 6,
+    "discussion": "https://news.ycombinator.com/item?id=51111927"
+   }
+  },
+  {
+   "rawId": "51109767",
+   "title": "Ask HN: Best short but information dense books?",
+   "url": "https://news.ycombinator.com/item?id=51109767",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-29T20:50:58Z",
+   "hot": 58.4,
+   "rank": 3,
+   "metrics": {
+    "points": 300,
+    "comments": 235,
+    "discussion": "https://news.ycombinator.com/item?id=51109767"
+   }
+  },
+  {
+   "rawId": "51104011",
+   "title": "Unauthorized exfiltration from a testing environment",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "blog.google"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-29T14:16:35Z",
+   "hot": 131.4,
+   "rank": 4,
+   "metrics": {
+    "points": 1539,
+    "comments": 767,
+    "discussion": "https://news.ycombinator.com/item?id=51104011"
+   }
+  },
+  {
+   "rawId": "51112813",
+   "title": "ChatGPT is not your friend",
+   "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "schwitzsplinters.blogspot.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T01:09:28Z",
+   "hot": 24.0,
+   "rank": 5,
+   "metrics": {
+    "points": 24,
+    "comments": 10,
+    "discussion": "https://news.ycombinator.com/item?id=51112813"
    }
   },
   {
@@ -57,54 +120,117 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-29T16:56:17Z",
-   "hot": 95.2,
-   "rank": 3,
+   "hot": 65.4,
+   "rank": 6,
    "metrics": {
-    "points": 376,
-    "comments": 154,
+    "points": 592,
+    "comments": 241,
     "discussion": "https://news.ycombinator.com/item?id=51106419"
    }
   },
   {
-   "rawId": "51108402",
-   "title": "SBCL 2.7.0 Released",
-   "url": "https://sbcl.org/news.html#2.7.0",
+   "rawId": "51106581",
+   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "sbcl.org"
+    "mainichi.jp"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-29T19:14:39Z",
-   "hot": 40.8,
-   "rank": 4,
+   "publishedAt": "2026-12-29T17:06:32Z",
+   "hot": 19.0,
+   "rank": 7,
    "metrics": {
-    "points": 67,
-    "comments": 13,
-    "discussion": "https://news.ycombinator.com/item?id=51108402"
+    "points": 169,
+    "comments": 18,
+    "discussion": "https://news.ycombinator.com/item?id=51106581"
    }
   },
   {
-   "rawId": "51105330",
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "url": "https://github.com/simeronAI/marlin",
+   "rawId": "51110905",
+   "title": "Why is everyone making the same game?",
+   "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "github.com"
+    "hkattelu.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-29T15:45:09Z",
-   "hot": 66.6,
-   "rank": 5,
+   "publishedAt": "2026-12-29T22:09:08Z",
+   "hot": 76.1,
+   "rank": 8,
    "metrics": {
-    "points": 342,
-    "comments": 92,
-    "discussion": "https://news.ycombinator.com/item?id=51105330"
+    "points": 292,
+    "comments": 214,
+    "discussion": "https://news.ycombinator.com/item?id=51110905"
+   }
+  },
+  {
+   "rawId": "51098506",
+   "title": "A £6 radar motion sensor that detects people through a closed door",
+   "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "shkspr.mobi"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-29T03:36:59Z",
+   "hot": 3.5,
+   "rank": 9,
+   "metrics": {
+    "points": 78,
+    "comments": 11,
+    "discussion": "https://news.ycombinator.com/item?id=51098506"
+   }
+  },
+  {
+   "rawId": "51105149",
+   "title": "The next wave of software innovation will come from removing layers",
+   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "serce.me"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-29T15:33:56Z",
+   "hot": 10.3,
+   "rank": 10,
+   "metrics": {
+    "points": 107,
+    "comments": 47,
+    "discussion": "https://news.ycombinator.com/item?id=51105149"
+   }
+  },
+  {
+   "rawId": "51100388",
+   "title": "Building a joyful and extensive font-testing machine",
+   "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "lucassifoni.info"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-29T07:39:35Z",
+   "hot": 1.8,
+   "rank": 11,
+   "metrics": {
+    "points": 33,
+    "comments": 2,
+    "discussion": "https://news.ycombinator.com/item?id=51100388"
    }
   },
   {
@@ -120,75 +246,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-29T20:17:47Z",
-   "hot": 19.0,
-   "rank": 6,
+   "hot": 27.9,
+   "rank": 12,
    "metrics": {
-    "points": 19,
-    "comments": 5,
+    "points": 159,
+    "comments": 25,
     "discussion": "https://news.ycombinator.com/item?id=51109304"
-   }
-  },
-  {
-   "rawId": "51102198",
-   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "notebookcheck.net"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T11:37:46Z",
-   "hot": 70.5,
-   "rank": 7,
-   "metrics": {
-    "points": 653,
-    "comments": 363,
-    "discussion": "https://news.ycombinator.com/item?id=51102198"
-   }
-  },
-  {
-   "rawId": "51107845",
-   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-   "url": "https://osano.ai/words/anthropic-is-evil",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "osano.ai"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T18:35:08Z",
-   "hot": 158.2,
-   "rank": 8,
-   "metrics": {
-    "points": 364,
-    "comments": 154,
-    "discussion": "https://news.ycombinator.com/item?id=51107845"
-   }
-  },
-  {
-   "rawId": "51106023",
-   "title": "Building language models from scratch [video]",
-   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "media.ccc.de"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T16:30:26Z",
-   "hot": 40.4,
-   "rank": 9,
-   "metrics": {
-    "points": 177,
-    "comments": 18,
-    "discussion": "https://news.ycombinator.com/item?id=51106023"
    }
   },
   {
@@ -204,39 +267,60 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-29T19:14:09Z",
-   "hot": 20.6,
-   "rank": 10,
+   "hot": 22.4,
+   "rank": 13,
    "metrics": {
-    "points": 34,
-    "comments": 9,
+    "points": 151,
+    "comments": 74,
     "discussion": "https://news.ycombinator.com/item?id=51108394"
    }
   },
   {
-   "rawId": "51108037",
-   "title": "Discovery of radio emission from the exoplanet β Pictoris b",
-   "url": "https://arxiv.org/abs/2609.16720",
+   "rawId": "51104263",
+   "title": "1700 rave tapes uploaded to the Internet Archive",
+   "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "arxiv.org"
+    "boingboing.net"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-29T18:48:53Z",
-   "hot": 17.9,
-   "rank": 11,
+   "publishedAt": "2026-12-29T14:34:50Z",
+   "hot": 32.0,
+   "rank": 14,
    "metrics": {
-    "points": 37,
-    "comments": 15,
-    "discussion": "https://news.ycombinator.com/item?id=51108037"
+    "points": 365,
+    "comments": 118,
+    "discussion": "https://news.ycombinator.com/item?id=51104263"
    }
   },
   {
-   "rawId": "51107070",
-   "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-   "url": "https://github.com/kpdyer/dualcoll",
+   "rawId": "51108351",
+   "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+   "url": "https://pentester.ca/blog/troomi",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "pentester.ca"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-29T19:11:52Z",
+   "hot": 16.5,
+   "rank": 15,
+   "metrics": {
+    "points": 112,
+    "comments": 41,
+    "discussion": "https://news.ycombinator.com/item?id=51108351"
+   }
+  },
+  {
+   "rawId": "51105330",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
    "videoUrl": null,
    "category": "news",
    "tags": [
@@ -245,76 +329,34 @@
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-29T17:38:47Z",
-   "hot": 28.1,
-   "rank": 12,
+   "publishedAt": "2026-12-29T15:45:09Z",
+   "hot": 44.4,
+   "rank": 16,
    "metrics": {
-    "points": 91,
-    "comments": 11,
-    "discussion": "https://news.ycombinator.com/item?id=51107070"
+    "points": 454,
+    "comments": 115,
+    "discussion": "https://news.ycombinator.com/item?id=51105330"
    }
   },
   {
-   "rawId": "51109643",
-   "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-   "url": "https://news.ycombinator.com/item?id=51109643",
+   "rawId": "51110347",
+   "title": "String operations are evil",
+   "url": "https://boppreh.com/strings",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "Ask HN"
+    "boppreh.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-29T20:40:52Z",
-   "hot": 14.0,
-   "rank": 13,
+   "publishedAt": "2026-12-29T21:29:12Z",
+   "hot": 18.4,
+   "rank": 17,
    "metrics": {
-    "points": 14,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51109643"
-   }
-  },
-  {
-   "rawId": "51104266",
-   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-   "url": "https://kantiai.com/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "kantiai.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T14:34:56Z",
-   "hot": 30.6,
-   "rank": 14,
-   "metrics": {
-    "points": 193,
-    "comments": 72,
-    "discussion": "https://news.ycombinator.com/item?id=51104266"
-   }
-  },
-  {
-   "rawId": "51107919",
-   "title": "Cybersecurity's Holiday from Hell",
-   "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "groundlevel-ai.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T18:40:17Z",
-   "hot": 10.8,
-   "rank": 15,
-   "metrics": {
-    "points": 24,
-    "comments": 7,
-    "discussion": "https://news.ycombinator.com/item?id=51107919"
+    "points": 83,
+    "comments": 35,
+    "discussion": "https://news.ycombinator.com/item?id=51110347"
    }
   },
   {
@@ -330,96 +372,54 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-29T11:58:22Z",
-   "hot": 27.3,
-   "rank": 16,
+   "hot": 21.0,
+   "rank": 18,
    "metrics": {
-    "points": 243,
-    "comments": 168,
+    "points": 294,
+    "comments": 203,
     "discussion": "https://news.ycombinator.com/item?id=51102377"
    }
   },
   {
-   "rawId": "51104148",
-   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-   "videoUrl": "https://twitter.com/dennisivy11/status/2137618379943084101",
-   "category": "news",
-   "tags": [
-    "tech",
-    "twitter.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T14:26:54Z",
-   "hot": 123.8,
-   "rank": 17,
-   "metrics": {
-    "points": 797,
-    "comments": 353,
-    "discussion": "https://news.ycombinator.com/item?id=51104148"
-   }
-  },
-  {
-   "rawId": "51101836",
-   "title": "Times the US military tried to shoot down the planet Venus",
-   "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+   "rawId": "51106701",
+   "title": "TexFont: A font that typesets LaTeX",
+   "url": "https://theblazehen.github.io/texfont/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "news.txst.edu"
+    "theblazehen.github.io"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-29T10:54:19Z",
-   "hot": 29.6,
-   "rank": 18,
-   "metrics": {
-    "points": 295,
-    "comments": 62,
-    "discussion": "https://news.ycombinator.com/item?id=51101836"
-   }
-  },
-  {
-   "rawId": "51109261",
-   "title": "5.4M Solar Panels",
-   "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "tech.marksblogg.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T20:13:52Z",
-   "hot": 7.0,
+   "publishedAt": "2026-12-29T17:13:12Z",
+   "hot": 7.1,
    "rank": 19,
-   "metrics": {
-    "points": 7,
-    "comments": 2,
-    "discussion": "https://news.ycombinator.com/item?id=51109261"
-   }
-  },
-  {
-   "rawId": "51105800",
-   "title": "F/OSS Comics #18: The Birth of 386BSD",
-   "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "fosscomics.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T16:15:51Z",
-   "hot": 13.4,
-   "rank": 20,
    "metrics": {
     "points": 62,
     "comments": 9,
-    "discussion": "https://news.ycombinator.com/item?id=51105800"
+    "discussion": "https://news.ycombinator.com/item?id=51106701"
+   }
+  },
+  {
+   "rawId": "51106023",
+   "title": "Small, quirky, needy: building language models from scratch [video]",
+   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "media.ccc.de"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-29T16:30:26Z",
+   "hot": 25.4,
+   "rank": 20,
+   "metrics": {
+    "points": 241,
+    "comments": 26,
+    "discussion": "https://news.ycombinator.com/item?id=51106023"
    }
   }
  ]
