@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:42:06Z",
+ "updated": "2026-12-30T23:50:13Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -42,7 +42,7 @@
    "metrics": {
     "artist": "Morgan Wallen",
     "rank": 2,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -65,7 +65,7 @@
    "metrics": {
     "artist": "Drake",
     "rank": 3,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -88,7 +88,7 @@
    "metrics": {
     "artist": "Morgan Wallen",
     "rank": 4,
-    "change": 3
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -111,7 +111,7 @@
    "metrics": {
     "artist": "Lil Baby",
     "rank": 5,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -134,7 +134,7 @@
    "metrics": {
     "artist": "Lil Baby",
     "rank": 6,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -157,7 +157,7 @@
    "metrics": {
     "artist": "Don Toliver",
     "rank": 7,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -364,7 +364,7 @@
    "metrics": {
     "artist": "Drake",
     "rank": 16,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -387,7 +387,7 @@
    "metrics": {
     "artist": "Ella Langley",
     "rank": 17,
-    "change": 3
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -410,7 +410,7 @@
    "metrics": {
     "artist": "Ella Langley & Morgan Wallen",
     "rank": 18,
-    "change": 5
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -433,7 +433,7 @@
    "metrics": {
     "artist": "J. Cole",
     "rank": 19,
-    "change": -3
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -456,7 +456,7 @@
    "metrics": {
     "artist": "Olivia Dean",
     "rank": 20,
-    "change": -2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -479,7 +479,7 @@
    "metrics": {
     "artist": "Lil Baby",
     "rank": 21,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -502,7 +502,7 @@
    "metrics": {
     "artist": "Future",
     "rank": 22,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -525,7 +525,7 @@
    "metrics": {
     "artist": "Zach Bryan & Lana Del Rey",
     "rank": 23,
-    "change": "new"
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -548,7 +548,7 @@
    "metrics": {
     "artist": "Morgan Wallen",
     "rank": 24,
-    "change": "new"
+    "change": 0
    },
    "embed": {
     "kind": "music",
