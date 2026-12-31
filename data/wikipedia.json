@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:50:13Z",
+ "updated": "2026-12-31T06:57:07Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
@@ -14,29 +14,11 @@
    "summary": "2026 Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 332375,
+   "hot": 314008,
    "rank": 1,
    "metrics": {
-    "views": 332375,
-    "change": -12
-   }
-  },
-  {
-   "rawId": "national payments corporation of india",
-   "title": "National Payments Corporation of India",
-   "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Indian public sector company. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": null,
-   "publishedAt": null,
-   "hot": 324263,
-   "rank": 2,
-   "metrics": {
-    "views": 324263,
-    "change": 664
+    "views": 314008,
+    "change": -6
    }
   },
   {
@@ -50,11 +32,29 @@
    "summary": "Indian film by Siddharth Anand. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 310490,
+   "hot": 270276,
+   "rank": 2,
+   "metrics": {
+    "views": 270276,
+    "change": -13
+   }
+  },
+  {
+   "rawId": "national payments corporation of india",
+   "title": "National Payments Corporation of India",
+   "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Indian public sector company. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
+   "publishedAt": null,
+   "hot": 236507,
    "rank": 3,
    "metrics": {
-    "views": 310490,
-    "change": -17
+    "views": 236507,
+    "change": -27
    }
   },
   {
@@ -68,11 +68,29 @@
    "summary": "2026 film by Robert Eggers. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 205728,
+   "hot": 208736,
    "rank": 4,
    "metrics": {
-    "views": 205728,
-    "change": -15
+    "views": 208736,
+    "change": 1
+   }
+  },
+  {
+   "rawId": "diógenes (footballer, born 2001)",
+   "title": "Diógenes (footballer, born 2001)",
+   "url": "https://en.wikipedia.org/wiki/Di%C3%B3genes_(footballer%2C_born_2001)",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Brazilian footballer (2001–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/1/14/Diogenes_Santos_2023_-_4.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 156615,
+   "rank": 5,
+   "metrics": {
+    "views": 156615,
+    "change": 3886
    }
   },
   {
@@ -86,65 +104,11 @@
    "summary": "HBO fantasy television series. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 205443,
-   "rank": 5,
-   "metrics": {
-    "views": 205443,
-    "change": -27
-   }
-  },
-  {
-   "rawId": "cuba",
-   "title": "Cuba",
-   "url": "https://en.wikipedia.org/wiki/Cuba",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Country in the Caribbean. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/330px-Flag_of_Cuba.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 177047,
+   "hot": 155740,
    "rank": 6,
    "metrics": {
-    "views": 177047,
-    "change": -39
-   }
-  },
-  {
-   "rawId": "clint eastwood",
-   "title": "Clint Eastwood",
-   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American actor and filmmaker (1930–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg/330px-Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 164781,
-   "rank": 7,
-   "metrics": {
-    "views": 164781,
-    "change": 4
-   }
-  },
-  {
-   "rawId": "2026 united states attack on cuba",
-   "title": "2026 United States attack on Cuba",
-   "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Airstrikes on Havana, Cuba. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2026_United_States_Attack_on_Cuba_Location_Map.svg/330px-2026_United_States_Attack_on_Cuba_Location_Map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 159204,
-   "rank": 8,
-   "metrics": {
-    "views": 159204,
-    "change": -33
+    "views": 155740,
+    "change": -24
    }
   },
   {
@@ -158,47 +122,11 @@
    "summary": "2026 Indian film. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 157633,
-   "rank": 9,
+   "hot": 146739,
+   "rank": 7,
    "metrics": {
-    "views": 157633,
-    "change": 5
-   }
-  },
-  {
-   "rawId": "jarman impey",
-   "title": "Jarman Impey",
-   "url": "https://en.wikipedia.org/wiki/Jarman_Impey",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Australian rules footballer (1995–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Jarman_Impey_2026.jpg/330px-Jarman_Impey_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 156184,
-   "rank": 10,
-   "metrics": {
-    "views": 156184,
-    "change": 6
-   }
-  },
-  {
-   "rawId": "fidel castro",
-   "title": "Fidel Castro",
-   "url": "https://en.wikipedia.org/wiki/Fidel_Castro",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Leader of Cuba from 1959 to 2008. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Fidel_Castro_Montreal_1959_1.jpg/330px-Fidel_Castro_Montreal_1959_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 147983,
-   "rank": 11,
-   "metrics": {
-    "views": 147983,
-    "change": 22
+    "views": 146739,
+    "change": -7
    }
   },
   {
@@ -212,29 +140,11 @@
    "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 145929,
-   "rank": 12,
+   "hot": 144943,
+   "rank": 8,
    "metrics": {
-    "views": 145929,
+    "views": 144943,
     "change": -1
-   }
-  },
-  {
-   "rawId": "dune: part three",
-   "title": "Dune: Part Three",
-   "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 film by Denis Villeneuve. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 138308,
-   "rank": 13,
-   "metrics": {
-    "views": 138308,
-    "change": -15
    }
   },
   {
@@ -248,29 +158,65 @@
    "summary": "Darts tournament. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": null,
    "publishedAt": null,
-   "hot": 133870,
-   "rank": 14,
+   "hot": 137087,
+   "rank": 9,
    "metrics": {
-    "views": 133870,
-    "change": 8
+    "views": 137087,
+    "change": 2
    }
   },
   {
-   "rawId": "aakasamlo oka tara",
-   "title": "Aakasamlo Oka Tara",
-   "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+   "rawId": "dune: part three",
+   "title": "Dune: Part Three",
+   "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "2026 Indian film by Pavan Sadineni. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d2/Aakasamlo_Oka_Tara.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "summary": "2026 film by Denis Villeneuve. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 118864,
-   "rank": 15,
+   "hot": 135431,
+   "rank": 10,
    "metrics": {
-    "views": 118864,
-    "change": -14
+    "views": 135431,
+    "change": -2
+   }
+  },
+  {
+   "rawId": "clint eastwood",
+   "title": "Clint Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American actor and filmmaker (1930–2026). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg/330px-Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 114666,
+   "rank": 11,
+   "metrics": {
+    "views": 114666,
+    "change": -30
+   }
+  },
+  {
+   "rawId": "alexandr wang",
+   "title": "Alexandr Wang",
+   "url": "https://en.wikipedia.org/wiki/Alexandr_Wang",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American entrepreneur (born 1997). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Alexandr_Wang%2C_Chief_A.I._Officer%2C_Meta.jpg/330px-Alexandr_Wang%2C_Chief_A.I._Officer%2C_Meta.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 109188,
+   "rank": 12,
+   "metrics": {
+    "views": 109188,
+    "change": 558
    }
   },
   {
@@ -284,65 +230,47 @@
    "summary": "2026 film by David Fincher. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/a2/The_Further_Mis-Adventures_of_Cliff_Booth_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 116880,
-   "rank": 16,
+   "hot": 101866,
+   "rank": 13,
    "metrics": {
-    "views": 116880,
-    "change": -22
+    "views": 101866,
+    "change": -13
    }
   },
   {
-   "rawId": "raúl castro",
-   "title": "Raúl Castro",
-   "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro",
+   "rawId": "fidel castro",
+   "title": "Fidel Castro",
+   "url": "https://en.wikipedia.org/wiki/Fidel_Castro",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "First Secretary of the Communist Party of Cuba from 2011 to 2021. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Raul-castro-2015_%28cropped%29%282%29.jpg/330px-Raul-castro-2015_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "Leader of Cuba from 1959 to 2008. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Fidel_Castro_Montreal_1959_1.jpg/330px-Fidel_Castro_Montreal_1959_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 103489,
-   "rank": 17,
+   "hot": 96051,
+   "rank": 14,
    "metrics": {
-    "views": 103489,
-    "change": 7
+    "views": 96051,
+    "change": -35
    }
   },
   {
-   "rawId": "eve brenner",
-   "title": "Eve Brenner",
-   "url": "https://en.wikipedia.org/wiki/Eve_Brenner",
+   "rawId": "aakasamlo oka tara",
+   "title": "Aakasamlo Oka Tara",
+   "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American actress (1925–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": null,
+   "summary": "2026 Indian film by Pavan Sadineni. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d2/Aakasamlo_Oka_Tara.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 94081,
-   "rank": 18,
+   "hot": 90792,
+   "rank": 15,
    "metrics": {
-    "views": 94081,
-    "change": 934
-   }
-  },
-  {
-   "rawId": "miguel díaz-canel",
-   "title": "Miguel Díaz-Canel",
-   "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Leader of Cuba since 2021. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg/330px-Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 89447,
-   "rank": 19,
-   "metrics": {
-    "views": 89447,
-    "change": -34
+    "views": 90792,
+    "change": -24
    }
   },
   {
@@ -356,11 +284,83 @@
    "summary": "American photographer and environmentalist (1902–1984). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ansel_Adams_and_camera.jpg/330px-Ansel_Adams_and_camera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 88396,
+   "hot": 88984,
+   "rank": 16,
+   "metrics": {
+    "views": 88984,
+    "change": 1
+   }
+  },
+  {
+   "rawId": "cuba",
+   "title": "Cuba",
+   "url": "https://en.wikipedia.org/wiki/Cuba",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Country in the Caribbean. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/330px-Flag_of_Cuba.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 86180,
+   "rank": 17,
+   "metrics": {
+    "views": 86180,
+    "change": -51
+   }
+  },
+  {
+   "rawId": "spider-man: brand new day",
+   "title": "Spider-Man: Brand New Day",
+   "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "2026 Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/9a/Spider-Man_Brand_New_Day_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 79950,
+   "rank": 18,
+   "metrics": {
+    "views": 79950,
+    "change": 52
+   }
+  },
+  {
+   "rawId": "2026 united states attack on cuba",
+   "title": "2026 United States attack on Cuba",
+   "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Airstrikes on Havana, Cuba. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2026_United_States_Attack_on_Cuba_Location_Map.svg/330px-2026_United_States_Attack_on_Cuba_Location_Map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 75862,
+   "rank": 19,
+   "metrics": {
+    "views": 75862,
+    "change": -52
+   }
+  },
+  {
+   "rawId": "jumanji: open world",
+   "title": "Jumanji: Open World",
+   "url": "https://en.wikipedia.org/wiki/Jumanji%3A_Open_World",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "2026 film by Jake Kasdan. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/1d/Jumanji_Open_World_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 65723,
    "rank": 20,
    "metrics": {
-    "views": 88396,
-    "change": 1
+    "views": 65723,
+    "change": -9
    }
   }
  ]
