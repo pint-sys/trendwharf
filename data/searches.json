@@ -1,245 +1,255 @@
 {
- "updated": "2026-12-31T21:59:41Z",
+ "updated": "2027-01-01T02:57:02Z",
  "source": "searches",
  "country": "US",
  "items": [
   {
-   "rawId": "meg ryan",
-   "query": "meg ryan",
-   "traffic": "1000+",
-   "trafficNum": 1000,
-   "publishedAt": "2026-12-31T21:30:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQti1bdb9dP3ogkLLAbrgFy5nKlrrtls_GO2zXhIMkcfdDe-TUTc2SSywu0QYY",
+   "rawId": "colman domingo",
+   "query": "colman domingo",
+   "traffic": "10000+",
+   "trafficNum": 10000,
+   "publishedAt": "2027-01-01T02:20:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJdAkukV6j7Q_QG02LXzn_guN_Bob-WrI6Nh5ZyAptZZA7bFE7pr6d6zM9pzE",
    "news": [
     {
-     "title": "Meg Ryan Once Straightened Her Hair. Her Daughter Asked Her to Say ‘I Love You’ Again With Messy Hair",
-     "url": "https://graziamagazine.com/us/articles/meg-ryan-once-straightened-her-hair-her-daughter-asked-her-to-say-i-love-you-again-with-messy-hair/",
-     "source": "Grazia"
+     "title": "Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died",
+     "url": "https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html",
+     "source": "The New York Times"
     },
     {
-     "title": "The 17 best films to watch on New Year's Eve",
-     "url": "https://www.yahoo.com/entertainment/movies/article/the-17-best-films-to-watch-on-new-years-eve-191020744.html",
+     "title": "Actor Terri White Has Died at 78",
+     "url": "https://playbill.com/article/actor-terri-white-has-died-at-78",
+     "source": "Playbill"
+    },
+    {
+     "title": "Terri White, the Follies star who married on a Broadway stage, dies at 78",
+     "url": "https://www.flickermagazine.art/post/terri-white-follies-broadway-star-dies-78",
+     "source": "Flicker Magazine"
+    }
+   ]
+  },
+  {
+   "rawId": "nelly",
+   "query": "nelly",
+   "traffic": "2000+",
+   "trafficNum": 2000,
+   "publishedAt": "2027-01-01T02:40:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcmz9AXXRymeYSfHmTMn9SC39JULvfkGXlB2mUVWY-5Vgji3Stsrq700w1vbw",
+   "news": [
+    {
+     "title": "Ashanti Reveals Her Engagement to Nelly Only Lasted 3 Days",
+     "url": "https://people.com/ashanti-reveals-nelly-engagement-lasted-3-days-12428436",
+     "source": "People.com"
+    },
+    {
+     "title": "Nelly and Ashanti got married just 3 days after getting engaged",
+     "url": "https://ew.com/nelly-ashanti-got-married-3-days-after-getting-engaged-12429042",
+     "source": "Entertainment Weekly"
+    },
+    {
+     "title": "Ashanti Reveals Her Engagement to Nelly Lasted Just Three Days Before Their Secret Wedding",
+     "url": "https://www.imdb.com/news/ni66172081/?ref_=nm_nwr_1",
+     "source": "IMDb"
+    }
+   ]
+  },
+  {
+   "rawId": "tom holland",
+   "query": "tom holland",
+   "traffic": "2000+",
+   "trafficNum": 2000,
+   "publishedAt": "2027-01-01T02:20:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKCs4K-L3BqUzkU4ySX9IHi37u2XyOl6ZLs5J3qMqvlBIOp6IpufEn2dHcQ1E",
+   "news": [
+    {
+     "title": "Tom Holland Drops His Towel in Steamy Bathhouse Scene as Spider-Man Extended Cut Hits Netflix",
+     "url": "https://people.com/tom-holland-drops-towel-in-spider-man-brand-new-day-extended-cut-12434401",
+     "source": "People.com"
+    },
+    {
+     "title": "Everything New In The ‘Spider-Man: Brand New Day’ Extended Cut On Netflix",
+     "url": "https://www.forbes.com/sites/monicamercuri/2026/12/29/everything-new-in-the-spider-man-brand-new-day-extended-cut-on-netflix/",
+     "source": "Forbes"
+    },
+    {
+     "title": "Tom Holland wears tight black briefs in leaked 'Spider-Man' video",
+     "url": "https://www.out.com/celebs/tom-holland-spider-man-bathhouse",
+     "source": "Out Magazine"
+    }
+   ]
+  },
+  {
+   "rawId": "new york times",
+   "query": "new york times",
+   "traffic": "1000+",
+   "trafficNum": 1000,
+   "publishedAt": "2027-01-01T02:30:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6E0DYruKdUp-9mNDN3KHs_SZuHNZfTiH1PayyuXg9-tLv7DaG5HtfmehJpRc",
+   "news": [
+    {
+     "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+     "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike",
+     "url": "https://www.freep.com/story/money/cars/2026/12/31/trump-canada-auto-tariff-hike-draws-industry-democrat-criticism/93443121007/",
+     "source": "Detroit Free Press"
+    },
+    {
+     "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+     "source": "NPR"
+    }
+   ]
+  },
+  {
+   "rawId": "zac taylor",
+   "query": "zac taylor",
+   "traffic": "1000+",
+   "trafficNum": 1000,
+   "publishedAt": "2027-01-01T02:30:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQ3_ZPuZJ-0fT9fZ1gvuVbwKQqgcIXwi0v5XoxcBbHcCfSGYZjf2mrayIfFs0",
+   "news": [
+    {
+     "title": "Chase Brown good to go for Bengals vs. Ravens on Thursday night",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-brown-good-to-go-for-bengals-vs-ravens-on-thursday-night",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "Quick Hits | Zac Taylor Seeks Another Paycor Memory Maker With AFC North Clinch; Bud Dupree Could Play Vs. Ravens; Injury Update",
+     "url": "https://www.bengals.com/news/quick-hits-zac-taylor-seeks-another-paycor-memory-maker-with-afc-north-clinch-bud-dupree-could-play-vs-ravens",
+     "source": "Cincinnati Bengals"
+    },
+    {
+     "title": "Is Chase Brown Playing Tonight? Injury Update, Fantasy Advice for Week 17",
+     "url": "https://athlonsports.com/nfl/trending/is-chase-brown-playing-tonight-injury-update-fantasy-advice-for-week-17",
+     "source": "Athlon Sports"
+    }
+   ]
+  },
+  {
+   "rawId": "emily blunt",
+   "query": "emily blunt",
+   "traffic": "1000+",
+   "trafficNum": 1000,
+   "publishedAt": "2027-01-01T02:20:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9rf0TjVEL1TIhV2zmnqB12BrB3u9LfIq40DZmW3VxRht8Cj1a9ytgb5EuHOc",
+   "news": [
+    {
+     "title": "Emily Blunt’s Sci-Fi Epic Defies Mixed Reviews To Become One of 2026’s Most Popular Movies",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/emily-blunt-sci-fi-epic-140021571.html",
      "source": "Yahoo"
     },
     {
-     "title": "The 20 Best New Year's Eve Movies, Ranked by Rotten Tomatoes",
-     "url": "https://www.mentalfloss.com/entertainment/movies/best-new-years-eve-movies-ranked-rotten-tomatoes",
-     "source": "Mental Floss"
+     "title": "Digital Domain Releases 'Disclosure Day' Visualization Reel",
+     "url": "https://www.awn.com/news/digital-domain-releases-disclosure-day-visualization-reel",
+     "source": "Animation World Network"
+    },
+    {
+     "title": "On the run",
+     "url": "https://beforesandafters.com/2026/12/28/on-the-run/",
+     "source": "befores & afters"
     }
    ]
   },
   {
-   "rawId": "lsu football",
-   "query": "lsu football",
-   "traffic": "1000+",
-   "trafficNum": 1000,
-   "publishedAt": "2026-12-31T21:20:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-0vg3X43YbU6mgthMw5EApRUNFP9AG8CLKLaEsorjAQpP6AP7tclb7SlSDW4",
-   "news": [
-    {
-     "title": "Liberty Bowl Buzz: 10 LSU football players we could see more of against Iowa State — and what to expect",
-     "url": "https://247sports.com/college/lsu/longformarticle/lsu-tigers-football-liberty-bowl-buzz-players-to-watch-husan-longstreet-sam-leavitt-iowa-state-295053700/",
-     "source": "247Sports"
-    },
-    {
-     "title": "Liberty Bowl berth is \"a blessing\" for Aiden Flora and his Iowa State teammates",
-     "url": "https://cyclonefanatic.com/2026/12/liberty-bowl-berth-is-a-blessing-for-aiden-flora-and-his-iowa-state-teammates/",
-     "source": "Cyclone Fanatic"
-    },
-    {
-     "title": "As other LSU players opt out, these 5 Tigers have something to prove in the Liberty Bowl",
-     "url": "https://www.nola.com/sports/lsu/lsu-football-liberty-bowl-something-to-prove/article_2c57df66-eea3-4958-a518-2fe131ca948e.html",
-     "source": "NOLA.com"
-    }
-   ]
-  },
-  {
-   "rawId": "abc",
-   "query": "abc",
+   "rawId": "landman season 3 release date",
+   "query": "landman season 3 release date",
    "traffic": "500+",
    "trafficNum": 500,
-   "publishedAt": "2026-12-31T21:40:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmQYN89mxEzrTASQ5YKnO3JdevmaOw7GeVBjN29Nfc3OQAVS-Bccct6iLhaOw",
+   "publishedAt": "2027-01-01T02:40:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlhD5f3zGPmmiPU2p8hX9x1G5VBxO9Jo45TeYh0CYO53zOOCOeZ8hyNxqCcRY",
    "news": [
     {
-     "title": "ABC's 'New Year's Rockin' Eve' Casting Notice Offers Couples $400 to Kiss at Midnight",
-     "url": "https://www.tmz.com/2026/12/31/abc-offers-couples-money-to-kiss-at-new-years-eve-show/",
-     "source": "TMZ"
+     "title": "Taylor Sheridan’s 2027 slate includes five shows and North Texas ties",
+     "url": "https://www.dallasnews.com/arts-entertainment/tv/article/taylor-sheridan-shows-coming-in-2027-22524434.php",
+     "source": "Dallas News"
     },
     {
-     "title": "ABC’s ‘New Year’s Rockin’ Eve’ offering couples $400 to kiss at midnight",
-     "url": "https://www.al.com/life/2026/12/abcs-new-years-rockin-eve-offering-couples-400-to-kiss-at-midnight.html",
-     "source": "AL.com"
+     "title": "Taylor Sheridan Officially Brings Back 2 ‘Yellowstone’ Spin-Offs in 2027",
+     "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/taylor-sheridan-officially-brings-back-203012995.html",
+     "source": "Yahoo"
     },
     {
-     "title": "Biggest New Year’s Eve Live Show Disasters: Who Dropped the Ball?",
-     "url": "https://www.imdb.com/news/ni66172951/?ref_=nwc_art_perm",
+     "title": "All the Taylor Sheridan Shows Coming in 2027",
+     "url": "https://www.imdb.com/es-es/news/ni66173398/?ref_=nwc_art_perm",
      "source": "IMDb"
     }
    ]
   },
   {
-   "rawId": "lee zeldin",
-   "query": "lee zeldin",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-31T21:20:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtg4fjZzE0kUpw4EO5Gr3egmIL7rVjSr8ZcPH2uFUBhQq7zhVEeCykQ0zmVLc",
+   "rawId": "his and hers",
+   "query": "his and hers",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2027-01-01T02:30:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxVdFys6hEo0ympBAyf6sBSBIPb4WOePJROoX8hoYO2b81hXK8gUoR40ZVvaI",
    "news": [
     {
-     "title": "Trump names Zeldin acting UN ambassador in addition to EPA role",
-     "url": "https://thehill.com/homenews/administration/6310829-lee-zeldin-acting-un-ambassador-epa/",
-     "source": "The Hill"
+     "title": "Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dick Clark’s New Year’s Rockin’ Eve’ Tops Specials",
+     "url": "https://variety.com/2026/tv/news/netflix-his-hers-most-watched-tv-series-2026-1236986410/",
+     "source": "Variety"
     },
     {
-     "title": "Trump names Lee Zeldin as new UN ambassador",
-     "url": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
-     "source": "Axios"
+     "title": "Jon Bernthal's 6-Part Netflix Thriller Is Officially the Most-Watched TV Show of 2026",
+     "url": "https://www.cbr.com/his-hers-netflix-most-watched-tv-show-2026/",
+     "source": "Comic Book Resources"
     },
     {
-     "title": "EPA administrator picks up a second job: acting US ambassador to the UN",
-     "url": "https://www.cnn.com/2026/12/31/politics/lee-zeldin-named-un-ambassador",
-     "source": "CNN"
+     "title": "The Most-Watched TV Shows Of 2026: Which Are Returning In 2027?",
+     "url": "https://geekvibesnation.com/most-watched-tv-shows-2026-returning-2027/",
+     "source": "Geek Vibes Nation"
     }
    ]
   },
   {
-   "rawId": "svengoolie",
-   "query": "svengoolie",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-31T21:20:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhXR1DEU5sdY9FMwjNTG2GmQsdBPW0lJLL9ivs-DcPHe7TO1WT1vTi-QnSPzA",
+   "rawId": "bryan cook",
+   "query": "bryan cook",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2027-01-01T02:20:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5YSBhjrOAgM5ehlfzxIxoSg2pt6YrGQVXoZjdohwObLNHR_L9HFRb_0mASE4",
    "news": [
     {
-     "title": "Svengoolie’s January 2027 Schedule: Full Lineup of Classic Horror Movies on MeTV",
-     "url": "https://www.tvinsider.com/1346330/svengoolie-metv-january-2027-schedule-horror-movie-picks/",
-     "source": "TV Insider"
+     "title": "Bengals' safety Cook being evaluated for concussion, questionable to return vs. Ravens",
+     "url": "https://www.wlwt.com/article/bengals-ravens-bryan-cook-injury-concussion/74825715",
+     "source": "WLWT"
     },
     {
-     "title": "Svengoolie’s January 2027 Schedule: Full Lineup of Classic Horror Movies on MeTV",
-     "url": "https://www.imdb.com/news/ni66172950/?ref_=nwc_art_perm",
-     "source": "IMDb"
-    },
-    {
-     "title": "MeTV Schedules Five Horror Films for Svengoolie in January 2027",
-     "url": "https://peradaban.id/en/svengoolie-january-horror-films",
-     "source": "Peradaban.id"
-    }
-   ]
-  },
-  {
-   "rawId": "amare thomas",
-   "query": "amare thomas",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-31T21:20:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQU_nX7d05RDhN1WBEYObseWoPnuXj0Y3HgFlT1vvMUjLrKS4U20vOocmyebo",
-   "news": [
-    {
-     "title": "Houston WR Amare Thomas plans to enter NCAA transfer portal",
-     "url": "https://sports.yahoo.com/college-football/articles/houston-wr-amare-thomas-plans-210441797.html",
+     "title": "Bengals DB Bryan Cook injured vs Ravens in NFL Week 17",
+     "url": "https://sports.yahoo.com/nfl/articles/bengals-db-bryan-cook-injured-015648081.html",
      "source": "Yahoo Sports"
     },
     {
-     "title": "Houston WR Amare Thomas Plans NCAA Transfer Portal Move",
-     "url": "https://bsinews.id/en/amare-thomas-houston-transfer-portal",
-     "source": "bsinews.id"
-    },
-    {
-     "title": "Oregon’s offseason starts with Dakorien Moore. What else is on Dan Lanning’s list?",
-     "url": "https://247sports.com/college/oregon/article/oregons-offseason-starts-with-dakorien-moore-what-else-is-on-dan-lannings-list-294962968/",
-     "source": "247Sports"
+     "title": "Bengals Star Defender Dealing With New Injury, Questionable to Come Back in Raven's Game",
+     "url": "https://www.si.com/nfl/bengals/onsi/bengals-star-defender-dealing-with-new-injury-questionable-to-come-back-in-raven-s-game-01mb7gfjrmdf",
+     "source": "Sports Illustrated"
     }
    ]
   },
   {
-   "rawId": "bahrain",
-   "query": "bahrain",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-31T21:20:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSc63IQ75Xzlt38wxfHXIUYi9aTfCnQ8QUkYmlP0gWQkGtcxAYTDXZxuyKdoUs",
-   "news": [
-    {
-     "title": "F1 Set a Year-End Trigger for Its Bahrain Plan B. Sepang Says There Are No Talks, and Testing Is 55 Days Out",
-     "url": "https://sports.yahoo.com/f1/articles/f1-set-end-trigger-bahrain-143800742.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "F1 could face major 2027 calendar change before season has even started",
-     "url": "https://www.gpfans.com/en/f1-news/1094730/f1-could-face-major-2027-calendar-change-italian-reports/",
-     "source": "GPFans"
-    },
-    {
-     "title": "Motorsport: No green light for Sepang",
-     "url": "https://www.thestar.com.my/sport/motorsport/2026/12/30/no-green-light-for-sepang",
-     "source": "The Star"
-    }
-   ]
-  },
-  {
-   "rawId": "new year fireworks near me",
-   "query": "new year fireworks near me",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2026-12-31T21:20:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcNLDt2nxuvu69deA4HbXiktATM5UniVnrrPDR9uO2ix36IXR8NxN8y0IxUW0",
-   "news": [
-    {
-     "title": "New Year's Eve fireworks in Houston: Where to ring in 2027",
-     "url": "https://www.khou.com/article/news/local/new-years-eve-fireworks-in-houston-where-to-ring-in-2027/285-c9bf783e-c2c1-4750-9d20-40d4112ac3b1",
-     "source": "KHOU"
-    },
-    {
-     "title": "75+ New Year’s Eve Parties, Concerts & Events to Welcome 2027 in Greater Houston",
-     "url": "https://365thingsinhouston.com/new-years-eve-2027-in-houston-parties-celebrations-events-more/",
-     "source": "365 Things to Do in Houston"
-    },
-    {
-     "title": "Watch: FOX New Year's Eve Live! Houston fireworks, performances, countdown",
-     "url": "https://www.fox26houston.com/news/watch-fox-new-years-eve-live-houston-fireworks-performances-countdown",
-     "source": "FOX 26 Houston"
-    }
-   ]
-  },
-  {
-   "rawId": "muggsy bogues",
-   "query": "muggsy bogues",
+   "rawId": "miami vice",
+   "query": "miami vice",
    "traffic": "200+",
    "trafficNum": 200,
-   "publishedAt": "2026-12-31T21:40:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1BFCZopFG2wp4PZPw6Zc45pI0OVDofShnodr3fEV16yCC-QZ4iBpVN-vvr9w",
+   "publishedAt": "2027-01-01T02:20:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKqUrBfzauRFjX7q5c_S5f8_NcKKrELt3WxIiZoywjq1gg0jTtA8Mg6kBkz04",
    "news": [
     {
-     "title": "\"I was being pulled on a dolly\" – Muggsy Bogues shared an untold story about filming Space Jam",
-     "url": "https://www.basketballnetwork.net/off-the-court/muggsy-bogues-shared-an-untold-story-about-filming-space-jam",
-     "source": "Basketball Network"
-    }
-   ]
-  },
-  {
-   "rawId": "nashville new years eve bash 2027",
-   "query": "nashville new years eve bash 2027",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2026-12-31T21:30:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQr8DkG9kWe_w5mH6Kj7Yv_HN0Nb3Z0LLOAJ5cQviWbGPQTEs1AHad3B3_Bp84",
-   "news": [
-    {
-     "title": "COUNTDOWN TO “NEW YEAR’S EVE LIVE: NASHVILLE’S BIG BASH,” A STAR-STUDDED NEARLY FIVE-HOUR CELEBRATION, AIRING DEC. 31 ON CBS AND PARAMOUNT+",
-     "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/new-years-eve-live-nashvilles-big-bash/releases/?view=113785-countdown-to-new-years-eve-live-nashvilles-big-bash-a-star-studded-nearly-five-hour-celebration-airing-dec-31-on-cbs-and-paramount",
-     "source": "Paramount Press Express"
+     "title": "Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set",
+     "url": "https://www.nytimes.com/2026/12/31/business/ferraris-testarossa-miami-vice.html",
+     "source": "The New York Times"
     },
     {
-     "title": "How to Watch 'New Year's Eve Live: Nashville's Big Bash' With Ella Langley, Miranda Lambert, More",
-     "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/where-to-watch-nashville-new-years-eve-2026-2027-1235684268/",
-     "source": "Rolling Stone"
+     "title": "‘Like royalty’: Key feature of best-ever holiday",
+     "url": "https://www.news.com.au/technology/motoring/on-the-road/driving-ferraris-new-849-testarossa/news-story/d325ce356c0eb9e36a4cb6f4e41fef07",
+     "source": "News.com.au"
     },
     {
-     "title": "How to Watch ‘New Year’s Eve Live: Nashville’s Big Bash’ 2027 Online",
-     "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-new-years-eve-live-nashvilles-big-bash-2027-cbs-free-1236787515/",
-     "source": "The Hollywood Reporter"
+     "title": "Miami Vice: The Director’s Final Cut (4K UHD Review)",
+     "url": "https://thedigitalbits.com/reviews/item/miami-vice-the-director-s-final-cut-4k-uhd-review",
+     "source": "The Digital Bits"
     }
    ]
   }

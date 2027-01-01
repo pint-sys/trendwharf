@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:59:41Z",
+ "updated": "2027-01-01T02:57:02Z",
  "source": "hackernews",
  "items": [
   {
@@ -15,11 +15,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-31T18:35:42Z",
-   "hot": 90.6,
+   "hot": 74.7,
    "rank": 1,
    "metrics": {
-    "points": 308,
-    "comments": 65,
+    "points": 624,
+    "comments": 155,
     "discussion": "https://news.ycombinator.com/item?id=51136885"
    }
   },
@@ -36,12 +36,75 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-31T16:22:24Z",
-   "hot": 82.7,
+   "hot": 66.0,
    "rank": 2,
    "metrics": {
-    "points": 465,
-    "comments": 507,
+    "points": 698,
+    "comments": 542,
     "discussion": "https://news.ycombinator.com/item?id=51134890"
+   }
+  },
+  {
+   "rawId": "51140829",
+   "title": "The $25B Eigenvector [pdf]",
+   "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "rose-hulman.edu"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-01T00:33:49Z",
+   "hot": 21.4,
+   "rank": 3,
+   "metrics": {
+    "points": 51,
+    "comments": 14,
+    "discussion": "https://news.ycombinator.com/item?id=51140829"
+   }
+  },
+  {
+   "rawId": "51139671",
+   "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+   "url": "https://news.ycombinator.com/item?id=51139671",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-31T22:33:02Z",
+   "hot": 70.5,
+   "rank": 4,
+   "metrics": {
+    "points": 310,
+    "comments": 225,
+    "discussion": "https://news.ycombinator.com/item?id=51139671"
+   }
+  },
+  {
+   "rawId": "51139625",
+   "title": "Open Problems in History",
+   "url": "https://historyproblems.com/about",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "historyproblems.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-31T22:28:34Z",
+   "hot": 21.0,
+   "rank": 5,
+   "metrics": {
+    "points": 94,
+    "comments": 34,
+    "discussion": "https://news.ycombinator.com/item?id=51139625"
    }
   },
   {
@@ -57,33 +120,201 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-31T20:43:39Z",
-   "hot": 238.3,
-   "rank": 3,
+   "hot": 118.6,
+   "rank": 6,
    "metrics": {
-    "points": 302,
-    "comments": 221,
+    "points": 738,
+    "comments": 531,
     "discussion": "https://news.ycombinator.com/item?id=51138528"
    }
   },
   {
-   "rawId": "51138194",
-   "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
-   "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+   "rawId": "51140369",
+   "title": "What Do People Do All Day?",
+   "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "csb.gov"
+    "bcantrill.dtrace.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-31T20:11:10Z",
-   "hot": 14.9,
-   "rank": 4,
+   "publishedAt": "2026-12-31T23:45:18Z",
+   "hot": 71.3,
+   "rank": 7,
    "metrics": {
-    "points": 27,
+    "points": 228,
+    "comments": 188,
+    "discussion": "https://news.ycombinator.com/item?id=51140369"
+   }
+  },
+  {
+   "rawId": "51140320",
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "simonwillison.net"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-31T23:40:31Z",
+   "hot": 24.4,
+   "rank": 8,
+   "metrics": {
+    "points": 80,
+    "comments": 17,
+    "discussion": "https://news.ycombinator.com/item?id=51140320"
+   }
+  },
+  {
+   "rawId": "51139415",
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "science.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-31T22:05:10Z",
+   "hot": 28.6,
+   "rank": 9,
+   "metrics": {
+    "points": 139,
+    "comments": 101,
+    "discussion": "https://news.ycombinator.com/item?id=51139415"
+   }
+  },
+  {
+   "rawId": "51139180",
+   "title": "Fil-C Forks",
+   "url": "https://fil-c.org/forks",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "fil-c.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-31T21:41:33Z",
+   "hot": 19.6,
+   "rank": 10,
+   "metrics": {
+    "points": 103,
     "comments": 4,
-    "discussion": "https://news.ycombinator.com/item?id=51138194"
+    "discussion": "https://news.ycombinator.com/item?id=51139180"
+   }
+  },
+  {
+   "rawId": "51139409",
+   "title": "Ask HN: Good Alternatives to Claude?",
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-31T22:05:00Z",
+   "hot": 33.7,
+   "rank": 11,
+   "metrics": {
+    "points": 164,
+    "comments": 118,
+    "discussion": "https://news.ycombinator.com/item?id=51139409"
+   }
+  },
+  {
+   "rawId": "51141937",
+   "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "support.claude.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-01T02:25:31Z",
+   "hot": 6.0,
+   "rank": 12,
+   "metrics": {
+    "points": 6,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=51141937"
+   }
+  },
+  {
+   "rawId": "51110311",
+   "title": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
+   "url": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "english.elpais.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-29T21:27:10Z",
+   "hot": 1.2,
+   "rank": 13,
+   "metrics": {
+    "points": 63,
+    "comments": 13,
+    "discussion": "https://news.ycombinator.com/item?id=51110311"
+   }
+  },
+  {
+   "rawId": "51141396",
+   "title": "Interesting Research from 1926",
+   "url": "https://bcmullins.github.io/research-from-1926/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "bcmullins.github.io"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-01T01:27:11Z",
+   "hot": 8.0,
+   "rank": 14,
+   "metrics": {
+    "points": 12,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=51141396"
+   }
+  },
+  {
+   "rawId": "51141341",
+   "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+   "url": "https://opengamemaster.com/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "opengamemaster.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-01T01:22:38Z",
+   "hot": 10.8,
+   "rank": 15,
+   "metrics": {
+    "points": 17,
+    "comments": 8,
+    "discussion": "https://news.ycombinator.com/item?id=51141341"
    }
   },
   {
@@ -99,327 +330,96 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-31T15:01:25Z",
-   "hot": 170.8,
-   "rank": 5,
+   "hot": 111.5,
+   "rank": 16,
    "metrics": {
-    "points": 1191,
-    "comments": 416,
+    "points": 1330,
+    "comments": 473,
     "discussion": "https://news.ycombinator.com/item?id=51133672"
    }
   },
   {
-   "rawId": "51135159",
-   "title": "Nimony 6.0.0 – The final evolution of Nim",
-   "url": "https://nimony.org/version_6_0_0.html",
+   "rawId": "51141318",
+   "title": "AI isn't out of control. Its CEOs are",
+   "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "nimony.org"
+    "broligarchy.substack.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-31T16:39:45Z",
-   "hot": 22.7,
-   "rank": 6,
-   "metrics": {
-    "points": 121,
-    "comments": 32,
-    "discussion": "https://news.ycombinator.com/item?id=51135159"
-   }
-  },
-  {
-   "rawId": "51137522",
-   "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-   "url": "https://orlp.net/blog/anchorsort/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "orlp.net"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-31T19:20:25Z",
-   "hot": 22.2,
-   "rank": 7,
-   "metrics": {
-    "points": 59,
-    "comments": 11,
-    "discussion": "https://news.ycombinator.com/item?id=51137522"
-   }
-  },
-  {
-   "rawId": "51132881",
-   "title": "\"Good Enough\" Local Inference on Mac",
-   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "wwws.nightwatchcybersecurity.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-31T14:04:36Z",
-   "hot": 28.0,
-   "rank": 8,
-   "metrics": {
-    "points": 222,
-    "comments": 137,
-    "discussion": "https://news.ycombinator.com/item?id=51132881"
-   }
-  },
-  {
-   "rawId": "51133629",
-   "title": "Niri 26.12 Released",
-   "url": "https://lwn.net/Articles/1117144/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "lwn.net"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-31T14:58:42Z",
-   "hot": 22.4,
-   "rank": 9,
-   "metrics": {
-    "points": 157,
-    "comments": 73,
-    "discussion": "https://news.ycombinator.com/item?id=51133629"
-   }
-  },
-  {
-   "rawId": "51138850",
-   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-   "url": "https://twitter.com/thdxr/status/2138493207973376212",
-   "videoUrl": "https://twitter.com/thdxr/status/2138493207973376212",
-   "category": "news",
-   "tags": [
-    "tech",
-    "twitter.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-31T21:12:35Z",
-   "hot": 48.0,
-   "rank": 10,
-   "metrics": {
-    "points": 48,
-    "comments": 21,
-    "discussion": "https://news.ycombinator.com/item?id=51138850"
-   }
-  },
-  {
-   "rawId": "51131787",
-   "title": "Performance Prompts",
-   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "brendangregg.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-31T12:15:39Z",
-   "hot": 27.6,
-   "rank": 11,
-   "metrics": {
-    "points": 269,
-    "comments": 44,
-    "discussion": "https://news.ycombinator.com/item?id=51131787"
-   }
-  },
-  {
-   "rawId": "51130763",
-   "title": "Tell HN: Happy New Year",
-   "url": "https://news.ycombinator.com/item?id=51130763",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-31T10:11:24Z",
-   "hot": 53.5,
-   "rank": 12,
-   "metrics": {
-    "points": 632,
-    "comments": 233,
-    "discussion": "https://news.ycombinator.com/item?id=51130763"
-   }
-  },
-  {
-   "rawId": "51088569",
-   "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
-   "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "media.ccc.de"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-28T14:56:43Z",
-   "hot": 1.2,
-   "rank": 13,
-   "metrics": {
-    "points": 92,
-    "comments": 17,
-    "discussion": "https://news.ycombinator.com/item?id=51088569"
-   }
-  },
-  {
-   "rawId": "51133483",
-   "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-   "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "finance.yahoo.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-31T14:48:13Z",
-   "hot": 50.6,
-   "rank": 14,
-   "metrics": {
-    "points": 364,
-    "comments": 229,
-    "discussion": "https://news.ycombinator.com/item?id=51133483"
-   }
-  },
-  {
-   "rawId": "51103500",
-   "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-   "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "petapixel.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T13:33:18Z",
-   "hot": 2.0,
-   "rank": 15,
-   "metrics": {
-    "points": 113,
-    "comments": 85,
-    "discussion": "https://news.ycombinator.com/item?id=51103500"
-   }
-  },
-  {
-   "rawId": "51099077",
-   "title": "Cyclone vs. the file cache: Benchmarking a memory-mapped page cache",
-   "url": "https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "modpagespeed.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-29T04:54:48Z",
-   "hot": 0.1,
-   "rank": 16,
-   "metrics": {
-    "points": 8,
-    "comments": 0,
-    "discussion": "https://news.ycombinator.com/item?id=51099077"
-   }
-  },
-  {
-   "rawId": "51129807",
-   "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-   "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "f-droid.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-31T07:49:12Z",
-   "hot": 17.5,
+   "publishedAt": "2027-01-01T01:20:18Z",
+   "hot": 42.8,
    "rank": 17,
    "metrics": {
-    "points": 248,
-    "comments": 77,
-    "discussion": "https://news.ycombinator.com/item?id=51129807"
+    "points": 69,
+    "comments": 14,
+    "discussion": "https://news.ycombinator.com/item?id=51141318"
    }
   },
   {
-   "rawId": "51137617",
-   "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "rawId": "51141956",
+   "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+   "url": "https://pathguided.com/reports/workhorses",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "theguardian.com"
+    "pathguided.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-31T19:27:22Z",
-   "hot": 29.5,
+   "publishedAt": "2027-01-01T02:27:19Z",
+   "hot": 3.0,
    "rank": 18,
    "metrics": {
-    "points": 75,
-    "comments": 28,
-    "discussion": "https://news.ycombinator.com/item?id=51137617"
+    "points": 3,
+    "comments": 0,
+    "discussion": "https://news.ycombinator.com/item?id=51141956"
    }
   },
   {
-   "rawId": "51137603",
-   "title": "Humans will walk on the Moon again before HS2 is finished",
-   "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+   "rawId": "51140232",
+   "title": "Plaud – Cybersecurity Incident",
+   "url": "https://security.plaud.ai/notice",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "keithbradnam.com"
+    "security.plaud.ai"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-31T19:26:24Z",
-   "hot": 21.1,
+   "publishedAt": "2026-12-31T23:32:05Z",
+   "hot": 10.0,
    "rank": 19,
    "metrics": {
-    "points": 54,
-    "comments": 44,
-    "discussion": "https://news.ycombinator.com/item?id=51137603"
+    "points": 34,
+    "comments": 12,
+    "discussion": "https://news.ycombinator.com/item?id=51140232"
    }
   },
   {
-   "rawId": "51119028",
-   "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
-   "url": "https://github.com/pgmesa/raxis",
+   "rawId": "51140979",
+   "title": "Wriston, Havelock, and the Return of Orality",
+   "url": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "github.com"
+    "nealstephenson.substack.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-30T14:05:21Z",
-   "hot": 1.3,
+   "publishedAt": "2027-01-01T00:47:08Z",
+   "hot": 6.9,
    "rank": 20,
    "metrics": {
-    "points": 43,
+    "points": 15,
     "comments": 2,
-    "discussion": "https://news.ycombinator.com/item?id=51119028"
+    "discussion": "https://news.ycombinator.com/item?id=51140979"
    }
   }
  ]
