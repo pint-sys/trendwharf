@@ -1,255 +1,245 @@
 {
- "updated": "2027-01-01T11:31:21Z",
+ "updated": "2027-01-01T20:10:40Z",
  "source": "searches",
  "country": "US",
  "items": [
   {
-   "rawId": "tornado watch",
-   "query": "tornado watch",
+   "rawId": "plaxico burress",
+   "query": "plaxico burress",
    "traffic": "10000+",
    "trafficNum": 10000,
-   "publishedAt": "2027-01-01T10:50:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjQLTP9v3bT6ESeH4IMLeiSN9Wxb5YU0xF9Ktkp-u6CHfDPElKUU7YCgmjp0g",
+   "publishedAt": "2027-01-01T19:30:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpJ1guk8u917X9bCL1CNLhBE0vx8Wq9QS46Wu8c9u6kdq1H7irlE7w81_8dkI",
    "news": [
     {
-     "title": "Tornado Warning issued for Shasta and Tehama counties",
-     "url": "https://krcrtv.com/news/local/tornado-warning-issued-for-shasta-and-tehama-counties",
-     "source": "KRCR"
+     "title": "Plaxico Burress’ Son Plays Hero for Notre Dame in CFP",
+     "url": "https://heavy.com/sports/college-football/notre-dame-fighting-irish/plaxico-burress-son-notre-dame-cfp/",
+     "source": "Heavy.com"
     },
     {
-     "title": "National Weather Service issues Tornado Warning for Shasta, Tehama Counties",
-     "url": "https://www.actionnewsnow.com/news/shasta-county/national-weather-service-issues-tornado-warning-for-shasta-tehama-counties/article_0dbd8387-1121-437f-ac02-747bc01e706d.html",
-     "source": "Action News Now"
-    },
-    {
-     "title": "I-5 corridor in far Northern California could see ‘hail and perhaps a brief tornado’ tonight",
-     "url": "https://www.sfchronicle.com/weather/article/tornado-warning-redding-red-bluff-22605179.php",
-     "source": "San Francisco Chronicle"
+     "title": "Notre Dame football has several sons of former NFL players",
+     "url": "https://www.southbendtribune.com/story/sports/college/football/2027/01/01/notre-dame-football-sons-nfl-players-cj-carr-lloyd-bettis-burris-fitzgerald-bryce-young/93354368007/",
+     "source": "South Bend Tribune"
     }
    ]
   },
   {
-   "rawId": "tornado",
-   "query": "tornado",
+   "rawId": "sports",
+   "query": "sports",
    "traffic": "5000+",
    "trafficNum": 5000,
-   "publishedAt": "2027-01-01T11:10:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKc-s-fQA01BWPvWAqRUFg75QlsLlo37i2Y-D8JRydeN0rJtoaVknFvrcyKSE",
+   "publishedAt": "2027-01-01T19:40:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKU_E5rp0xPekH1pcFhDzTxlozv7PTQGr24wQ6T3o5rMW4u42WktOtm9hGSRw",
    "news": [
     {
-     "title": "Potentially catastrophic new year storm bears down on California",
-     "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-     "source": "The Guardian"
+     "title": "College Football’s New Landscape Could Work in LSU’s Favor",
+     "url": "https://sports.yahoo.com/college-football/articles/college-football-landscape-could-lsu-192953191.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "Storm continues to batter California",
-     "url": "https://www.npr.org/2027/01/01/nx-s1-6097351/storm-continues-to-batter-california",
-     "source": "NPR"
+     "title": "Tiger Tails: Can LSU fix their redzone issues right away?",
+     "url": "https://www.andthevalleyshook.com/lsu-tigers-news/56937/tiger-tails-can-lsu-fix-their-redzone-issues-right-away",
+     "source": "And The Valley Shook"
     },
     {
-     "title": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado",
-     "url": "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm",
+     "title": "Tiger Tails: Can LSU fix their redzone issues right away?",
+     "url": "https://sports.yahoo.com/college-football/articles/tiger-tails-lsu-fix-redzone-130000315.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "rawId": "new congress",
+   "query": "new congress",
+   "traffic": "5000+",
+   "trafficNum": 5000,
+   "publishedAt": "2027-01-01T19:30:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBDyvi_5DQK23PQqluggIbvvq1Hm-aeFpZkBe5M1sjuvBEC2sMWToWEbovyk4",
+   "news": [
+    {
+     "title": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
+     "url": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "The first day of the Democratic Congress will go like this",
+     "url": "https://www.politico.com/news/2027/01/01/democratic-congress-first-day-01231639",
+     "source": "Politico"
+    },
+    {
+     "title": "Democrats have control of Congress. Here’s what they want to do",
+     "url": "https://www.usatoday.com/story/news/politics/2027/01/01/democrats-congress-100-days-priorities/93423667007/",
+     "source": "USA Today"
+    }
+   ]
+  },
+  {
+   "rawId": "james garner",
+   "query": "james garner",
+   "traffic": "1000+",
+   "trafficNum": 1000,
+   "publishedAt": "2027-01-01T19:20:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR09EWuJO3f8bjeIRDagrLVU2imw-8T6C7xE3QWAAATffrLxiaSPHolSuG33Kg",
+   "news": [
+    {
+     "title": "‘The Rockford Files’ Review: A Private Eye’s New Guise on NBC",
+     "url": "https://www.wsj.com/arts-culture/television/the-rockford-files-review-a-private-eyes-new-guise-on-nbc-af50466b",
+     "source": "WSJ"
+    },
+    {
+     "title": "Yes, the Pontiac Firebird in The Rockford Files Reboot Is the Real Deal: \"A Beauty\"",
+     "url": "https://www.nbc.com/nbc-insider/the-rockford-files-reboot-pontiac-firebird",
+     "source": "NBC TV"
+    },
+    {
+     "title": "David Boreanaz has long been a TV star. But leading 'The Rockford Files' surprised even him",
+     "url": "https://www.latimes.com/entertainment-arts/tv/story/2026-12-30/david-boreanaz-the-rockford-files-reboot",
      "source": "Los Angeles Times"
     }
    ]
   },
   {
-   "rawId": "chiefs standings after week 16",
-   "query": "chiefs standings after week 16",
+   "rawId": "elijah burress notre dame",
+   "query": "elijah burress notre dame",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2027-01-01T19:30:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiaWYVBgdmFL3NN6cTCkGcPz6qaaXlLSV-LClGLgCe3BSQvzks-mDYACTm7_4",
+   "news": [
+    {
+     "title": "Notre Dame football has several sons of former NFL players",
+     "url": "https://www.southbendtribune.com/story/sports/college/football/2027/01/01/notre-dame-football-sons-nfl-players-cj-carr-lloyd-bettis-burris-fitzgerald-bryce-young/93354368007/",
+     "source": "South Bend Tribune"
+    },
+    {
+     "title": "College Football Playoff: Live updates, schedule, scores for the quarterfinals",
+     "url": "https://www.ncaa.com/live-updates/football/fbs/college-football-playoff-live-updates-schedule-scores-quarterfinals",
+     "source": "NCAA.com"
+    },
+    {
+     "title": "Iowa, Notre Dame participate in the Hawkeye Wave",
+     "url": "https://www.espn.com/video/clip/_/id/50939549/both-iowa-notre-dame-participated-hawkeye-wave",
+     "source": "ESPN"
+    }
+   ]
+  },
+  {
+   "rawId": "lafayette missing woman",
+   "query": "lafayette missing woman",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2027-01-01T19:30:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHH1J0sSK0nA2yeC50GlB2sbkhnB9dcc4xY4QNhsuO-WHkRpmrL0kBzNXmRJY",
+   "news": [
+    {
+     "title": "Man sought in Lafayette kidnapping investigation",
+     "url": "https://www.wlfi.com/2027/01/01/lafayette-man-sought-kidnapping-investigation/",
+     "source": "WLFI"
+    },
+    {
+     "title": "Silver Alert issued in relation to disappearance of Lafayette woman",
+     "url": "https://fox59.com/news/indycrime/silver-alert-issued-in-relation-to-disappearance-of-lafayette-woman/",
+     "source": "Fox 59"
+    },
+    {
+     "title": "Silver Alert issued for Indiana woman believed to have been 'taken by force'",
+     "url": "https://www.wlky.com/article/silver-alert-indiana-woman-missing-lafayette-isp/74827261",
+     "source": "WLKY"
+    }
+   ]
+  },
+  {
+   "rawId": "robert downey jr.",
+   "query": "robert downey jr.",
    "traffic": "200+",
    "trafficNum": 200,
-   "publishedAt": "2027-01-01T10:10:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTShwLsWfVJoqnLHTIaQMxKjRDKqBiOhEaq1hLkTdK4hxOfw1GkptzLCbjir5s",
+   "publishedAt": "2027-01-01T19:50:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRc_IzbQCpIb5owVS9WcsHrryIcBplrdo_HSe_G0CtyJzEl6SMrVma_Ru2Q1-0",
    "news": [
     {
-     "title": "AFC playoff picture, wild-card race: Chiefs surge as Steelers, Patriots and Browns fight for final spots",
-     "url": "https://www.cbssports.com/nfl/news/afc-playoff-picture-2026-wild-card-race-chiefs-steelers-patriots-browns-fight-for-final-spots/",
-     "source": "CBS Sports"
+     "title": "Robert Downey Jr. Says “Avengers: Doomsday” Helped Him Emerge from ‘a Bit of a 7-Year Depression’",
+     "url": "https://uk.news.yahoo.com/robert-downey-jr-says-avengers-190000261.html",
+     "source": "Yahoo News UK"
     },
     {
-     "title": "Kansas City Chiefs reaffirmed that they're Super Bowl contenders in NFL's ugly Week 16",
-     "url": "https://www.foxnews.com/outkick-sports/kansas-city-chiefs-reaffirmed-super-bowl-contenders-nfl-ugly-week-16",
-     "source": "Fox News"
+     "title": "Robert Downey Jr. Had Doubts About His ‘Avengers’ Return",
+     "url": "https://www.imdb.com/news/ni66173279/?ref_=int_nwr_1",
+     "source": "IMDb"
     },
     {
-     "title": "Updating the AFC playoff picture after the Bengals game Thursday",
-     "url": "https://www.arrowheadpride.com/kansas-city-chiefs-nfl-playoffs/221014/chiefs-playoff-picture-afc-standings-bengals-week-17",
-     "source": "Arrowhead Pride"
+     "title": "Robert Downey Jr. Had Doubts About His ‘Avengers’ Return",
+     "url": "https://www.hollywoodoutbreak.com/2026/12/31/robert-downey-jr-had-doubts-about-his-avengers-return/",
+     "source": "Hollywood Outbreak"
     }
    ]
   },
   {
-   "rawId": "belinda bencic",
-   "query": "belinda bencic",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2027-01-01T10:50:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSpnMnGSEjULifT6hGfyLP2pUFnFU1K5XDV2AxqZuum8RshjILPUzxTYJmeLs",
+   "rawId": "nhl games today",
+   "query": "nhl games today",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2027-01-01T19:40:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSETGytOhiHR7ugi077tbzSwL7PV3s0kj1LVOplmR8GehTOu9EPlVH2n4KP0xs",
    "news": [
     {
-     "title": "January 2, 2027: Sara Bejlek vs Ekaterina Alexandrova Tennis Prediction Market",
-     "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/e97cb4c7-332c-4043-afa0-217ce931cd65/",
-     "source": "Robinhood"
+     "title": "McDavid leads 3 Stars of the Month for December",
+     "url": "https://www.nhl.com/news/mcdavid-johnston-celbrini-named-3-stars-of-month-for-december-2026",
+     "source": "NHL.com"
     },
     {
-     "title": "Cabrera L. vs Liutova K. Prediction, Brisbane Dec 31",
-     "url": "https://www.footboom1.com/en/tennis/predictions/lizette-cabrera-kristina-liutova-2027-01-01",
-     "source": "Footboom"
+     "title": "Wyatt Johnston named NHL's Second Star for December",
+     "url": "https://www.nhl.com/stars/news/wyatt-johnston-named-nhl-s-second-star-for-december-1127",
+     "source": "NHL.com"
     },
     {
-     "title": "Aliaksandra Sasnovich vs Maddison Inglis – H2H & Prediction",
-     "url": "https://www.stevegtennis.com/head-to-head/women/Aliaksandra_Sasnovich/Maddison_Inglis/",
-     "source": "SteveG Tennis"
+     "title": "Oilers’ 3 Stars for December",
+     "url": "https://thehockeywriters.com/oilers-3-stars-for-december-2026/",
+     "source": "The Hockey Writers"
     }
    ]
   },
   {
-   "rawId": "the twin netflix",
-   "query": "the twin netflix",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2027-01-01T10:30:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNknSsBGXn8MIE1DBOHQLj3DlL2YjMYzWvm6EndCQF5BdpjfafES_qpBsQs94",
+   "rawId": "darrent williams",
+   "query": "darrent williams",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2027-01-01T19:30:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAW_s0w4z-loOc4PL0sMi_PkX4uXabMS0S59yP1w1DkR9GgSYNxureTrjLqJg",
    "news": [
     {
-     "title": "‘The Twin,’ and 5 More Things to Watch on TV This Week",
-     "url": "https://www.nytimes.com/2026/12/28/arts/television/the-twin-new-years-eve-tv-this-week.html",
-     "source": "The New York Times"
+     "title": "Remembering Darrent Williams, 20 years after his untimely death – Denver Sports",
+     "url": "https://denversports.com/nfl/denver-broncos/darrent-williams-remembered",
+     "source": "Denver Sports 104.3 The Fan"
     },
     {
-     "title": "The Twin review – double Jamie Dornan makes for irresistible fun",
-     "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-twin-review-double-jamie-dornan-makes-for-irresistible-fun",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Jamie Dornan’s (Very) R-Rated 6-Part Thriller Officially Hits Netflix Tomorrow",
-     "url": "https://collider.com/jamie-dornan-the-twin-netflix-premiere-date/",
-     "source": "Collider"
+     "title": "Darrent Williams (1982-2007)",
+     "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/31/denver-broncos-remember-late-cb-darrent-williams-1982-2007/93440558007/",
+     "source": "Broncos Wire"
     }
    ]
   },
   {
-   "rawId": "石油",
-   "query": "石油",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2027-01-01T10:10:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0OVTSm9yjfvM0nvjCZyHbAWHtQ2ZkYgxtQLoCzDJNXZfTCc3AVOcn7CdQJC4",
+   "rawId": "marist basketball",
+   "query": "marist basketball",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2027-01-01T19:30:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs",
    "news": [
     {
-     "title": "五张图，回看2026",
-     "url": "https://feng.ifeng.com/c/8zJKDRA6KdK",
-     "source": "凤凰网"
+     "title": "Canisius plays Marist, looks to end road skid",
+     "url": "https://www.foxsports.com/articles/cbk/canisius-plays-marist-looks-to-end-road-skid",
+     "source": "FOX Sports"
     },
     {
-     "title": "2026年美股赢家输家大洗牌 能源股领涨市场",
-     "url": "https://news.china.com/socialgd/10000169/20270101/50109968.html",
-     "source": "中华网"
+     "title": "How to Watch Canisius Golden Griffins vs. Marist Red Foxes Women's Basketball: Live Stream or on TV",
+     "url": "https://www.bleachernation.com/how-to-watch/2026/12/31/how-to-watch-canisius-golden-griffins-vs-marist-red-foxes-womens-basketball-live-stream-or-on-tv/",
+     "source": "Bleacher Nation"
     },
     {
-     "title": "大宗商品2026年回顾：欧亚天然气登顶，黄金盛极而衰，厄尔尼诺吹起农产品",
-     "url": "https://m.sohu.com/a/1122741267_114986?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-     "source": "搜狐网"
-    }
-   ]
-  },
-  {
-   "rawId": "hari tahun baru",
-   "query": "hari tahun baru",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2027-01-01T09:50:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWh48sn7EcSwMy6ImS5gMRBC42BONPY3ndyvg4dujac2RjxZT560t_ZHkKsYE",
-   "news": [
-    {
-     "title": "Yang Pertama dan Terakhir Merayakan Tahun Baru 2027",
-     "url": "https://www.kompas.id/artikel/yang-pertama-dan-terakhir-merayakan-tahun-baru-2027?open_from=Sains_Page",
-     "source": "Kompas.id"
-    },
-    {
-     "title": "DAR DER DOR! Deret Kembang Api Perayaan Tahun Baru 2027 di Korut, China, AS hingga Jakarta",
-     "url": "https://www.kompas.tv/nasional/710976/dar-der-dor-deret-kembang-api-perayaan-tahun-baru-2027-di-korut-china-as-hingga-jakarta",
-     "source": "Kompas.tv"
-    },
-    {
-     "title": "Sydney Sambut 2027 dengan Kembang Api Terbesar, Dijaga Polisi Bersenjata",
-     "url": "https://travel.detik.com/travel-news/d-8822985/sydney-sambut-2027-dengan-kembang-api-terbesar-dijaga-polisi-bersenjata",
-     "source": "detikTravel"
-    }
-   ]
-  },
-  {
-   "rawId": "saudi pro league",
-   "query": "saudi pro league",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2027-01-01T09:50:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1vkyAbZZlYUlJ_hfUwSQUFj0PftuaoOKbt7gJL3Uvp2cbYg3jNidxprtTQPE",
-   "news": [
-    {
-     "title": "Preview: Al-Nassr vs Al-Hilal - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/al-nassr/preview/al-nassr-vs-al-hilal-prediction-team-news-lineups_612115.html",
-     "source": "Sports Mole"
-    },
-    {
-     "title": "Cristiano Ronaldo confirmed to start as Postecoglou prepares for Al-Hilal showdown",
-     "url": "https://www.besoccer.com/new/cristiano-ronaldo-confirmed-to-start-as-postecoglou-prepares-for-al-hilal-showdown-1450624",
-     "source": "BeSoccer Livescore"
-    },
-    {
-     "title": "Al-Nassr lose their star ahead of the eagerly awaited derby",
-     "url": "https://www.goal.com/en/news/al-nassr-lose-their-star-ahead-of-the-eagerly-awaited-derby/blt25c958260dbff5c0",
-     "source": "Goal.com"
-    }
-   ]
-  },
-  {
-   "rawId": "911",
-   "query": "911",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2027-01-01T09:40:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsuiAqdNsyn-S9dIa6yoiFqyadb3Sw57Puzw9o4sj5SDDXtcNxbbFkuAJ2xpc",
-   "news": [
-    {
-     "title": "5 NYPD officers attacked responding to 911 call in Manhattan",
-     "url": "https://ny1.com/nyc/all-boroughs/public-safety/2027/12/30/5-nypd-officers-attacked-responding-to-911-call-in-manhattan",
-     "source": "Spectrum News NY1"
-    },
-    {
-     "title": "Liam Butts charged after 5 NYPD officers hurt in razor attack in NYC",
-     "url": "https://abc7ny.com/post/liam-butts-charged-5-nypd-officers-hurt-razor-attack-nyc/20213054/",
-     "source": "ABC7 New York"
-    },
-    {
-     "title": "NYPD officer slashed in neck, 4 others hurt in altercation with suspect in Manhattan",
-     "url": "https://www.nbcnewyork.com/new-york-city/nypd-officers-slashed-washington-heights-wednesday/6589812/",
-     "source": "NBC New York"
-    }
-   ]
-  },
-  {
-   "rawId": "perth wildcats",
-   "query": "perth wildcats",
-   "traffic": "100+",
-   "trafficNum": 100,
-   "publishedAt": "2027-01-01T09:40:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmWOTeEFiHbKPijVtDH-M8pw20dYpNgA4q6s7iiCBU6KL9k79h8V22HEdnstY",
-   "news": [
-    {
-     "title": "Wildcats Reshape Roster for Tasmania and New Zealand Road Games",
-     "url": "https://cwibc.co.id/en/wildcats-roster-road-games",
-     "source": "cwibc.co.id"
-    },
-    {
-     "title": "NBL Player Props: Jan. 01, 2027",
-     "url": "https://basketballsphere.com/en/nbl-player-props-jan-01-2027/",
-     "source": "basketballsphere.com"
-    },
-    {
-     "title": "Lual Diing joins Wildcats as injury replacement player",
-     "url": "https://www.wildcats.com.au/news/lual-diing-joins-wildcats-as-injury-replacement-player",
-     "source": "Perth Wildcats"
+     "title": "Marist vs Canisius Prediction on 1/1/2027 - CBB Betting Tips & Pick",
+     "url": "https://knup.com/sports/cbb/predictions/marist-vs-canisius-prediction-betting-tips-1-1-2027/",
+     "source": "Knup.com"
     }
    ]
   }

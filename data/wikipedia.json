@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:31:21Z",
+ "updated": "2027-01-01T20:10:40Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
@@ -58,9 +58,9 @@
    }
   },
   {
-   "rawId": "deaths in 2026",
-   "title": "Deaths in 2026",
-   "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+   "rawId": "lists of deaths by year",
+   "title": "Lists of deaths by year",
+   "url": "https://en.wikipedia.org/wiki/Lists_of_deaths_by_year",
    "category": "news",
    "tags": [
     "wikipedia"
@@ -137,7 +137,7 @@
    "tags": [
     "wikipedia"
    ],
-   "summary": "Britain's youngest female killer (1957–2026). Among the most-read articles on Wikipedia yesterday.",
+   "summary": "English murderer (1957–2026). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/df/Mary_Flora_Bell_ScotswoodA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
    "hot": 98033,
@@ -228,7 +228,7 @@
     "wikipedia"
    ],
    "summary": "American actor and filmmaker (1930–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg/330px-Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Clint_Eastwood_-_Dirty_Harry_NBC_press_photo_%28cropped%29.webp/330px-Clint_Eastwood_-_Dirty_Harry_NBC_press_photo_%28cropped%29.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
    "hot": 87156,
    "rank": 13,
