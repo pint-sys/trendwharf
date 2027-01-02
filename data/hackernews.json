@@ -1,7 +1,28 @@
 {
- "updated": "2027-01-01T20:10:40Z",
+ "updated": "2027-01-02T01:22:17Z",
  "source": "hackernews",
  "items": [
+  {
+   "rawId": "51147014",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-01T14:12:19Z",
+   "hot": 20.8,
+   "rank": 1,
+   "metrics": {
+    "points": 232,
+    "comments": 231,
+    "discussion": "https://news.ycombinator.com/item?id=51147014"
+   }
+  },
   {
    "rawId": "51148915",
    "title": "TRELLIS.3",
@@ -15,18 +36,18 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2027-01-01T17:06:58Z",
-   "hot": 106.5,
-   "rank": 1,
+   "hot": 80.9,
+   "rank": 2,
    "metrics": {
-    "points": 326,
-    "comments": 117,
+    "points": 668,
+    "comments": 227,
     "discussion": "https://news.ycombinator.com/item?id=51148915"
    }
   },
   {
-   "rawId": "51150192",
-   "title": "OoOpsie: A new project from Matt Godbolt",
-   "url": "https://ooopsie.dev/#program=sum-array",
+   "rawId": "51146566",
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "url": "https://ooopsie.dev/",
    "videoUrl": null,
    "category": "news",
    "tags": [
@@ -35,34 +56,76 @@
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2027-01-01T18:32:25Z",
-   "hot": 101.4,
-   "rank": 2,
+   "publishedAt": "2027-01-01T13:29:19Z",
+   "hot": 13.2,
+   "rank": 3,
    "metrics": {
-    "points": 166,
-    "comments": 34,
-    "discussion": "https://news.ycombinator.com/item?id=51150192"
+    "points": 157,
+    "comments": 92,
+    "discussion": "https://news.ycombinator.com/item?id=51146566"
    }
   },
   {
-   "rawId": "51146184",
-   "title": "localhost has automatic subdomains",
-   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "rawId": "51092557",
+   "title": "Vim flaw allows Linux, macOS command execution when opening files",
+   "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "charemza.name"
+    "github.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2027-01-01T12:46:10Z",
-   "hot": 96.4,
-   "rank": 3,
+   "publishedAt": "2026-12-28T19:09:21Z",
+   "hot": 0.9,
+   "rank": 4,
    "metrics": {
-    "points": 714,
-    "comments": 149,
-    "discussion": "https://news.ycombinator.com/item?id=51146184"
+    "points": 97,
+    "comments": 24,
+    "discussion": "https://news.ycombinator.com/item?id=51092557"
+   }
+  },
+  {
+   "rawId": "51151577",
+   "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "blog.archive.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-01T20:14:16Z",
+   "hot": 27.9,
+   "rank": 5,
+   "metrics": {
+    "points": 143,
+    "comments": 45,
+    "discussion": "https://news.ycombinator.com/item?id=51151577"
+   }
+  },
+  {
+   "rawId": "51152038",
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "arxiv.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-01T20:54:03Z",
+   "hot": 29.3,
+   "rank": 6,
+   "metrics": {
+    "points": 131,
+    "comments": 26,
+    "discussion": "https://news.ycombinator.com/item?id=51152038"
    }
   },
   {
@@ -78,12 +141,117 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2027-01-01T15:43:02Z",
-   "hot": 52.5,
-   "rank": 4,
+   "hot": 48.4,
+   "rank": 7,
    "metrics": {
-    "points": 234,
-    "comments": 249,
+    "points": 467,
+    "comments": 440,
     "discussion": "https://news.ycombinator.com/item?id=51147917"
+   }
+  },
+  {
+   "rawId": "51146184",
+   "title": "localhost has automatic subdomains",
+   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "charemza.name"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-01T12:46:10Z",
+   "hot": 69.2,
+   "rank": 8,
+   "metrics": {
+    "points": 872,
+    "comments": 199,
+    "discussion": "https://news.ycombinator.com/item?id=51146184"
+   }
+  },
+  {
+   "rawId": "51153896",
+   "title": "Outperforming Rust's HashMap with 300 Lines of C",
+   "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "fredric-cover.me"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-01T23:40:58Z",
+   "hot": 14.8,
+   "rank": 9,
+   "metrics": {
+    "points": 25,
+    "comments": 20,
+    "discussion": "https://news.ycombinator.com/item?id=51153896"
+   }
+  },
+  {
+   "rawId": "51148809",
+   "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+   "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "media.ccc.de"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-01T16:58:18Z",
+   "hot": 6.2,
+   "rank": 10,
+   "metrics": {
+    "points": 52,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=51148809"
+   }
+  },
+  {
+   "rawId": "51153027",
+   "title": "Is there anything left in the dream of cold fusion?",
+   "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "quantamagazine.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-01T22:25:11Z",
+   "hot": 19.0,
+   "rank": 11,
+   "metrics": {
+    "points": 56,
+    "comments": 80,
+    "discussion": "https://news.ycombinator.com/item?id=51153027"
+   }
+  },
+  {
+   "rawId": "51144935",
+   "title": "Ask HN: What hidden gems did you ship in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51144935",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "Ask HN"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-01T10:08:26Z",
+   "hot": 5.3,
+   "rank": 12,
+   "metrics": {
+    "points": 81,
+    "comments": 174,
+    "discussion": "https://news.ycombinator.com/item?id=51144935"
    }
   },
   {
@@ -99,96 +267,96 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2027-01-01T18:48:35Z",
-   "hot": 78.2,
-   "rank": 5,
+   "hot": 48.0,
+   "rank": 13,
    "metrics": {
-    "points": 107,
-    "comments": 28,
+    "points": 315,
+    "comments": 84,
     "discussion": "https://news.ycombinator.com/item?id=51150413"
    }
   },
   {
-   "rawId": "51148557",
-   "title": "Newer Claude seems more willing to implement user tracking",
-   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "rawId": "51154626",
+   "title": "OpenAudible Has Been Discontinued",
+   "url": "https://openaudible.org/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "lesswrong.com"
+    "openaudible.org"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2027-01-01T16:38:30Z",
-   "hot": 41.0,
-   "rank": 6,
+   "publishedAt": "2027-01-02T00:52:42Z",
+   "hot": 8.0,
+   "rank": 14,
    "metrics": {
-    "points": 145,
-    "comments": 43,
-    "discussion": "https://news.ycombinator.com/item?id=51148557"
+    "points": 8,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=51154626"
    }
   },
   {
-   "rawId": "51148479",
-   "title": "Chongqing on Cyberpunk 35mm",
-   "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+   "rawId": "51152947",
+   "title": "Weirdstuff Warehouse Reopens",
+   "url": "https://weirdstuff.com/",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "shellzine.net"
+    "weirdstuff.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2027-01-01T16:32:13Z",
-   "hot": 38.5,
-   "rank": 7,
+   "publishedAt": "2027-01-01T22:17:40Z",
+   "hot": 14.9,
+   "rank": 15,
    "metrics": {
-    "points": 140,
-    "comments": 26,
-    "discussion": "https://news.ycombinator.com/item?id=51148479"
+    "points": 46,
+    "comments": 9,
+    "discussion": "https://news.ycombinator.com/item?id=51152947"
    }
   },
   {
-   "rawId": "51111830",
-   "title": "The Bell: A Muon Detecting Christmas Ornament",
-   "url": "https://github.com/idlehandsdev/the-bell",
+   "rawId": "51138188",
+   "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
+   "url": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "github.com"
+    "gov.uk"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2026-12-29T23:25:45Z",
-   "hot": 1.1,
-   "rank": 8,
+   "publishedAt": "2026-12-31T20:10:46Z",
+   "hot": 1.8,
+   "rank": 16,
    "metrics": {
-    "points": 75,
-    "comments": 6,
-    "discussion": "https://news.ycombinator.com/item?id=51111830"
+    "points": 52,
+    "comments": 18,
+    "discussion": "https://news.ycombinator.com/item?id=51138188"
    }
   },
   {
-   "rawId": "51147592",
-   "title": "Public Domain Day 2027 in Literature",
-   "url": "https://standardebooks.org/blog/public-domain-day-2027",
+   "rawId": "51147905",
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "standardebooks.org"
+    "timjansen.id"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2027-01-01T15:09:29Z",
-   "hot": 26.9,
-   "rank": 9,
+   "publishedAt": "2027-01-01T15:42:20Z",
+   "hot": 29.5,
+   "rank": 17,
    "metrics": {
-    "points": 135,
-    "comments": 27,
-    "discussion": "https://news.ycombinator.com/item?id=51147592"
+    "points": 285,
+    "comments": 177,
+    "discussion": "https://news.ycombinator.com/item?id=51147905"
    }
   },
   {
@@ -204,201 +372,33 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2027-01-01T13:04:49Z",
-   "hot": 28.0,
-   "rank": 10,
+   "hot": 32.6,
+   "rank": 18,
    "metrics": {
-    "points": 199,
-    "comments": 454,
+    "points": 401,
+    "comments": 841,
     "discussion": "https://news.ycombinator.com/item?id=51146328"
    }
   },
   {
-   "rawId": "51148099",
-   "title": "Functor, Applicative, Monad",
-   "url": "https://vitez.me/functor-applicative-monad",
+   "rawId": "51148557",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "vitez.me"
+    "lesswrong.com"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2027-01-01T16:00:09Z",
-   "hot": 18.2,
-   "rank": 11,
-   "metrics": {
-    "points": 76,
-    "comments": 39,
-    "discussion": "https://news.ycombinator.com/item?id=51148099"
-   }
-  },
-  {
-   "rawId": "51148392",
-   "title": "Crusader Kings III and AI Use",
-   "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "forum.paradoxplaza.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2027-01-01T16:24:32Z",
-   "hot": 18.8,
-   "rank": 12,
-   "metrics": {
-    "points": 71,
-    "comments": 78,
-    "discussion": "https://news.ycombinator.com/item?id=51148392"
-   }
-  },
-  {
-   "rawId": "51137492",
-   "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-   "url": "https://thelastshelf.org/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "thelastshelf.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-31T19:19:02Z",
-   "hot": 40.3,
-   "rank": 13,
-   "metrics": {
-    "points": 1002,
-    "comments": 214,
-    "discussion": "https://news.ycombinator.com/item?id=51137492"
-   }
-  },
-  {
-   "rawId": "51150910",
-   "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
-   "url": "https://news.ycombinator.com/item?id=51150910",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2027-01-01T19:22:16Z",
-   "hot": 31.0,
-   "rank": 14,
-   "metrics": {
-    "points": 31,
-    "comments": 6,
-    "discussion": "https://news.ycombinator.com/item?id=51150910"
-   }
-  },
-  {
-   "rawId": "51135410",
-   "title": "Show HN: Big Wide – A social network built on RSS",
-   "url": "https://bigwide.net/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "bigwide.net"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-31T16:57:51Z",
-   "hot": 2.2,
-   "rank": 15,
-   "metrics": {
-    "points": 61,
-    "comments": 13,
-    "discussion": "https://news.ycombinator.com/item?id=51135410"
-   }
-  },
-  {
-   "rawId": "51143406",
-   "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-   "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "floodlightnews.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2027-01-01T05:54:22Z",
-   "hot": 38.5,
-   "rank": 16,
-   "metrics": {
-    "points": 550,
-    "comments": 191,
-    "discussion": "https://news.ycombinator.com/item?id=51143406"
-   }
-  },
-  {
-   "rawId": "51136885",
-   "title": "River-1-Base: 2.66T-parameter open-weight model",
-   "url": "https://river.ai/river-1-base",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "river.ai"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-31T18:35:42Z",
-   "hot": 40.8,
-   "rank": 17,
-   "metrics": {
-    "points": 1044,
-    "comments": 261,
-    "discussion": "https://news.ycombinator.com/item?id=51136885"
-   }
-  },
-  {
-   "rawId": "51147543",
-   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "thereader.mitpress.mit.edu"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2027-01-01T15:04:49Z",
-   "hot": 73.2,
-   "rank": 18,
-   "metrics": {
-    "points": 373,
-    "comments": 317,
-    "discussion": "https://news.ycombinator.com/item?id=51147543"
-   }
-  },
-  {
-   "rawId": "51144190",
-   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "aaddrick.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2027-01-01T08:13:18Z",
-   "hot": 25.4,
+   "publishedAt": "2027-01-01T16:38:30Z",
+   "hot": 29.1,
    "rank": 19,
    "metrics": {
-    "points": 304,
-    "comments": 106,
-    "discussion": "https://news.ycombinator.com/item?id=51144190"
+    "points": 254,
+    "comments": 94,
+    "discussion": "https://news.ycombinator.com/item?id=51148557"
    }
   }
  ]

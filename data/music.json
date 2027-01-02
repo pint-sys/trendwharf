@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:10:40Z",
+ "updated": "2027-01-02T01:22:17Z",
  "source": "music",
  "country": "US",
  "items": [
@@ -73,26 +73,26 @@
    }
   },
   {
-   "rawId": "1440929293",
-   "title": "Freestyle",
-   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
+   "rawId": "6792676860",
+   "title": "Been By Now",
+   "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
    "category": "music",
    "tags": [
-    "Hip-Hop/Rap"
+    "Country"
    ],
    "summary": "#4 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2017-12-01T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2026-07-24T00:00:00Z",
    "hot": 22,
    "rank": 4,
    "metrics": {
-    "artist": "Lil Baby",
+    "artist": "Morgan Wallen",
     "rank": 4,
-    "change": 1
+    "change": 6
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/freestyle/1440928174?i=1440929293"
+    "value": "https://embed.music.apple.com/us/album/been-by-now/6792676858?i=6792676860"
    }
   },
   {
@@ -111,11 +111,34 @@
    "metrics": {
     "artist": "Lil Baby",
     "rank": 5,
-    "change": 1
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
+   }
+  },
+  {
+   "rawId": "1440929293",
+   "title": "Freestyle",
+   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#6 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2017-12-01T00:00:00Z",
+   "hot": 20,
+   "rank": 6,
+   "metrics": {
+    "artist": "Lil Baby",
+    "rank": 6,
+    "change": -2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/freestyle/1440928174?i=1440929293"
    }
   },
   {
@@ -126,15 +149,15 @@
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#6 on Apple Music's most-played songs (US).",
+   "summary": "#7 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/400x400bb.jpg",
    "publishedAt": "2026-12-03T00:00:00Z",
-   "hot": 20,
-   "rank": 6,
+   "hot": 19,
+   "rank": 7,
    "metrics": {
     "artist": "Don Toliver",
-    "rank": 6,
-    "change": -2
+    "rank": 7,
+    "change": -1
    },
    "embed": {
     "kind": "music",
@@ -149,15 +172,15 @@
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#7 on Apple Music's most-played songs (US).",
+   "summary": "#8 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/b0/35/7eb0353b-8f25-32dd-5f5e-71d9ed700247/00602577524004.rgb.jpg/400x400bb.jpg",
    "publishedAt": "2009-02-13T00:00:00Z",
-   "hot": 19,
-   "rank": 7,
+   "hot": 18,
+   "rank": 8,
    "metrics": {
     "artist": "Drake",
-    "rank": 7,
-    "change": 0
+    "rank": 8,
+    "change": -1
    },
    "embed": {
     "kind": "music",
@@ -172,157 +195,19 @@
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#8 on Apple Music's most-played songs (US).",
+   "summary": "#9 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c1/27/d1/c127d12a-d259-dbd9-7d02-75056e376fb6/196589131805.jpg/400x400bb.jpg",
    "publishedAt": "2022-05-02T00:00:00Z",
-   "hot": 18,
-   "rank": 8,
-   "metrics": {
-    "artist": "Future",
-    "rank": 8,
-    "change": 1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/like-me-feat-42-dugg-lil-baby/1621803882?i=1621803969"
-   }
-  },
-  {
-   "rawId": "1621119447",
-   "title": "WAIT FOR U (feat. Drake & Tems)",
-   "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#9 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/400x400bb.jpg",
-   "publishedAt": "2022-04-29T00:00:00Z",
    "hot": 17,
    "rank": 9,
    "metrics": {
     "artist": "Future",
     "rank": 9,
-    "change": 1
+    "change": -1
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447"
-   }
-  },
-  {
-   "rawId": "6792676860",
-   "title": "Been By Now",
-   "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
-   "category": "music",
-   "tags": [
-    "Country"
-   ],
-   "summary": "#10 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2026-07-24T00:00:00Z",
-   "hot": 16,
-   "rank": 10,
-   "metrics": {
-    "artist": "Morgan Wallen",
-    "rank": 10,
-    "change": -2
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/been-by-now/6792676858?i=6792676860"
-   }
-  },
-  {
-   "rawId": "6822497774",
-   "title": "Housewife",
-   "url": "https://music.apple.com/us/album/housewife/6822497770?i=6822497774",
-   "category": "music",
-   "tags": [
-    "Pop"
-   ],
-   "summary": "#11 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/400x400bb.jpg",
-   "publishedAt": "2026-10-15T00:00:00Z",
-   "hot": 15,
-   "rank": 11,
-   "metrics": {
-    "artist": "Tate McRae",
-    "rank": 11,
-    "change": 0
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/housewife/6822497770?i=6822497774"
-   }
-  },
-  {
-   "rawId": "1506297772",
-   "title": "March Madness",
-   "url": "https://music.apple.com/us/album/march-madness/1506297314?i=1506297772",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#12 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f4/5c/bc/f45cbc87-8e29-b069-39d8-71db2fc0d1e3/886448381211.jpg/400x400bb.jpg",
-   "publishedAt": "2015-03-21T00:00:00Z",
-   "hot": 14,
-   "rank": 12,
-   "metrics": {
-    "artist": "Future",
-    "rank": 12,
-    "change": 3
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/march-madness/1506297314?i=1506297772"
-   }
-  },
-  {
-   "rawId": "1556670532",
-   "title": "Wants and Needs (feat. Lil Baby)",
-   "url": "https://music.apple.com/us/album/wants-and-needs-feat-lil-baby/1556669854?i=1556670532",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#13 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/2a/34/632a3488-d104-3ff1-dc02-4ed86f58ed05/21UMGIM18577.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2021-03-05T00:00:00Z",
-   "hot": 13,
-   "rank": 13,
-   "metrics": {
-    "artist": "Drake",
-    "rank": 13,
-    "change": 1
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/wants-and-needs-feat-lil-baby/1556669854?i=1556670532"
-   }
-  },
-  {
-   "rawId": "1817609509",
-   "title": "Man I Need",
-   "url": "https://music.apple.com/us/album/man-i-need/1817609404?i=1817609509",
-   "category": "music",
-   "tags": [
-    "Pop"
-   ],
-   "summary": "#14 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2025-09-26T00:00:00Z",
-   "hot": 12,
-   "rank": 14,
-   "metrics": {
-    "artist": "Olivia Dean",
-    "rank": 14,
-    "change": -2
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/man-i-need/1817609404?i=1817609509"
+    "value": "https://embed.music.apple.com/us/album/like-me-feat-42-dugg-lil-baby/1621803882?i=1621803969"
    }
   },
   {
@@ -333,15 +218,15 @@
    "tags": [
     "Country"
    ],
-   "summary": "#15 on Apple Music's most-played songs (US).",
+   "summary": "#10 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/400x400bb.jpg",
    "publishedAt": "2026-09-17T00:00:00Z",
-   "hot": 11,
-   "rank": 15,
+   "hot": 16,
+   "rank": 10,
    "metrics": {
     "artist": "Morgan Wallen",
-    "rank": 15,
-    "change": -2
+    "rank": 10,
+    "change": 5
    },
    "embed": {
     "kind": "music",
@@ -349,26 +234,141 @@
    }
   },
   {
-   "rawId": "1440642743",
-   "title": "Marvins Room",
-   "url": "https://music.apple.com/us/album/marvins-room/1440642493?i=1440642743",
+   "rawId": "1621119447",
+   "title": "WAIT FOR U (feat. Drake & Tems)",
+   "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447",
    "category": "music",
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#16 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/fb/d3/74fbd365-bd52-23b4-604b-7f164407b0a9/00602527899107.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2011-06-28T00:00:00Z",
-   "hot": 10,
-   "rank": 16,
+   "summary": "#11 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/400x400bb.jpg",
+   "publishedAt": "2022-04-29T00:00:00Z",
+   "hot": 15,
+   "rank": 11,
    "metrics": {
-    "artist": "Drake",
-    "rank": 16,
+    "artist": "Future",
+    "rank": 11,
+    "change": -2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447"
+   }
+  },
+  {
+   "rawId": "6822497774",
+   "title": "Housewife",
+   "url": "https://music.apple.com/us/album/housewife/6822497770?i=6822497774",
+   "category": "music",
+   "tags": [
+    "Pop"
+   ],
+   "summary": "#12 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/400x400bb.jpg",
+   "publishedAt": "2026-10-15T00:00:00Z",
+   "hot": 14,
+   "rank": 12,
+   "metrics": {
+    "artist": "Tate McRae",
+    "rank": 12,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/housewife/6822497770?i=6822497774"
+   }
+  },
+  {
+   "rawId": "1817609509",
+   "title": "Man I Need",
+   "url": "https://music.apple.com/us/album/man-i-need/1817609404?i=1817609509",
+   "category": "music",
+   "tags": [
+    "Pop"
+   ],
+   "summary": "#13 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2025-09-26T00:00:00Z",
+   "hot": 13,
+   "rank": 13,
+   "metrics": {
+    "artist": "Olivia Dean",
+    "rank": 13,
     "change": 1
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/marvins-room/1440642493?i=1440642743"
+    "value": "https://embed.music.apple.com/us/album/man-i-need/1817609404?i=1817609509"
+   }
+  },
+  {
+   "rawId": "1556670532",
+   "title": "Wants and Needs (feat. Lil Baby)",
+   "url": "https://music.apple.com/us/album/wants-and-needs-feat-lil-baby/1556669854?i=1556670532",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#14 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/2a/34/632a3488-d104-3ff1-dc02-4ed86f58ed05/21UMGIM18577.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2021-03-05T00:00:00Z",
+   "hot": 12,
+   "rank": 14,
+   "metrics": {
+    "artist": "Drake",
+    "rank": 14,
+    "change": -1
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/wants-and-needs-feat-lil-baby/1556669854?i=1556670532"
+   }
+  },
+  {
+   "rawId": "1506297772",
+   "title": "March Madness",
+   "url": "https://music.apple.com/us/album/march-madness/1506297314?i=1506297772",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#15 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f4/5c/bc/f45cbc87-8e29-b069-39d8-71db2fc0d1e3/886448381211.jpg/400x400bb.jpg",
+   "publishedAt": "2015-03-21T00:00:00Z",
+   "hot": 11,
+   "rank": 15,
+   "metrics": {
+    "artist": "Future",
+    "rank": 15,
+    "change": -3
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/march-madness/1506297314?i=1506297772"
+   }
+  },
+  {
+   "rawId": "1869436845",
+   "title": "Be Her",
+   "url": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845",
+   "category": "music",
+   "tags": [
+    "Country"
+   ],
+   "summary": "#16 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/ba/64/a1ba6484-f462-1b88-ddff-d4c014d5f265/196874018361.jpg/400x400bb.jpg",
+   "publishedAt": "2026-02-13T00:00:00Z",
+   "hot": 10,
+   "rank": 16,
+   "metrics": {
+    "artist": "Ella Langley",
+    "rank": 16,
+    "change": 9
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/be-her/1869436835?i=1869436845"
    }
   },
   {
@@ -387,11 +387,34 @@
    "metrics": {
     "artist": "Lil Baby",
     "rank": 17,
-    "change": -1
+    "change": 0
    },
    "embed": {
     "kind": "music",
     "value": "https://embed.music.apple.com/us/album/frozen/1621207919?i=1621207921"
+   }
+  },
+  {
+   "rawId": "1440642743",
+   "title": "Marvins Room",
+   "url": "https://music.apple.com/us/album/marvins-room/1440642493?i=1440642743",
+   "category": "music",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "summary": "#18 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/fb/d3/74fbd365-bd52-23b4-604b-7f164407b0a9/00602527899107.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2011-06-28T00:00:00Z",
+   "hot": 8,
+   "rank": 18,
+   "metrics": {
+    "artist": "Drake",
+    "rank": 18,
+    "change": -2
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/marvins-room/1440642493?i=1440642743"
    }
   },
   {
@@ -402,15 +425,15 @@
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#18 on Apple Music's most-played songs (US).",
+   "summary": "#19 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4f/c3/f3/4fc3f366-1148-74fe-2e88-ee37d4e633dd/20UMGIM65999.rgb.jpg/400x400bb.jpg",
    "publishedAt": "2013-02-14T00:00:00Z",
-   "hot": 8,
-   "rank": 18,
+   "hot": 7,
+   "rank": 19,
    "metrics": {
     "artist": "J. Cole",
-    "rank": 18,
-    "change": 0
+    "rank": 19,
+    "change": -1
    },
    "embed": {
     "kind": "music",
@@ -425,15 +448,15 @@
    "tags": [
     "Hip-Hop/Rap"
    ],
-   "summary": "#19 on Apple Music's most-played songs (US).",
+   "summary": "#20 on Apple Music's most-played songs (US).",
    "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/400x400bb.jpg",
    "publishedAt": "2022-04-29T00:00:00Z",
-   "hot": 7,
-   "rank": 19,
+   "hot": 6,
+   "rank": 20,
    "metrics": {
     "artist": "Future",
-    "rank": 19,
-    "change": 2
+    "rank": 20,
+    "change": -1
    },
    "embed": {
     "kind": "music",
@@ -441,49 +464,26 @@
    }
   },
   {
-   "rawId": "1584281787",
-   "title": "Knife Talk (feat. 21 Savage & Project Pat)",
-   "url": "https://music.apple.com/us/album/knife-talk-feat-21-savage-project-pat/1584281467?i=1584281787",
+   "rawId": "6763091996",
+   "title": "I Can't Love You Anymore",
+   "url": "https://music.apple.com/us/album/i-cant-love-you-anymore/1895158676?i=6763091996",
    "category": "music",
    "tags": [
-    "Hip-Hop/Rap"
-   ],
-   "summary": "#20 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/36/38/1136384a-eebc-697a-c005-d890e41c0854/21UM1IM07518.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2021-09-03T00:00:00Z",
-   "hot": 6,
-   "rank": 20,
-   "metrics": {
-    "artist": "Drake",
-    "rank": 20,
-    "change": 4
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/knife-talk-feat-21-savage-project-pat/1584281467?i=1584281787"
-   }
-  },
-  {
-   "rawId": "1017055092",
-   "title": "Stick Talk",
-   "url": "https://music.apple.com/us/album/stick-talk/1017053934?i=1017055092",
-   "category": "music",
-   "tags": [
-    "Hip-Hop/Rap"
+    "Country"
    ],
    "summary": "#21 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/46/ab/0a46ab3a-2415-0659-2cc2-f3f173144bd5/886445328530.jpg/400x400bb.jpg",
-   "publishedAt": "2015-07-17T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/7a/6e/d97a6e25-ef5c-0c26-64e9-266c18641a57/196874324103.jpg/400x400bb.jpg",
+   "publishedAt": "2026-04-24T00:00:00Z",
    "hot": 5,
    "rank": 21,
    "metrics": {
-    "artist": "Future",
+    "artist": "Ella Langley & Morgan Wallen",
     "rank": 21,
     "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/stick-talk/1017053934?i=1017055092"
+    "value": "https://embed.music.apple.com/us/album/i-cant-love-you-anymore/1895158676?i=6763091996"
    }
   },
   {
@@ -502,7 +502,7 @@
    "metrics": {
     "artist": "Olivia Rodrigo",
     "rank": 22,
-    "change": -2
+    "change": 0
    },
    "embed": {
     "kind": "music",
@@ -510,72 +510,72 @@
    }
   },
   {
-   "rawId": "6790569133",
-   "title": "Dead Fresh",
-   "url": "https://music.apple.com/us/album/dead-fresh/6790569132?i=6790569133",
+   "rawId": "1584281787",
+   "title": "Knife Talk (feat. 21 Savage & Project Pat)",
+   "url": "https://music.apple.com/us/album/knife-talk-feat-21-savage-project-pat/1584281467?i=1584281787",
    "category": "music",
    "tags": [
     "Hip-Hop/Rap"
    ],
    "summary": "#23 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/80/37/748037d7-71c1-feff-4d38-3ef0a25578b6/26UMGIM85451.rgb.jpg/400x400bb.jpg",
-   "publishedAt": "2026-07-17T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/36/38/1136384a-eebc-697a-c005-d890e41c0854/21UM1IM07518.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2021-09-03T00:00:00Z",
    "hot": 3,
    "rank": 23,
    "metrics": {
-    "artist": "Lil Baby",
+    "artist": "Drake",
     "rank": 23,
-    "change": -1
+    "change": -3
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/dead-fresh/6790569132?i=6790569133"
+    "value": "https://embed.music.apple.com/us/album/knife-talk-feat-21-savage-project-pat/1584281467?i=1584281787"
    }
   },
   {
-   "rawId": "1530123009",
-   "title": "Kacey Talk",
-   "url": "https://music.apple.com/us/album/kacey-talk/1530122403?i=1530123009",
+   "rawId": "1017055092",
+   "title": "Stick Talk",
+   "url": "https://music.apple.com/us/album/stick-talk/1017053934?i=1017055092",
    "category": "music",
    "tags": [
     "Hip-Hop/Rap"
    ],
    "summary": "#24 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/13/d6/e3/13d6e3ac-7a38-c6c3-6566-e027f3735426/075679802378.jpg/400x400bb.jpg",
-   "publishedAt": "2020-08-13T00:00:00Z",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/46/ab/0a46ab3a-2415-0659-2cc2-f3f173144bd5/886445328530.jpg/400x400bb.jpg",
+   "publishedAt": "2015-07-17T00:00:00Z",
    "hot": 2,
    "rank": 24,
    "metrics": {
-    "artist": "YoungBoy Never Broke Again",
+    "artist": "Future",
     "rank": 24,
+    "change": -3
+   },
+   "embed": {
+    "kind": "music",
+    "value": "https://embed.music.apple.com/us/album/stick-talk/1017053934?i=1017055092"
+   }
+  },
+  {
+   "rawId": "1889992115",
+   "title": "stupid song",
+   "url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115",
+   "category": "music",
+   "tags": [
+    "Pop"
+   ],
+   "summary": "#25 on Apple Music's most-played songs (US).",
+   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/400x400bb.jpg",
+   "publishedAt": "2026-06-12T00:00:00Z",
+   "hot": 1,
+   "rank": 25,
+   "metrics": {
+    "artist": "Olivia Rodrigo",
+    "rank": 25,
     "change": "new"
    },
    "embed": {
     "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/kacey-talk/1530122403?i=1530123009"
-   }
-  },
-  {
-   "rawId": "1869436845",
-   "title": "Be Her",
-   "url": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845",
-   "category": "music",
-   "tags": [
-    "Country"
-   ],
-   "summary": "#25 on Apple Music's most-played songs (US).",
-   "thumbnail": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/ba/64/a1ba6484-f462-1b88-ddff-d4c014d5f265/196874018361.jpg/400x400bb.jpg",
-   "publishedAt": "2026-02-13T00:00:00Z",
-   "hot": 1,
-   "rank": 25,
-   "metrics": {
-    "artist": "Ella Langley",
-    "rank": 25,
-    "change": -6
-   },
-   "embed": {
-    "kind": "music",
-    "value": "https://embed.music.apple.com/us/album/be-her/1869436835?i=1869436845"
+    "value": "https://embed.music.apple.com/us/album/stupid-song/1889992111?i=1889992115"
    }
   }
  ]

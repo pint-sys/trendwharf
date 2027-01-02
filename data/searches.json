@@ -1,245 +1,250 @@
 {
- "updated": "2027-01-01T20:10:40Z",
+ "updated": "2027-01-02T01:22:17Z",
  "source": "searches",
  "country": "US",
  "items": [
   {
-   "rawId": "plaxico burress",
-   "query": "plaxico burress",
-   "traffic": "10000+",
-   "trafficNum": 10000,
-   "publishedAt": "2027-01-01T19:30:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpJ1guk8u917X9bCL1CNLhBE0vx8Wq9QS46Wu8c9u6kdq1H7irlE7w81_8dkI",
+   "rawId": "rj barrett",
+   "query": "rj barrett",
+   "traffic": "2000+",
+   "trafficNum": 2000,
+   "publishedAt": "2027-01-02T01:00:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeQW-VHhCMG7Eiab53ndGRrkRiz5BeGMjsClqAXxmiUySSDMf-jUpJv9Ceoio",
    "news": [
     {
-     "title": "Plaxico Burress’ Son Plays Hero for Notre Dame in CFP",
-     "url": "https://heavy.com/sports/college-football/notre-dame-fighting-irish/plaxico-burress-son-notre-dame-cfp/",
-     "source": "Heavy.com"
+     "title": "Game Recap: Raptors 113, Wizards 100 (Dec. 30)",
+     "url": "https://www.nba.com/watch/video/game-recap-raptors-113-wizards-100-dec-30",
+     "source": "NBA.com"
     },
     {
-     "title": "Notre Dame football has several sons of former NFL players",
-     "url": "https://www.southbendtribune.com/story/sports/college/football/2027/01/01/notre-dame-football-sons-nfl-players-cj-carr-lloyd-bettis-burris-fitzgerald-bryce-young/93354368007/",
-     "source": "South Bend Tribune"
+     "title": "Wizards lose to Raptors. Which is fine. If you’re wearing #SoWizards goggles.",
+     "url": "https://www.bulletsforever.com/washington-wizards-statistical-analysis/75306/wizards-lose-to-raptors-which-is-fine-if-youre-wearing-sowizards-goggles",
+     "source": "Bullets Forever"
+    },
+    {
+     "title": "Wizards instantly found out Trae Young problems are worse without Anthony Davis",
+     "url": "https://wizofawes.com/washington-wizards-instantly-found-out-trae-young-problems-worse-without-anthony-davis",
+     "source": "Wiz of Awes"
     }
    ]
   },
   {
-   "rawId": "sports",
-   "query": "sports",
-   "traffic": "5000+",
-   "trafficNum": 5000,
-   "publishedAt": "2027-01-01T19:40:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKU_E5rp0xPekH1pcFhDzTxlozv7PTQGr24wQ6T3o5rMW4u42WktOtm9hGSRw",
+   "rawId": "stick",
+   "query": "stick",
+   "traffic": "2000+",
+   "trafficNum": 2000,
+   "publishedAt": "2027-01-02T00:50:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSB4OYmpgRJ94k9msSalebFsY7x_jnD2Qge5nQ74bLHWYTuBg_n1uBWQd22Ic",
    "news": [
     {
-     "title": "College Football’s New Landscape Could Work in LSU’s Favor",
-     "url": "https://sports.yahoo.com/college-football/articles/college-football-landscape-could-lsu-192953191.html",
-     "source": "Yahoo Sports"
+     "title": "These are the science-backed New Year’s resolutions that actually pay off",
+     "url": "https://www.scientificamerican.com/article/these-are-the-science-backed-new-years-resolutions-that-actually-pay-off/",
+     "source": "Scientific American"
     },
     {
-     "title": "Tiger Tails: Can LSU fix their redzone issues right away?",
-     "url": "https://www.andthevalleyshook.com/lsu-tigers-news/56937/tiger-tails-can-lsu-fix-their-redzone-issues-right-away",
-     "source": "And The Valley Shook"
+     "title": "Set small goals, start something new: how to make new year resolutions that stick, from the experts",
+     "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/how-to-make-new-year-resolutions-that-stick-experts-scientists",
+     "source": "The Guardian"
     },
     {
-     "title": "Tiger Tails: Can LSU fix their redzone issues right away?",
-     "url": "https://sports.yahoo.com/college-football/articles/tiger-tails-lsu-fix-redzone-130000315.html",
-     "source": "Yahoo Sports"
+     "title": "Scientists Reveal How Many People Actually Keep Their New Year’s Resolutions",
+     "url": "https://scitechdaily.com/scientists-reveal-how-many-people-actually-keep-their-new-years-resolutions/",
+     "source": "SciTechDaily"
     }
    ]
   },
   {
-   "rawId": "new congress",
-   "query": "new congress",
-   "traffic": "5000+",
-   "trafficNum": 5000,
-   "publishedAt": "2027-01-01T19:30:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBDyvi_5DQK23PQqluggIbvvq1Hm-aeFpZkBe5M1sjuvBEC2sMWToWEbovyk4",
+   "rawId": "amber alert",
+   "query": "amber alert",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2027-01-02T01:00:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfOzC03sgz-v8qIq3dY4QZ85pAwM4I7D6jA3cfnjQTYifBvDEYPLngDXQv7Nw",
    "news": [
     {
-     "title": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
-     "url": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
+     "title": "Movers Saw an Amber Alert, Then Spotted the Missing 3-Year-Old Walk Into a Store With a Woman. They Blocked Her Car, and Police Arrived About 90 Seconds Later",
+     "url": "https://www.newsbreak.com/parent-diaries-322697111/5103085766146-movers-saw-an-amber-alert-then-spotted-the-missing-3-year-old-walk-into-a-store-with-a-woman-they-blocked-her-car-and-police-arrived-about-90-seconds-later",
+     "source": "NewsBreak: Local News & Alerts"
+    },
+    {
+     "title": "UPDATE: Abducted infant found safe in Wilbarger County",
+     "url": "https://www.texomashomepage.com/news/authorities-seek-help-finding-abducted-infant-in-wilbarger-county/",
+     "source": "Texomashomepage.com"
+    },
+    {
+     "title": "4-month-old E'ziyah Dickerson has been found",
+     "url": "https://news4sanantonio.com/news/local/amber-alert-missing-4-month-old-eziyah-dickerson-last-seen-monday-public-safety-texas-dps-missing-child",
+     "source": "WOAI"
+    }
+   ]
+  },
+  {
+   "rawId": "brentson buckner",
+   "query": "brentson buckner",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2027-01-02T01:00:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk3SjEqHxfzQHk8GIFmc-Xz54jyoeMXmBftBT36q8EitjM0lg7duW6GpnJh9I",
+   "news": [
+    {
+     "title": "Brentson Buckner headed back to Clemson",
+     "url": "https://www.on3.com/sites/tiger-illustrated/news/brentson-buckner-headed-back-to-clemson/",
+     "source": "On3"
+    },
+    {
+     "title": "Coming home: Former Clemson standout Brentson Buckner expected to join Swinney’s staff",
+     "url": "https://www.tigernet.com/clemson-football/story/coming-home-former-clemson-standout-brentson-buckner-expected-to-join-swinneys-staff-25218",
+     "source": "TigerNet"
+    }
+   ]
+  },
+  {
+   "rawId": "jalen duren",
+   "query": "jalen duren",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2027-01-02T01:00:00Z",
+   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxItJV3yghIUvy2PqrqAWsI_H8pZjvjOANs9F4uPY9gm-3eSe1FuQNDYznXZw",
+   "news": [
+    {
+     "title": "Jalen Duren's double-double leads Pistons to win vs. Pelicans",
+     "url": "https://www.detroitnews.com/story/sports/nba/pistons/2026/12/30/jalen-duren-pistons-returns-injury-double-double-win-vs-pelicans/93429977007/",
+     "source": "The Detroit News"
+    },
+    {
+     "title": "Pistons center Jalen Duren returns from injury vs. Pelicans",
+     "url": "https://www.espn.com/nba/story/_/id/50923822/pistons-center-jalen-duren-return-wednesday-vs-pelicans",
+     "source": "ESPN"
+    },
+    {
+     "title": "Pistons vs. Pelicans final score: Detroit’s perimeter game outmuscles New Orleans",
+     "url": "https://www.detroitbadboys.com/detroit-pistons-game-day/51868/pistons-vs-pelicans-final-score-detroits-perimeter-game-outmuscles-new-orleans",
+     "source": "Detroit Bad Boys"
+    }
+   ]
+  },
+  {
+   "rawId": "shaq",
+   "query": "shaq",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2027-01-02T00:50:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1eP2WhhXMdAccJ3nLqKBTYgAYhphpuTo7NMRhtowpXLeE5ZhROkQ7YazJNuA",
+   "news": [
+    {
+     "title": "Lakers rumors: Shaq claims he’s heard rumblings about Nikola Jokic joining Luka Doncic in LA",
+     "url": "https://sports.yahoo.com/nba/articles/lakers-rumors-shaq-claims-heard-235019157.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Lakers legend fuels ‘scary’ rumors amid $350M contract uncertainty",
+     "url": "https://nypost.com/2027/01/01/sports/shaq-fuels-nikola-jokic-rumors-about-joining-luka-doncic-on-lakers/",
+     "source": "New York Post"
+    },
+    {
+     "title": "Shaquille O’Neal Hearing ‘Rumors’ About Blockbuster Nikola Jokic Trade",
+     "url": "https://thespun.com/nba/shaquille-oneal-hearing-rumors-about-blockbuster-nikola-jokic-trade",
+     "source": "The Spun"
+    }
+   ]
+  },
+  {
+   "rawId": "quinn hughes",
+   "query": "quinn hughes",
+   "traffic": "500+",
+   "trafficNum": 500,
+   "publishedAt": "2027-01-02T00:50:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR16vYxnEklQLGF8XPb4_zkgY9FCs2WVW8UYe7zmQWypPcEnn_HUWiv70_1jeY",
+   "news": [
+    {
+     "title": "Halfway through the Wild’s season, Quinn Hughes appears to be slipping away",
+     "url": "https://www.twincities.com/2026/12/31/halfway-through-the-wilds-season-quinn-hughes-appears-to-be-slipping-away/",
+     "source": "Pioneer Press"
+    },
+    {
+     "title": "Quinn Hughes on his hockey inspirations, brother Luke and a message to Wild fans",
+     "url": "https://www.nytimes.com/athletic/7896909/2026/12/30/wild-quinn-hughes-luke-contract/",
      "source": "The New York Times"
     },
     {
-     "title": "The first day of the Democratic Congress will go like this",
-     "url": "https://www.politico.com/news/2027/01/01/democratic-congress-first-day-01231639",
-     "source": "Politico"
-    },
-    {
-     "title": "Democrats have control of Congress. Here’s what they want to do",
-     "url": "https://www.usatoday.com/story/news/politics/2027/01/01/democrats-congress-100-days-priorities/93423667007/",
-     "source": "USA Today"
+     "title": "MN Wild Teammates Still Strongly in Quinn Hughes’ Corner",
+     "url": "https://sports.yahoo.com/nhl/articles/mn-wild-teammates-still-strongly-181147496.html",
+     "source": "Yahoo Sports"
     }
    ]
   },
   {
-   "rawId": "james garner",
-   "query": "james garner",
-   "traffic": "1000+",
-   "trafficNum": 1000,
-   "publishedAt": "2027-01-01T19:20:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR09EWuJO3f8bjeIRDagrLVU2imw-8T6C7xE3QWAAATffrLxiaSPHolSuG33Kg",
+   "rawId": "ro khanna",
+   "query": "ro khanna",
+   "traffic": "200+",
+   "trafficNum": 200,
+   "publishedAt": "2027-01-02T01:00:00Z",
+   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTviSSw0Ee04lKj076UWFBMyBgYnyU7_4wxaYtTXkQvS0lZ1cFwZu9EIYDrxik",
    "news": [
     {
-     "title": "‘The Rockford Files’ Review: A Private Eye’s New Guise on NBC",
-     "url": "https://www.wsj.com/arts-culture/television/the-rockford-files-review-a-private-eyes-new-guise-on-nbc-af50466b",
+     "title": "Democrats Rewrite Plans for New Congress After Cuba Attack",
+     "url": "https://www.wsj.com/politics/democrats-rewrite-plans-for-new-congress-after-cuba-attack-756b3469",
      "source": "WSJ"
     },
     {
-     "title": "Yes, the Pontiac Firebird in The Rockford Files Reboot Is the Real Deal: \"A Beauty\"",
-     "url": "https://www.nbc.com/nbc-insider/the-rockford-files-reboot-pontiac-firebird",
-     "source": "NBC TV"
+     "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+     "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+     "source": "The New York Times"
     },
     {
-     "title": "David Boreanaz has long been a TV star. But leading 'The Rockford Files' surprised even him",
-     "url": "https://www.latimes.com/entertainment-arts/tv/story/2026-12-30/david-boreanaz-the-rockford-files-reboot",
-     "source": "Los Angeles Times"
+     "title": "House Foreign Affairs chair: Trump doesn’t need declaration of war to strike Cuba",
+     "url": "https://thehill.com/homenews/house/6308851-mast-defends-war-powers-authority/",
+     "source": "The Hill"
     }
    ]
   },
   {
-   "rawId": "elijah burress notre dame",
-   "query": "elijah burress notre dame",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2027-01-01T19:30:00Z",
-   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiaWYVBgdmFL3NN6cTCkGcPz6qaaXlLSV-LClGLgCe3BSQvzks-mDYACTm7_4",
-   "news": [
-    {
-     "title": "Notre Dame football has several sons of former NFL players",
-     "url": "https://www.southbendtribune.com/story/sports/college/football/2027/01/01/notre-dame-football-sons-nfl-players-cj-carr-lloyd-bettis-burris-fitzgerald-bryce-young/93354368007/",
-     "source": "South Bend Tribune"
-    },
-    {
-     "title": "College Football Playoff: Live updates, schedule, scores for the quarterfinals",
-     "url": "https://www.ncaa.com/live-updates/football/fbs/college-football-playoff-live-updates-schedule-scores-quarterfinals",
-     "source": "NCAA.com"
-    },
-    {
-     "title": "Iowa, Notre Dame participate in the Hawkeye Wave",
-     "url": "https://www.espn.com/video/clip/_/id/50939549/both-iowa-notre-dame-participated-hawkeye-wave",
-     "source": "ESPN"
-    }
-   ]
-  },
-  {
-   "rawId": "lafayette missing woman",
-   "query": "lafayette missing woman",
-   "traffic": "500+",
-   "trafficNum": 500,
-   "publishedAt": "2027-01-01T19:30:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHH1J0sSK0nA2yeC50GlB2sbkhnB9dcc4xY4QNhsuO-WHkRpmrL0kBzNXmRJY",
-   "news": [
-    {
-     "title": "Man sought in Lafayette kidnapping investigation",
-     "url": "https://www.wlfi.com/2027/01/01/lafayette-man-sought-kidnapping-investigation/",
-     "source": "WLFI"
-    },
-    {
-     "title": "Silver Alert issued in relation to disappearance of Lafayette woman",
-     "url": "https://fox59.com/news/indycrime/silver-alert-issued-in-relation-to-disappearance-of-lafayette-woman/",
-     "source": "Fox 59"
-    },
-    {
-     "title": "Silver Alert issued for Indiana woman believed to have been 'taken by force'",
-     "url": "https://www.wlky.com/article/silver-alert-indiana-woman-missing-lafayette-isp/74827261",
-     "source": "WLKY"
-    }
-   ]
-  },
-  {
-   "rawId": "robert downey jr.",
-   "query": "robert downey jr.",
+   "rawId": "irgc",
+   "query": "irgc",
    "traffic": "200+",
    "trafficNum": 200,
-   "publishedAt": "2027-01-01T19:50:00Z",
-   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRc_IzbQCpIb5owVS9WcsHrryIcBplrdo_HSe_G0CtyJzEl6SMrVma_Ru2Q1-0",
+   "publishedAt": "2027-01-02T01:00:00Z",
+   "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2IXyR9x_WyYhb0avehIZegJf3-vyXXEJe4WQTwj5FPh__cIQoHx_s-dlzYmo",
    "news": [
     {
-     "title": "Robert Downey Jr. Says “Avengers: Doomsday” Helped Him Emerge from ‘a Bit of a 7-Year Depression’",
-     "url": "https://uk.news.yahoo.com/robert-downey-jr-says-avengers-190000261.html",
-     "source": "Yahoo News UK"
+     "title": "Iran fails to plug the Strait of Hormuz",
+     "url": "https://www.economist.com/the-world-in-brief/2027/01/01/fc289e84-44bf-49d9-b1c1-5f4df47c53f7",
+     "source": "The Economist"
     },
     {
-     "title": "Robert Downey Jr. Had Doubts About His ‘Avengers’ Return",
-     "url": "https://www.imdb.com/news/ni66173279/?ref_=int_nwr_1",
-     "source": "IMDb"
+     "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+     "url": "https://www.reuters.com/world/middle-east/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz-2026-12-31/",
+     "source": "Reuters"
     },
     {
-     "title": "Robert Downey Jr. Had Doubts About His ‘Avengers’ Return",
-     "url": "https://www.hollywoodoutbreak.com/2026/12/31/robert-downey-jr-had-doubts-about-his-avengers-return/",
-     "source": "Hollywood Outbreak"
+     "title": "Seafarers Suffer Deadliest Month Since March as Iran Steps Up Strikes",
+     "url": "https://www.wsj.com/world/middle-east/seafarers-suffer-deadliest-month-since-march-as-iran-steps-up-strikes-78f5e04b",
+     "source": "WSJ"
     }
    ]
   },
   {
-   "rawId": "nhl games today",
-   "query": "nhl games today",
+   "rawId": "dubai news",
+   "query": "dubai news",
    "traffic": "200+",
    "trafficNum": 200,
-   "publishedAt": "2027-01-01T19:40:00Z",
-   "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSETGytOhiHR7ugi077tbzSwL7PV3s0kj1LVOplmR8GehTOu9EPlVH2n4KP0xs",
+   "publishedAt": "2027-01-02T00:50:00Z",
+   "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA_CMQBe4D3UOxOxfZwdz1y43ISQDqCmTrE24XSvELOEg1OIbFRTEvCHZM0_s",
    "news": [
     {
-     "title": "McDavid leads 3 Stars of the Month for December",
-     "url": "https://www.nhl.com/news/mcdavid-johnston-celbrini-named-3-stars-of-month-for-december-2026",
-     "source": "NHL.com"
+     "title": "Burj Khalifa Metro Station is closing early on New Year’s Eve",
+     "url": "https://whatson.ae/2026/12/burj-khalifa-metro-station-is-closing-early-on-new-years-eve/",
+     "source": "What's On"
     },
     {
-     "title": "Wyatt Johnston named NHL's Second Star for December",
-     "url": "https://www.nhl.com/stars/news/wyatt-johnston-named-nhl-s-second-star-for-december-1127",
-     "source": "NHL.com"
+     "title": "Dubai New Year’s Eve: RTA reminds motorists of road closures from 4pm",
+     "url": "https://gulfnews.com/uae/transport/dubai-new-years-eve-rta-reminds-motorists-of-road-closures-from-4pm-1.500801446",
+     "source": "Gulf News"
     },
     {
-     "title": "Oilers’ 3 Stars for December",
-     "url": "https://thehockeywriters.com/oilers-3-stars-for-december-2026/",
-     "source": "The Hockey Writers"
-    }
-   ]
-  },
-  {
-   "rawId": "darrent williams",
-   "query": "darrent williams",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2027-01-01T19:30:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAW_s0w4z-loOc4PL0sMi_PkX4uXabMS0S59yP1w1DkR9GgSYNxureTrjLqJg",
-   "news": [
-    {
-     "title": "Remembering Darrent Williams, 20 years after his untimely death – Denver Sports",
-     "url": "https://denversports.com/nfl/denver-broncos/darrent-williams-remembered",
-     "source": "Denver Sports 104.3 The Fan"
-    },
-    {
-     "title": "Darrent Williams (1982-2007)",
-     "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/31/denver-broncos-remember-late-cb-darrent-williams-1982-2007/93440558007/",
-     "source": "Broncos Wire"
-    }
-   ]
-  },
-  {
-   "rawId": "marist basketball",
-   "query": "marist basketball",
-   "traffic": "200+",
-   "trafficNum": 200,
-   "publishedAt": "2027-01-01T19:30:00Z",
-   "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs",
-   "news": [
-    {
-     "title": "Canisius plays Marist, looks to end road skid",
-     "url": "https://www.foxsports.com/articles/cbk/canisius-plays-marist-looks-to-end-road-skid",
-     "source": "FOX Sports"
-    },
-    {
-     "title": "How to Watch Canisius Golden Griffins vs. Marist Red Foxes Women's Basketball: Live Stream or on TV",
-     "url": "https://www.bleachernation.com/how-to-watch/2026/12/31/how-to-watch-canisius-golden-griffins-vs-marist-red-foxes-womens-basketball-live-stream-or-on-tv/",
-     "source": "Bleacher Nation"
-    },
-    {
-     "title": "Marist vs Canisius Prediction on 1/1/2027 - CBB Betting Tips & Pick",
-     "url": "https://knup.com/sports/cbb/predictions/marist-vs-canisius-prediction-betting-tips-1-1-2027/",
-     "source": "Knup.com"
+     "title": "Where To Park If You’re Heading Out To Watch Dubai’s NYE 2027 Fireworks",
+     "url": "https://lovin.co/dubai/en/news/where-to-park-if-youre-heading-out-to-watch-dubais-nye-2027-fireworks/",
+     "source": "lovin.co"
     }
    ]
   }
