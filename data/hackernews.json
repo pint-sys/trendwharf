@@ -1,7 +1,49 @@
 {
- "updated": "2027-01-02T01:22:17Z",
+ "updated": "2027-01-02T08:07:41Z",
  "source": "hackernews",
  "items": [
+  {
+   "rawId": "51155532",
+   "title": "Stewart Brand has died",
+   "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "nytimes.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-02T02:42:33Z",
+   "hot": 78.8,
+   "rank": 1,
+   "metrics": {
+    "points": 427,
+    "comments": 67,
+    "discussion": "https://news.ycombinator.com/item?id=51155532"
+   }
+  },
+  {
+   "rawId": "51156201",
+   "title": "StarCraft Ghost Full Game Restored (Mostly)",
+   "url": "https://ghost.hack.build",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "ghost.hack.build"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-02T04:13:42Z",
+   "hot": 32.3,
+   "rank": 2,
+   "metrics": {
+    "points": 126,
+    "comments": 41,
+    "discussion": "https://news.ycombinator.com/item?id=51156201"
+   }
+  },
   {
    "rawId": "51147014",
    "title": "Ask HN: What tools are you using to avoid AI lock in?",
@@ -15,12 +57,75 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2027-01-01T14:12:19Z",
-   "hot": 20.8,
-   "rank": 1,
+   "hot": 27.6,
+   "rank": 3,
    "metrics": {
-    "points": 232,
-    "comments": 231,
+    "points": 494,
+    "comments": 446,
     "discussion": "https://news.ycombinator.com/item?id=51147014"
+   }
+  },
+  {
+   "rawId": "51156787",
+   "title": "Blood language: More sweat and tears than proper benchmarking",
+   "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "gist.github.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-02T05:49:21Z",
+   "hot": 24.7,
+   "rank": 4,
+   "metrics": {
+    "points": 57,
+    "comments": 18,
+    "discussion": "https://news.ycombinator.com/item?id=51156787"
+   }
+  },
+  {
+   "rawId": "51154827",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "simonwillison.net"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-02T01:14:47Z",
+   "hot": 30.4,
+   "rank": 5,
+   "metrics": {
+    "points": 209,
+    "comments": 100,
+    "discussion": "https://news.ycombinator.com/item?id=51154827"
+   }
+  },
+  {
+   "rawId": "51122560",
+   "title": "3D printing: How we print our own server parts",
+   "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "hetzner.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-30T18:55:50Z",
+   "hot": 1.1,
+   "rank": 6,
+   "metrics": {
+    "points": 69,
+    "comments": 25,
+    "discussion": "https://news.ycombinator.com/item?id=51122560"
    }
   },
   {
@@ -36,11 +141,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2027-01-01T17:06:58Z",
-   "hot": 80.9,
-   "rank": 2,
+   "hot": 52.0,
+   "rank": 7,
    "metrics": {
-    "points": 668,
-    "comments": 227,
+    "points": 781,
+    "comments": 249,
     "discussion": "https://news.ycombinator.com/item?id=51148915"
    }
   },
@@ -57,11 +162,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2027-01-01T13:29:19Z",
-   "hot": 13.2,
-   "rank": 3,
+   "hot": 12.2,
+   "rank": 8,
    "metrics": {
-    "points": 157,
-    "comments": 92,
+    "points": 227,
+    "comments": 103,
     "discussion": "https://news.ycombinator.com/item?id=51146566"
    }
   },
@@ -78,12 +183,75 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2026-12-28T19:09:21Z",
-   "hot": 0.9,
-   "rank": 4,
+   "hot": 2.1,
+   "rank": 9,
+   "metrics": {
+    "points": 227,
+    "comments": 66,
+    "discussion": "https://news.ycombinator.com/item?id=51092557"
+   }
+  },
+  {
+   "rawId": "51156396",
+   "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+   "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "csb.gov"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-02T04:43:15Z",
+   "hot": 10.9,
+   "rank": 10,
+   "metrics": {
+    "points": 37,
+    "comments": 19,
+    "discussion": "https://news.ycombinator.com/item?id=51156396"
+   }
+  },
+  {
+   "rawId": "51147917",
+   "title": "What if the bottleneck is software demand, not supply?",
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "codemanship.wordpress.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-01T15:43:02Z",
+   "hot": 35.0,
+   "rank": 11,
+   "metrics": {
+    "points": 575,
+    "comments": 501,
+    "discussion": "https://news.ycombinator.com/item?id=51147917"
+   }
+  },
+  {
+   "rawId": "51130128",
+   "title": "Turn your Mermaid architecture into claymotion",
+   "url": "https://suvirbhargav.github.io/claymaid/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "suvirbhargav.github.io"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2026-12-31T08:43:21Z",
+   "hot": 2.0,
+   "rank": 12,
    "metrics": {
     "points": 97,
-    "comments": 24,
-    "discussion": "https://news.ycombinator.com/item?id=51092557"
+    "comments": 10,
+    "discussion": "https://news.ycombinator.com/item?id=51130128"
    }
   },
   {
@@ -99,11 +267,11 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2027-01-01T20:14:16Z",
-   "hot": 27.9,
-   "rank": 5,
+   "hot": 18.3,
+   "rank": 13,
    "metrics": {
-    "points": 143,
-    "comments": 45,
+    "points": 217,
+    "comments": 71,
     "discussion": "https://news.ycombinator.com/item?id=51151577"
    }
   },
@@ -120,117 +288,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2027-01-01T20:54:03Z",
-   "hot": 29.3,
-   "rank": 6,
+   "hot": 18.9,
+   "rank": 14,
    "metrics": {
-    "points": 131,
-    "comments": 26,
+    "points": 212,
+    "comments": 32,
     "discussion": "https://news.ycombinator.com/item?id=51152038"
-   }
-  },
-  {
-   "rawId": "51147917",
-   "title": "What if the bottleneck is software demand, not supply?",
-   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "codemanship.wordpress.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2027-01-01T15:43:02Z",
-   "hot": 48.4,
-   "rank": 7,
-   "metrics": {
-    "points": 467,
-    "comments": 440,
-    "discussion": "https://news.ycombinator.com/item?id=51147917"
-   }
-  },
-  {
-   "rawId": "51146184",
-   "title": "localhost has automatic subdomains",
-   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "charemza.name"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2027-01-01T12:46:10Z",
-   "hot": 69.2,
-   "rank": 8,
-   "metrics": {
-    "points": 872,
-    "comments": 199,
-    "discussion": "https://news.ycombinator.com/item?id=51146184"
-   }
-  },
-  {
-   "rawId": "51153896",
-   "title": "Outperforming Rust's HashMap with 300 Lines of C",
-   "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "fredric-cover.me"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2027-01-01T23:40:58Z",
-   "hot": 14.8,
-   "rank": 9,
-   "metrics": {
-    "points": 25,
-    "comments": 20,
-    "discussion": "https://news.ycombinator.com/item?id=51153896"
-   }
-  },
-  {
-   "rawId": "51148809",
-   "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-   "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "media.ccc.de"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2027-01-01T16:58:18Z",
-   "hot": 6.2,
-   "rank": 10,
-   "metrics": {
-    "points": 52,
-    "comments": 3,
-    "discussion": "https://news.ycombinator.com/item?id=51148809"
-   }
-  },
-  {
-   "rawId": "51153027",
-   "title": "Is there anything left in the dream of cold fusion?",
-   "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "quantamagazine.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2027-01-01T22:25:11Z",
-   "hot": 19.0,
-   "rank": 11,
-   "metrics": {
-    "points": 56,
-    "comments": 80,
-    "discussion": "https://news.ycombinator.com/item?id=51153027"
    }
   },
   {
@@ -246,117 +309,12 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2027-01-01T10:08:26Z",
-   "hot": 5.3,
-   "rank": 12,
-   "metrics": {
-    "points": 81,
-    "comments": 174,
-    "discussion": "https://news.ycombinator.com/item?id=51144935"
-   }
-  },
-  {
-   "rawId": "51150413",
-   "title": "Tell HN: Travis CI shutting down by July 2027",
-   "url": "https://news.ycombinator.com/item?id=51150413",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "Ask HN"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2027-01-01T18:48:35Z",
-   "hot": 48.0,
-   "rank": 13,
-   "metrics": {
-    "points": 315,
-    "comments": 84,
-    "discussion": "https://news.ycombinator.com/item?id=51150413"
-   }
-  },
-  {
-   "rawId": "51154626",
-   "title": "OpenAudible Has Been Discontinued",
-   "url": "https://openaudible.org/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "openaudible.org"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2027-01-02T00:52:42Z",
-   "hot": 8.0,
-   "rank": 14,
-   "metrics": {
-    "points": 8,
-    "comments": 3,
-    "discussion": "https://news.ycombinator.com/item?id=51154626"
-   }
-  },
-  {
-   "rawId": "51152947",
-   "title": "Weirdstuff Warehouse Reopens",
-   "url": "https://weirdstuff.com/",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "weirdstuff.com"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2027-01-01T22:17:40Z",
-   "hot": 14.9,
+   "hot": 7.6,
    "rank": 15,
    "metrics": {
-    "points": 46,
-    "comments": 9,
-    "discussion": "https://news.ycombinator.com/item?id=51152947"
-   }
-  },
-  {
-   "rawId": "51138188",
-   "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
-   "url": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "gov.uk"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2026-12-31T20:10:46Z",
-   "hot": 1.8,
-   "rank": 16,
-   "metrics": {
-    "points": 52,
-    "comments": 18,
-    "discussion": "https://news.ycombinator.com/item?id=51138188"
-   }
-  },
-  {
-   "rawId": "51147905",
-   "title": "The frustrations of Show HN in the AI age",
-   "url": "https://timjansen.id/p/feed/post/21",
-   "videoUrl": null,
-   "category": "news",
-   "tags": [
-    "tech",
-    "timjansen.id"
-   ],
-   "summary": "Top story on Hacker News, a tech news community.",
-   "thumbnail": null,
-   "publishedAt": "2027-01-01T15:42:20Z",
-   "hot": 29.5,
-   "rank": 17,
-   "metrics": {
-    "points": 285,
-    "comments": 177,
-    "discussion": "https://news.ycombinator.com/item?id=51147905"
+    "points": 167,
+    "comments": 350,
+    "discussion": "https://news.ycombinator.com/item?id=51144935"
    }
   },
   {
@@ -372,33 +330,96 @@
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
    "publishedAt": "2027-01-01T13:04:49Z",
-   "hot": 32.6,
-   "rank": 18,
+   "hot": 27.7,
+   "rank": 16,
    "metrics": {
-    "points": 401,
-    "comments": 841,
+    "points": 527,
+    "comments": 1043,
     "discussion": "https://news.ycombinator.com/item?id=51146328"
    }
   },
   {
-   "rawId": "51148557",
-   "title": "Newer Claude seems more willing to implement user tracking",
-   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "rawId": "51136885",
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
    "videoUrl": null,
    "category": "news",
    "tags": [
     "tech",
-    "lesswrong.com"
+    "river.ai"
    ],
    "summary": "Top story on Hacker News, a tech news community.",
    "thumbnail": null,
-   "publishedAt": "2027-01-01T16:38:30Z",
-   "hot": 29.1,
+   "publishedAt": "2026-12-31T18:35:42Z",
+   "hot": 29.5,
+   "rank": 17,
+   "metrics": {
+    "points": 1108,
+    "comments": 267,
+    "discussion": "https://news.ycombinator.com/item?id=51136885"
+   }
+  },
+  {
+   "rawId": "51147905",
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "timjansen.id"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-01T15:42:20Z",
+   "hot": 22.1,
+   "rank": 18,
+   "metrics": {
+    "points": 363,
+    "comments": 220,
+    "discussion": "https://news.ycombinator.com/item?id=51147905"
+   }
+  },
+  {
+   "rawId": "51155182",
+   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+   "url": "https://www.petervijeh.com/projects/iran-strike",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "petervijeh.com"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-02T01:59:26Z",
+   "hot": 40.7,
    "rank": 19,
    "metrics": {
-    "points": 254,
-    "comments": 94,
-    "discussion": "https://news.ycombinator.com/item?id=51148557"
+    "points": 250,
+    "comments": 143,
+    "discussion": "https://news.ycombinator.com/item?id=51155182"
+   }
+  },
+  {
+   "rawId": "51153027",
+   "title": "Is there anything left in the dream of cold fusion?",
+   "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+   "videoUrl": null,
+   "category": "news",
+   "tags": [
+    "tech",
+    "quantamagazine.org"
+   ],
+   "summary": "Top story on Hacker News, a tech news community.",
+   "thumbnail": null,
+   "publishedAt": "2027-01-01T22:25:11Z",
+   "hot": 9.2,
+   "rank": 20,
+   "metrics": {
+    "points": 89,
+    "comments": 145,
+    "discussion": "https://news.ycombinator.com/item?id=51153027"
    }
   }
  ]

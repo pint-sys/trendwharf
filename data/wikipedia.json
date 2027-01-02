@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:22:17Z",
+ "updated": "2027-01-02T08:07:41Z",
  "source": "wikipedia",
  "language": "en",
  "items": [
@@ -14,119 +14,29 @@
    "summary": "2026 Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 274387,
+   "hot": 280088,
    "rank": 1,
    "metrics": {
-    "views": 274387,
-    "change": -13
+    "views": 280088,
+    "change": 2
    }
   },
   {
-   "rawId": "king (2026 film)",
-   "title": "King (2026 film)",
-   "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Indian film by Siddharth Anand. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 220669,
-   "rank": 2,
-   "metrics": {
-    "views": 220669,
-    "change": -18
-   }
-  },
-  {
-   "rawId": "werwulf",
-   "title": "Werwulf",
-   "url": "https://en.wikipedia.org/wiki/Werwulf",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 film by Robert Eggers. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 184047,
-   "rank": 3,
-   "metrics": {
-    "views": 184047,
-    "change": -12
-   }
-  },
-  {
-   "rawId": "lists of deaths by year",
-   "title": "Lists of deaths by year",
-   "url": "https://en.wikipedia.org/wiki/Lists_of_deaths_by_year",
+   "rawId": "new year's day",
+   "title": "New Year's Day",
+   "url": "https://en.wikipedia.org/wiki/New_Year's_Day",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
    "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": null,
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Loz_ny_batrch3.jpg/330px-Loz_ny_batrch3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 154974,
-   "rank": 4,
+   "hot": 248016,
+   "rank": 2,
    "metrics": {
-    "views": 154974,
-    "change": 7
-   }
-  },
-  {
-   "rawId": "irandu vaanam",
-   "title": "Irandu Vaanam",
-   "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 Indian film. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 147504,
-   "rank": 5,
-   "metrics": {
-    "views": 147504,
-    "change": 1
-   }
-  },
-  {
-   "rawId": "harry potter (tv series)",
-   "title": "Harry Potter (TV series)",
-   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "HBO fantasy television series. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 125013,
-   "rank": 6,
-   "metrics": {
-    "views": 125013,
-    "change": -20
-   }
-  },
-  {
-   "rawId": "dune: part three",
-   "title": "Dune: Part Three",
-   "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "2026 film by Denis Villeneuve. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "publishedAt": null,
-   "hot": 115905,
-   "rank": 7,
-   "metrics": {
-    "views": 115905,
-    "change": -14
+    "views": 248016,
+    "change": 816
    }
   },
   {
@@ -140,137 +50,191 @@
    "summary": "English murderer (1957–2026). Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/df/Mary_Flora_Bell_ScotswoodA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "publishedAt": null,
-   "hot": 98033,
+   "hot": 239758,
+   "rank": 3,
+   "metrics": {
+    "views": 239758,
+    "change": 145
+   }
+  },
+  {
+   "rawId": "king (2026 film)",
+   "title": "King (2026 film)",
+   "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "Indian film by Siddharth Anand. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 196178,
+   "rank": 4,
+   "metrics": {
+    "views": 196178,
+    "change": -11
+   }
+  },
+  {
+   "rawId": "werwulf",
+   "title": "Werwulf",
+   "url": "https://en.wikipedia.org/wiki/Werwulf",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "2026 film by Robert Eggers. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 183810,
+   "rank": 5,
+   "metrics": {
+    "views": 183810,
+    "change": 0
+   }
+  },
+  {
+   "rawId": "journey (band)",
+   "title": "Journey (band)",
+   "url": "https://en.wikipedia.org/wiki/Journey_(band)",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American rock band. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Journey_publicity_photo_2013.jpg/330px-Journey_publicity_photo_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 147476,
+   "rank": 6,
+   "metrics": {
+    "views": 147476,
+    "change": 3836
+   }
+  },
+  {
+   "rawId": "harry potter (tv series)",
+   "title": "Harry Potter (TV series)",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "HBO fantasy television series. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 145876,
+   "rank": 7,
+   "metrics": {
+    "views": 145876,
+    "change": 17
+   }
+  },
+  {
+   "rawId": "irandu vaanam",
+   "title": "Irandu Vaanam",
+   "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "2026 Indian film. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 141203,
    "rank": 8,
    "metrics": {
-    "views": 98033,
-    "change": 7883
+    "views": 141203,
+    "change": -4
    }
   },
   {
-   "rawId": "new year's eve",
-   "title": "New Year's Eve",
-   "url": "https://en.wikipedia.org/wiki/New_Year's_Eve",
+   "rawId": "steve perry",
+   "title": "Steve Perry",
+   "url": "https://en.wikipedia.org/wiki/Steve_Perry",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Last day of the Gregorian year. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Fireworks_on_New_Year%27s_Eve_in_a_small_Swabian_village_%281%29%2C_brightened.jpg/330px-Fireworks_on_New_Year%27s_Eve_in_a_small_Swabian_village_%281%29%2C_brightened.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "American singer and songwriter (born 1949). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Steve_Perry%2C_cropped_from_Steve_Perry_%26_Efrim_Manuel_Manuck_03.jpg/330px-Steve_Perry%2C_cropped_from_Steve_Perry_%26_Efrim_Manuel_Manuck_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 92074,
+   "hot": 140570,
    "rank": 9,
    "metrics": {
-    "views": 92074,
-    "change": 739
+    "views": 140570,
+    "change": 3871
    }
   },
   {
-   "rawId": "national payments corporation of india",
-   "title": "National Payments Corporation of India",
-   "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+   "rawId": "andy cohen",
+   "title": "Andy Cohen",
+   "url": "https://en.wikipedia.org/wiki/Andy_Cohen",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "Indian public sector company. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": null,
+   "summary": "American radio and television talk show host (born 1968). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/AndyCohen-byPhilipRomano2.jpg/330px-AndyCohen-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 89898,
+   "hot": 139180,
    "rank": 10,
    "metrics": {
-    "views": 89898,
-    "change": -62
+    "views": 139180,
+    "change": 388
    }
   },
   {
-   "rawId": "peter walker (actor)",
-   "title": "Peter Walker (actor)",
-   "url": "https://en.wikipedia.org/wiki/Peter_Walker_(actor)",
+   "rawId": "bear bachmeier",
+   "title": "Bear Bachmeier",
+   "url": "https://en.wikipedia.org/wiki/Bear_Bachmeier",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American film, stage and television actor (1927–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Peter_Walker_in_Man_with_a_Camera_%28Another_Barrier%29.jpg/330px-Peter_Walker_in_Man_with_a_Camera_%28Another_Barrier%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "American football player (born 2006). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
    "publishedAt": null,
-   "hot": 88159,
+   "hot": 128113,
    "rank": 11,
    "metrics": {
-    "views": 88159,
-    "change": 204921
+    "views": 128113,
+    "change": 7604
    }
   },
   {
-   "rawId": "the further mis-adventures of cliff booth",
-   "title": "The Further Mis-Adventures of Cliff Booth",
-   "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+   "rawId": "arnel pineda",
+   "title": "Arnel Pineda",
+   "url": "https://en.wikipedia.org/wiki/Arnel_Pineda",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "2026 film by David Fincher. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/a/a2/The_Further_Mis-Adventures_of_Cliff_Booth_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "summary": "Filipino singer. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Arnel_Pineda_by_Phey_Palma.jpg/330px-Arnel_Pineda_by_Phey_Palma.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 87836,
+   "hot": 127587,
    "rank": 12,
    "metrics": {
-    "views": 87836,
-    "change": -14
+    "views": 127587,
+    "change": 11241
    }
   },
   {
-   "rawId": "clint eastwood",
-   "title": "Clint Eastwood",
-   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+   "rawId": "anderson cooper",
+   "title": "Anderson Cooper",
+   "url": "https://en.wikipedia.org/wiki/Anderson_Cooper",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American actor and filmmaker (1930–2026). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Clint_Eastwood_-_Dirty_Harry_NBC_press_photo_%28cropped%29.webp/330px-Clint_Eastwood_-_Dirty_Harry_NBC_press_photo_%28cropped%29.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "American journalist (born 1967). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anderson_Cooper_%2844675408934%29_%28cropped%29.jpg/330px-Anderson_Cooper_%2844675408934%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 87156,
+   "hot": 125726,
    "rank": 13,
    "metrics": {
-    "views": 87156,
-    "change": -24
-   }
-  },
-  {
-   "rawId": "linford christie",
-   "title": "Linford Christie",
-   "url": "https://en.wikipedia.org/wiki/Linford_Christie",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "Jamaican-born British sprinter (born 1960). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Linford_Christie_presenting_awards.jpg/330px-Linford_Christie_presenting_awards.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 84460,
-   "rank": 14,
-   "metrics": {
-    "views": 84460,
-    "change": 38117
-   }
-  },
-  {
-   "rawId": "ansel adams",
-   "title": "Ansel Adams",
-   "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
-   "category": "news",
-   "tags": [
-    "wikipedia"
-   ],
-   "summary": "American photographer and environmentalist (1902–1984). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ansel_Adams_and_camera.jpg/330px-Ansel_Adams_and_camera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "publishedAt": null,
-   "hot": 77493,
-   "rank": 15,
-   "metrics": {
-    "views": 77493,
-    "change": -13
+    "views": 125726,
+    "change": 714
    }
   },
   {
@@ -284,83 +248,119 @@
    "summary": "Robert Burns poem set to traditional melody. Among the most-read articles on Wikipedia yesterday.",
    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/John_Masey_Wright_-_John_Rogers_-_Robert_Burns_-_Auld_Lang_Syne_crop.jpg/330px-John_Masey_Wright_-_John_Rogers_-_Robert_Burns_-_Auld_Lang_Syne_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 73504,
+   "hot": 113003,
+   "rank": 14,
+   "metrics": {
+    "views": 113003,
+    "change": 54
+   }
+  },
+  {
+   "rawId": "dune: part three",
+   "title": "Dune: Part Three",
+   "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "2026 film by Denis Villeneuve. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "publishedAt": null,
+   "hot": 109711,
+   "rank": 15,
+   "metrics": {
+    "views": 109711,
+    "change": -5
+   }
+  },
+  {
+   "rawId": "chaka khan",
+   "title": "Chaka Khan",
+   "url": "https://en.wikipedia.org/wiki/Chaka_Khan",
+   "category": "news",
+   "tags": [
+    "wikipedia"
+   ],
+   "summary": "American singer (born 1953). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Chaka_Khan_%28u1EvPKxd4Es_-_608x1080_-_0m14s%29.png/330px-Chaka_Khan_%28u1EvPKxd4Es_-_608x1080_-_0m14s%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "publishedAt": null,
+   "hot": 104769,
    "rank": 16,
    "metrics": {
-    "views": 73504,
-    "change": 449
+    "views": 104769,
+    "change": 4213
    }
   },
   {
-   "rawId": "jumanji: open world",
-   "title": "Jumanji: Open World",
-   "url": "https://en.wikipedia.org/wiki/Jumanji%3A_Open_World",
+   "rawId": "2027 pdc world darts championship",
+   "title": "2027 PDC World Darts Championship",
+   "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "2026 film by Jake Kasdan. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/1d/Jumanji_Open_World_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "summary": "Darts tournament. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
    "publishedAt": null,
-   "hot": 70691,
+   "hot": 102474,
    "rank": 17,
    "metrics": {
-    "views": 70691,
-    "change": 8
+    "views": 102474,
+    "change": 88
    }
   },
   {
-   "rawId": "aakasamlo oka tara",
-   "title": "Aakasamlo Oka Tara",
-   "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+   "rawId": "raye",
+   "title": "Raye",
+   "url": "https://en.wikipedia.org/wiki/Raye",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "2026 Indian film by Pavan Sadineni. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d2/Aakasamlo_Oka_Tara.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "summary": "British singer-songwriter (born 1997). Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Raye8888.jpg/330px-Raye8888.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "publishedAt": null,
-   "hot": 70217,
+   "hot": 100449,
    "rank": 18,
    "metrics": {
-    "views": 70217,
-    "change": -23
+    "views": 100449,
+    "change": 680
    }
   },
   {
-   "rawId": "spider-man: brand new day",
-   "title": "Spider-Man: Brand New Day",
-   "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day",
+   "rawId": "national payments corporation of india",
+   "title": "National Payments Corporation of India",
+   "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "2026 Marvel Studios film. Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/9a/Spider-Man_Brand_New_Day_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "summary": "Indian public sector company. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
    "publishedAt": null,
-   "hot": 69110,
+   "hot": 99529,
    "rank": 19,
    "metrics": {
-    "views": 69110,
-    "change": -14
+    "views": 99529,
+    "change": 11
    }
   },
   {
-   "rawId": "devon dampier",
-   "title": "Devon Dampier",
-   "url": "https://en.wikipedia.org/wiki/Devon_Dampier",
+   "rawId": "deaths in 2027",
+   "title": "Deaths in 2027",
+   "url": "https://en.wikipedia.org/wiki/Deaths_in_2027",
    "category": "news",
    "tags": [
     "wikipedia"
    ],
-   "summary": "American football player (born 2004). Among the most-read articles on Wikipedia yesterday.",
-   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Devon_Dampier%2C_New_Mexico_Lobos_quarterback.jpg/330px-Devon_Dampier%2C_New_Mexico_Lobos_quarterback.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "summary": "Wikipedia article. Among the most-read articles on Wikipedia yesterday.",
+   "thumbnail": null,
    "publishedAt": null,
-   "hot": 61695,
+   "hot": 99473,
    "rank": 20,
    "metrics": {
-    "views": 61695,
-    "change": 3187
+    "views": 99473,
+    "change": 1758
    }
   }
  ]
